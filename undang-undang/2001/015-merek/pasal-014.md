@@ -1,0 +1,3 @@
+# Pasal 14
+(1) Dalam hal kelengkapan persyaratan tersebut tidak dipenuhi dalam jangka waktu sebagaimana dimaksud dalam Pasal 13 ayat (2), Direktorat Jenderal memberitahukan secara tertulis kepada Pemohon atau Kuasanya bahwa Permohonannya dianggap ditarik kembali.
+(2) Dalam hal Permohonan dianggap ditarik kembali sebagaimana dimaksud pada ayat (1), segala biaya yang telah dibayarkan kepada Direktorat Jenderal tidak dapat ditarik kembali. Bagian Keempat …
