@@ -1,0 +1,2 @@
+# Pasal 32
+Penyelenggara Tempat Penimbunan Berikat atau pengusaha yang melakukan jjkegiatan usaha di Tempat Penimbunan Berikat yang melanggar ketentuan yang diatur dalam Peraturan Pemerintah ini, selain dikenai sanksi yang secara tegas telah diatur dalam Peraturan Pemerintah ini dapat pula dikenai sanksi administrasi berupa denda atau sanksi pidana sesuai ketentuan peraturan perundang-undangan yang berlaku.
