@@ -1,0 +1,8 @@
+# Pasal 2
+(1) "Satya Lancana Yuda Tama Korps Komando" Angkatan Laut Republik Indonesia dibagi dalam 2 (dua) kelas, yaitu kelas satu dan kelas dua.
+(2) "Satya Lancana Yuda Tama Korps Komando" Angkatan Laut Republik Indonesia seperti dilukiskan dalam lampiran Peraturan Pemerintah ini terdiri dari 2 (dua) bagian yang pokok, yaitu Pita dan Satya Lancana:
+a. Pita penggantung Satya Lancana ini berbentuk segi lima panjang dengan dua sudut bagian atas siku-siku dan berwarna sebagai berikut:
+Dasar pita penggantung berwarna kuning dengan lajur biru ditengah-tengah yang memanjang dan berukuran lebar 9 milimeter, pada kedua sisi masing-masing terdapat satu lajur kuning memanjang yang berukuran 2 milimeter, disamping kanan kiri lajur kuning terdapat 2 lajur yang berwarna merah dan berukuran masing-masing 9 milimeter dan pada pinggir kiri pita tersebut terdapat 2 lajur kuning memanjang yang berukuran 2 milimeter.
+b. "Satya Lancana Yuda Tama Korps Komando" Angkatan Laut, berbentuk bulat dan berwarna perunggu yang pada sisi depan terdapat tulisan "Yuda Tama Korps Komando" pada lingkaran atas dan "Yelesu Bhumyangca Jagamahe" pada lingkaran bawah dan ditengah-tengah bulatan terdapat Miniatur Jangkar bersilang yang ditengah-tengah Jangkar ini terdapat tanda Korps Komando yang pada maknanya menggambarkan kokohnya Korps Komando Angkatan Laut Republik Indonesia. Pada sisi kirinya terdapat kata-kata "Angkatan Laut Republik Indonesia" yang melingkar dalam bulatan.
+Garis tengah Satya Lancana ini berukuran : 38 milimeter.
+(3) Pada pita "Satya Lancana Yuda Tama Korps Komando" Angkatan Laut Republik Indonesia terdapat 2 (dua) bintang untuk kelas satu sedang untuk kelas dua satu bintang.
