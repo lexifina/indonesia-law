@@ -1,0 +1,3 @@
+# Pasal 9
+(1) Atas permintaan pejabat termaksud dalam pasal 7 ayat (1) pengurus daripada badan atau organisasi yang bersangkutan memberikan keterangan tentang pengurusan maupun tentang orang yang sedang atau pernah diberi tunjangan atau dirawat oleh badan atau organisasi yang dipimpinnya.
+(2) Badan-badan dan organisasi tersebut dalam pasal 7 ayat (1) harus memberikan kesempatan dan kerja sama yang diperlukan kepada pejabat-pejabat yang ditunjuk oleh Menteri Sosial untuk setiap waktu melakukan penilikan tentang pelaksanaan peraturan-peraturan, petunjuk-petunjuk, syarat-syarat serta kewajiban-kewajibannya.

@@ -1,0 +1,2 @@
+# Pasal 6
+Apabila cara menyelenggarakan pemberian bantuan penghidupan orang jompo secara umum oleh sesuatu badan atau organisasi maupun perseorangan menurut pendapat Menteri Sosial tidak memenuhi syarat-syarat pemberian bantuan penghidupan, maka Menteri telah mendengar pendapat Kepala Dinas Sosial Daerah yang bersangkutan dapat melarang pengurus yang bersangkutan untuk menyelenggarakan pemberian bantuan penghidupan kepada orang jompo, dan mengambil tindakan yang dianggapnya perlu dan berfaedah dengan menggantikan kepentingan orang jompo yang bersangkutan.

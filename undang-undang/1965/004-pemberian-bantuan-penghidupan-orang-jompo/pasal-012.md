@@ -1,0 +1,2 @@
+# Pasal 12
+Pengurus badan-badan atau organisasi yang dimaksud dalam pasal 7 ayat (1) dan perseorangan yang dimaksud dalam pasal 10 yang sudah mulai dengan usaha pemberian bantuan penghidupan kepada orang jompo sebelum Undang-undang ini mulai berlaku dengan sendirinya tunduk kepada ketentuan-ketentuan dalam Undang-undang ini diwajibkan memenuhi ketentuan termaktub dalam pasal-pasal 7 ayat (1) dan 10 ayat (1) dalam waktu tiga bulan sesudah Undang-undang ini mulai berlaku.

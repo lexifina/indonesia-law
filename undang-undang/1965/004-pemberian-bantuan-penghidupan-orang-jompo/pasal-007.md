@@ -1,0 +1,3 @@
+# Pasal 7
+(1) Pengurus dari setiap badan atau organisasi yang menurut anggaran dasarnya seluruh atau sebagian pokok lapangan pekerjaannya memberi bantuan penghidupan secara umum kepada orang jompo, wajib melaporkan kepada pejabat yang ditunjuk oleh Menteri Sosial untuk didaftar serta untuk mendapatkan petunjuk- petunjuk yang bersifat bimbingan dalam waktu tiga bulan sejak badan atau organisasi itu didirikan.
+(2) Demikian pula pengurus daripada badan atau organisasi tersebut dalam ayat (1) pasal ini memberitahukan setiap perubahan anggaran dasar atau susunan dari badan atau organisasi yang dipimpinnya kepada pejabat yang dimaksud dalam ayat (1) pasal ini dalam waktu satu bulan setelah perubahan itu diadakan.

@@ -1,0 +1,3 @@
+# Pasal 4
+(1) Pemberian bantuan penghidupan kepada orang-orang jompo tersebut dalam pasal 2 dan 3 ditugaskan kepada Menteri Sosial, dan dilakukan dalam bentuk dan ukuran menurut keperluan yang bersangkutan serta sesuai dengan keadaannya.
+(2) Dengan tidak mengurangi wewenang Daerah dalam melaksanakan tugas mengatur dan mengurus rumah-rumah perawatan bagi orang jompo berdasarkan peraturan-peraturan Negara yang telah ada, maka tugas yang diserahkan dalam lapangan pemberian bantuan penghidupan orang jompo disesuaikan dan dilaksanakan menurut ketentuan-ketentuan dalam Undang-undang ini serta menurut petunjuk-petunjuk yang diberikan oleh Menteri Sosial.
