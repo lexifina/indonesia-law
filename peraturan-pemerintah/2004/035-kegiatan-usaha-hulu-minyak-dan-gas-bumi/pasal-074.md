@@ -1,0 +1,3 @@
+# Pasal 74
+(1) Kontraktor dalam melaksanakan kegiatannya ikut bertanggung jawab dalam mengembangkan lingkungan dan masyarakat setempat.
+(2) Tanggung jawab Kontraktor dalam mengembangkan lingkungan dan masyarakat setempat sebagaimana dimaksud dalam ayat (1), adalah keikutsertaan dalam mengembangkan dan memanfaatkan potensi kemampuan masyarakat setempat antara lain dengan cara mempekerjakan tenaga kerja dalam jumlah dan kualitas tertentu sesuai dengan kompetensi yang dibutuhkan, serta meningkatkan lingkungan hunian masyarakat agar tercipta keharmonisan antara Kontraktor dengan masyarakat di sekitarnya.

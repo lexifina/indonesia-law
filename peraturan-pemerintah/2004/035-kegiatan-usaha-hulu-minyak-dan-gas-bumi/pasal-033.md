@@ -1,0 +1,5 @@
+# Pasal 33
+(1) Kontraktor dapat mengalihkan, menyerahkan, dan memindahtangankan sebagian atau seluruh hak dan kewajibannya (participating interest) kepada pihak lain setelah mendapat persetujuan Menteri berdasarkan pertimbangan Badan Pelaksana.
+(2) Dalam hal pengalihan, penyerahan, dan pemindahtanganan sebagian atau seluruh hak dan kewajiban Kontraktor sebagaimana dimaksud dalam ayat (1) kepada perusahaan non afiliasi atau kepada perusahaan selain mitra kerja dalam wilayah kerja yang sama, Menteri dapat meminta kontraktor untuk menawarkan terlebih dahulu kepada perusahaan nasional.
+(3) Pembukaan (disclose) Data dalam rangka pengalihan, penyerahan, dan pemindahtanganan sebagian atau seluruh hak dan kewajiban Kontraktor kepada pihak lain sebagaimana dimaksud dalam ayat (1) wajib mendapat izin dari Menteri melalui Badan Pelaksana.
+(4) Kontraktor tidak dapat mengalihkan sebagian hak dan kewajibannya secara mayoritas kepada pihak lain yang bukan afiliasinya dalam jangka waktu 3 (tiga) tahun pertama masa Eksplorasi.

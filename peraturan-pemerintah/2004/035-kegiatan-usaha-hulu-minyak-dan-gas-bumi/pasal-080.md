@@ -1,0 +1,2 @@
+# Pasal 80
+Barang dan peralatan, jasa, teknologi, serta kemampuan rekayasa dan rancang bangun sebagaimana dimaksud dalam Pasal 79 dapat diimpor selama belum diproduksi di dalam negeri dan selama barang dan peralatan, jasa, teknologi, serta kemampuan rekayasa dan rancang bangun yang akan diimpor memenuhi persyaratan standar/mutu, efisiensi biaya operasi, jaminan waktu penyerahan dan dapat memberikan jaminan pelayanan purna jual.
