@@ -1,0 +1,4 @@
+# Pasal 7
+(1) Merger, Konsolidasi dan Akuisisi hanya dapat dilakukan dengan persetujuan Rapat Umum Pemegang Saham bagi Bank yang berbentuk Perseroan Terbatas atau rapat sejenis bagi Bank yang berbentuk hukum lainnya.
+(2) Merger, Konsolidasi dan Akuisisi dilakukan berdasarkan keputusan Rapat Umum Pemegang Saham yang dihadiri oleh pemegang saham yang mewakili sekurang-kurangnya 3/4 (tiga per empat) bagian dari jumlah seluruh saham dengan hak suara yang sah dan disetujui oleh sekurang-kurangnya 3/4 (tiga per empat) bagian dari jumlah suara pemegang saham yang hadir.
+(3) Bagi Bank yang berbentuk Perseroan Terbuka, dalam hal persyaratan sebagaimana dimaksud dalam ayat (2) tidak tercapai, maka syarat kehadiran dan pengambilan keputusan keputusan ditetapkan sesuai dengan peraturan perundang-undangan yang berlaku di bidang Pasar Modal.
