@@ -1,0 +1,4 @@
+# Pasal 9
+(1) Semua Peraturan Daerah Kabupaten Daerah Tingkat II Simalungun dan Keputusan Bupati Kepala Daerah Tingkat II Simalungun yang berlaku bagi desa yang sebelum berlakunya Peraturan Pemerintah ini termasuk dalam lingkungan wilayah Kabupaten tersebut, sesudah berlakunya Peraturan Pemerintah ini tetap berlaku bagi Desa-desa dimaksud, sepanjang tidak bertentangan dengan jiwa Peraturan Pemerintah ini.
+(2) Peraturan Daerah dan Keputusan Kepala Daerah sebagaimana dimaksud dalam ayat (1) dapat diubah atau dicabut oleh Peraturan Daerah dan Keputusan Kepala Daerah Kotamadya Daerah Tingkat II Pematang Siantar.
+(3) Masalah yang menyangkut bidang kepegawaian, kependudukan, penghasilan daerah, keuangan, materiil dan lain-lain yang timbul sebagai akibat perubahan batas wilayah sebagaimana dimaksud dalam Pasal 2 diselesakan oleh Gubemur Kepala Daerah Tingkat I Sumatera Utara dan disesuaikan dengan ketentuan peraturan perundang-undangan yang berlaku.
