@@ -1,0 +1,6 @@
+# Pasal 35
+(1) Pembiayaan untuk eksploitasi dan pemeliharaan jaringan irigasi beserta bangunan pelengkapnya sebagaimana dimaksud dalam Pasal 28 ayat (1) Peraturan Pemerintah ini, diusahakan oleh Pemerintah Daerah.
+(2) Berdasarkan pertimbangan kemampuan Pemerintah Daerah setempat, Pemerintah dapat membantu pembiayaan untuk eksploitasi dan pemeliharaan jaringan irigasi beserta bangunan pelengkapnya.
+(3) Masyarakat yang memperoleh manfaat langsung dengan adanya jaringan irigasi sebagaimana dimaksud dalam Pasal 28 ayat (1) Peraturan Pemerintah ini dapat diikut sertakan menanggung pembiayaan eksploitasi dan pemeliharaan jaringan irigasi dan bangunan pelengkapnya tersebut di atas, dalam bentuk iuran.
+(4) Pembiayaan untuk eksploitasi dan pemeliharaan jaringan irigasi beserta bangunan pelengkapnya sebagaimana dimaksud dalam Pasal 28 ayat (2) dan ayat (3) Peraturan Pemerintah ini, diusahakan oleh masing-masing yang bersangkutan.
+(5) Dengan memperhatikan keadaan sosial ekonomi masyarakat pemanfaatan air yang bersangkutan, Pemerintah Daerah dalam batas tertentu dapat memberikan bantuan pembiayaan untuk eksploitasi dan pemeliharaan jaringan irigasi beserta bangunan pelengkapnya yang dimaksud dalam Pasal 28 ayat (2) Peraturan Pemerintah ini, dengan tata cara yang ditetapkan oleh Gubernur Kepala Daerah.
