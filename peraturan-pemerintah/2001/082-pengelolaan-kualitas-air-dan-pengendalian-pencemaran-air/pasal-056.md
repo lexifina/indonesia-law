@@ -1,0 +1,3 @@
+# Pasal 56
+(1) Dalam jangka waktu selambat-lambatnya 3 (tiga) tahun sejak diundangkannya Peraturan Pemerintah ini, baku mutu air yang telah ditetapkan sebelumnya wajib disesuaikan dengan ketentuan dalam Peraturan Pemerintah ini.
+(2) Dalam hal baku mutu air sebagaimana dimaksud dalam ayat (1) lebih ketat dari baku mutu air dalam Peraturan Pemerintah ini, maka baku mutu air sebelumnya tetap berlaku. Pasal 57 …
