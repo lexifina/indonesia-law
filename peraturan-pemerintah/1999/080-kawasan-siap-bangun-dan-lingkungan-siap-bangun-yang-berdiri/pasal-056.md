@@ -1,0 +1,3 @@
+# Pasal 56
+(1) Prasarana dan sarana lingkungan yang telah selesai dan berfungsi melayani Kasiba, Lisiba atau Lasiba yang berdiri sendiri harus diserahkan kepada Pemerintah Daerah.
+(2) Penyerahan prasarana dan sarana lingkungan sebagaimana dimaksud pada ayat (1) diatur sesuai dengan peraturan perundang-undangan yang berlaku. BAB X …

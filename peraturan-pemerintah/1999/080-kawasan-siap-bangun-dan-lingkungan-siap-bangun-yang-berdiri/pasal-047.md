@@ -1,0 +1,3 @@
+# Pasal 47
+(1) Perolehan tanah oleh penyelenggara harus telah dimulai selambat-lambatnya dalam jangka waktu 1 (satu) tahun setelah penunjukan diperoleh dan dalam jangka waktu 3 (tiga) tahun telah mencapai sekurang-kurangnya 50% (lima puluh per seratus) serta mencapai 100% (seratus per seratus) dalam jangka waktu 5 (lima) tahun.
+(2) Prasarana lingkungan dan kaveling tanah matang dengan rumah yang dibangun oleh penyelenggara di Lisiba yang berdiri sendiri harus sudah dimulai selambat-lambatnya dalam jangka waktu 3 (tiga) tahun setelah penunjukan diperoleh dan harus selesai seluruhnya selambat-lambatnya dalam jangka waktu 10 (sepuluh) tahun. Pasal 48 …
