@@ -1,0 +1,7 @@
+# Pasal 23
+(1) Permintaan pendaftaran merek, perpanjangan jangka waktu perlindungan merek terdaftar, pencatatan pengalihan hak, perubahan nama dan atau alamat, penghapusan dan pembatalan pendaftaran merek terdaftar yang telah diajukan berdasarkan Undang-undang Nomor 21 Tahun 1961 tentang Merek Perusahaan dan Merek Perniagaan, tetapi belum terselesaikan pada tanggal mulai berlakunya Undang-undang Nomor 19 Tahun 1992 Tentang Merek, harus diajukan kembali sesuai dengan ketentuan Peraturan Pemerintah ini.
+(2) Permintaan sebagaimana dimaksud dalam ayat (1) harus diajukan kembali dalam tenggang waktu enam bulan setelah tanggal berlakunya Undang-undang Nomor 19 Tahun 1992 tentang Merek.
+(3) Apabila...
+(3) Apabila permintaan sebagaimana dimaksud dalam ayat (1) diajukan dalam tenggang waktu sebagaimana ditentukan dalam ayat (2), maka tanggal permintaan awal ditetapkan sebagai tanggal penerimaan permintaan.
+(4) Dalam hal permintaan pendaftaran merek, selambat-lambatnya empat belas hari sejak tanggal penerimaan permintaan kembali tersebut, Kantor Merek mengumumkan permintaan pendaftaran merek yang bersangkutan sesuai dengan ketentuan Pasal 20 ayat (1) Undang-undang Merek Nomor 19 Tahun 1992 Tentang Merek.
+(5) Apabila permintaan sebagaimana dimaksud dalam ayat (1) tidak diajukan kembali dalam tenggang waktu sebagaimana ditentukan dalam ayat (2) maka permintaan tersebut dianggap ditarik kembali.
