@@ -1,0 +1,3 @@
+# Pasal 8
+(1) Penghasilan atau kerugian bagi wanita yang telah kawin pada awal tahun pajak, begitu pula kerugian dari tahun-tahun sebelumnya yang belum dikompensasikan sebagaimana dimaksud dalam Pasal 6 ayat (3), dianggap sebagai penghasilan atau kerugian suaminya, kecuali penghasilan isteri dari pekerjaan yang telah dipotong pajak berdasarkan Pasal 21 dan yang tidak ada hubungannya dengan usaha suami atau anggota keluarga lainnya.
+(2) Penghasilan anak belum dewasa yang bukan dari pekerjaan dan penghasilan dari pekerjaan yang ada hubungannya dengan usaha anggota keluarga lainnya, digabung dengan penghasilan orang tuanya. Pasal 9 …
