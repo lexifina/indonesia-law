@@ -1,0 +1,3 @@
+# Pasal 30
+(1) Pelaksanaan Perdasus dan Perdasi ditetapkan dengan Keputusan Gubernur.
+(2) Keputusan Gubernur sebagaimana dimaksud pada ayat (1) tidak boleh bertentangan dengan kepentingan umum, Perdasus, dan Perdasi. Pasal 31 …

@@ -1,0 +1,3 @@
+# Pasal 24
+(1) Pemilihan anggota MRP dilakukan oleh anggota masyarakat adat, masyarakat agama, dan masyarakat perempuan.
+(2) Tata cara pemilihan sebagaimana dimaksud pada ayat (1) ditetapkan dengan Perdasi berdasarkan Peraturan Pemerintah. Pasal 25 …
