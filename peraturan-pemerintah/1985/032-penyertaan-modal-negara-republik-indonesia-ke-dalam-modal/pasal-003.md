@@ -1,0 +1,2 @@
+# Pasal 3
+Pelaksanaan segala sesuatu yang berhubungan dengan penyertaan modal Negara dalam PT. INDOCEMENT TUNGGAL PRAKARSA sebagaimana dimaksud dalam Pasal 1 dan Pasal 2 termasuk penyesuaian Anggaran Dasar badan hukum tersebut dilaksanakan oleh Menteri Keuangan menurut ketentuan-ketentuan Kitab Undang-undang Hukum Dagang (Staatsblad Tahun 1947 Nomor 23 sebagaimana telah beberapa, kali diubah, terakhir dengan Undang-undang Nomor 4 Tahun 1971) dengan memperhatikan ketentuan-ketentuan Peraturan Pemerintah Nomor 12 Tahun 1969.
