@@ -1,0 +1,2 @@
+# Pasal 11
+Wajib Pajak orang pribadi dalam negeri yang menerima penghasilan sehubungan dengan pekerjaan dari badan-badan yang tidak wajib melakukan pemotongan, penyetoran dan pelaporan pajak sebagaimana dimaksud dalam Pasal 21 ayat (2) Undang-undang Pajak Penghasilan, wajib memiliki NPWP dan melaksanakan sendiri penghitungan dan pembayaran Pajak Penghasilan yang terutang dalam tahun berjalan serta melaporkannya dalam Surat Pemberitahuan Tahunan.
