@@ -1,0 +1,6 @@
+# Pasal 7
+(1) Pada saat Undang-undang ini berlaku, anggota Dewan Perwakilan Rakyat Daerah Gotong Royong Daerah Tingkat II Pekalongan lama tetap sebagai anggota Dewan Perwakilan Rakyat Daerah Gotong Royong Daerah Tingkat II Pekalongan, dengan ketentuan bahwa:
+a. anggota Dewan Perwakilan Rakyat Daerah Gotong Royong Daerah Tingkat II Pekalongan lama, yang bertempat tinggal pokok di dalam wilayah Daerah Tingkat II Batang, berhenti sebagai anggota,
+b. anggota Dewan Perwakilan Rakyat Daerah Gotong Royong Daerah Tingkat II Pekalongan lama, yang tidak memenuhi syarat tersebut dalam Penetapan Presiden No. 5 tahun 1960 (disempurnakan), atas usul Kepala Daerah Tingkat II Pekalongan diberhentikan oleh Kepala Daerah Tingkat I Jawa Tengah.
+(2) Lowongan keanggotaan yang terjadi berdasarkan ketentuan pada ayat (1) huruf a dan b, diisi menurut ketentuan yang berlaku.
+(3) Anggota Dewan Perwakilan Rakyat Daerah Gotong Royong dimaksud ayat (1) huruf a, oleh Kepala Daerah Tingkat I Jawa Tengah diangkat menjadi anggota Dewan Perwakilan Rakyat Daerah Gotong Royong Daerah Tingkat II Batang yang wilayahnya mencakup tempat tinggal pokok anggota yang bersangkutan, kecuali apabila ia tidak lagi memenuhi syarat tersebut pada ayat (1) huruf b.
