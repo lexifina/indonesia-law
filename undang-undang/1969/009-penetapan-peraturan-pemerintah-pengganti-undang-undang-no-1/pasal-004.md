@@ -1,0 +1,2 @@
+# Pasal 4
+Semua Perusahaan Negara yang didirikan berdasarkan Undang-undang No. 19 Prp tahun 1960 yang akan dialihkan ke dalam bentuk PERJAN dan PERSERO sebagaimana yang dimaksudkan dalam pasal 2 ayat-ayat (1) dan (3) Undang-undang ini ditetapkan dengan Peraturan Pemerintah, dengan ketentuan bahwa kekayaan Negara yang telah tertanam dalam Perusahaan Negara yang bersangkutan dapat dilanjutkan kegunaannya langsung dalam perusahaan penggantinya itu.
