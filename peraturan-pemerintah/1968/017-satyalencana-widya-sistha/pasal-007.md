@@ -1,0 +1,3 @@
+# Pasal 7
+(1) Satyalancana Dwidya Sistha yang hanya dilakukan sekali dapat diberikan kepada Warganegara Asing yang telah pernah menjadi Guru/Instruktur dilingkungan Angkatan Bersenjata dan dinyatakan berjasa dibidang pendidikan, pertumbuhan dan pembinaan Angkatan pada khususnya dan Angkatan Bersenjata pada umumnya.
+(2) Satyalancana Dwidya Sistha ABRI yang dengan Surat Keputusan Panglima Angkatan ditugaskan menjadi Guru/Instruktur di Lembaga-lembaga Pendidikan Pemerintah dan telah jukkan kesetiaannya, prestasi kerja serta kelakuan baik selama 2 tahun terus-menerus atau berjumlah 3 tahun terputus-putus.
