@@ -1,0 +1,3 @@
+# Pasal 4
+(1)Pangkal perhitungan pengalaman bekerja didasarkan atas golongan-gaji yang sesuai dengan ijazah yang dimilikinya pada waktu mulai bekerja baik pada Pemerintahan maupun di bidang Swasta. (2)Pada pengangkatan dalam suatu pangkat menurut golongan-gaji yang sesuai dengan ijazah yang dimilikinya yang merupakan syarat pengangkatan pertama, masa-kerja-golongan ditetapkan menurut perhitungan pasal 2 tersebut di atas. (3)Pada pengangkatan dalam suatu pangkat menurut golongan-gaji yang lebih tinggi daripada golongan-gaji yang sesuai dengan ijazah yang dimiliki, masa-kerja-golongan adalah masa-kerja yang segaris dengan masa-kerja yang ditetapkan menurut ayat (1) dan ayat (2) pasal ini, dengan mengingat pasal 18
+P.G.P.N.-1961.
