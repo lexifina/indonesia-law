@@ -1,0 +1,4 @@
+# Pasal 39
+(1) Penyelidikan, penyidikan, dan penuntutan tindak pidana korupsi dilakukan berdasarkan hukum acara pidana yang berlaku dan berdasarkan Undang-Undang Nomor 31 Tahun 1999 tentang Pemberantasan Tindak Pidana Korupsi sebagaimana telah diubah dengan Undang-Undang Nomor 20 Tahun 2001 tentang Perubahan atas Undang-Undang Nomor 31 Tahun 1999 tentang Pemberantasan Tindak Pidana Korupsi, kecuali ditentukan lain dalam Undang-Undang ini.
+(2) Penyelidikan, penyidikan, dan penuntutan sebagaimana dimaksud pada ayat (1) dilaksanakan berdasarkan perintah dan bertindak untuk dan atas nama Komisi Pemberantasan Korupsi.
+(3) Penyelidik, penyidik, dan penuntut umum yang menjadi pegawai pada Komisi Pemberantasan Korupsi, diberhentikan sementara dari instansi kepolisian dan kejaksaan selama menjadi pegawai pada Komisi Pemberantasan Korupsi. Pasal 40...
