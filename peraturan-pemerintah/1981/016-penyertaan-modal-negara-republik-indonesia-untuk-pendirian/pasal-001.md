@@ -1,0 +1,4 @@
+# Pasal 1
+(1) Negara Republik Indonesia melakukan penyertaan dalam modal saham suatu Perusahaan Perseroan (PERSERO) yang melakukan usaha-usaha di bidang Aneka Usaha Perkebunan.
+(2) Perusahaan Perseroan (PERSERO) tersebut pada ayat (1) didirikan secara bersama antara Negara Republik Indonesia dan Perusahaan Perseroan (PERSERO) PT. Perkebunan IV, PT. Perkebunan VI, dan PT. Perkebunan XXI - XXII, dengan perbandingan penyertaan modal sahamnya akan ditentukan lebih lanjut oleh Menteri Keuangan.
+(3) Bagian Modal Saham Perusahaan Perseroan (PERSERO) yang merupakan penyertaan Negara Republik Indonesia adalah berasal dari sebagian kekayaan Negara yang tertanam dalam Perusahaan Perseroan (PERSERO) PT. Perkebunan XVII yang berupa Unit-unit Aneka Jasa sebagaimana tersebut dalam Lampiran Peraturan Pemerintah ini, ditambah dengan kekayaan Negara yang tertanam dalam Perusahaan Dagang Dwikora.
