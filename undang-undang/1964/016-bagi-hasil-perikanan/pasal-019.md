@@ -1,0 +1,6 @@
+# Pasal 19
+(1) Dengan tidak mengurangi ketentuan dalam pasal 13, maka perselisihan-perselisihan yang timbul didalam melaksanakan ketentuan-ketentuan Undang-undang ini dan. peraturan-peraturan pelaksanaan diselesakan secara musyawarah oleh fihak-fihak yang berselisih bersama-sama dengan Panitya Landreform Desa jika mengenai perikanan darat atau suatu Panitya Desa akan dibentuk jika mengenai perikanan laut.
+(2) Jika dengan cara demikian tidak dapat diperoleh penyelesaian, maka soalnya diajukan depan Panity Landreform Kecamatan jika mengenai perikanan laut, untuk mendapat kepuasan.
+(3) Terhadap keputusan Panitya tersebut pada ayat 2 pasal ini dapat dinyatakan banding kepada Panitya Landreform Daerah Tingkat II yang bersangkutan, jiak mengenai perikanan darat atau suatu Panitya Daerah Tingkat II yang akan dibentuk jika mengenai perikanan laut.
+(4) Khusus untuk keperluan penyelesaian perselisihan sebagai yang dimaksudkan dalam ayat 2 dan 3 pasal ini keanggotaan Panitya Landreform ditambah dengan pejabat dari Dinas Perikanan Darat yang bersangkutan dan paling banyak 3 orang wakil organisasi-organisasi tani dan nelayan yang ditunjuk oleh Front Nasional setempat, jika mereka itu dalam susunan Panitya sekarang ini belum menjadi anggota tetap.
+Ketentuan pidana dan lain-lain.
