@@ -1,0 +1,7 @@
+# Pasal 2
+(1) Satialancana Kebudayaan berbentuk bundar dengan di-sebelah luar setangkai kapas dan setangkai padi, masing-masing terdiri dari 17 daun beserta 8 bunga kapas dan 45 buah padi, yang selainnya melambangkan keadilan sosial atau kesejahteraan, mengingatkan pula kepada detik yang bersejarah, ialah hari Proklamasi Republik Indonesia pada tanggal 17-8-1945.
+Pada satialancana terdapat gambar pelita sebagai lambang Pedoman Kehidupan beserta sebuah keropak dari daun lontar sebagai lambang Kesusasteraan merupakan bersama lambang ilmu pengetahuan dan kebudayaan, yang meliputi beberapa bidang lainnya, antaranya bidang Kesenian (dilukiskan dengan gambar sebuah alat kesenian), olah-raga (dilukiskan dengan gambar sebuah panah dan busurnya) dan sebagainya.
+(2) Satialancana Kebudayaan berukuran sebagai berikut:
+Jari-jari satialancana berikut tangkai padi dan kapas 12,5 mm Lebar tangkai padi dan kapas masing-masing 2,5 mm Jari-jari lingkaran titik-titik sebelah luar 10 mm Jari-jari lingkaran titik-titik sebelah dalam 9,5 mm Jari-jari bintang di atas tulisan Kebudayaan 2 mm Jarak antara titik tengah bintang dengan titik tengah satialancana 7 mm Tinggi huruf dari tulisan Kebudayaan 2 mm Jari-jari cincin penggantung bagian luar 3,75 mm Jari-jari cincin penggantung bagian dalam 2,75 mm.
+(3) Satialancana Kebudayaan dipakai pada pita-gantung yang bewarna dasar hijau dan berukuran 25 mm lebar dan 35 mm panjang dengan 5 lajur abu-abu.
+(4) Satialancana Kebudayaan ialah seperti terlukis pada lampiran Peraturan Pemerintah ini.
