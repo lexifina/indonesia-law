@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penambahan penyertaan modal Negara Republik Indonesia sebagaimana dimaksud dalam Pasal 1 berasal dari konversi sebagian pokok pinjaman luar negeri dan bunga masa konstruksi yang dipergunakan untuk membiayai proyek Asam Fosfat Tahap II.
+(2) Besarnya nilai penambahan penyertaan modal Negara Republik Indonesia ke dalam modal saham Perusahaan Perseroan (PERSERO) PT. Petrokimia Gresik sebagaimana dimaksud dalam ayat (1) bernilai sebesar Rp. 73.967.723.483,13 (tujuh puluh tiga milyar sembilan ratus enam puluh tujuh juta tujuh ratus dua puluh tiga ribu empat ratus delapan puluh tiga rupiah tiga belas sen).
