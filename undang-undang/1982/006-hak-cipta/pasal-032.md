@@ -1,0 +1,2 @@
+# Pasal 32
+Permohonan pendaftaran ciptaan yang dilakukan atas nama lebih dari seorang dan atau satu badan hukum, diperkenankan jika orang atau badan itu bersama-sama berhak atau menyatakan persetujuan secara tertulis bahwa mereka akan bersama-sama berhak atas ciptaan tersebut dan kepada Departemen Kehakiman yang melakukan pendaftaran diserahkan suatu turunan resmi dari akta atau keterangan tertulis yang membuktikan hal tersebut.
