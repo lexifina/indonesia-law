@@ -1,0 +1,2 @@
+# Pasal 19
+Jika seorang anggota tentara yang dipensiun atau seorang anggota tentara yang mendapat onderstand, dirawat dalam salah suatu rumah sakit negeri (rumah sakit militer/sipil) atau terpaksa harus dirawat dalam rumah perawatan yang dianggap sah oleh Pemerintah Umum, maka ongkos perawatannya dibayar dari pensiun atau onderstandnya dan bila ongkos perawatan ini lebih besar dari 10% dari pada jumlah uang pensiun atau onderstandnya selama waktu dirawat, maka kelebihan ongkos itu menjadi tanggungan Negara.
