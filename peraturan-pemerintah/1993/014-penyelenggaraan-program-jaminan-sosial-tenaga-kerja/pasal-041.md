@@ -1,0 +1,4 @@
+# Pasal 41
+(1) Tenaga Kerja, suami atau isteri atau anak yang memerlukan pelayanan gawat darurat dapat langsung memperoleh pelayanan dari Pelaksana Pelayanan Kesehatan atau Rumah Sakit yang terdekat dengan menunjukkan kartu pemeliharaan kesehatan.
+(2) Dalam hal pelayanan gawat darurat sebagaimana dimaksud dalam ayat (1) memerlukan rawat inap di Rumah Sakit, dalam waktu paling lambat 7 (tujuh) hari terhitung sejak mulai dirawat keluarga atau pihak lain menyerahkan surat pernyataan dari Perusahaan kepada Rumah Sakit yang bersangkutan bahwa tenaga kerja yang bersangkutan masih bekerja.
+(3) Tenaga kerja atau suami atau isteri atau anak yang memerlukan rawat inap sebagaimana dimaksud dalam ayat (2) dan memilih Rumah Sakit yang tidak ditunjuk, maka biayanya hanya ditanggung oleh Badan Penyelenggara paling lama 7 (tujuh) hari sesuai dengan standar biaya yang telah ditetapkan.
