@@ -1,0 +1,5 @@
+# Pasal 164
+(1) Apabila keterangan Saksi di sidang diduga palsu, Hakim Ketua memperingatkan dengan sungguh-sungguh kepadanya supaya memberikan keterangan yang sebenarnya dan mengemukakan ancaman pidana yang dapat dikenakan kepadanya apabila ia tetap memberikan keterangan palsu.
+(2) Apabila Saksi tetap pada keterangannya itu, Hakim Ketua karena jabatannya atau atas permintaan Oditur atau Terdakwa dapat memberi perintah penahanan terhadap Saksi untuk selanjutnya dilakukan penyidikan dan dituntut perkara dengan dakwaan sumpah palsu.
+(3) Dalam hal yang demikian, oleh Panitera segera dibuat berita acara pemeriksaan sidang yang memuat keterangan Saksi dengan menyebutkan alasan persangkaan bahwa keterangan Saksi itu palsu dan berita acara tersebut ditandatangani oleh Hakim Ketua serta Panitera dan segera diserahkan kepada Oditur untuk diselesaikan menurut ketentuan Undang-undang ini.
+(4) Apabila perlu, Hakim Ketua menangguhkan sidang dalam perkara semula sampai pemeriksaan perkara pidana terhadap Saksi itu selesai.

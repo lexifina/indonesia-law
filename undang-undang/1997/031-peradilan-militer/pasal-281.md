@@ -1,0 +1,4 @@
+# Pasal 281
+(1) Dalam hal Tergugat atau kuasanya tidak hadir di persidangan 2 (dua) kali sidang berturut-turut dan/atau tidak menanggapi gugatan tanpa alasan yang dapat dipertanggungjawabkan meskipun setiap kali sudah dipanggil dengan patut, Hakim Ketua dengan surat penetapan meminta atasan Tergugat untuk memerintahkan Tertugat hadir dan/atau menanggapi gugatan.
+(2) Dalam hal sesudah lewat 2 (dua) bulan sesudah dikirimkan surat pos tercatat penetapan sebagaimana dimaksud pada ayat (1) tidak diterima berita, baik dari atasan Tergugat maupun dari Tergugat, Hakim Ketua menetapkan hari sidang berikutnya dan pemeriksaan sengketa dilanjutkan menurut acara biasa tanpa hadirnya Tergugat.
+(3) Putusan terhadap pokok gugatan dapat dijatuhkan hanya sesudah pemeriksaan mengenai segi penyelesaiannya dilakukan secara tuntas.

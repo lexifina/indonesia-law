@@ -1,0 +1,5 @@
+# Pasal 189
+(1) Apabila Pengadilan berpendapat bahwa dari hasil pemeriksaan di sidang kesalahan Terdakwa atas perbuatan yang didakwakan kepadanya tidak terbukti secara sah dan meyakinkan, Terdakwa diputus bebas dari segala dakwaan.
+(2) Apabila Pengadilan berpendapat bahwa perbuatan yang didakwakan kepada Terdakwa terbukti, tetapi perbuatan itu tidak merupakan suatu tindak pidana, Terdakwa diputus lepas dari segala tuntutan hukum.
+(3) Dalam hal sebagaimana dimaksud pada ayat (1) dan ayat (2), Terdakwa yang ada dalam status tahanan diperintahkan untuk dibebaskan seketika itu juga, kecuali karena alasan lain yang sah Terdakwa perlu ditahan.
+(4) Dalam hal Terdakwa diputus bebas dari segala dakwaan atau diputus lepas dari segala tuntutan hukum sebagaimana dimaksud pada ayat (1) dan ayat (2), apabila perbuatan yang dilakukan Terdakwa menurut penilaian Hakim tidak layak terjadi di dalam keteriban atau disiplin Prajurit, Hakim memutus perkara dikembalikan kepada Perwira Penyerah Perkara untuk diselesaikan menurut saluran Hukum Disiplin Prajurit.
