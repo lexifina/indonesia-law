@@ -1,0 +1,3 @@
+# Pasal 6
+(1) Setiap pembelian saham Bank yang dilakukan secara langsung yang tidak termasuk dalam kategori akuisisi Bank sebagaimana diatur dalam Peraturan Pemerintah Nomor 28 Tahun 1999 tentang Merger, Konsolidasi dan Akuisisi Bank, wajib dilaporkan kepada Bank Indonesia selambat-lambatnya 10 (sepuluh) hari sejak terjadinya transaksi.
+(2) Dalam hal pembelian saham Bank yang dilakukan melalui Bursa Efek, maka kewajiban pelaporan kepada Badan Pengawas Pasar Modal (Bapepam) bagi pihak yang melakukan pembelian saham sebagaimana diatur dalam peraturan di bidang pasar modal disampaikan pula kepada Bank Indonesia.
