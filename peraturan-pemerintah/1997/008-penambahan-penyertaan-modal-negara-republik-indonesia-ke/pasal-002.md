@@ -1,0 +1,6 @@
+# Pasal 2
+Nilai Penambahan penyertaan modal Negara Republik Indonesia sebagaimana dimaksud dalam Pasal 1 sebesar Rp 758.550.000.000,00 (tujuh ratus lima puluh delapan miliar lima ratus lima puluh juta rupiah), yang berasal dari:
+1. Kapitalisasi laba ditahan tahun buku 1978 sampai dengan 1989 sebesar Rp 55.220.000.000,00 (lima puluh lima miliar dua ratus dua puluh juta rupiah).dan tahun buku 1995 sebesar Rp 54.363.521.295,00 (lima puluh empat miliar tiga ratus enam puluh tiga juta lima ratus dua puluh satu ribu dua ratus sembilan puluh lima rupiah).
+2. Kapitalisasi cadangan umum tahun 1995 sebesar Rp 262.529.212.705,00 (dua ratus enam puluh dua miliar lima ratus dua puluh sembilan juta dua ratus dua belas ribu tujuh ratus lima puluh).
+3. Nilai Intellectual Property Rights (IPR) dalam desain proyek Jalan Tol Cikampek-Padalarang yang berasal dari hibah pemerintah Inggris melalui The Overseas Development Administration (ODA) sebesar Rp 16.914.266.000,00 (enam belas miliar sembilan ratus empat belas juta dua ratus enam puluh enam juta rupiah).
+4. Pinjaman pemerintah dalam kerangka Subsidiary Loan Agreement (SLA) skeleton sbesar Rp 369.523.000.000,00 (tiga ratus enam puluh sembilan miliar lima ratus dua puluh tiga juta rupiah).
