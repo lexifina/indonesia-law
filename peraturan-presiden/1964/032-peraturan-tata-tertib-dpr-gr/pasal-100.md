@@ -1,0 +1,2 @@
+# Pasal 100
+Usul-usul perubahan mengenai acara rapat-rapat yang sudah ditetapkan oleh Pimpinan Dewan Perwakilan Rakat Gotong Royong baik berupa perubahan waktu dan atau pokok-pokok pembicaraan maupun yang menghendaki supaya pokok-pokok pembicaraan baru dimasukkan kedalam acara, disampaikan dengan tertulis kepada Pimpinan Dewan Perwakilan Rakyat Gotong Royong. Dalam hal yang belakangan ini harus disebutkan pokok pembicaraan yang diusulkan untuk dimasukkan ke dalam acara dan waktu yang diminta disediakan dalam acara untuk membicarakan pokok tersebut.
