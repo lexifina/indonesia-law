@@ -1,0 +1,2 @@
+# Pasal 23
+Dalam perkara korupsi, pelanggaran terhadap ketentuan sebagaimana dimaksud dalam Pasal 220, Pasal 231, Pasal 421, Pasal 422, Pasal 429 atau Pasal 430 Kitab Undang-undang Hukum Pidana, dipidana dengan pidana penjara paling singkat 1 (satu) tahun dan paling lama 6 (enam) tahun dan atau denda paling sedikit Rp 50.000.000,00 (lima puluh juta rupiah) dan paling banyak Rp. 300.000.000,00 (tiga ratus juta rupiah).

@@ -1,0 +1,2 @@
+# Pasal 12
+Setiap orang yang melakukan tindak pidana sebagaimana dimaksud dalam Pasal 419, Pasal 420, Pasal 423, Pasal 425, atau Pasal 435 Kitab Undang-undang Hukum Pidana, dipidana dengan pidana penjara seumur hidup atau pidana penjara paling singkat 4 (empat) tahun dan paling lama 20 (dua puluh) tahun dan denda paling sedikit Rp 200.000.000,00 (dua ratus juta rupiah) dan paling banyak 1.000.000.000,00 (satu milyar rupiah).
