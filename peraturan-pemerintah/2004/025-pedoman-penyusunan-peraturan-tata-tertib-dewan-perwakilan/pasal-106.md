@@ -1,0 +1,2 @@
+# Pasal 106
+Anggota DPRD wajib bertaqwa kepada Tuhan Yang Maha Esa, berjiwa Pancasila, taat kepada Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 dan peraturan perundang-undangan, berintegritas tinggi, jujur, dengan senantiasa menegakkan kebenaran dan keadilan, menjunjung tinggi demokrasi dan hak asasi manusia, mengemban amanat penderitaan rakyat, mematuhi peraturan Tata Tertib DPRD, menunjukkan profesionalisme sebagai anggota DPRD dan selalu berupaya meningkatkan kualitas dan kinerjanya.
