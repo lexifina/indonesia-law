@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Bagian Hidrografi bertugas menyelenggarakan pembikinan dan perbaikan peta-peta laut, pedoman-pedoman pelaut, buku-buku dan penerbitan-penerbitan hidrografi lain yang semata-mata mengenai daerah laut Indonesia serta mengerjakan perpetaan yang bersifat ilmu pengetahuan dan commerciil.
+(2) Bagian Hidrografi Angkatan Laut bertugas menyelenggarakan pembikinan dan perbaikan peta-peta laut, pandu-pandu pelaut dan buku-buku hidrografi lain yang mengenai daerah asing (luar Indonesia), mengusahakan penerbitan-penerbitan yang semata-mata bertalian dengan soal-soal pertahanan serta mengerjakan perpetaan yang bersifat defensif dan operasionil.
