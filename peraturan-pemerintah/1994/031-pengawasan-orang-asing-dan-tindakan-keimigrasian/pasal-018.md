@@ -1,0 +1,3 @@
+# Pasal 18
+(1) Dalam hal di daerah tempat tinggal orang asing tidak terdapat Kantor Imigrasi, kewajiban melapor sebagaimana dimaksud dalam Pasal 17, dilakukan melalui Pejabat Pemerintah Daerah setempat.
+(2) Pejabat Pemerintah Daerah setempat meneruskan laporan sebagaimana dimaksud dalam ayat (1) kepada Kepala Kantor Imigrasi yang wilayah kerjanya meliputi daerah tempat tinggal orang asing tersebut. Pasal 19…
