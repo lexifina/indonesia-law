@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Dengan dialihkannya pemilikan dan penguasaan modal Negara Republik Indonesia sebagaimana dimaksud dalam Pasal 1 ayat (1), maka kekayaan Negara tersebut ditetapkan sebagai tambahan penyertaan modal Negara Republik Indonesia dalam Perusahaan Perseroan (PERSERO) PT. Pelayaran Nasional Indonesia.
+(2) Nilai kekayaan Negara sebagaimana dimaksud dalam ayat (1) termasuk jenis kekayaan yang dipisahkan ke dalam modal saham Perseroan Terbatas Pelita Indonesia Djaya Corporation ditetapkan oleh Menteri Keuangan, berdasarkan hasil penilaian bersama antara Menteri Keuangan dan Menteri Perhubungan.
