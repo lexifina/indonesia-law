@@ -1,0 +1,3 @@
+# Pasal 21
+(1) Surat permohonan hak PVT dapat ditarik kembali dengan mengajukan permohonan secara tertulis kepada kantor PVT.
+(2) Ketentuan mengenai penarikan kembali surat permohonan hak PVT diatur lebih lanjut oleh pemerintah. Bagian Kelima …
