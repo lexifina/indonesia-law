@@ -1,0 +1,22 @@
+# Pasal 1
+"Reglement voor de Brieven- en Pakketpost", ditetapkan dengan ordonansi tanggal 29 Desember 1934 pasal 1 (Postordonnantie 1935), Staatsblad 1934 No. 720), sebagai telah diubah dan ditambah, terakhir dengan Staatsblad 1947, No. 134, diubah dan ditambah lebih lanjut sebagai berikut
+I.
+Pasal 4, ayat (1), huruf a s/d h harus dibaca :
+a. tiap-tiap surat yang beratnya tidak lebih dari 20 gram, 30 sen dan untuk tiap-tiap 20 gram berikutnya atau sebagian dari 20 gram, 20 sen;
+b. tiap-tiap kartupos dan tiap-tiap bagian dari kedua bagian sebuah kartupos dengan balasan terbayar, 10 sen;
+c. surat kabar dan lampiran-lampirannya, 2 sen untuk tiap-tiap 25 gram atau bagian dari 25 gram, yang portonya hanya berlaku apabila berperangko berlangganan, dalam hal-hal dan dengan syarat-syarat yang akan ditetapkan oleh Kepala Jawatan; porto surat kabar dan lampiran-lampirannya yang harus dibayar di muka dan yang tidak berperangko berlangganan, adalah sama dengan porto, yang harus dibayar di muka untuk barang-barang cetakan;
+d. barang-barang cetakan dan dokumen-dokumen, 5 sen untuk tiap-tiap 50 gram atau bagian dari 50 gram, akan tetapi dengan minimum untuk tiap-tiap kiriman dokumen setinggi-tingginya 30 sen;
+e. barang cetakan Braille, 2 sen untuk tiap-tiap 1000 gram atau bagian dari 1000 gram;
+f. bungkusan 6 sen untuk tiap-tiap 50 gram atau bagian dari 50 gram dengan minimum setinggi-tingginya 25 sen untuk tiap-tiap kiriman;
+g. pospaket f 6.- untuk tiap-tiap pospaket;
+h. tiap-tiap kiriman fonopos yang beratnya tidak lebih dari 20 gram, 15 sen dan untuk tiap-tiap 20 gram berikutnya atau bagian dari 20 gram, 10 sen.
+II.
+Dalam pasal 4, ayat (2), sesudah c, "." (titik) di belakang yang tertulis setelah c, diubah menjadi ";" (titik koma), dan sesudah itu dimuat : "d. penyerahan bungkusan-bungkusan."
+III.
+Kalimat kedua dari kepala pasal 7, harus dibaca sebagai berikut : "Upah simpan dan bea untuk membungkus lagi pospaket-pospaket."
+IV.
+Pasal 7, ayat (3) harus dibaca : "Dalam hal-hal yang ditunjuk oleh Kepala Jawatan, untuk pospaket-pospaket dapat dipungut upah simpan dan bea untuk membungkus lagi, yang harus ditetapkan dengan atau menurut Peraturan Pemerintah".
+V.
+Dalam pasal 17, ayat (1), bawah huruf a, "25" diubah menjadi "40"; bawah b 1 "20" diubah menjadi "40" dan bawah b II "25" diubah menjadi "40"; bawah huruf c "15" diubah menjadi "25".
+VI.
+Dalam pasal 21, ayat (2), " 121/2 " diubah menjadi "25 ", "25 sen " diubah menjadi "50" sen".
