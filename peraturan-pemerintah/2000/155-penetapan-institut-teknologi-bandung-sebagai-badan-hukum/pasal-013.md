@@ -1,0 +1,3 @@
+# Pasal 13
+(1) Institut diresmikan pada 2 Maret 1959 sebagai wujud kepeloporan dalam penyelenggaraan pendidikan tinggi teknik di Indonesia sejak 1920;
+(2) Institut didirikan untuk jangka waktu yang tidak ditentukan. Bagian Kelima …
