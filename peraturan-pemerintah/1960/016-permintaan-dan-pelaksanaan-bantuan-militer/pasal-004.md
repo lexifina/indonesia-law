@@ -1,0 +1,7 @@
+# Pasal 4
+(1) Untuk usaha tersebut dalam pasal 3, maka yang berhak meminta bantuan militer untuk daerahnya ialah Kepala Daerah.
+(2) Dengan tidak mengurangi ketentuan tersebut dalam ayat (1) di atas dalam keadaan memaksa, yaitu apabila dapat diperhitungkan bahwa bantuan militer atas permintaan Kepala Daerah tidak akan sempat diberikan pada waktu dan di tempat yang dibutuhkan, maka pejabat Pamongpraja lain berhak untuk meminta bantuan militer atas atas nama Kepala Daerah setelah dipertimbangkan dengan Kepala Polisi Negara.
+(3) Pejabat Pamongpraja tersebut dalam ayat (2) diatas wajib secepat mungkin meminta pengesahan dari Kepala Daerah yang bersangkutan mengenai permintaan bantuan militer itu.
+(4) Kepala Daerah tersebut memberi keputusan atas permintaan pengesahan dalam waktu dua kali dua puluh empat jam sesudah menerima permintaan pengesahan itu.
+(5) Keputusan atas permintaan pengesahan dengan secepat-cepatnya disampaikan oleh Kepala Daerah kepada Komandan Militer Daerah. Komandan Militer Daerah selanjutnya memberitahukan dengan secepat-cepatnya keputusan itu kepada Komandan Militer bawahannya yang melaksanakan bantuan militer, yang selanjutnya bertindak atas perintah dan pimpinan Komandan Militer Daerah.
+(6) Apabila permintaan pengesahan itu ditolak oleh Kepala Daerah, maka bantuan militer itu dihentikan oleh Komandan Militer yang melaksanakannya, segera setelah diterima keterangan penolakan itu dari Komandan Militer Daerah.
