@@ -1,0 +1,4 @@
+# Pasal 3
+(1) Modal dari Perusahaan Perseroan (PERSERO) sebagaimana dimaksud dalam Pasal 1 ayat (1) Peraturan Pemerintah ini berasal dari kekayaan negara yang tertanam sebagai modal dalam Perusahaan Umum Kertas Basuki Rachmat sampai saat pembubarannya, yang jumlahnya ditetapkan oleh Menteri Keuangan berdasarkan hasil perhitungan yang dilakukan bersama oleh Departemen Keuangan dan Departemen Perindustrian.
+(2) Modal Perusahaan Perseroan (PERSERO) sebagaimana dimaksud dalam ayat (1) pasal ini, terbagi atas saham-saham sesuai dengan ketentuan Pasal I Peraturan Pemerintah Nomor 24 Tahun 1972 dengan ketentuan bahwa pada saat pendirian Perusahaan Perseroan (PERSERO) tersebut, seluruh sahamnya dimiliki oleh Negara Republik Indonesia.
+(3) Neraca pembukaan Perusahaan Perseroan (PERSERO) ditetapkan oleh Menteri Keuangan.
