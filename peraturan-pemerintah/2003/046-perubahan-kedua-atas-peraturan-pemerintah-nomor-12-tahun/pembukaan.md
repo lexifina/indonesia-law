@@ -1,0 +1,13 @@
+# Pembukaan
+Menimbang : a. bahwa penetapan Barang Kena Pajak Tertentu yang bersifat strategis yang atas impor dan atau penyerahannya dibebaskan dari pengenaan Pajak Pertambahan Nilai dalam Peraturan Pemerintah Nomor 12 Tahun 2001 tentang Impor dan atau Penyerahan Barang Kena Pajak Tertentu yang Bersifat Strategis yang Dibebaskan dari Pengenaan Pajak Pertambahan Nilai sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 43 Tahun 2002, dimaksudkan untuk bersifat sementara;
+b. bahwa dalam rangka mendorong perkembangan dunia usaha dan meningkatkan daya saing dengan menjamin tersedianya barang-barang yang bersifat strategis, perlu ditinjau kembali jenis-jenis Barang Kena Pajak Tertentu yang bersifat strategis yang dibebaskan dari pengenaan Pajak Pertambahan Nilai;
+c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Pemerintah tentang Perubahan Kedua atas Peraturan Pemerintah Nomor 12 Tahun 2001 tentang Impor dan atau Penyerahan Barang Kena Pajak Tertentu yang Bersifat Strategis yang Dibebaskan dari Pengenaan Pajak Pertambahan Nilai;
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar 1945 sebagaimana telah diubah dengan Perubahan Keempat Undang-Undang Dasar 1945;
+2. Undang-undang Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan (Lembaran Negara Republik Indonesia Tahun 1983 Nomor 49, Tambahan Lembaran Negara Nomor 3262), sebagaimana telah beberapa kali diubah, terakhir dengan Undang-undang Nomor 16 Tahun 2000 (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 126, Tambahan Lembaran Negara Nomor 3984);
+3. Undang-undang Nomor 8 Tahun 1983 tentang Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah (Lembaran Negara Republik Indonesia Tahun 1983 Nomor 51, Tambahan Lembaran Negara Nomor 3264), sebagaimana telah beberapa kali diubah terakhir dengan Undang-undang Nomor 18 Tahun 2000 (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 128, Tambahan Lembaran Negara Nomor 3986);
+4. Peraturan Pemerintah Nomor 12 Tahun 2001 tentang Impor dan atau Penyerahan Barang Kena Pajak Tertentu yang Bersifat Strategis yang Dibebaskan dari Pengenaan Pajak Pertambahan Nilai (Lembaran Negara Republik Indonesia Tahun 2001 Nomor 24, Tambahan Lembaran Negara Nomor 4083) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 43 Tahun 2002 (Lembaran Negara Republik Indonesia Tahun 2002 Nomor 82, Tambahan Lembaran Negara Nomor 4217);
+MEMUTUSKAN :
+Menetapkan: PERUBAHAN KEDUA ATAS PERATURAN PEMERINTAH NOMOR 12 TAHUN
+2001 TENTANG IMPOR DAN ATAU PENYERAHAN BARANG KENA PAJAK
+TERTENTU YANG BERSIFAT STRATEGIS YANG DIBEBASKAN DARI
+PENGENAAN PAJAK PERTAMBAHAN NILAI.
