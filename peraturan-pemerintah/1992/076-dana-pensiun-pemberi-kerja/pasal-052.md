@@ -1,0 +1,2 @@
+# Pasal 52
+Pada Dana Pensiun yang menyelenggarakan Program Pensiun Manfaat Pasti, dalam hal sisa kekayaan tidak cukup untuk memenuhi kewajiban sebagaimana dimaksud dalam Pasal 50 ayat (1) huruf a, maka Manfaat Pensiun bagi Peserta, pensiunan, Janda/ Duda, Anak dan pihak lain yang berhak dikurangi secara berimbang, sehingga jumlah seluruh kewajiban terhadap pihak-pihak tersebut sama dengan sisa kekayaan Dana Pensiun.
