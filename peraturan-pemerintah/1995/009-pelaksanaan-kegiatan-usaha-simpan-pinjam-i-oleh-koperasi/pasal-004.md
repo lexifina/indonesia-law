@@ -1,0 +1,3 @@
+# Pasal 4
+(1) Permintaan pengesahan Akta Pendirian Koperasi yang membuka Unit Simpan Pinjam diajukan sesuai dengan ketentuan sebagaimana dimaksud dalam Pasal 3 ayat (1) dan ayat (2).
+(2) Pengesahan Akta Pendirian Koperasi sebagaimana dimaksud dalam ayat (1) berlaku sebagai izin usaha. Pasal 5…
