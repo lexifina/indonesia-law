@@ -1,0 +1,2 @@
+# Pasal 11
+(1) Piutang Negara yang akan dihapuskan secara mutlak sebagaimana dimaksud dalam Pasal 9 ayat (1) huruf a, diusulkan oleh Menteri/Pimpinan Lembaga yang berpiutang kepada Menteri Keuangan melalui Direktur Jenderal Piutang dan Lelang Negara.. (2) Piutang Negara yang akan dihapuskan secara mutlak sebagaimana dimaksud dalam Pasal 9 ayat (1) huruf b dan huruf c, diusulkan oleh Menteri/Pimpinan Lembaga yang berpiutang kepada Presiden Republik Indonesia melalui Menteri Keuangan.
