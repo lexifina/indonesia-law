@@ -1,0 +1,2 @@
+# Pasal 38
+Apabila hasil pengawasan sebagaimana dimaksud dalam Pasal 34, Pasal 35, Pasal 36, dan Pasal 37 menunjukkan ketidakpatuhan penanggung jawab usaha, maka Gubernur/Bupati/Walikota wajib memerintahkan penanggung jawab usaha untuk menghentikan pelanggaran yang dilakukan dan melakukan tindakan untuk mencegah dan mengakhiri terjadinya pelanggaran serta menanggulangi akibat yang ditimbulkan oleh suatu pelanggaran, melakukan tindakan penyelamatan, penanggulangan, dan atau pemulihan.
