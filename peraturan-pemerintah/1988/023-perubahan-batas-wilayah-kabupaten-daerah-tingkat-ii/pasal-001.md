@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Pemerintah ini yang dimaksud dengan Kotamadya Daerah Tingkat II Palembang, Kabupaten Daerah Tingkat II Musi Banyuasin dan Kabupaten Daerah Tingkat II Ogan Komering Ilir beserta batas-batasnya adalah sebagaimana dimaksud dalam Undang-undang Nomor 28 Tahun 1959 tentang Penetapan Undang-undang Darurat Nomor 4 Tahun 1956, Undang-undang Darurat Nomor 5 Tahun 1956 dan Undang-undang Darurat Nomor 6 Tahun 1956 tentang Pembentukan Daerah Tingkat II termasuk Kotapraja, dalam lingkungan Daerah Tingkat I Sumatera Selatan sebagai Undang-undang.
