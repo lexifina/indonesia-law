@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penambahan penyertaan Modal Negara Republik Indonesia sebagaimana dimaksud dalam Pasal 1 Peraturan Pemerintah ini berasal dari pemisahan sebagian kekayaan negara yang pada saat ini berada di bawah pengelolaan Departemen Pekerjaan Umum berupa tanah yang terletak di Jalan M.T. Haryono Kaveling Nomor 9, Jakarta Timur;
+(2) Besarnya nilai penambahan penyertaan Modal Negara Republik Indonesia ke dalam Modal Saham Perusahaan Perseroan (PERSERO) PT. Indra Karya ditetapkan oleh Menteri Keuangan melalui penilaian yang dilakukan bersama oleh Departemen Pekerjaan Umum dan Departemen Keuangan.
