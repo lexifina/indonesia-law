@@ -1,0 +1,2 @@
+# Pasal 1
+Negara Republik Indonesia melakukan penyertaan modal ke dalam modal Bank Pembangunan Daerah Daerah Istimewa Aceh, Bank Pembangunan Daerah Sumatera Utara, Bank Pembangunan Daerah Bengkulu, Bank Pembangunan Daerah Lampung, Bank Pembangunan Daerah Kalimantan Barat, Bank Pembangunan Daerah Kalimantan Timur, Bank Pembangunan Daerah Sulawesi Utara, Bank Pembangunan Daerah Sulawesi Tengah, Bank Pembangunan Daerah Nusa Tenggara Barat, Bank Pembangunan Daerah Nusa Tenggara Timur, PT Bank LIPPO tbk. dan PT Bank Sembada Artanugroho.
