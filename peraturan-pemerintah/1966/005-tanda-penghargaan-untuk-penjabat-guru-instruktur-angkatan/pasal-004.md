@@ -1,0 +1,2 @@
+# Pasal 4
+Satyalancana Dwidya Sistha yang hanya dilakukan sekali dapat pula diberikan kepada warganegara Asing yang telah pernah menjadi guru/instruktur di lingkungan Angkatan Bersenjata dan dinyatakan berjasa di bidang pendidikan, pertumbuhan dan pembinaan Angkatan Bersenjata dan dinyatakan berjasa dibidang pendidikan, pertumbuhan dan pembinaan pada khususnya dan Angkatan Bersenjata pada umumnya.

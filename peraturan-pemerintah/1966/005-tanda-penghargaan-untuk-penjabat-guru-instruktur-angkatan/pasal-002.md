@@ -1,0 +1,4 @@
+# Pasal 2
+(1) Satyalancana Dwidya Sistha berbentuk seperti dilukiskan dalam gambar terlampir, ialah sebuah Satyalancana bersegi 7, dibuat dari logam berwarna perunggu dengan garis tengah 35 milimeter, di sebelah muka paling atas dilukiskan sehelai pita melengkung dengan tulisan "DWIDYA SISTHA" di dalamnya.
+Di bawah gambar pita tersebut berturut-turut dari atas ke bawah dilukiskan sebatang lilin menyala, sebuah buku terbuka, sepucuk senapan di sisi kiri dan sebilah kelewang di sisi kanan yang kedua-duanya diletakkan miring bersilang.
+(2) Pita Satyalancana Dwidya Sistha berukuran lebar 35 milimeter dan panjang 45 milimeter ,berwarna dasar kuning dengan 2 strip, hijau tua masing-masing selebar 7 milimeter yang melurus tegak dari atas ke bawah dan masing-masing dimulai dengan antara 2 milimeter sebelah kiri dan 2 milimeter sebelah kanan dari garis pinggir pita.
