@@ -1,0 +1,7 @@
+# Pasal 18
+(1) Pengusaha wajib memiliki daftar tenaga kerja beserta keluarganya, daftar upah beserta perubahan-perubahan, dan daftar kecelakaan kerja di perusahaan atau bagian perusahaan yang berdiri sendiri.
+(2) Selain kewajiban sebagaimana dimaksud dalam ayat (1), pengusaha wajib menyampaikan data ketenagakerjaan dan data perusahaan yang berhubungan dengan penyelenggaraan program jaminan sosial tenaga kerja kepada Badan Penyelenggara.
+(3) Apabila pengusaha dalam menyampaikan data sebagaimana dimaksud dalam ayat (2) terbukti tidak benar, sehingga mengakibatkan ada tenaga kerja yang tidak terdaftar sebagai peserta program jaminan sosial tenaga kerja, maka pengusaha wajib memberikan hak-hak tenaga kerja sesuai dengan ketentuan Undang-undang ini.
+(4) Apabila pengusaha dalam menyampaikan data sebagaimana dimaksud dalam ayat (2) terbukti tidak benar, sehingga mengakibatkan kekurangan pembayaran jaminan kepada tenaga kerja, maka pengusaha wajib memenuhi kekurangan jaminan tersebut.
+(5) Apabila pengusaha dalam menyampaikan data sebagaimana dimaksud dalam ayat (2) terbukti tidak benar, sehingga mengakibatkan kelebihan pembayaran jaminan, maka pengusaha wajib mengembalikan kelebihan tersebut kepada Badan Penyelenggara.
+(6) Bentuk daftar tenaga kerja, daftar upah, daftar kecelakaan kerja yang dimuat dalam buku, dan tata cara penyampaian data ketenagakerjaan sebagaimana dimaksud dalam ayat (1) dan ayat (2) ditetapkan oleh Menteri.
