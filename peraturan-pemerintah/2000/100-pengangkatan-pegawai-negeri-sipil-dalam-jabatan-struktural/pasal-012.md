@@ -1,0 +1,3 @@
+# Pasal 12
+(1) Untuk menjamin kepastian arah pengembangan karier, ditetapkan pola dasar karier dengan Keputusan Presiden.
+(2) Setiap pimpinan instansi menetapkan pola karier Pegawai Negeri Sipil di lingkungannya berdasarkan pola dasar karier Pegawai Negeri Sipil sebagaimana dimaksud dalam ayat (1). BAB V …

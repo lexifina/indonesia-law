@@ -1,0 +1,2 @@
+# Pasal 23
+Dengan berlakunya Peraturan Pemerintah ini, maka Peraturan Pemerintah Nomor 15 Tahun 1994 tentang Pengangkatan Pegawai Negeri Sipil Dalam Jabatan Struktural (Lembaran Negara Tahun 1994 Nomor 21, Tambahan Lembaran Negara Nomor 3546), sebagaimana telah dua kali diubah, terakhir dengan Peraturan Pemerintah Nomor 67 Tahun 1998 (Lembaran Negara Tahun 1998 Nomor 124, Tambahan Lembaran Negara Nomor 3775), dinyatakan tidak berlaku.
