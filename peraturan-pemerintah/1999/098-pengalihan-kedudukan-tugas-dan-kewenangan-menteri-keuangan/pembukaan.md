@@ -1,0 +1,11 @@
+# Pembukaan
+Menimbang: a. bahwa sehubungan dengan pembentukan Menteri Negara Penanaman Modal dan Pembinaan Badan Usaha Milik Negara (BUMN) dalam Kabinet Persatuan Nasional, dipandang perlu untuk mengalihkan kedudukan, tugas dan kewenangan Menteri Keuangan selaku Rapat Umum Pemegang Saham (RUPS) dan Pemegang Saham pada Perusahaan Perseroan (PERSERO) dan Perusahaan Terbatas yang sebagian sahamnya dimiliki oleh Negara Republik Indonesia kepada Menteri Negara Penanaman Modal dan Pembinaan Badan Usaha Milik Negara;
+b. bahwa efisiensi dan efektivitas pembinaan PERSERO berhubungan erat dengan optimalisasi penerimaan dan pengeluaran Anggaran Pendapatan dan Belanja Negara;
+c. bahwa sehubungan dengan itu dipandang perlu untuk menyempurnakan pengalihan dimaksud dengan Peraturan Pemerintah;
+Mengingat: 1. Pasal 5 ayat (2) dan Pasal 33 Undang-Undang Dasar 1945;
+2. Indische Comptabiliteitswet (Staatsblad Tahun 1925 Nomor 448) sebagaimana telah diubah, terakhir dengan Undang-Undang Nomor 9 Tahun 1968 (Lembaran Negara Republik Indonesia Tahun 1968 Nomor 53, Tambahan Lembaran Negara Nomor 2860);
+3. Indische Bedrijvenwet (Staatsblad Tahun 1927 Nomor 419) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-undang Nomor 12 Tahun 1955 (Lembaran Negara Republik Indonesia Tahun 1955 Nomor 49, Tambahan Lembaran Negara Nomor 850);
+4. Undang-undang Nomor 9 Tahun 1969 tentang Penetapan Peraturan Pemerintah Pengganti Undang-undang Nomor 1 Tahun 1969 tentang Bentuk-bentuk Usaha Negara (Lembaran Negara Republik Indonesia Nomor 16, Tambahan Lembaran Negara Nomor 2890) menjadi Undang-undang (Lembaran Negara Republik Indonesia Tahun 1969 Nomor 40, Tambahan Lembaran Negara Nomor 2904);
+5. Peraturan Pemerintah Nomor 12 Tahun 1998 tentang Perusahaan Perseroan (PERSERO) (Lembaran Negara Republik Indonesia Tahun 1998 Nomor 15, Tambahan Lembaran Negara Nomor 3731);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PENGALIHAN KEDUDUKAN, TUGAS, DAN KEWENANGAN MENTERI KEUANGAN SELAKU RAPAT UMUM PEMEGANG SAHAM (RUPS) ATAU PEMEGANG SAHAM PADA PERUSAHAAN PERSEROAN (PERSERO) DAN PERSEROAN TERBATAS YANG SEBAGIAN SAHAMNYA DIMILIKI OLEH NEGARA REPUBLIK INDONESIA KEPADA MENTERI NEGARA PENANAMAN MODAL DAN PEMBINAAN BADAN USAHA MILIK NEGARA.
