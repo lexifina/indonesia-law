@@ -1,0 +1,4 @@
+# Pasal 3
+(1) Dewan Perwakilan Rakyat Daerah Kota Besar Palembang terdiri dari 25 orang dan Kota Besar Tanjungkarang-Telukbetung terdiri dari 15 orang anggota, dengan ketentuan, bahwa apabila pada waktu diadakan pemilihan anggota-anggota Dewan Perwakilan Rakyat Daerah Kota Besar yang bersangkutan yang akan menggantikan dewan lama, jumlah anggota-anggota seperti yang ditentukan di atas tidak seimbang lagi dengan banyaknya cacah jiwa dalam Kota Besar maka jumlah anggota Dewan Perwakilan Rakyat Daerah Kota Besar untuk pemilihan tersebut ditetapkan oleh Dewan Pemerintah Daerah Propinsi Sumatera-Selatan dengan pengesahan Menteri Dalam Negeri.
+(2) Jumlah anggota Dewan Pemerintah Daerah Kota Besar termaksud dalam pasal 1, adalah sekurang-kurangnya 3 dan sebanyak-banyaknya 5 orang, dengan ketentuan bahwa dalam jumlah tersebut tidak termasuk anggota-Ketua Kepala Daerah.
+Tentang Urusan Rumah-Tangga dan Kewajiban Kota Besar.
