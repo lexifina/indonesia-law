@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penambahan penyertaan modal Negara Republik Indonesia sebagaimana dimaksud dalam Pasal 1, berasal dari pengalihan pemilikan seluruh saham Negara Republik Indonesia sejumlah 18.340 lembar pada Perseroan Terbatas Unilec Indonesia PT (PT Unindo) yang didirikan di Jakarta dengan Akta Notaris Eliza Pondaag Nomor 16 tanggal 21 Mei 1969 yang diubah terakhir dengan Akta Notaris Nomor 3 tanggal 7 Agustus 1989 oleh Notaris Muhamad Ali di Jakarta.
+(2) Besarnya nilai penambahan penyertaan modal Negara Republik Indonesia sebagaimana dimaksud dalam ayat (1) adalah Rp. 15.073.123.860,00 (lima belas miliar tujuh puluh tiga juta seratus dua puluh tiga ribu delapan ratus enam puluh rupuah)
