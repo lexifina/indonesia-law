@@ -1,0 +1,3 @@
+# Pasal 171
+Dengan berlakunya Peraturan Pemerintah ini dinyatakan tidak berlaku lagi :
+a.Peraturan Pemerintah Nomor 1 Tahun 1976 tentang Pelaksanaan Undang-undang Nomor 15 Tahun 1969 tentang Pemilihan Umum Anggota-anggota Badan Permusyawaratan/Perwakilan Rakyat sebagaimana diubah dengan Undang-undang Nomor 4 Tahun 1975; b.Peraturan Pemerintah Nomor 27 Tahun 1977 tentang Perubahan Peraturan Pemerintah Nomor I Tahun 1976 tentang Pelaksanaan Undang-undang Nomor 15 Tahun 1969 sebagaimana diubah dengan Undang-undang Nomor 4 Tahun 1975; c.Ketentuan-ketentuan peraturan perundang-undangan lain yang bertentangan dengan Peraturan Pemerintah ini.

@@ -1,0 +1,3 @@
+# Pasal 2
+Penyelenggaraan Pemilihan Umum mencakup kegiatan-kegiatan sebagai berikut : 1.Pendaftaran pemilih / jumlah penduduk. 2.Penetapan jumlah anggota yang dipilih untuk tiap Daerah Pemilihan. 3.Pengajuan nama dan tanda gambar organisasi. 4.Pengajuan nama calon (pencalonan). 5.Penelitian calon-calon.
+6.Penetapan calon-calon/penyusunan daftar calon. 7.Pengumuman daftar calon. 8.Kampanye pemilihan. 9.Pemungutan suara. 10.Penghitungan suara. 11.Penetapan hasil Pemilihan Umum meliputi : a.pembagian kursi (jumlah kursi untuk tiap organisasi); b.penetapan terpilih; c.penetapan/peresmian menjadi anggota. 12.Mengadakan upacara pengambilan sumpah/janji secara bersama-sama keanggotaan Badan Permusyawaratan/Perwakilan Rakyat.
