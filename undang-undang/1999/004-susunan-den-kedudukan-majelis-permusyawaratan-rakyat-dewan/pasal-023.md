@@ -1,0 +1,2 @@
+# Pasal 23
+Bunyi Sumpah/Janji sebagaimana yang dimaksud Pasal 22 adalah sebagai berikut: "Demi … "Demi Allah (Tuhan) saya bersumpah/berjanji: bahwa saya akan memenuhi kewajiban saya sebagai anggota (Ketua/Wakil Ketua) Dewan Perwakilan Rakyat Daerah Tingkat I dengan sebaik-baiknya dan seadil-adilnya; bahwa saya akan memegang teguh Pancasila dan menegakkan Undang-Undang Dasar 1945 serta peraturan perundang-undangan yang berlaku; bahwa saya akan menegakkan kehidupan demokrasi serta berbakti kepada Bangsa dan Negara Kesatuan Republik Indonesia."

@@ -1,0 +1,2 @@
+# Pasal 43
+Dalam hal seorang Anggota MPR, DPR, dan DPRD patut disangka telah melakukan perbuatan pidana, maka pemanggilan, permintaan keterangan, dan penyidikan harus mendapat persetujuan tertulis Presiden bagi Anggota MPR dan DPR, persetujuan tertulis Menteri Dalam Negeri bagi Anggota DPRD I, dan persetujuan tertulis Gubernur bagi Anggota DPRD II sesuai dengan peraturan perundang-undangan yang berlaku.
