@@ -1,0 +1,10 @@
+# Pasal 27
+Tentang hal pegawai.
+1. Dengan tidak mengurangi hak Daerah untuk mengangkat pegawai daerah, dimaksud dalam pasal 53 Undang-undang No. 1 tahun No. 1 tahun 1957, maka untuk menyelenggarakan urusan-urusan yang diserahkan kepada Daerah, setelah mendengar pertimbangan Daerah, dengan keputusan Menteri Pertanian dapat :
+a. Diserahkan kepada Daerah pegawai Negara dari Jawatan Pertanian Rakyat, Kehewanan dan Perikanan Darat dari Kementerian Pertanian yang pada saat pelaksanaan penyerahan berkedudukan dalam wilayah Daerah, untuk diangkat menjadi pegawai Daerah;
+b. Diperbantukan pegawai Negara dari Jawatan Pertanian Rakyat, Kehewanan dan Perikanan Darat dari Kementerian Pertanian untuk dipekerjakan kepada daerah.
+2. Dengan tidak mengurangi ketentuan-ketentuan dalam peraturan-peraturan yang berlaku bagi pegawai Negara, maka dengan peraturan-peraturan yang berlaku bagi pegawai Negara, maka dengan peraturan Menteri Pertanian dapat diadakan ketentuan-ketentuan tentang kedudukan dan jaminan-jaminan pegawai Negara yang diangkat menjadi pegawai Daerah atau yang diperbantukan kepada daerah.
+3. Penempatan dan pemindahan pegawai Negara yang diperbantukan kepada Daerah yang dilakukan di dalam wilayah Daerah, diselenggarakan oleh Dewan Pemerintah Daerah dengan memberitahukan hal itu kepada Menteri Pertanian.
+4. Pemindahan pegawai Negara yang diperbantukan kepada Daerah ke-daerah lain, diselenggarakan oleh Menteri Pertanian setelah mendengar pertimbangan Dewan Pemerintah Daerah yang bersangkutan.
+5. Penetapan dan kenaikan pangkat dan gaji pegawai Negara yang diperbantukan, diselenggarakan oleh Menteri Pertanian atau pegawai yang ditunjuk oleh Menteri tersebut dengan memperhatikan pertimbangan Dewan Pemerintah Daerah yang bersangkutan.
+6. Kenaikan gaji berkala pemberian istirahat, baik istirahat tahunan, istirahat besar maupun istirahat karena sakit/hamil dan sebagainya dari pegawai negara yang diperbantukan diputus oleh Dewan Pemerintah Daerah menurut peraturan-peraturan yang berlaku bagi pegawai Negara dan diberitahukan kepada Menteri Pertanian.
