@@ -1,0 +1,3 @@
+# Pasal 51
+(1) Pada sekolah tinggi terdapat kedudukan tenaga kependidikan yang meliputi ketua sekolah tinggi dan pembantu ketua sekolah tinggi, ketua jurusan dan sekretaris jurusan, ketua program studi, kepala pusat penelitian dan pengabdian kepada masyarakat, kepala pusat komputer, kepala laboratorium/studio, kepala perpustakaan, dosen biasa, dosen luar biasa, dan dosen tamu, peneliti, dan pengembang di bidang pendidikan, pustakawan, laboran, dan teknisi.
+(2) Pada sekolah tinggi dapat juga diadakan dosen pasca sarjana, kepala bengkcl, kepala kebun percobaan, kepala unit pelaksana teknis lain, dan kepala asrama.
