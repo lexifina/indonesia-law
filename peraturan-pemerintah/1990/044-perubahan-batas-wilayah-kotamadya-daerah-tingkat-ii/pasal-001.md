@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Pemerintah ini yang dimaksud dengan Kotamadya Daerah Tingkat II Sawahlunto, Kabupaten Daerah Tingkat II Sawahlunto/Sijunjung dan Kabupaten Daerah Tingkat II Solok adalah sebagaimana dimaksud dalam Undang-undang Nomor 8 Tahun 1956 tentang Pembentukan Daerah Otonom Kota Kecil dalam Lingkungan Daerah Propinsi Sumatera Tengah dan Undang-undang Nomor 12 Tahun 1956 tentang Pembentukan Daerah Otonom Kabupaten dalam Lingkungan Daerah Propinsi Sumatera Tengah.
