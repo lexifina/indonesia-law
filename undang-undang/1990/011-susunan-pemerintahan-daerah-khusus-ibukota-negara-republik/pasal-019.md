@@ -1,0 +1,4 @@
+# Pasal 19
+Dengan berlakunya Undang-undang ini, ketentuan yang telah ada sebagai pelaksanaan dari:
+a. Undang-undang Nomor 2 Pnps Tahun 1961 tentang Pemerintahan Daerah Khusus Ibukota Jakarta Raya (Lembaran Negara Republik Indonesia Tahun 1961 Nomor 274, Tambahan Lembaran Negara Republik Indonesia Nomor 2316) sebagaimana telah diubah dengan Undang-undang Nomor 15 Pnps Tahun 1963 (Lembaran Negara Republik Indonesia Tahun 1963 Nomor 117);
+b. Undang-undang Nomor 10 Tahun 1964 tentang Pernyataan Daerah Khusus Ibukota Jakarta Raya Tetap Sebagai Ibukota Negara Republik Indonesia Dengan Nama Jakarta (Lembaran Negara Republik Indonesia Tahun 1964 Nomor 78, Tambahan Lembaran Negara Republik Indonesia Nomor 2671); tetap berlaku sepanjang tidak bertentangan dan belum diganti dengan yang baru berdasarkan Undang-undang ini.
