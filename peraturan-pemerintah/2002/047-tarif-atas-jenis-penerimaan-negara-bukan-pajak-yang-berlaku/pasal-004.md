@@ -1,0 +1,2 @@
+# Pasal 4
+Peraturan Pemerintah ini berlaku pada tanggal diundangkan.
