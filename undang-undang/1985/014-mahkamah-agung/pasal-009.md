@@ -1,0 +1,7 @@
+# Pasal 9
+(1) Sebelum memangku jabatannya Ketua, Wakil Ketua, Ketua Muda, dan Hakim Anggota Mahkamah Agung wajib mengucapkan sumpah atau janji menurut Agama atau Kepercayaannya yang berbunyi sebagai berikut :
+"Saya bersumpah/berjanji dengan sungguh-sungguh bahwa saya, untuk memperoleh jabatan saya ini, langsung atau tidak langsung, dengan menggunakan nama atau cara apapun juga, tiada memberikan atau menjanjikan barang sesuatu kepada siapapun juga". "Saya bersumpah/berjanji bahwa saya, untuk melakukan atau tidak melakukan sesuatu dalam jabatan ini, tiada sekali-kali akan menerima langsung atau tidak langsung dari siapa pun juga suatu janji atau pemberian".
+"Saya bersumpah/berjanji bahwa saya akan setia kepada dan akan mempertahankan serta mengamalkan Pancasila sebagai dasar dan ideologi negara, Undang-Undang Dasar 1945, dan segala Undang-undang serta peraturan-peraturan lain yang berlaku bagi negara Republik Indonesia".
+"Saya bersumpah/berjanji bahwa saya senantiasa akan menjalankan jabatan saya ini dengan jujur, seksama dan dengan tidak membeda-bedakan orang dan akan berlaku dalam melaksanakan kewajiban saya sebaik-baiknya dan seadil-adilnya seperti layaknya bagi seorang Ketua, Wakil Ketua, Ketua Muda, Hakim Anggota Mahkamah Agung. yang berbudi baik dan jujur dalam menegakkan hukum dan keadilan".
+(2) Ketua, Wakil Ketua, dan Ketua Muda Mahkamah Agung mengucapkan sumpah atau janji dihadapan Presiden selaku Kepala Negara.
+(3) Hakim Anggota Mahkamah Agung diambil sumpah atau janjinya oleh Ketua Mahkamah Agung.
