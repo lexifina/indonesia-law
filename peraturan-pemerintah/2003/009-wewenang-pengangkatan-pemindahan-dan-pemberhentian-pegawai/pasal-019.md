@@ -1,0 +1,3 @@
+# Pasal 19
+(1) Pejabat Pembina Kepegawaian Pusat menetapkan pemberhentian sementara dari jabatan negeri bagi Pegawai Negeri Sipil Pusat di lingkungannya yang menduduki jabatan struktural eselon II ke bawah atau jabatan fungsional yang jenjangnya setingkat dengan itu.
+(2) Pejabat sebagaimana dimaksud dalam ayat (1) dapat mendelegasikan sebagian wewenangnya atau memberikan kuasa kepada pejabat lain di lingkungannya untuk memberhentikan sementara dari jabatan negeri bagi Pegawai Negeri Sipil Pusat yang menduduki jabatan struktural eselon III ke bawah dan jabatan fungsional yang jenjangnya setingkat dengan itu.
