@@ -1,0 +1,2 @@
+# Pasal 8
+(1)Peraturan sebagaimana termaksud pada pasal 2 ayat (3) memuat pula ketentuan-ketentuan mengenai akibat perhitungan besarnya pajak perseroan yang wajib dibayar oleh Perusahaan Negara. (2)Jadi karena ketentuan-ketentuan sebagaimana termaksud pada ayat (1) pasal ini terjadi penambahan nilai kekayaan, maka Perusahaan Negara termaksud dibebaskan dari kewajiban membayar pajak perseroan atas penambahan nilai kekayaan itu.

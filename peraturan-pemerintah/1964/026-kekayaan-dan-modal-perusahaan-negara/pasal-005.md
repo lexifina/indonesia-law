@@ -1,0 +1,2 @@
+# Pasal 5
+(1)Setelah mendengar Menteri yang bersangkutan, maka Pemerintah dapat menetapkan bahwa sebagian kekayaan suatu Perusahaan Negara dapat dialihkan kepada Perusahaan Negara lain, jika ternyata bahwa dengan tindakan demikian manfaat bagi produksi menjadi lebih besar. (2)Bagian kekayaan sebagaimana termaksud pada ayat (1) pasal ini dapat diberikan tujuan produksi lain juga untuk kepentingan ekonomi Negara pada umumnya.

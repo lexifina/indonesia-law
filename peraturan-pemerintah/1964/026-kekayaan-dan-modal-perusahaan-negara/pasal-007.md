@@ -1,0 +1,2 @@
+# Pasal 7
+Dengan memperhatikan ketentuan sebagaimana termaksud dalam pasal 18 ayat (4) Undang-undang No. 19 prp tahun 1960 Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan memberikan peraturan-peraturan yang memuat petunjuk-petunjuk mengenai cara penanaman cadangan penghapusan harta aktiva dan cadangan-cadangan lainnya untuk dapat memelihara nilai sesungguhnya dan untuk menjamin kelangsungan dan perkembangan perusahaan.

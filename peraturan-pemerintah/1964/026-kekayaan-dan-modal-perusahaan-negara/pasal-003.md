@@ -1,0 +1,3 @@
+# Pasal 3
+(1)Jumlah modal Perusahaan Negara meliputi semua bagian kekayaan seperti benda tetap, yaitu tanah, bangunan, mesin dan sebagainya dan semua benda bergerak yang secara kontinu digunakan dalam perusahaan. (2)Jika beberapa bagian dari kekayaan termaksud pada ayat (1) pasal ini ternyata dibelanjai dengan pinjaman atas beban perusahaan sendiri, maka dilakukan perhitungan apakah pinjaman demikian itu seharusnya tetap menjadi beban Perusahaan Negara atau beban Pemerintah.
+Dalam hal pinjaman tersebut menjadi beban Pemerintah, maka jumlah kekayaan yang dipisahkan diperbesar dengan jumlah tersebut.

@@ -1,0 +1,2 @@
+# Pasal 2
+(1)Neraca Perusahaan Negara memuat dengan lengkap dan benar seluruh kekayaan dan yang disusun sedemikian rupa hingga seluruh kekayaan tersebut ternyata jelas bagian-bagiannya serta masing-masing nilai sesungguhnya pada tanggal neraca disusun. (2)Jika berhubung dengan kenaikan harga pada umumnya yang sedang berjalan belum dipandang layak untuk menetapkan nilai yang sesungguhnya itu, maka cara penilaian harus dijelaskan dalam menyusun neraca tahunan. (3)Menteri Urusan pendapatan, Pembiayaan dan Pengawasan membuat peraturan mengenai penetapan dan perobahan penilaian.
