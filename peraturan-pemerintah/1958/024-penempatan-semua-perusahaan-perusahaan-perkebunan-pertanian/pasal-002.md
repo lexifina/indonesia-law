@@ -1,0 +1,2 @@
+# Pasal 2
+Penyelenggaraan selanjutnya dari penguasaan perusahaan-perusahaan, lembaga-lembaga, perkebunan-perkebunan, organisasi-organisasi termaksud dalam pasal 1, diserahkan kepada Menteri Pertanian, yang mengadakan peraturan-peraturan dan mengambil tindakan-tindakan seperlunya untuk menjamin kelangsungan dengan sebaik-baiknya dari perusahaan-perusahaan, lembaga-lembaga perkumpulan-perkumpulan, dan organisasi-organisasi tersebut.

@@ -1,0 +1,2 @@
+# Pasal 6
+Karena penguasaan termaksud dalam pasal 1, maka semua buruh dan pekerja-pekerja lainnya, termasuk Direksi dan stafnya dari perusahaan-perusahaan, lembaga-lembaga, perkumpulan-perkumpulan dan organisasi-organisasi yang bersangkutan wajib menjalankan segala perintah yang diberikan oleh atau atas nama Menteri Pertanian untuk kepentingan kelangsungan perusahaan, lembaran, perkumpulan dan organisasi itu.
