@@ -1,0 +1,2 @@
+# Pasal 48
+Pada saat mulai berlakunya Undang-Undang ini, maka Undang-Undang Nomor 14 Tahun 1970 tentang Ketentuan-ketentuan Pokok Kekuasaan Kehakiman (Lembaran Negara Republik Indonesia Tahun 1970 Nomor 74 Tambahan Lembaran Negara Republik Indonesia Nomor 2951) sebagaimana telah diubah dengan Undang-Undang Nomor 35 Tahun 1999 tentang Perubahan Atas Undang-Undang Nomor 14 Tahun 1970 tentang Ketentuan-ketentuan Pokok Kekuasaan Kehakiman (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 147, Tambahan Lembaran Negara Republik Indonesia Nomor 3879) dinyatakan tidak berlaku.

@@ -1,0 +1,5 @@
+# Pasal 30
+(1) Sebelum memangku jabatannya, hakim, panitera, panitera pengganti, dan juru sita untuk masing-masing lingkungan peradilan wajib mengucapkan sumpah atau janji menurut agamanya.
+(2) Sumpah atau janji hakim sebagaimana dimaksud pada ayat (1) berbunyi sebagai berikut:
+Sumpah: ”Demi Allah saya bersumpah bahwa saya akan memenuhi kewajiban hakim dengan sebaik-baiknya dan seadil-adilnya, memegang teguh Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, dan menjalankan segala peraturan perundang-undangan dengan selurus-lurusnya menurut Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, serta berbakti kepada nusa dan bangsa.” Janji: “Saya berjanji bahwa saya dengan sungguh-sungguh akan memenuhi kewajiban hakim dengan sebaik-baiknya dan seadil-adilnya, memegang teguh Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, dan menjalankan segala peraturan perundang-undangan dengan selurus-lurusnya menurut Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, serta berbakti kepada nusa dan bangsa.”
+(4) Lafal sumpah atau janji panitera, panitera pengganti, atau juru sita adalah sebagaimana yang diatur dalam peraturan perundang-undangan.
