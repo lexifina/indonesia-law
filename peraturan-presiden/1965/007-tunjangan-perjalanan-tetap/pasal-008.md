@@ -1,0 +1,2 @@
+# Pasal 8
+Jika pegawai negeri yang menerima tunjangan perjalanan tetap di samping melakukan jabatannya sendiri ditugaskan mewakili pekerjaan satu daerah kekuasaan atau lebih yang terletak di luar daerahnya sendiri dan buat daerah/daerah-daerah yang diwakilinya itu diberikan tunjangan perjalanan tetap, maka ia diberi tunjangan perjalanan tetap buat daerahnya sendiri ditambah dengan tunjangan perjalanan tetap buat daerah/daerah-daerah jabatan yang diwakilinya.
