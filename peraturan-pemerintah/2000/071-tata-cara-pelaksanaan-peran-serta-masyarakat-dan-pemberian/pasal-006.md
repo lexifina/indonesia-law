@@ -1,0 +1,3 @@
+# Pasal 6
+(1) Penegak hukum atau Komisi wajib merahasiakan kemungkinan dapat diketahuinya identitas pelapor atau isi informasi, saran, atau pendapat yang disampaikan.
+(2) Apabila diperlukan, atas permintaan pelapor, penegak hukum atau Komisi dapat memberikan pengamanan fisik terhadap pelapor maupun keluarganya. BAB III …

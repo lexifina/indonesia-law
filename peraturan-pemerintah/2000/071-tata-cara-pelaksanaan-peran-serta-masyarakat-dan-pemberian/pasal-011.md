@@ -1,0 +1,3 @@
+# Pasal 11
+(1) Premi diberikan kepada pelapor setelah putusan pengadilan yang memidana terdakwa memperoleh kekuatan hukum tetap.
+(2) Penyerahan premi sebagaimana dimaksud dalam ayat (1) dilakukan oleh Jaksa Agung atau pejabat yang ditunjuk. BAB IV …
