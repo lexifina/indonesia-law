@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penambahan penyertaan modal Negara Republik Indonesia sebagaimana dimaksud dalam Pasal 1 berasal dari pemisahan sebagian kekayaan Perusahaan Umum Listrik Negara yang didirikan berdasarkan Peraturan Pemerintah Nomor 18 Tahun 1972 sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 54 Tahun 1981, berupa tanah milik Perusahaan Umum (PERUM) Listrik Negara yang terletak di Bengkel Pusat Klender Jakarta Timur seluas 15.000 m2 (lima belas ribu meter persegi).
+(2) Besarnya nilai penambahan penyertaan modal Negara Republik Indonesia sebagaimana dimaksud dalam ayat (1) ditetapkan oleh Menteri Keuangan berdasarkan perhitungan yang dilakukan bersama oleh Departemen Pertambangan dan Energi dan Departemen Keuangan.
