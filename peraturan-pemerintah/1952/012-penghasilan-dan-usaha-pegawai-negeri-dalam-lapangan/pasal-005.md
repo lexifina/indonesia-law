@@ -1,0 +1,5 @@
+# Pasal 5
+(1) Pegawai diperkenankan mempunyai saham suatu perseroan atau perusahaan, atau surat-surat-berharga, kecuali jikalau jumlah milik saham-saham atau surat-surat-berharga itu adalah demikian besarnya, sehingga persero itu dapat dianggap langsung campur penyelenggaraan perseroan itu, atau jikalau jumlah milik termaksud dianggap bertentangan dengan sifat jabatannya atau kedudukannya sebagai pegawai Negeri.
+(2) Jikalau jumlah saham-saham atau surat-berharga itu, meskipun besar tetapi tidak dianggap bertentangan dengan sifat jabatan dan kedudukannya, atau jikalau pegawai yang bersangkutan tidak dianggap langsung campur tangan dalam penyelenggaraan itu, maka ia dapat diberikan izin menurut ketentuan dalam pasal 4, untuk memiliki saham-saham dan surat-surat berharga itu.
+(3) Ketentuan-ketentuan dalam ayat 1 dan 2, pasal ini berlaku juga bagi seorang pegawai, yang berada dalam keadaan itu karena pernikahan, warisan atau wasit.
+(4) Apabila kepadanya tidak diberikan izin menurut ketentuan dalam ayat 2, maka keadaan itu harus dihilangkan dalam waktu setahun setelah terjadinya keadaan itu. Dalam hal-hal istimewa, Maka waktu itu dapat ditambah setahun lagi.
