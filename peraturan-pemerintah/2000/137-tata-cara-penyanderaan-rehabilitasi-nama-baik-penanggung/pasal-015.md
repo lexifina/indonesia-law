@@ -1,0 +1,3 @@
+# Pasal 15
+1. Penanggung Pajak yang disandera dapat mengajukan gugatan terhadap pelaksanaan penyanderaan hanya kepada Pengadilan Negeri.
+2. Gugatan Penanggung Pajak sebagaimana dimaksud dalam ayat (1) tidak dapat diajukan setelah masa penyanderaan berakhir. BAB III …
