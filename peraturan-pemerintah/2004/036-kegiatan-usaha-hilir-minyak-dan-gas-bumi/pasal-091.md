@@ -1,0 +1,3 @@
+# Pasal 91
+(1) Dalam hal setelah diberikannya teguran tertulis, penangguhan, dan pembekuan kegiatan sebagaimana dimaksud dalam Pasal 90, kepada Badan Usaha diberikan kesempatan untuk meniadakan pelanggaran yang dilakukan atau memenuhi persyaratan yang ditetapkan dalam jangka waktu paling lama 60 (enam puluh) hari sejak ditetapkannya pembekuan.
+(2) Dalam hal setelah berakhirnya jangka waktu 60 (enam puluh) hari sebagaimana dimaksud dalam ayat (1), Badan Usaha tidak melaksanakan upaya peniadaan pelanggaran dan memenuhi persyaratan yang ditetapkan, Menteri dapat mencabut Izin Usaha yang bersangkutan.

@@ -1,0 +1,3 @@
+# Pasal 36
+(1) Terhadap kegiatan pengangkutan gas bumi yang berada dalam Kegiatan Usaha Hulu dan digunakan untuk pengangkutan gas bumi produksi sendiri oleh kontraktor bersangkutan dan tidak merupakan usaha yang ditujukan untuk memperoleh keuntungan dan/atau laba, merupakan Kegiatan Usaha Hulu dan tidak diperlukan Izin Usaha.
+(2) Terhadap kegiatan pengangkutan gas bumi yang dimaksudkan untuk mencari keuntungan dan/atau laba dan/atau digunakan bersama dengan pihak lain dengan memungut biaya atau sewa atau pembebanan biaya bersama secara komersial, merupakan Kegiatan Usaha Hilir dan wajib mendapatkan Izin Usaha dan Hak Khusus.

@@ -1,0 +1,2 @@
+# Pasal 37
+Badan Usaha yang akan melaksanakan kegiatan usaha Penyimpanan Minyak Bumi, Gas Bumi, Bahan Bakar Minyak, Bahan Bakar Gas dan/atau Hasil Olahan wajib memiliki Izin Usaha Penyimpanan dari Menteri.
