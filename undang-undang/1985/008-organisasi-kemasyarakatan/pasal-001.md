@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Undang-undang ini yang dimaksud dengan Organisasi Kemasyarakatan adalah organisasi yang dibentuk oleh anggota masyarakat Warganegara Republik Indonesia secara sukarela atas dasar kesamaan kegiatan, profesi, fungsi, agama, dan kepercayaan terhadap Tuhan Yang Maha Esa, untuk berperanserta dalam pembangunan dalam rangka mencapai tujuan nasional dalam wadah Negara Kesatuan Republik Indonesia yang berdasarkan Pancasila.
