@@ -1,0 +1,3 @@
+# Pasal 45
+(1) Setiap orang yang melakukan perbuatan kekerasan psikis dalam lingkup rumah tangga sebagaimana dimaksud dalam Pasal 5 huruf b dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau denda paling banyak Rp 9.000.000,00 (sembilan juta rupiah).
+(2) Dalam hal perbuatan sebagaimana dimaksud pada ayat (1) dilakukan oleh suami terhadap isteri atau sebaliknya yang tidak menimbulkan penyakit atau halangan untuk menjalankan pekerjaan jabatan atau mata pencaharian atau kegiatan sehari-hari, dipidana dengan pidana penjara paling lama 4 (empat) bulan atau denda paling banyak Rp 3.000.000,00 (tiga juta rupiah).

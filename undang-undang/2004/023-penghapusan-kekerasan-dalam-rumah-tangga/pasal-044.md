@@ -1,0 +1,5 @@
+# Pasal 44
+(1) Setiap orang yang melakukan perbuatan kekerasan fisik dalam lingkup rumah tangga sebagaimana dimaksud dalam Pasal 5 huruf a dipidana dengan pidana penjara paling lama 5 (lima) tahun atau denda paling banyak Rp 15.000.000,00 (lima belas juta rupiah).
+(2) Dalam hal perbuatan sebagaimana dimaksud pada ayat (1) mengakibatkan korban mendapat jatuh sakit atau luka berat, dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun atau denda paling banyak Rp 30.000.000,00 (tiga puluh juta rupiah).
+(3) Dalam hal perbuatan sebagaimana dimaksud pada ayat (2) mengakibatkan matinya korban, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun atau denda paling banyak Rp 45.000.000,00 (empat puluh lima juta rupiah).
+(4) Dalam hal perbuatan sebagaimana dimaksud pada ayat (1) dilakukan oleh suami terhadap isteri atau sebaliknya yang tidak menimbulkan penyakit atau halangan untuk menjalankan pekerjaan jabatan atau mata pencaharian atau kegiatan sehari-hari, dipidana dengan pidana penjara paling lama 4 (empat) bulan atau denda paling banyak Rp 5.000.000,00 (lima juta rupiah).
