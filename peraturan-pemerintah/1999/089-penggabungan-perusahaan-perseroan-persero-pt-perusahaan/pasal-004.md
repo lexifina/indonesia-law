@@ -1,0 +1,2 @@
+# Pasal 4
+Pelaksanaan penggabungan Perusahaan Perseroan (PERSERO) PT Perusahaan Hotel dan Tourist Nasional (Natour Ltd) ke dalam Perusahaan Perseroan (PERSERO) PT Hotel Indonesia Internasional sebagaimana dimaksud dalam BAB I, dilakukan menurut ketentuan Undang-undang Nomor 1 Tahun 1995 dan peraturan-peraturan pelaksanaannya dengan memperhatikan ketentuan Peraturan Pemerintah Nomor 12 Tahun 1998 dan Peraturan Pemerintah Nomor 50 Tahun 1998 serta peraturan perundang-undangan lainnya yang berlaku.
