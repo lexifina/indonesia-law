@@ -1,0 +1,3 @@
+# Pasal 14
+(1) Peserta Diklatpim adalah PNS yang akan atau telah menduduki Jabatan Struktural.
+(2) PNS yang akan mengikuti Diklatpim Tingkat tertentu tidak dipersyaratkan mengikuti Diklatpim Tingkat di bawahnya. Pasal 15 …
