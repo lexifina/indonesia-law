@@ -1,0 +1,4 @@
+# Pasal 46
+(1) Dalam hal penyelenggara jaringan telekomunikasi dan atau penyelenggara jasa telekomunikasi belum dapat menyediakan akses di daerah tertentu, maka penyelenggara telekomunikasi khusus sebagaimana dimaksud dalam Pasal 39 huruf a dapat menyelenggarakan jaringan telekomunikasi dan atau jasa telekomunikasi dengan izin Menteri.
+(2) Penyelenggara telekomunikasi khusus yang menyelenggarakan jaringan telekomunikasi dan atau jasa telekomunikasi sebagaimana dimaksud dalam ayat (1) wajib mengikuti ketentuan-ketentuan mengenai penyelenggaraan jaringan telekomunikasi dan atau jasa telekomunikasi.
+(3) Dalam hal penyelenggara jaringan telekomunikasi dan atau penyelenggara jasa telekomunikasi sudah dapat menyediakan akses di daerah sebagaimana dimaksud dalam ayat (1) maka penyelenggara telekomunikasi khusus dimaksud tetap dapat menyelenggarakan jaringan dan jasa telekomunikasi.
