@@ -1,0 +1,3 @@
+# Pasal 1
+1. Diatas pensiun dan/atau tunjangan yang bersifat pensiun yang dibayarkan di Indonesia kepada yang berhak menerimanya yang bertempat-tinggal di Indonesia, diberikan tunjangan-kemahalan-daerah dan tunjangan-keluarga untuk anggota-anggota keluarganya yang bertempat-tinggal di Indonesia menurut daftar terlampir pada peraturan ini.
+2. Pemberian tunjangan kemahalan-daerah dan/atau tunjangan-keluarga diatas pensiun dan/atau tunjangan yang dibayarkan di Indonesia, dalam hal yang berhak menerimanya bertempat-tinggal diluar wilayah Indonesia, diatur tersendiri oleh Menteri Keuangan setelah bermufakat dengan Menteri Urusan Pegawai.
