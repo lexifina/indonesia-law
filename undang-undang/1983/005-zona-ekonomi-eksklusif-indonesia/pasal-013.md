@@ -1,0 +1,5 @@
+# Pasal 13
+Dalam rangka melaksanakan hak berdaulat, hak-hak lain, yurisdiksi dan kewajiban-kewajiban sebagaimana dimaksud dalam Pasal 4 ayat (1), aparatur penegak hukum Republik Indonesia yang berwenang, dapat mengambil tindakan-tindakan penegakan hukum sesuai dengan Undang-undang Nomor 8 Tahun 1981 tentang Kitab Undang-undang Hukum Acara Pidana, dengan pengecualian sebagai berikut :
+(a) Penangkapan terhadap kapal dan/atau orang-orang yang diduga melakukan pelanggaran di Zona Ekonomi Eksklusif Indonesia meliputi tindakan penghentian kapal sampai dengan diserahkannya kapal dan/atau orang-orang tersebut dipelabuhan dimana perkara tersebut dapat diproses lebih lanjut;
+(b) Penyerahan kapal dan/atau orang-orang tersebut harus dilakukan secepat mungkin dan tidak boleh melebihi jangka waktu 7 (tujuh) hari, kecuali apabila terdapat keadaan force majeure;
+(c) Untuk kepentingan penahanan, tindak pidana yang diatur dalam Pasal 16 dan Pasal 17 termasuk dalam golongan tindak pidana sebagaimana dimaksud dalam Pasal 21 ayat (4) huruf b Undang-undang Nomor 8 Tahun 1981 tentang Kitab Undang-undang Hukum Acara Pidana.

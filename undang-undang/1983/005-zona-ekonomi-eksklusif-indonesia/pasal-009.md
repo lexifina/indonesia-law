@@ -1,0 +1,2 @@
+# Pasal 9
+Barangsiapa melakukan tindakan-tindakan yang bertentangan dengan ketentuan-ketentuan peraturan perundang-undangan Republik Indonesia dan hukum internasional yang bertalian dengan pulau-pulau buatan, instalasi-instalasi dan bangunan-bangunan lainnya di Zona Ekonomi Eksklusif Indonesia dan mengakibatkan kerugian, wajib memikul tanggung jawab dan membayar ganti rugi kepada pemilik pulau-pulau buatan, instalasi-instalasi dan bangunan-bangunan lainnya tersebut.
