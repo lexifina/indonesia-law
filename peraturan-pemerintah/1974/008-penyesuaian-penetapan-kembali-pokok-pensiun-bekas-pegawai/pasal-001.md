@@ -1,0 +1,2 @@
+# Pasal 1
+Yang dimaksud dengan pokok pensiun dalam Peraturan Pemerintah ini adalah pokok pensiun atau tunjangan yang bersifat pensiun yang diberikan menurut peraturan-peraturan tentang pensiun atau tunjangan yang bersifat pensiun yang berlaku bagi Pegawai Negeri Sipil serta janda dan atau anak yatim/piatunya dan pembayarannya hingga barlakunya Peraturan Pemerintah ini dibebankan atas Anggaran Belanja Negara.
