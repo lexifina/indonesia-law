@@ -1,0 +1,3 @@
+# Pasal 9
+(1) Dalam hal Nomor Pokok Pengusaha Barang Kena Cukai untuk Pengusaha Pabrik atau Pengusaha Tempat Penyimpanan dicabut, terhadap Barang Kena Cukai yang masih berada dalam Pabrik atau Tempat Penyimpanan tersebut harus dilunasi cukainya dan dikeluarkan dari Pabrik atau Tempat Penyimpanan dalam jangka waktu 30 (tiga puluh) hari sejak diterimanya surat keputusan pencabutan Nomor Pokok Pengusaha Barang Kena Cukai.
+(2) Untuk mendapatkan kepastian jumlah Barang Kena Cukai yang belum dilunasi cukainya, Direktur Jenderal Bea dan Cukai melakukan pencacahan terhadap Barang Kena Cukai yang masih berada dalam Pabrik atau Tempat Penyimpanan tersebut.
