@@ -1,0 +1,3 @@
+# Pasal 8
+(1) Pemegang Hak memiliki hak eksklusif untuk melaksanakan Hak Desain Tata Letak Sirkuit Terpadu yang dimilikinya dan untuk melarang orang lain yang tanpa persetujuannya membuat, memakai, menjual, mengimpor, mengekspor dan/atau mengedarkan barang yang di dalamnya terdapat seluruh atau sebagian Desain yang telah diberi Hak Desain Tata Letak Sirkuit Terpadu.
+(2) Dikecualikan dari ketentuan sebagaimana dimaksud dalam ayat (1) adalah pemakaian Desain Tata Letak Sirkuit Terpadu untuk kepentingan penelitian dan pendidikan sepanjang tidak merugikan kepentingan yang wajar dari pemegang Desain Tata Letak Sirkuit Terpadu.
