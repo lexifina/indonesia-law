@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penambahan penyertaan modal Negara sebagaimana dimaksud dalam Pasal 1 berupa 28 (dua puluh delapan) unit mesin kapal, 14 (empat belas) unit kapal penumpang dan 1 (satu) unit kapal rede yang pembangunannya berasal dari dana Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1987/1988 sampai dengan Tahun Anggaran 1997/1998.
+(2) Nilai penambahan penyertaan modal Negara sebagaimana dimaksud dalam ayat (1) sebesar Rp. 2.959.162.763.359,02 (dua triliun sembilan ratus lima puluh sembilan miliar seratus enam puluh dua juta tujuh ratus enam puluh tiga ribu tiga ratus lima puluh sembilan rupiah dua sen) dengan rincian sebagaimana terlampir.
