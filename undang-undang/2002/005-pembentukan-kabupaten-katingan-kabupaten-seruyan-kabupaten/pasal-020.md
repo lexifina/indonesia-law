@@ -1,0 +1,2 @@
+# Pasal 20
+Untuk kelengkapan perangkat pemerintahan Kabupaten Katingan, Kabupaten Seruyan, Kabupaten Sukamara, Kabupaten Lamandau, Kabupaten Gunung Mas, Kabupaten Pulang Pisau, Kabupaten Murung Raya, dan Kabupaten Barito Timur dibentuk Sekretariat Kabupaten, Sekretariat Dewan Perwakilan Rakyat Daerah Kabupaten, Dinas Kabupaten, dan Lembaga Teknis Kabupaten sesuai dengan peraturan perundang-undangan.
