@@ -1,0 +1,3 @@
+# Pasal 68
+(1) Petugas karantina dapat mengunci, menyegel dan atau melekatkan tanda pengaman terhadap media pembawa untuk menghindari perbuatan yang dapat mempersulit atau menghambat proses pelaksanaan tindakan karantina.
+(2) Dilarang membuka, melepas atau merusak kunci, segel atau tanda pengaman yang telah terpasang sebagaimana dimaksud dalam ayat (1) sebelum selesai proses tindakan karantina, tanpa persetujuan dokter hewan karantina. Bagian Keduabelas …
