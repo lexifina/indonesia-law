@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penambahan penyertaan modal Negara sebagaimana dimaksud dalam Pasal 1 berasal dari pemisahan sebagian kekayaan Perusahaan Umum Listrik Negara yang didirikan berdasarkan Peraturan Pemerintah Nomor 19 Tahun 1965 yang telah beberapa kali diubah dan ditambah, terakhir dengan Peraturan Pemerintah Nomor 18 Tahun 1972, berupa tanah milik Perusahaan Umum Listrik 'Negara yang terletak di Bengkel Pusat Klender Jakarta.
+(2) Besarnya nilai penambahan penyertaan modal Negara sebagaimana dimaksud dalam ayat (1) ditetapkan oleh Menteri Keuangan melalui penilaian yang dilakukan bersama oleh Departemen Pertambangan dan Energi, Departemen Keuangan, Perusahaan Umum Listrik Negara dan UNINDO PT.
