@@ -1,0 +1,2 @@
+# Pasal 69
+Semua ketentuan peraturan pelaksanaan Peraturan Pemerintah Nomor 21 Tahun 1979 tentang Pelaksanaan Sensus Penduduk, Peraturan Pemerintah Nomor 2 tahun 1983 tentang Sensus Pertanian, Peraturan Pemerintah Nomor 29 Tahun 1985 tentang Sensus Ekonomi, dan Peraturan Pemerintah Nomor 2 Tahun 1992 tentang Organisasi Biro Pusat Statistik dinyatakan tetap berlaku sepanjang tidak bertentangan dengan atau diganti dengan ketentuan baru berdasarkan Peraturan Pemerintah ini.
