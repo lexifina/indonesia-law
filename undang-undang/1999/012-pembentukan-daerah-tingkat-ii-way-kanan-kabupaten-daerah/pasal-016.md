@@ -1,0 +1,2 @@
+# Pasal 16
+Pada saat terbentuknya Kabupaten Daerah Tingkat II Way Kanan, Kabupaten Daerah Tingkat II Lampung Timur, dan Kotamadya Daerah Tingkat II Metro, Penjabat Bupati Kepala Daerah Tingkat II Way Kanan, Penjabat Bupati Kepala Daerah Tingkat II Lampung Timur, dan Penjabat Walikotamadya Daerah Tingkat II Metro untuk pertama kalinya diangkat dan ditetapkan oleh Menteri Dalam Negeri atas usul Gubernur Kepala Daerah Tingkat I Lampung.

@@ -1,0 +1,2 @@
+# Pasal 20
+Semua peraturan perundang-undangan yang saat ini berlaku bagi Kabupaten Daerah Tingkat II Lampung Utara tetap berlaku bagi Kabupaten Daerah Tingkat II Way Kanan dan semua ketentuan peraturan perundang-undangan yang saat ini berlaku bagi Kabupaten Daerah Tingkat II Lampung Tengah tetap berlaku bagi Kabupaten Daerah Tingkat II Lampung Timur dan Kotamadya Daerah Tingkat II Metro, sebelum diubah, diganti atau dicabut berdasarkan Undang-undang ini.
