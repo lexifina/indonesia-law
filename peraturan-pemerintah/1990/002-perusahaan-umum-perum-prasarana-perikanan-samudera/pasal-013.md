@@ -1,0 +1,4 @@
+# Pasal 13
+(1) Pembinaan terhadap Perusahaan dilakukan oleh Menteri, yang dalam pelaksanaannya dibantu oleh Direktur Jenderal berdasarkan ketentuan yang ditetapkan lebih lanjut oleh Menteri.
+(2) Direksi atau Direktur Utama untuk dan atas nama Direksi menerima petunjuk-petunjuk dari dan bertanggung jawab kepada Menteri tentang kebijaksanaan umum untuk menjalankan tugas-tugas pokok perusahaan dan hal-hal lain yang dianggap perlu.
+(3) Pelaksanaan tanggung jawab administratif fungsional Perusahaan sebagai Badan Usaha Milik Negara terhadap pemerintah, dalam hal ini Menteri dan Menteri Keuangan, dilakukan oleh Direktur Utama atas nama Direksi.
