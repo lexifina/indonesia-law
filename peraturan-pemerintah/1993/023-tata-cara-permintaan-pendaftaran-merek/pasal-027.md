@@ -1,0 +1,3 @@
+# Pasal 27
+(1) Perubahan permintaan pendaftaran merek hanya diperbolehkan terhadap penggantian nama dan atau alamat pemilik merek yang bersangkutan.
+(2) Perubahan sebagaimana dimaksud dalam ayat (1) harus diajukan sebelum permintaan tersebut diumumkan sebagaimana ditentukan Pasal 20 ayat (1), Undang-undang Nomor 19 Tahun 1992 tentang Merek. Pasal 28…
