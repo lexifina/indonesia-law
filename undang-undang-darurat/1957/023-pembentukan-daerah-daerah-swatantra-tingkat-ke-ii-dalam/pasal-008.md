@@ -1,0 +1,3 @@
+# Pasal 8
+Undang-undang Darurat ini dinamakan "UNDANG-UNDANG DARURAT
+PEMBENTUKAN DAERAH TINGKAT II MALUKU".
