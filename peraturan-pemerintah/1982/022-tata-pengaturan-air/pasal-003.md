@@ -1,0 +1,2 @@
+# Pasal 3
+Untuk menjamin terselenggaranya tata pengaturan air secara nasional yang dapat memberikan manfaat yang sebesar besarnya bagi kepentingan masyarakat di segala bidang kehidupan dan penghidupan ditetapkan pola untuk perlindungan, pengembangan, dan penggunaan air dan/atau sumber air yang didasarkan atas wilayah sungai, wewenang dan tanggung jawab atas sumber air serta perencanaan perlindungan, pengembangan dan penggunaan air dan/atau sumber air.
