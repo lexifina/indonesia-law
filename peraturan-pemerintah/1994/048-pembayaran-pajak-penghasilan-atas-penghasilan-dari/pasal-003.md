@@ -1,0 +1,5 @@
+# Pasal 3
+(1) Orang pribadi atau badan yang menerima atau memperoleh penghasilan dari pengalihan hak atas tanah dan/atau bangunan sebagaimana dimaksud dalam Pasal 1 ayat (2) huruf b dipungut Pajak Penghasilan oleh Bendaharawan atau pejabat yang melakukan pembayaran atau pejabat yang menyetujui tukar-menukar.
+(2) Bendaharawan atau pejabat sebagaimana dimaksud dalam ayat (1) wajib menyetor Pajak Penghasilan yang telah dipungut ke bank persepsi atau Kantor Pos dan Giro sebelum melakukan pembayaran kepada orang pribadi atau badan yang berhak menerimanya atau sebelum tukar-menukar dilaksanakan.
+(3) Penyetoran pajak sebagaimana dimaksud dalam ayat (2) dilakukan dengan menggunakan Surat Setoran Pajak atas nama orang pribadi atau badan yang menerima pembayaran atau yang melakukan tukar-menukar.
+(4) Bendaharawan atau pejabat sebagaimana dimaksud dalam ayat (1) wajib menyampaikan laporan mengenai pengalihan hak atas tanah dan/atau bangunan sebagaimana dimaksud dalam ayat (1) kepada Direktur Jenderal Pajak.

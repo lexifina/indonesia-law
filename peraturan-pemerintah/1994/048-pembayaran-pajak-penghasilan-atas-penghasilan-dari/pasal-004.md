@@ -1,0 +1,7 @@
+# Pasal 4
+(1) Besarnya Pajak Penghasilan sebagaimana dimaksud dalam Pasal 2 ayat (1) dan Pasal 3 ayat (1) adalah sebesar 5% (lima persen) dari jumlah bruto nilai pengalihan hak atas tanah dan/atau bangunan.
+(2) Nilai pengalihan hak sebagaimana dimaksud dalam ayat (1) adalah nilai yang tertinggi antara nilai berdasarkan akta pengalihan hak dengan Nilai Jual Obyek Pajak tanah dan/atau bangunan yang bersangkutan sebagaimana dimaksud dalam Undang-undang Nomor 12 Tahun 1985 tentang Pajak Bumi dan Bangunan sebagaimana telah diubah dengan Undang-undang Nomor 12 Tahun 1994, kecuali:
+a. dalam hal pengalihan hak kepada Pemerintah, adalah nilai berdasarkan keputusan pejabat yang bersangkutan;
+b. dalam hal pengalihan hak sesuai dengan peraturan lelang (Stb. 1908 Nomor 189 dengan segala perubahannya), adalah nilai menurut risalah lelang tersebut.
+(3) Nilai Jual Obyek Pajak sebagaimana dimaksud dalam ayat (2) adalah Nilai Jual Obyek Pajak menurut Surat Pemberitahuan Pajak Terutang Pajak Bumi dan Bangunan tahun yang bersangkutan, atau dalam hal Surat Pemberitahuan Pajak Terutang dimaksud belum terbit, adalah Nilai Jual Obyek Pajak menurut Surat Pemberitahuan Pajak Terutang tahun pajak sebelumnya.
+(4) Apabila tanah dan/atau bangunan tersebut belum terdaftar pada Kantor Pelayanan Pajak Bumi dan Bangunan, maka Nilai Jual Obyek Pajak yang dipakai adalah Nilai Jual Obyek Pajak menurut surat keterangan yang diterbitkan Kepala Kantor Pelayanan Pajak Bumi dan Bangunan yang wilayah wewenangnya meliputi tanah dan/atau bangunan yang bersangkutan.
