@@ -1,0 +1,3 @@
+# Pasal 62
+(1) Kontraktor yang akan menggunakan bidang-bidang tanah hak atau tanah negara di dalam wilayah kerjanya wajib terlebih dahulu mengadakan penyelesaian penggunaan tanah dengan pemegang hak atas tanah atau pemakai tanah di atas tanah negara, sesuai ketentuan peraturan perundangan yang berlaku.
+(2) Masyarakat pemegang hak atas tanah atau pemakai tanah di atas tanah negara wajib mengizinkan Kontraktor yang telah memperlihatkan Kontrak Kerja Sama atau salinannya yang sah, untuk melakukan Eksplorasi dan Eksploitasi di atas tanah yang bersangkutan, apabila Kontraktor dimaksud telah melakukan penyelesaian penggunaan tanah atau memberikan jaminan penyelesaian yang disetujui oleh pemegang hak atas tanah atau pemakai tanah di atas tanah negara.

@@ -1,0 +1,3 @@
+# Pasal 96
+(1) Dalam hal Kontraktor telah mendapatkan persetujuan sebagaimana dimaksud dalam Pasal 95 ayat (1) tidak melaksanakan kegiatan sesuai dengan rencana pengembangan lapangan, dalam jangka waktu paling lama 5 (lima) tahun sejak persetujuan rencana pengembangan lapangan pertama, Kontraktor wajib mengembalikan seluruh Wilayah Kerjanya kepada Menteri.
+(2) Dikecualikan dari ketentuan sebagaimana dimaksud dalam ayat (1), terhadap pengembangan lapangan Gas Bumi, apabila sampai dengan jangka waktu sebagaimana dimaksud dalam ayat (1) belum terdapat perikatan jual beli Gas Bumi, Menteri dapat menetapkan kebijakan perpanjangan jangka waktu sebagaimana dimaksud dalam ayat (1), bagi Kontraktor yang bersangkutan.
