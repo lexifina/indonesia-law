@@ -1,0 +1,7 @@
+# Pembukaan
+Menimbang: bahwa sehubungan dengan telah diaturnya secara tegas pembagian hasil penerimaan Bea Perolehan Hak atas Tanah dan Bangunan dalam ketentuan Pasal 23 Undang-undang Nomor 20 Tahun 2000 tentang Perubahan Atas Undang-undang Nomor 21 Tahun 1997 tentang Bea Perolehan Hak atas Tanah dan Bangunan, dipandang perlu menetapkan Peraturan Pemerintah tentang Pencabutan Pemerintah Nomor 33 Tahun 1997 tentang Pembagian Hasil Penerimaan Bea Perolehan Hak atas Tanah dan Bangunan antara Pemerintah Pusat dan Daerah;
+Mengingat: 1. Pasal 5 ayat (2) Undang-Undang Dasar 1945 sebagaimana telah diubah dengan Perubahan Kedua Undang-Undang Dasar 1945;
+2. Undang-undang Nomor 21 Tahun 1997 tentang Bea Perolehan Hak atas Tanah dan Bangunan (Lembaran Negara Republik Indonesia Tahun 1997 No. 44, Tambahan Lembaran Negara No. 3688) sebagaimana telah diubah dengan Undang-undang Nomor 20 Tahun 2000 (Lembaran Negara Republik Indonesia Tahun 2000 No. 130, Tambahan Lembaran Negara No. 3988);
+3. Undang-undang Nomor 25 Tahun 1999 tentang Perimbangan Keuangan antara Pemerintah Pusat dan Pemerintah Daerah (Lembaran Negara Republik Indonesia Tahun 1999 No. 72, Tambahan Lembaran Negara No. 3848).
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PENCABUTAN PERATURAN PEMERINTAH NO. 33 TAHUN 1997 TENTANG PEMBAGIAN HASIL PENERIMAAN BEA PEROLEHAN HAK ATAS TANAH DAN BANGUNAN ANTARA PEMERINTAH PUSAT DAN DAERAH.
