@@ -1,0 +1,2 @@
+# Pasal 1
+Yang dimaksud dengan guru Sekolah Rakyat Negeri dalam peraturan ini ialah semua pegawai yang mempunyai tugas mengajar pada Sekolah-sekolah Rakyat Negeri dan guru-guru Negeri yang diperbantukan pasa Sekolah-sekolah Rakyat Partikulir, dengan pengertian bahwa masa kerja bekas guru desa dulu dihitung dalam masa kerjanya sebagai pegawai Negeri yang mempunyai tugas mengajar pada sekolah-sekolah Negeri.
