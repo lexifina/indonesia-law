@@ -1,0 +1,3 @@
+# Pasal 5
+(1) Kredit angaran proyek-proyek pada Anggaran Belanja Pembangunan Tahun Anggaran 1997/1998 yang pada akhir Tahun Anggaran 1997/1998 menunjukkan sisa yang masih diperlukan untuk penyelesaian proyek, dengan Peraturan Pemerintah dipindahkan ke Tahun Anggaran 1998/1999 menjadi kredit anggaran Tahun Anggaran 1998/1999.
+(2) Sisa Anggaran Lebih Tahun Anggaran 1997/1998 diperkirakan sebesar Rp 456.242.000.000,00 (empat ratus lima puluh enam miliar dua ratus empat puluh dua juta rupiah) akan dipergunakan untuk membiayai anggaran belanja Tahun Anggaran 1998/1999 dan/atau tahun-tahun anggaran berikutnya.
