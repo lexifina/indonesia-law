@@ -1,0 +1,2 @@
+# Pasal 27
+Anggota DPRD tidak dapat dituntut di pengadilan karena pernyataan dan atau pendapat yang dikemukakan dalam rapat DPRD, baik terbuka maupun tertutup, yang diajukannya secara lisan atau tertulis, kecuali jika yang bersangkutan mengumumkan ada yang disepakati dalam rapat tertutup untuk dirahasiakan atau hal-hal yang dimaksud oleh ketentuan mengenai pengumuman rahasia negara dalam buku Kedua Bab I Kitab Undang-undang Hukum Pidana.
