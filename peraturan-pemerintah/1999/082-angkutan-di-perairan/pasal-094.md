@@ -1,0 +1,3 @@
+# Pasal 94
+(1) Untuk pengembangan usaha angkutan nasional di perairan yang menggunakan armada niaga nasional, Pemerintah melakukan pembinaan terhadap peningkatan peran serta angkutan nasional di perairan dan iklim usaha yang sehat.
+(2) Pembinaan sebagaimana dimaksud pada ayat (1), meliputi aspek pengaturan, pengendalian dan pengawasan. BAB XIII …
