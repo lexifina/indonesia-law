@@ -1,0 +1,3 @@
+# Pasal 36
+(1) Dalam melaksanakan Sidang Majelis, anggota dan sekretaris Majelis mengenakan pakaian sidang dan atribut.
+(2) Pelaksanaan ketentuan sebagaimana dimaksud dalam ayat (1) diatur lebih lanjut oleh Menteri. Pasal 37 …
