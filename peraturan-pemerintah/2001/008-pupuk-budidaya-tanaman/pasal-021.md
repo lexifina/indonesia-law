@@ -1,0 +1,3 @@
+# Pasal 21
+(1) Dalam melaksanakan pengawasan sebagaimana dimaksud dalam Pasal 20 ayat (1) huruf a, Menteri dapat menunjuk Petugas Pengawas pupuk an-organik.
+(2) Petugas Pengawas pupuk an-organik sebagaimana dimaksud dalam ayat (1) melakukan pengawasan terhadap penerapan standar mutu dan persyaratan teknis minimal pupuk an-organik, pelaksanaan pengujian mutu dan pengujian efektifitas, penerapan sertifikat formula pupuk an-organik, dan penggunaan nomor pendaftaran. Pasal 22 …
