@@ -1,0 +1,10 @@
+# Penutup
+Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran-Negara Republik Indonesia.
+Disahkah di Jakarta pada tanggal 31 Oktober 1964.
+PD. PRESIDEN REPUBLIK INDONESIA,
+ttd Dr. SUBANDRIO.
+Diundangkan di Jakarta pada tanggal 31 Oktober 1964.
+SEKRETARIS NEGARA,
+ttd
+MOHD. ICHSAN.
+LEMBARAN NEGARA TAHUN 1964 NOMOR 107
