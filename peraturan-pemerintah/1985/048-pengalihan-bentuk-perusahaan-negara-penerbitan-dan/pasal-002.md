@@ -1,0 +1,2 @@
+# Pasal 2
+Perusahaan Negara Penerbitan dan Percetakan Balai Pustaka adalah badan hukum yang didirikan dengan Peraturan Pemerintah Nomor 42 Tahun 1963, berdasarkan Peraturan Pemerintah ini dilanjutkan berdirinya dan ditetapkan dimaksud dalam Pasal 2 ayat (2) Undang-undang Nomor 9 Tahun 1969, dengan nama Perusahaan Umum (PERUM) Penerbitan dan Percetakan Balai Pustaka dan meneruskan usaha-usaha selanjutnya berdasarkan ketentuan-ketentuan dalam Peraturan Pemerintah ini.
