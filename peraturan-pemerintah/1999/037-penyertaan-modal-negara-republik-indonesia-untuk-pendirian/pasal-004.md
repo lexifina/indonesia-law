@@ -1,0 +1,2 @@
+# Pasal 4
+Pelaksanaan pendirian PT Bank Ekspor Indonesia beserta penyertaan modal Negara ke dalam PT Bank Ekspor Indonesia sebagaimana dimaksud dalam Pasal 1 dan Pasal 3, dilakukan menurut ketentuan Undang-undang Nomor 7 tahun 1992 tentang Perbankan sebagaimana telah diubah dengan Undang-undang Nomor 10 Tahun 1980, Undang-undang Nomor 1 Tahun 1995 tentang Perseroan Terbatas, dan peraturan pelaksanaannya, serta Peraturan Pemerintah Nomor 12 Tahun 1998 tentang Perusahaan Perseroan (PERSERO).
