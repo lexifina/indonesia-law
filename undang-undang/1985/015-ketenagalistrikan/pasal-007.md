@@ -1,0 +1,4 @@
+# Pasal 7
+(1) Usaha penyediaan tenaga listrik dilakukan oleh Negara dan diselenggarakan oleh badan usaha milik negara yang didirikan berdasarkan peraturan perundang-undangan yang berlaku sebagai Pemegang Kuasa Usaha Ketenagalistrikan.
+(2) Dalam upaya memenuhi kebutuhan tenaga listrik secara lebih merata dan untuk lebih meningkatkan kemampuan negara dalam hal penyediaan tenaga listrik sebagaimana dimaksud dalam Pasal 6 ayat (2), baik untuk kepentingan umum maupun untuk kepentingan sendiri, sepanjang tidak merugikan kepentingan negara, dapat diberikan kesempatan seluas-luasnya kepada koperasi dan badan usaha lain untuk menyediakan tenaga listrik berdasarkan Izin Usaha Ketenagalistrikan.
+(3) Izin Usaha Ketenagalistrikan sebagaimana dimaksud dalam ayat (2) dikecualikan bagi usaha penyediaan tenaga listrik untuk kepentingan sendiri yang jumlah kapasitasnya diatur dengan Peraturan Pemerintah.
