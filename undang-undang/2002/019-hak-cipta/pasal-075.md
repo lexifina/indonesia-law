@@ -1,0 +1,2 @@
+# Pasal 75
+Terhadap Surat Pendaftaran Ciptaan yang telah dikeluarkan oleh Direktorat Jenderal berdasarkan Undang-undang Nomor 6 Tahun 1982 tentang Hak Cipta sebagaimana diubah dengan Undang-undang Nomor 7 Tahun 1987 dan terakhir diubah dengan Undang-undang Nomor 12 Tahun 1997, masih berlaku pada saat diundangkannya Undang-undang ini dinyatakan tetap berlaku untuk selama sisa jangka waktu perlindungannya.

@@ -1,0 +1,2 @@
+# Pasal 23
+Kecuali terdapat persetujuan lain antara Pemegang Hak Cipta dan pemilik Ciptaan fotografi, seni lukis, gambar, arsitektur, seni pahat dan/atau hasil seni lain, pemilik berhak tanpa persetujuan Pemegang Hak Cipta untuk mempertunjukkan Ciptaan di dalam suatu pameran untuk umum atau memperbanyaknya dalam satu katalog tanpa mengurangi ketentuan Pasal 19 dan Pasal 20 apabila hasil karya seni tersebut berupa Potret.
