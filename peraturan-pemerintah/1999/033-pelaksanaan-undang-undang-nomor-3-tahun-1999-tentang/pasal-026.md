@@ -1,0 +1,3 @@
+# Pasal 26
+(1) Dalam hal pemungutan suara yang telah dimulai dan terhenti sebagaimana dimaksud dalam Pasal 25 ayat (1), yang oleh PPD II dapat dipertanggungjawabkan, pemungutan suara yang dihentikan tersebut dilanjutkan pada hari itu juga atau sehari kemudian, atau jika tidak mungkin, dilanjutkan pada hari dan tanggal yang ditetapkan dan diumumkan oleh PPI.
+(2) Pemungutan suara yang dihentikan sebagaimana dimaksud dalam Pasal 25 ayat (1), apabila dilanjutkan sebagaimana dimaksud dalam ayat (1) tidak dapat dipertanggungjawabkan PPI menetapkan serta mengumumkan hari dan tanggal pemungutan suara ulangan tersebut.
