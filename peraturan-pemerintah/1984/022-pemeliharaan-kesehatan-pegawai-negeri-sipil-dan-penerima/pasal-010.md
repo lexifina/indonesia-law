@@ -1,0 +1,3 @@
+# Pasal 10
+(1) Untuk menyelenggarakan pemeliharaan kesehatan Peserta dan anggota keluarganya didirikan 1 (satu) Badan Usaha berbentuk Perusahaan Umum sebagaimana dimaksud dalam Undang-undang Nomor 9 Tahun 1969 tentang Penetapan Peraturan Pemerintah Pengganti Undang-undang Nomor 1 Tahun 1969 (Lembaran Negara Tahun 1969 Nomor 16, Tambahan Lembaran Negara Nomor 2890) tentang Bentuk-Bentuk Usaha Negara menjadi Undang-undang (Lembaran Negara Tahun 1969 Nomor 40, Tambahan Lembaran Negara Nomor 2904).
+(2) Pendirian Perusahaan Umum sebagaimana dimaksud dalam ayat (1) dilakukan sesuai dengan peraturan perundang-undangan yang berlaku.
