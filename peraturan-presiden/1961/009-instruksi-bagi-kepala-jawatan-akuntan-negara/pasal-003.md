@@ -1,0 +1,4 @@
+# Pasal 3
+(1) Kecuali mengenai perintah-perintah yang diberikan oleh Pemerintah, Kepala Jawatan Akuntan Negara dapat berunding dengan pemberi-perintah tentang kemungkinan dapat atau tidaknya sesuatu perintah dilakukan ataupun tentang urutan pelaksanaan perintah itu.
+(2) Apabila dalam perundingan itu tidak tercapai sesuatu persetujuan maka oleh Kepala Jawatan Akuntan Negara dimintakan keputusan dari Menteri Keuangan.
+(3) Kepala Jawatan Akuntan Negara mempunyai wewenang untuk menyetujui bahwa perintah-perintah untuk melakukan pekerjaan akuntan seperti yang dimaksudkan pada pasal 2, kecuali pekerjaan akuntan untuk urusan pajak sebagai dimaksud dalam pasal 2 ayat (6), diberikan kepada (kantor) akuntan swasta yang namanya terdaftar dalam register negara seperti yang dimaksud dalam "Undang-undang tentang pemakaian gelar akuntan", jika syarat-syarat atau ketentuan-ketentuan yang dianggapnya perlu dan dinyatakannya pada pemberian perintah itu, dipenuhi.

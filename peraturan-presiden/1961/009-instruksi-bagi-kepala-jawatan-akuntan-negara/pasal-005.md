@@ -1,0 +1,4 @@
+# Pasal 5
+(1) Kepala Jawatan Akuntan Negara demikian juga pegawai-pegawai yang diperbantukan padanya untuk melaksanakan pekerjaan akuntan yang ditugaskan, mempunyai hak untuk memasuki semua kantor, bengkel, gudang dan bangunan dan sebagainya yang bersangkutan serta mempunyai hak untuk melihat semua register buku, perhitungan dan surat bukti serta surat lainnya yang bertalian dengan administrasi, termasuk hak untuk melakukan pengamatan kas dan gudang-persediaan dan lain-lain.
+(2) Semua pejabat Negara, baik sipil maupun militer, diwajibkan memberikan keterangan-keterangan yang diminta oleh Kepala Jawatan Akuntan Negara atau oleh pegawai-pegawai yang diperbantukan padanya.
+(3) Pekerjaan akuntan untuk urusan pajak sebagai dimaksud dalam pasal 2 ayat (6) dilaksanakan hanya menurut ketentuan-ketentuan seperti dimuat dalam masing-masing Undang-undang Pajak dan peraturan-peraturan pelaksanaannya.
