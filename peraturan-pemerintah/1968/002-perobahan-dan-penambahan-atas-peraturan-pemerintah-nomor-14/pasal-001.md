@@ -1,0 +1,2 @@
+# Pasal 1
+Pasal 20 angka 2 Peraturan Pemerintah Nomor 14 tahun 1967 (Lembaran-Negara tahun 1967 Nomor 26, Tambahan Lembaran-Negara Nomor 2834) diubah dan ditambah sehingga berbunyi sebagai berikut : Kepada anggota yang digaji menurut golongan II (Bintara), III (Pama) dan IV (Pamen-Pati) P.G.-ABRI 1968 diberikan tunjangan pangan dalam bentuk bahan (in natura) atau berupa uang sesuai dengan ketentuan pasal 13 Peraturan Pemerintah Nomor 14 tahun 1967 terhitung mulai bulan Januari 1968 sampai dengan Desember 1968.
