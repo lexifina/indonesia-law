@@ -1,0 +1,10 @@
+# Pembukaan
+Menimbang: a. bahwa pelaksanaan pembangunan nasional telah menghasilkan perkembangan yang pesat dalam kehidupan nasional, khususnya di bidang perekonomian, termasuk berkembangnya bentuk-bentuk dan praktek penyelenggaraan kegiatan usaha yang belum tertampung dalam Undang-undang Nomor 7 Tahun 1983 tentang Pajak Penghasilan sebagaimana telah diubah dengan Undang-undang Nomor 7 Tahun 1991;
+b. bahwa dalam upaya untuk selalu menjaga agar perkembangan perekonomian seperti tersebut di atas dapat tetap berjalan sesuai dengan kebijakan pembangunan yang bertumpu pada Trilogi Pembangunan sebagaimana diamanatkan dalam Garis-garis Besar Haluan Negara, dan seiring dengan itu dapat diciptakan kepastian hukum yang berkaitan dengan aspek perpajakan bagi bentuk-bentuk dan praktek penyelenggaraan kegiatan usaha yang terus berkembang, diperlukan langkah-langkah penyesuaian yang memadai terhadap Undang-undang Nomor 7 Tahun 1983 tentang Pajak Penghasilan, sebagaimana telah diubah dengan Undang-undang Nomor 7 Tahun 1991;
+c. bahwa untuk mewujudkan hal-hal tersebut, dipandang perlu mengubah beberapa ketentuan dalam Undang-undang Nomor 7 Tahun 1983 tentang Pajak Penghasilan, sebagaimana telah diubah dengan Undang-undang Nomor 7 Tahun 1991;
+Mengingat: 1.Pasal 5 ayat (1), Pasal 20 ayat (1), dan Pasal 23 ayat (2) Undang-Undang Dasar 1945;
+2. Undang-undang Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan (Lembaran Negara Tahun 1983 Nomor 49, Tambahan Lembaran Negara Nomor 3262), sebagaimana telah diubah dengan Undang-undang Nomor 9 Tahun 1994 (Lembaran Negara Tahun 1994 Nomor 59, Tambahan Lembaran Negara Nomor 3566);
+3. Undang-undang Nomor 7 Tahun 1983 tentang Pajak Penghasilan (Lembaran Negara Tahun 1983 Nomor 50, Tambahan Lembaran Negara Nomor 3263), sebagaimana telah diubah dengan Undang-undang Nomor 7 Tahun 1991 (Lembaran Negara Tahun 1991 Nomor 93, Tambahan Lembaran Negara Nomor 3459);
+Dengan persetujuan DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA,
+MEMUTUSKAN:
+Menetapkan: UNDANG-UNDANG TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 7 TAHUN 1983 TENTANG PAJAK PENGHASILAN SEBAGAIMANA TELAH DIUBAH DENGAN UNDANG-UNDANG NOMOR 7 TAHUN 1991.
