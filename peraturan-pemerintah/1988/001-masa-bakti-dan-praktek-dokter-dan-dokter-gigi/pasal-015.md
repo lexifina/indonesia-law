@@ -1,0 +1,3 @@
+# Pasal 15
+(1) Dengan berlakunya Peraturan Pemerintah ini, semua ketentuan pelaksanaan Peraturan Pemerintah Nomor 36 Tahun 1964 tentang Pendaftaran Ijazah dan Pemberian Izin Menjalankan Pekerjaan Dokter/Dokter Gigi/Apoteker dinyatakan tetap berlaku sepanjang tidak bertentangan dengan Peraturan Pemerintah ini dan/atau belum diganti dengan peraturan yang baru berdasarkan ketentuan Peraturan Pemerintah ini.
+(2) Dengan berlakunya Peraturan Pemerintah ini, Surat lzin Praktek Perorangan dan Surat lzin Praktek Perorangan Semata-mata yang telah diberikan berdasarkan Peraturan Pemerintah Nomor 36 Tahun 1964 masih tetap berlaku sampai habis masa waktu berlakunya.
