@@ -1,0 +1,4 @@
+# Pasal 1
+1. Penyertaan Pemerintah Republik Indonesia selaku Pemerintah suatu negeri penghasil pada Persetujuan Timah Internasional, yang naskahnya dibuat dalam Persidangan ke-II dari permusyawaratan Perserikatan Bangsa-bangsa tentang timah yang diadakan di Jenewa sedari tanggal 16 Nopember sampai tanggal 9 Desember 1953 dan ditetapkan di London pada tanggal 1 Maret 1954, disahkan.
+2. Menteri Luar Negeri diberi kuasa untuk menyimpan atas nama Presiden Republik Indonesia surat piagam tentang pengesahan penyertaan yang dimaksudkan dalam ayat 1 dari pasal ini pada Pemerintah Kerajaan Serikat Britania Raja dan Aira Utara.
+3. Menteri Perekonomian dan Menteri Keuangan diserahi penyelenggaraan hak-hak dan kewajiban-kewajiban bagi Republik Indonesia yang disandarkan pada Persetujuan yang dimaksudkan dalam ayat 1 dari pasal ini.
