@@ -1,0 +1,3 @@
+# Pasal 7
+(1) Pejabat Pembina Kepegawaian Daerah Propinsi atau Kabupaten/Kota menetapkan kenaikan pangkat Pegawai Negeri Sipil Daerah dilingkungannya untuk menjadi Juru Muda Tingkat I golongan ruang I/b sampai dengan Pembina Utama golongan IV/e, termasuk kenaikan pangkat anumerta dan kenaikan pangkat pengabdian.
+(2) Pejabat sebagaimana dimaksud dalam ayat (1) dapat mendelegasikan sebagian wewenangnya atau memberikan kuasa kepada pejabat lain dilingkungannya untuk menetapkan kenaikan pangkat menjadi Juru Muda Tingkat I golongan ruang I/b sampai dengan Penata Tingkat I golongan ruang I/b sampai dengan Penata Tingkat I golongan ruang III/d

@@ -1,0 +1,3 @@
+# Pasal 16
+(1) Pejabat Pembina Kepegawaian Pusat menetapkan pemberhentian sementara dari jabatan negeri bagi Pegawai Negeri Sipil Pusat dilingkungannya yang menduduki jabatan strukturak II ke bawah atau jabatan fungsional yang jenjangnya setingkat dengan itu.
+(2) Pejabat sebagaimana dimaksud dalam ayat (1) dapat mendelegasikan sebagian wewenangnya atau memberikan kuasa kepada pejabat lain dilingkungannya untuk memberhentikan sementara dari jabatan negeri bagi Pegawai Negeri Sipil Pusat yang menduduki jabatan struktural eselon III ke bawah atau jabatan fungsional yang jenjangnya setingkat dengan itu.
