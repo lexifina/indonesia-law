@@ -1,0 +1,4 @@
+# Pasal 6
+(1) Garis pangkal kepulauan Indonesia yang ditarik 41 sebagaimana dimaksud dalam Pasal 5 dicantumkan dalam peta dengan skala atau skala-skala yang memadai untuk menegaskan posisinya, atau dapat pula dibuat daftar titik-titik koordinat geografis yang secara jelas memerinci datum geodetik.
+(2) Peta dengan skala atau skala-skala yang memadai yang menggambarkan wilayah perairan Indonesia atau daftar titik-titik koordinat geografis dari garis-garis pangkal kepulauan Indonesia sebagaimana dimaksud dalam ayat (1) diatur lebih lanjut dengan Peraturan Pemerintah.
+(3) Pemerintah Indonesia mengumumkan sebagaimana mestinya peta dengan skala atau skala-skala yang memadai atau daftar titik-titik koordinat geografis sebagaimana dimaksud dalam ayat (1) serta mendepositokan salinan daftar titik-titik koordinat geografis tersebut pada Sekretariat Jenderal Perserikatan Bangsa-Bangsa.
