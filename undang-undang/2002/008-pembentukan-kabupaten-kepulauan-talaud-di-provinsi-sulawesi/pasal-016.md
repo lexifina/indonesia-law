@@ -1,0 +1,3 @@
+# Pasal 16
+(1) Sebelum Kabupaten Kepulauan Talaud menetapkan peraturan daerah dan keputusan kepala daerah sebagai pelaksanaan Undang-undang ini, semua peraturan daerah dan keputusan kepala daerah Kabupaten Kepulauan Sangihe dan Talaud yang berlaku di wilayah Kabupaten Kepulauan Talaud tetap berlaku dan dilaksanakan oleh Pemerintah Kabupaten Kepulauan Talaud.
+(2) Dengan diberlakukannya Undang-undang ini, semua peraturan daerah dan keputusan kepala daerah Kabupaten Kepulauan Sangihe dan Talaud harus disesuaikan dengan Undang-undang ini setelah ditetapkannya peraturan daerah dan keputusan kepala daerah Kabupaten Kepulauan Talaud.
