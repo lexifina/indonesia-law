@@ -1,0 +1,3 @@
+# Pasal 12
+(1) Penyelenggara Perguruan Tinggi Swasta yang menerima bantuan menurut Peraturan Pemerintah ini mewajibkan perguruan tinggi swasta melaksanakan fungsi Tri Dharma Perguruan Tinggi yang meliputi pendidikan dan pengajaran, penelitian, dan pengabdian pada masyarakat serta pembinaan sivitas akademika dan hubungannya dengan lingkungannya.
+(2) Penyelenggara Perguruan Tinggi Swasta yang menerima bantuan tenaga kependidikan menurut Peraturan Pemerintah ini wajib melaksanakan peraturan kepegawaian dalam rangka pembinaan Pegawai Negeri Sipil yang dipekerjakan pada perguruan tinggi swasta yang diselenggarakannya.
