@@ -1,0 +1,3 @@
+# Pasal 66
+(1) Pemerintah Provinsi memberikan perhatian dan penanganan khusus bagi pengembangan suku-suku yang terisolasi, terpencil, dan terabaikan di Provinsi Papua.
+(2) Ketentuan sebagaimana dimaksud pada pada ayat (1) diatur lebih lanjut dengan Perdasus. BAB XXI …

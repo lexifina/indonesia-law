@@ -1,0 +1,3 @@
+# Pasal 69
+(1) Provinsi Papua dapat mengadakan perjanjian kerja sama dalam bidang ekonomi, sosial, dan budaya dengan Provinsi lain di Indonesia sesuai dengan kebutuhan.
+(2) Perselisihan diantara para pihak yang mengadakan perjanjian sebagaimana dimaksud pada ayat (1), diselesaikan sesuai dengan pilihan hukum yang diperjanjikan. Pasal 70 …
