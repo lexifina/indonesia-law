@@ -1,0 +1,4 @@
+# Pasal 9
+(1) Semua Peraturan Daerah Kabupaten Agam dan Keputusan Bupati Agam yang berlaku bagi desa-desa yang sebelum berlakunya Peraturan Pemerintah ini termasuk dalam lingkungan wilayah Kabupaten Agam, sesudah berlakunya Peraturan Pemerintah ini tetap berlaku bagi desa-desa dimaksud, sepanjang tidak bertentangan dengan Peraturan Pemerintah ini.
+(2) Peraturan Dearah dan Keputusan Kepala Daerah sebagaimana dimaksud dalam ayat (1) dapat diubah atau dicabut oleh Peraturan Daerah Kota Bukittinggi dan Keputusan Walikota Bukittinggi.
+(3) Masalah yang menyangkut bidang kepegawaian, kependudukan, penghasilan Daerah, keuangan, materiel dan lain-lain yang timbul sebagai akibat perubahan batas wilayah sebagaimana dimaksud dalam Peraturan Pemerintah ini, diselesaikan oleh Gubernur Sumatera Barat dan disesuaikan dengan ketentuan peraturan perundang-undangan yang berlaku.
