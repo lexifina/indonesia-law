@@ -1,0 +1,3 @@
+# Pasal 45
+(1) Pada saat diundangkannya undang-undang ini serikat pekerja/serikat buruh, federasi dan konfederasi serikat pekerja/serikat buruh yang telah mempunyai nomor bukti pencatatan harus memberitahukan untuk diberi nomor bukti pencatatan yang baru sesuai dengan ketentuan undang-undang ini selambat-lambatnya 1 (satu) tahun terhitung sejak mulai berlakunya undang-undang ini.
+(2) Dalam jangka waktu 1 (satu) tahun terhitung sejak undang-undang ini mulai berlaku, serikat pekerja/serikat buruh, federasi dan konfederasi serikat pekerja/serikat buruh yang tidak menyesuaikan diri dengan ketentuan undang-undang ini dianggap tidak mempunyai nomor bukti pencatatan. Pasal 46 …
