@@ -1,0 +1,2 @@
+# Pasal 18
+Ketentuan Peraturan Pemerintah ini tidak mengurangi ketentuan sebagaimana dimaksud dalam Undang-undang Nomor 1 Tahun 1974 tentang Perkawinan (Lembaran Negara Tahun 1974 Nomor 1, Tambahan Lembaran Negara Nomor 3019), Peraturan Pemerintah Nomor 9 Tahun 1975 tentang Pelaksanaan Undang-undang Nomor 1 Tahun 1974 tentang Perkawinan (Lembaran Negara Tahun 1975 Nomor 12, Tambahan Lembaran Negara Nomor 3050), dan peraturan perundang-undangan lainnya.

@@ -1,0 +1,2 @@
+# Pasal 13
+Pemberian atau penolakan pemberian izin untuk melakukan perceraian sebagaimana dimaksud dalam Pasal 3, untuk beristeri lebih dari seorang sebagaimana dimaksud dalam Pasal 4 ayat (1), atau untuk menjadi isteri kedua/ ketiga/keempat sebagaimana dimaksud dalam Pasal 4 ayat (3), dilakukan oleh Pejabat secara tertulis dalam jangka waktu selambat-lambatnya 3 (tiga) bulan terhitung mulai tanggal ia menerima permintaan izin tersebut.
