@@ -1,0 +1,3 @@
+# Pasal 15
+(1) Seorang Militer Sukarela dikenakan larangan melakukan jabatan/jabatan-jabatannya apabila untuk kepentingan kedinasan dan/atau disiplin dipandang perlu oleh atasan yang berhak untuk menjatuhkan hukuman disiplin, sebagai tindakan permulaan dalam pemberhentian sementara Militer Sukarela yang bersangkutan dari jabatannya.
+(2) Larangan melakukan jabatan tersebut dalam ayat (1) dilakukan oleh atasan yang berhak untuk menjatuhkan hukuman disiplin dengan surat perintah menurut bentuk yang ditetapkan oleh Menteri Pertahanan, dengan catatan, bahwa larangan melakukan jabatan berlaku terhitung mulai tanggal berlakunya perintah tersebut.

@@ -1,0 +1,3 @@
+# Pasal 23
+(1) Militer Sukarela yang dinyatakan non-aktif dari jabatan karena alasan seperti tersebut dalam pasal 22 ayat (1) huruf a dapat diangkat kembali dalam jabatan terhitung mulai dikeluarkan pengumuman tentang penetapan anggota D.P.R./Konstituante dalam mana ternyata, bahwa ia tidak terpilih atau menolak keanggotaan tersebut.
+(2) Pengangkatan kembali dalam jabatan dari Militer Sukarela yang dinyatakan non-aktif dari jabatan dilakukan dengan surat keputusan - menurut bentuk yang ditetapkan oleh Menteri Pertahanan - oleh pejabat yang berhak menentukan pengangkatan dalam jabatan seperti tersebut dalam pasal 8, 9, 1 0 dan 11.

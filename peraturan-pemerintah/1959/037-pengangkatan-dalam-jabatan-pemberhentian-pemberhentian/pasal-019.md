@@ -1,0 +1,4 @@
+# Pasal 19
+(1) Pemberhentian sementara dari jabatan berdasarkan alasan-alasan tersebut dalam pasal 17 ayat (1) huruf a dan b dibatalkan, apabila dalam perkaranya yang menyebabkan pemberhentian sementara itu, Militer Sukarela yang bersangkutan menurut keputusan hakim dibebaskan dari segala tuduhan (vrijspraak) atau dibebaskan dari tuntutan hukum (ontslag van rechtsvervolging) atau berdasarkan pertimbangan hakim disiplin ia tidak bersalah.
+(2) Pembatalan pemberhentian sementara seperti dimaksud dalam ayat (1) dilakukan dengan surat keputusan-menurut bentuk yang ditetapkan oleh Menteri Pertahanan - oleh pejabat yang berhak mengeluarkan surat keputusan pemberhentian sementara.
+(3) Jika pemberhentian sementara dibatalkan, pemberhentian sementara tersebut dianggap tidak pernah terjadi, dan Militer Sukarela yang bersangkutan berhak menerima semua kekurangan penerimaan penghasilan selama dalam pemberhentian sementara.
