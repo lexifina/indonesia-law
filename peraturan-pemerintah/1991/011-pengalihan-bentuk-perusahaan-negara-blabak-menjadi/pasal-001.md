@@ -1,0 +1,3 @@
+# Pasal 1
+(1) Perusahaan Negara Blabak yang didirikan dengan Peraturan Pemerintah Nomor 133 Tahun 1961 dialihkan bentuknya menjadi Perusahaan Perseroan (PERSERO) sebagaimana dimaksud dalam Undang-undang Nomor 9 Tahun 1969.
+(2) Dengan dialihkannya bentuk Perusahaan Negara Blabak menjadi Perusahaan Perseroan (PERSERO) sebagaimana dimaksud dalam ayat (1), Perusahaan Negara Blabak dinyatakan bubar pada saat pendirian Perusahaan Perseroan (PERSERO) tersebut, dengan ketentuan bahwa hak dan kewajiban, kekayaan serta pegawai Perusahaan Negara Blabak yang ada pada saat pembubarannya beralih kepada Perusahaan Perseroan (PERSERO) yang bersangkutan.
