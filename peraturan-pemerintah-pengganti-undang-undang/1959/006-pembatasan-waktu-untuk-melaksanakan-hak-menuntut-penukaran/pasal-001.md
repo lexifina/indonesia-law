@@ -1,0 +1,2 @@
+# Pasal 1
+Menyimpang dari ketentuan-ketentuan yang termaktub dalam pasal 12 ayat (4) dan (6) Undang-undang Pokok Bank Indonesia 1953, -maka khusus dalam rangka penarikan dari peredaran uang kertas bank pecahan Rp. 1.000,- dan Rp. 500,- yang dengan Peraturan Pemerintah Pengganti Undang-undang No. 2 tahun 1950 telah diturunkan nilainya masing-masing menjadi Rp. 100,- dan Rp. 50,-, waktu untuk melaksanakan hak menuntut penukaran uang kertas bank-bank termaksud dipersingkat dan akan berakhir pada tanggal 1 Januari 1960;
