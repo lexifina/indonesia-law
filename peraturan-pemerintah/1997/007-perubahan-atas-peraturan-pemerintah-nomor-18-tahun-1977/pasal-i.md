@@ -1,0 +1,2 @@
+# Pasal I
+Mengubah skala dan daftar gaji prajurit Angkatan Bersenjata Republik Indonesia sebagaimana tersebut dalam Lampiran Peraturan Pemerintah Nomor 18 Tahun 1977 tentang Peraturan Gaji Anggota Angkatan Bersenjata Republik Indonesia sebagaimana telah lima kali diubah, terakhir dengan Peraturan Pemerintah Nomor 47 Tahun 1993, sehingga menjadi sebagaimana tersebut dalam Lampiran Peraturan Pemerintah ini.
