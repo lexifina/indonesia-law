@@ -1,0 +1,2 @@
+# Pasal 3
+Dengan memperhatikan ketentuan dalam Undang-undang No. 1 tahun 1957 pasal 7 ayat 10, junctis Undang-undang No. 73 tahun 1957 dan Penetapan Presiden No. 5 tahun 1960 (disempurnakan), Daerah Perwakilan Rakyat Daerah Gotong Royong Daerah Tingkat II Sarolangun Bangko, Daerah Tingkat II Muara Bungo Tebo, Daerah Tingkat II Tanjung Jabung dan Daerah Tingkat II Batang Hari masing-masing terdiri atas 15 orang anggota.
