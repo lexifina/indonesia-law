@@ -1,0 +1,14 @@
+# Pembukaan
+Menimbang: a. bahwa untuk mewujudkan masyarakat Indonesia yang sejahtera, adil dan makmur yang merata materiil dan spiritual berdasarkan Pancasila dan Undang-undang Dasar 1945, maka kualitas sumber daya manusia Indonesia sebagai salah satu modal pembangunan nasional perlu ditingkatkan secara terus menerus termasuk derajat kesehatannya;
+b. bahwa untuk meningkatkan derajat kesehatan sumber daya manusia Indonesia dalam rangka merwujudkan kesejahteraan rakyat perlu dilakukan upaya peningkatan di bidang pengobatan dan pelayanan kesehatan, antara lain pada satu sisi dengan mengusahakan ketersediaan narkotika jenis tertentu yang sangat dibutuhkan sebagai obat dan disisi lain melakukan tindakan pencegahan dan pemberantasan terhadap bahaya penyalahgunaan dan peredaran gelap narkotika gelap narkotika;
+c. bahwa narkotika di satu sisi merupakan obat atau bahan yang bermanfaat di bidang pengobatan atau pelayanan kesehatan dan pengembangan ilmu pengetahuan, dan di sisi lain dapat pula menimbulkan ketergantungan yang sangat merugikan apabila dipergunakan tanpa pengendalian dan pengawasan yang ketat dan seksama;
+d. bahwa mengimpor, mengekspor, memproduksi, menanam, menyimpan, mengedarkan dan menggunakan narkotika tanpa pengendalian dan pengawasan yang ketat, serta bertentangan dengan peraturan perundang-undangan yang berlaku adalah kejahatan karena sangat merugikan dan merupakan bahaya yang sangat besar kehidupan manusia, masyarakat, bangsa, dan negara serta ketahanan nasional Indonesia;
+e. bahwa kejahatan narkotika telah bersifat transnasional yang dilakukan dengan menggunakan modus operandi yang tinggi dan teknologi canggih, sedangkan peraturan perundang-undangan yang ada sudah tidak sesuai dengan perkembangan situasi dan kondisi yang berkembang untuk menanggulangi kejahatan tersebut;
+f. bahwa berdasarkan pertimbangan tersebut pada huruf a, b, c, d, dan e serta pertimbangan bahwa Undang-undang Nomor 9 Tahun 1976 tentang Narkotika sudah tidak sesuai lagi, maka perlu dibentuk Undang-undang baru tentang Narkotika;
+Mengingat: 1. Pasal 5 ayat (1) dan Pasal 20 ayat (1) Undang-undang Dasar 1945;
+2. Undang-undang Nomor 8 Tahun 1976 tentang Pengesahan Konvensi Tunggal Narkotika 1961, beserta Protokol mengubahnya (Lembaran Negara Tahun 1976 Nomor 36, Tambahan Lembaran Negara Nomor 3085);
+3. Undang-undang Nomor 23 Tahun 1992 tentang Kesehatan (Lembaran Negara Tahun 1992 Nomor 100, Tambahan Lembaran Negara Nomor 3495);
+4. Undang-undang Nomor 7 Tahun 1997 tentang Pengesahan Konvensi Perserikatan Bangsa-bangsa tentang Pemberantasan Peredaran Gelap Narkotika dan Psikotropika (United Nations Convension Against Illicit Traffic in Narcotic Drugs and Psychotropic Substances)(Lembaran Negara Tahun 1997 Nomor 17, Tambahan Lembaran Negara Nomor 3673);
+Dengan persetujuan DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA
+MEMUTUSKAN:
+Menetapkan: UNDANG-UNDANG TENTANG NARKOTIKA.
