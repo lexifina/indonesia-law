@@ -1,0 +1,3 @@
+# Pasal 27
+(1) Apabila terjadi pemutusan hubungan kerja oleh pengusaha angkutan di perairan karena kapal musnah atau tenggelam, pengusaha angkutan di perairan wajib membayar pesangon kepada awak kapal yang bersangkutan sebesar 2 (dua) kali penghasilan bulan terakhir dan hak lainnya sesuai dengan ketentuan yang berlaku.
+(2) Apabila terjadi pemutusan hubungan kerja oleh pengusaha angkutan di perairan karena kapal dianggurkan, atau dijual, pengusaha angkutan di perairan wajib membayar pesangon kepada awak kapal sesuai peraturan perundang- undangan yang berlaku. Pasal 28 …
