@@ -1,0 +1,2 @@
+# Pasal 3
+(1)Setelah masa Anggaran ini berakhir, dibuat Perhitungan Anggaran mengenai pelaksanaan Anggaran; (2)Perhitungan Anggaran dimaksud dalam ayat (1) pasal ini diajukan bersama-sama dengan Perhitungan Anggaran tahun 1968; (3)Perhitungan Anggaran dimaksud dalam ayat (2) pasal ini setelah diteliti oleh Badan Pemeriksa Keuangan disampaikan oleh Pemerintah kepada Dewan Perwakilan Rakyat Gotong Royong untuk mendapatkan penilaian seperlunya.
