@@ -1,0 +1,12 @@
+# Penutup
+Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Repblik Indonesia.
+Ditetapkan di Jakarta pada tanggal 10 Januari 1987
+PRESIDEN REPUBLIK INDONESIA
+ttd.
+S0EHARTO
+Diundangkan di Jakarta pada tanggal 10 Januari 1987
+MENTERI/SEKRETARIS NEGARA
+REPUBLIK INDONESIA,
+ttd.
+SUDHARMONO, S.H.
+LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1987 NOMOR 4
