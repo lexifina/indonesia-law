@@ -1,0 +1,3 @@
+# Pasal 14
+(1) Pemeriksa membuat laporan pemeriksaan untuk digunakan sebagai dasar untuk membuktikan ada atau tidak adanya pelanggaran atas peraturan perundang-undangan di bidang Pasar Modal.
+(2) Laporan pemeriksaan sebagaimana dimaksud dalam ayat (1) disampaikan kepada Ketua Bapepam. Pasal 15…
