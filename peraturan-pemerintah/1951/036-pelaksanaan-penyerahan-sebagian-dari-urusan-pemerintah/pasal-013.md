@@ -1,0 +1,4 @@
+# Pasal 13
+(1) Dewan Perwakilan Rakyat Daerah Propinsi, dengan memperhatikan petunjuk-petunjuk yang diberikan oleh Menteri Pertanian dan setelah mendengar pertimbangan-pertimbangan Dewan-dewan Perwakilan Rakyat daerah otonom bawahan yang bersangkutan, lebih lanjut menyerahkan kepada daerah-daerah otonom bawahan tersebut urusan-urusan yang termasuk dalam pasal 1 ayat (1) dan pasal 3, beserta segala sesuatu yang bersangkutan dengan urusan-urusan itu.
+(2) Peraturan-peraturan Daerah Propinsi yang melaksanakan penyerahan urusan-urusan yang tersebut dalam ayat (1) tidak berlaku sebelum mendapat persetujuan dari Menteri Pertanian dan Menteri Dalam Negeri.
+(3) Dewan Perwakilan Rakyat Daerah Propinsi mengadakan koordinasi dan pengawasan terhadap daerah-daerah otonom bawahan dalam menyelenggarakan urusan-urusan yang diserahkan kepadanya menurut ayat (1).
