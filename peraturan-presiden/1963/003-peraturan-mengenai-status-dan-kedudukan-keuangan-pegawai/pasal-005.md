@@ -1,0 +1,5 @@
+# Pasal 5
+(1) Dengan tidak mengurangi ketentuan-ketentuan khusus yang telah atau yang akan ditetapkan serta dengan mengindahkan peraturan-peraturan kepegawaian yang berlaku bagi pegawai negeri sipil Republik Indonesia dan anggota Angkatan Kepolisian yang dipekerjakan pada pelbagai bagian Pemerintahan di Propinsi Irian Barat, dipekerjakan untuk sementara, diangkat dalam jabatan tetap Republik Indonesia, diangkat untuk sementara atau tetap dalam jabatan, diberhentikan dari pekerjaan sementara, diberhentikan dari jabatannya dan diberhentikan dari jabatan Negeri oleh :
+a. Presiden Republik Indonesia : mengenai pegawai yang digaji menurut golongan F ruang V keatas atau yang sederajat dengan golongan atau ruang gaji itu atas usul Gubernur Irian Barat;
+b. Menteri yang bersangkutan, setelah mendengar Gubernur Irian Barat : mengenai pegawai lainnya terkecuali yang tersebut dalam huruf a.
+(2) Menteri yang bersangkutan dapat menguasakan kepada Gubernur Irian Barat untuk atas namanya menetapkan hal-hal kepegawaian yang dimaksud dalam ayat (1) huruf b.
