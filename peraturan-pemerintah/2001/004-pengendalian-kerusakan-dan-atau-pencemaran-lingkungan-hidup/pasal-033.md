@@ -1,0 +1,3 @@
+# Pasal 33
+(1) Dalam melakukan penanggulangan kebakaran hutan dan atau lahan, Bupati/Walikota dapat membentuk atau menunjuk instansi yang berwenang di bidang pengendalian kebakaran hutan dan atau lahan di daerahnya.
+(2) Instansi yang berwenang sebagaimana dimaksud dalam ayat (1) wajib melakukan inventarisasi terhadap usaha dan atau kegiatan yang potensial menimbulkan kerusakan dan atau pencemaran lingkungan hidup, melakukan inventarisasi dan evaluasi dampak lingkungan hidup, penyusunan strategi, rencana, dan biaya pemulihan dampak lingkungan hidup sebagai upaya pengendalian kerusakan dan atau pencemaran lingkungan hidup yang berkaitan dengan kebakaran hutan dan atau lahan. BAB VI …
