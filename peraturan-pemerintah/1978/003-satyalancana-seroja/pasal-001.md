@@ -1,0 +1,2 @@
+# Pasal 1
+Satyalancana "SEROJA" diadakan untuk memberi penghargaan kepada Anggota Angkatan Bersenjata Republik Indonesia yang berjasa dalam melaksanakan tugas Negara untuk menanggulangi gangguan keamanan oleh gerombolan-gerombolan pengacau dari luar perbatasan terhadap kestabilan wilayah Propinsi Nusa Tenggara Timur khususnya dan kestabilan wilayah Negara Republik Indonesia umumnya, serta yang memenuhi syarat-syarat seperti tersebut dalam Pasal 2.
