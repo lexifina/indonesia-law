@@ -1,0 +1,3 @@
+# Pasal 40
+(1) Universitas memiliki auditor internal yang terdiri dari Badan Audit akademik dan Badan Audit non Akademik yang diangkat dan diberhentikan oleh pimpinan;
+(2) Auditor internal bertugas secara rutin mengaudit seluruh unit kerja di lingkungan universitas meliputi bidang akademik dan non akademik. BAB XIV …
