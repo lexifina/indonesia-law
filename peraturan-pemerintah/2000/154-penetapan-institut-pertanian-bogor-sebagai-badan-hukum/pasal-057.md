@@ -1,0 +1,3 @@
+# Pasal 57
+(1) Warga Institut yang melakukan pelanggaran dikenakan sanksi sesuai dengan peraturan perundang-undangan yang berlaku.
+(2) Institut dapat memberikan sanksi kepada warga Institut yang melakukan pelanggaran. BAB XXIII …
