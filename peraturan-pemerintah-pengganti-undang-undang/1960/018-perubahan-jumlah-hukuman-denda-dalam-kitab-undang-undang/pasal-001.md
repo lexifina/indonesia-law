@@ -1,0 +1,3 @@
+# Pasal 1
+(1) Tiap jumlah hukuman denda yang diancamkan, baik dalam Kitab Undang-undang Hukum Pidana, sebagaimana beberapa kali telah ditambah dan diubah dan terakhir dengan Undang-undang No. 1 tahun 1960 (Lembaran-Negara tahun 1960 No. 1), maupun dalam ketentuan-ketentuan pidana lainnya yang dikeluarkan sebelum tanggal 17 Agustus 1945, sebagaimana telah diubah sebelum hari mulai berlakunya Peraturan Pemerintah Pengganti Undang-undang ini, harus dibaca dalam mata uang rupiah dan dilipatgandakan menjadi lima belas kali.
+(2) Ketentuan dalam ayat (1) tidak berlaku terhadap jumlah hukuman denda dalam ketentuan-ketentuan tindak-pidana yang telah dimasukkan dalam tindak-pidana ekonomi.
