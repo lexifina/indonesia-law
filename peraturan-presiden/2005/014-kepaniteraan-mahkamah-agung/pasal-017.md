@@ -1,0 +1,2 @@
+# Pasal 17
+Pada saat berlakunya Peraturan Presiden ini, seluruh ketentuan pelaksanaan Keputusan Presiden Nomor 75 Tahun 1985 tentang Organisasi Kepaniteraan/Sekretariat Jenderal Mahkamah Agung yang mengatur mengenai Kepaniteraan Mahkamah Agung yang tidak bertentangan dengan Peraturan Presiden ini tetap berlaku sampai dengan diubah dan/atau diadakan peraturan yang baru berdasarkan Peraturan Presiden ini.
