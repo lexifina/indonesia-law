@@ -1,0 +1,2 @@
+# Pasal 7
+(1)Ketua dapat menentukan supaya hal yang dibicarakan dirahasiakan oleh para anggota untuk waktu yang ditentukan. (2)Mereka yang ternyata melalaikan kewajiban menyimpan rahasia sebagai termaksud pada ayat (1) dapat dilarang oleh Ketua untuk bekerja lebih lanjut dalam Dewan Permusyawaratan Pegawai, hal mana: diberitahukannya segera kepada Menteri yang diserahi Urusan Pegawai untuk mendapat keputusan lebih lanjut.
