@@ -1,0 +1,3 @@
+# Pasal 1
+(1) Ijin-ijin yang telah diberikan oleh Menteri Kesehatan kepada asisten apoteker untuk melakukan pekerjaan pharmasi sendiri tanpa dibawah pengawasan seorang apoteker menurut pasal 1 Undang-undang No.4 tahun 1953 (Lembaran-Negara tahun 1953 No. 19), tetap berlaku sampai paling lama 5 tahun sesudah tanggal 10 Okober 1958.
+(2) Jika asisten apoteker yang telah diberi ijin tersebut pasal 1 ayat (1), di sini selanjutnya disebut pemegang ijin, karena apapun juga berhenti menjalankan pekerjaan pharmasi ditempat yang tercantum dalam surat ijin itu atau jika menurut Menteri Kesehatan ada sebab yang beralasan untuk mencabutnya, maka ijinnya akan dicabut.
