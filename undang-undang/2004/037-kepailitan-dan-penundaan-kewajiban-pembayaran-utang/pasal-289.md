@@ -1,0 +1,2 @@
+# Pasal 289
+Apabila rencana perdamaian ditolak maka Hakim Pengawas wajib segera memberitahukan penolakan itu kepada Pengadilan dengan cara menyerahkan kepada Pengadilan tersebut salinan rencana perdamaian serta berita acara rapat sebagaimana dimaksud dalam Pasal 282, dan dalam hal demikian Pengadilan harus menyatakan Debitor Pailit setelah Pengadilan menerima pemberitahuan penolakan dari Hakim Pengawas, dengan memperhatikan ketentuan sebagaimana dimaksud dalam Pasal 283 ayat (1).

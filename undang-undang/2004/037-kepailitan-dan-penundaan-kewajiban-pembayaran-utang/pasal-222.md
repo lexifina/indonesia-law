@@ -1,0 +1,4 @@
+# Pasal 222
+(1) Penundaan Kewajiban Pembayaran Utang diajukan oleh Debitor yang mempunyai lebih dari 1 (satu) Kreditor atau oleh Kreditor.
+(2) Debitor yang tidak dapat atau memperkirakan tidak akan dapat melanjutkan membayar utang-utangnya yang sudah jatuh waktu dan dapat ditagih, dapat memohon penundaan kewajiban pembayaran utang, dengan maksud untuk mengajukan rencana perdamaian yang meliputi tawaran pembayaran sebagian atau seluruh utang kepada Kreditor.
+(3) Kreditor yang memperkirakan bahwa Debitor tidak dapat melanjutkan membayar utangnya yang sudah jatuh waktu dan dapat ditagih, dapat memohon agar kepada Debitor diberi penundaan kewajiban pembayaran utang, untuk memungkinkan Debitor mengajukan rencana perdamaian yang meliputi tawaran pembayaran sebagian atau seluruh utang kepada Kreditornya.

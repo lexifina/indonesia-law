@@ -1,0 +1,2 @@
+# Pasal 151
+Rencana perdamaian diterima apabila disetujui dalam rapat Kreditor oleh lebih dari 1/2 (satu perdua) jumlah kreditor konkuren yang hadir dalam rapat dan yang haknya diakui atau yang untuk sementara diakui, yang mewakili paling sedikit 2/3 (dua pertiga) dari jumlah seluruh piutang konkuren yang diakui atau yang untuk sementara diakui dari kreditor konkuren atau kuasanya yang hadir dalam rapat tersebut.

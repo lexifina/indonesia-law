@@ -1,0 +1,3 @@
+# Pasal 226
+(1) Pengurus wajib segera mengumumkan putusan penundaan kewajiban pembayaran utang sementara dalam Berita Negara Republik Indonesia dan paling sedikit dalam 2 (dua) surat kabar harian yang ditunjuk oleh Hakim Pengawas dan pengumuman tersebut juga harus memuat undangan untuk hadir pada persidangan yang merupakan rapat permusyawaratan hakim berikut tanggal, tempat, dan waktu sidang tersebut, nama Hakim Pengawas dan nama serta alamat pengurus.
+(2) Apabila pada waktu penundaan kewajiban pembayaran utang sementara diucapkan sudah diajukan rencana perdamaian oleh Debitor, hal ini harus disebutkan dalam pengumuman tersebut, dan pengumuman tersebut harus dilakukan dalam jangka waktu paling lama 21 (dua puluh satu) hari sebelum tanggal sidang yang direncanakan.

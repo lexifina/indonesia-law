@@ -1,0 +1,3 @@
+# Pasal 37
+(1) Apabila dalam perjanjian sebagaimana dimaksud dalam Pasal 36 telah diperjanjikan penyerahan benda dagangan yang biasa diperdagangkan dengan suatu jangka waktu dan pihak yang harus menyerahkan benda tersebut sebelum penyerahan dilaksanakan dinyatakan pailit maka perjanjian menjadi hapus dengan diucapkannya putusan pernyataan pailit, dan dalam hal pihak lawan dirugikan karena penghapusan maka yang bersangkutan dapat mengajukan diri sebagai kreditor konkuren untuk mendapatkan ganti rugi.
+(2) Dalam hal harta pailit dirugikan karena penghapusan sebagaimana dimaksud pada ayat (1) maka pihak lawan wajib membayar ganti kerugian tersebut.

@@ -1,0 +1,3 @@
+# Pasal 213
+(1) Kreditor yang memindahkan seluruh atau sebagian piutangnya terhadap Debitor Pailit kepada pihak ketiga, dengan maksud supaya pihak ketiga mengambil pelunasan secara didahulukan daripada orang lain atas seluruh atau sebagian piutangnya dari benda yang termasuk harta pailit yang terletak di luar wilayah Negara Republik Indonesia, wajib mengganti kepada harta pailit apa yang diperolehnya.
+(2) Kecuali apabila dibuktikan sebaliknya maka setiap pemindahan piutang wajib dianggap telah dilakukan sesuai dengan ketentuan sebagaimana dimaksud pada ayat (1), apabila pemindahan tersebut dilakukan oleh Kreditor dan Kreditor tersebut mengetahui bahwa pernyataan pailit sudah atau akan diajukan.
