@@ -1,0 +1,4 @@
+# Pasal 1
+(1) Negara Republik Indonesia melakukan penambahan penyertaan modal ke dalam modal Perusahaan Umum (PERUM) Pembangunan Perumahan Nasional (PERUMNAS) yang didirikan di Jakarta dengan Peraturan Pemerintah Nomor 29 Tahun 1974 (Lembaran Negara Tahun 1974 Nomor 37).
+(2) Penambahan penyertaan modal negara sebagaimana dimaksud dalam ayat (1) berasal dari pemisahan sebagian kekayaan Negara yang pada saat ini berada di bawah pengelolaan Departemen Pekerjaan Umum, berupa Unit Produksi Kayu Suriakencana di Cibadak, Sukabumi dan Unit Pengolahan Kayu Semarang.
+(3) Besarnya nilai penambahan penyertaan modal Negara Republik Indonesia ke dalam modal Perusahaan Umum (PERUM) Pembangunan Perumahan Nasional (PERUMNAS), ditetapkan oleh Menteri Keuangan melalui penilaian yang dilakukan bersama oleh Departemen Pekerjaan Umum dan Departemen Keuangan.
