@@ -1,0 +1,2 @@
+# Pasal 6
+Dengan memperhatikan ketentuan dalam Peraturan Pemerintah Nomor 12 Tahun 1969 sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 24 Tahun 1972. pelaksanaan hal-hal yang berhubungan dengan penyesuaian Anggaran Dasar Perseroan Terbatas Semen Kupang menjadi Perusahaan Perseroan (PERSERO) dilakukan oleh Menteri Keuangan yang selanjutnya dapat menguasakan dengan hak substitusi kepada Menteri Perindustrian, dengan ketentuan bahwa rancangan perubahan Anggaran Dasar dimaksud harus terlebih dahulu mendapatkan persetujuan Menteri Keuangan.
