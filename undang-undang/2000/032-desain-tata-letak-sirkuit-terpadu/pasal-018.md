@@ -1,0 +1,2 @@
+# Pasal 18
+Selama masih terikat dinas aktif hingga selama 12 (dua belas) bulan sesudah pensiun atau berhenti karena sebab apa pun dari Direktorat Jenderal, pegawai Direktorat Jenderal atau orang yang karena tugasnya bekerja untuk dan/atau atas nama Direktorat Jenderal dilarang mengajukan Permohonan, memperoleh, memegang, atau memiliki hak yang berkaitan dengan Desain Tata Letak Sirkuit Terpadu, kecuali jika pemilikan tersebut diperoleh karena pewarisan.
