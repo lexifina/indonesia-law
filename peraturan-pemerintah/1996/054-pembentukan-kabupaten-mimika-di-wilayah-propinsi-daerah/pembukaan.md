@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang: a. bahwa berhubung dengan perkembangan dan kemajuan Propinsi Daerah Tingkat I Irian Jaya pada umumnya dan Kabupaten Daerah Tingkat II Fak-Fak pada khususnya, dipandang perlu untuk meningkatkan penyelenggaraan pemerintahan, pelaksanaan pembangunan, dan pembinaan kemasyarakatan guna menjamin terpenuhinya tuntutan perkembangan dan kemajuan dimaksud dimasa mendatang;
+b. bahwa sehubungan dengan luasnya wilayah Kabupaten Daerah Tingkat II Fak-Fak dan sangat terbatasnya sarana dan prasarana transportasi yang tersedia maka pembangunan wilayah yang jauh dari jangkauan pemerintah Kabupaten Daerah Tingkat II Fak-Fak perlu ditangani dengan cara lebih mendekatkan upaya pelayanan pemerintah terhadap masyarakat sekitarnya melalui satuan administrasi pemerintahan yang lebih proporsional;
+c. bahwa dengan memperhatikan pertimbangan pada huruf a dan b serta dalam rangka memacu pembangunan wilayah Mimika di Kabupaten Daerah Tingkat II Fak-Fak maka wilayah Mimika dipandang perlu ditetapkan sebagai Kabupaten Mimika yang bersifat administrasi;
+Mengingat: 1. Pasal 5 ayat (2) dan Pasal 18 Undang-Undang Dasar 1945;
+2. Undang-undang Nomor 5 Tahun 1974 tentang Pokok-pokok Pemerintahan Di Daerah (Lembaran Negara Tahun 1974 Nomor 38, Tambahan Lembaran Negara Nomor 3037);
+3. Undang-undang Nomor 12 Tahun 1969 tentang Pembentukan Propinsi Otonom Irian Barat dan Kabupaten-kabupaten Otonom di Propinsi Irian Barat (Lembaran Negara Tahun 1969 Nomor 47, Tambahan Lembaran Negara Nomor 2907) juncto Peraturan Pemerintah Nomor 5 Tahun 1973 tentang Perubahan Nama Propinsi Irian Barat menjadi Irian Jaya (Lembaran Negara Tahun 1973 Nomor 9, Tambahan Lembaran Negara Nomor 2997);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PEMBENTUKAN KABUPATEN MIMIKA DI WILAYAH PROPINSI, DAERAH TINGKAT I IRIAN JAYA.
