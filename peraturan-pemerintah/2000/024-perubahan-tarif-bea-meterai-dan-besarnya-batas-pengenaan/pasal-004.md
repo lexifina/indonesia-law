@@ -1,0 +1,4 @@
+# Pasal 4
+(1) Efek dengan nama dan dalam bentuk apapun yang mempunyai harga nominal sampai dengan Rp. 1.000.000,00 (satu juta rupiah) dikenakan Bea Meterai dengan tarif sebesar Rp. 3.000,00 (tiga ribu rupiah), sedangkan yang mempunyai harga nominal lebih dari Rp. 1.000.000,00 (satu juta rupiah) dikenakan Bea Meterai dengan tarif sebesar Rp. 6.000,00 (enam ribu rupiah).
+(2) Sekumpulan …
+(2) Sekumpulan efek dengan nama dan dalam bentuk apapun yang tercantum dalam surat kolektif yang mempunyai jumlah harga nominal sampai dengan Rp. 1.000.000,00 (satu juta rupiah) dikenakan Bea Meterai dengan tarif sebesar Rp. 3.000,00 (tiga ribu rupiah) sedangkan yang mempunyai harga nominal lebih dari Rp. 1.000.000,00 (satu juta rupiah) dikenakan Bea Meterai dengan tarif sebesar Rp. 6.000,00 (enam ribu rupiah).
