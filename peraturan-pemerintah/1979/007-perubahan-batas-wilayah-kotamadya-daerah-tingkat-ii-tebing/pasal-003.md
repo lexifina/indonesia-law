@@ -1,0 +1,3 @@
+# Pasal 3
+(1) Semua Peraturan Daerah dan Keputusan-keputusan Pemerintah Kabupaten Daerah Tingkat II Deli Serdang yang berlaku bagi Desa-desa yang sebelum berlakunya Peraturan Pemerintah ini termasuk dalam Kabupaten Daerah Tingkat II Deli Serdang tersebut setelah berlakunya Peraturan Pemerintah ini tetap berlaku bagi Kampung-kampung dimaksud dan dapat dirubah atau dicabut oleh Pemerintah Kotamadya Daerah Tingkat II Tebing Tinggi.
+(2) Masalah-masalah yang menyangkut bidang kepegawaian, keuangan, peralatan, dan lain-lainnya yang timbul sebagai akibat perubahan batas-batas wilayah dimaksud dalam Pasal 2 Peraturan Pemerintah ini diselesaikan oleh Gubernur Kepala Daerah Tingkat I Sumatera Utara atas nama Menteri Dalam Negeri.
