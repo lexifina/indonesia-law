@@ -1,0 +1,2 @@
+# Pasal 81
+Pada saat Undang-undang ini mulai berlaku, ketentuan mengenai arbitrase sebagaimana dimaksud dalam Pasal 615 sampai dengan Pasal 651 Reglemen Acara Perdata (Reglement op de Rechtsvordering, Staatsblad 1847:52) dan Pasal 377 Reglemen Indonesia Yang Diperbaharui (Het Herziene Indonesisch Reglement, Staatsblad 1941:44) dan Pasal 705 Reglemen Acara Untuk Daerah Luar Jawa dan Madura (Rechtsreglement Buitengewesten, Staatsblad 1927:227), dinyatakan tidak berlaku.

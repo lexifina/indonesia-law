@@ -1,0 +1,4 @@
+# Pasal 31
+(1) Para pihak dalam suatu perjanjian yang tegas dan tertulis, bebas untuk menentukan acara arbitrase yang digunakan dalam pemeriksaan sengketa sepanjang tidak bertentangan dengan ketentuan dalam Undang-undang ini.
+(2) Dalam hal para pihak tidak menentukan sendiri ketentuan mengenai acara arbitrase yang akan digunakan dalam pemeriksaan, dan arbiter atau majelis arbitrase telah terbentuk sesuai dengan Pasal 12, Pasal 13, dan Pasal 14, semua sengketa yang penyelesaiannya diserahkan kepada arbiter atau majelis arbitrase akan diperiksa dan diputus menurut ketentuan dalam Undang-undang ini.
+(3) Dalam hal para pihak telah memilih acara arbitrase sebagaimana dimaksud dalam ayat (1), harus ada kesepakatan mengenai ketentuan jangka waktu dan tempat diselenggarakan arbitrase dan apabila jangka waktu dan tempat arbitrase tidak ditentukan, arbiter atau majelis arbitrase yang akan menentukan.

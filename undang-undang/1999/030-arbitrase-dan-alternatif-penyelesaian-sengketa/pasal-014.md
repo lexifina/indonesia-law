@@ -1,0 +1,5 @@
+# Pasal 14
+(1) Dalam hal para pihak telah bersepakat bahwa sengketa yang timbul akan diperiksa dan diputus oleh arbiter tunggal, para pihak wajib untuk mencapai suatu kesepakatan tentang pengangkatan arbiter tunggal.
+(2) Pemohon dengan surat tercatat, telegram, teleks, faksimili, e-mail atau dengan buku ekspedisi harus mengusulkan kepada pihak termohon nama orang yang dapat diangkat sebagai arbiter tunggal.
+(3) Apabila dalam waktu paling lama 14 (empat belas) hari setelah termohon menerima usul pemohon sebagaimana dimaksud dalam ayat (2) para pihak tidak berhasil menentukan arbiter tunggal, atas permohonan dari salah satu pihak, Ketua Pengadilan Negeri dapat mengangkat arbiter tunggal.
+(4) Ketua Pengadilan Negeri akan mengangkat arbiter tunggal berdasarkan daftar nama yang disampaikan oleh para pihak, atau yang diperoleh dari organisasi atau lembaga arbitrase sebagaimana dimaksud dalam Pasal 34, dengan memperhatikan baik rekomendasi maupun keberatan yang diajukan oleh para pihak terhadap orang yang bersangkutan.
