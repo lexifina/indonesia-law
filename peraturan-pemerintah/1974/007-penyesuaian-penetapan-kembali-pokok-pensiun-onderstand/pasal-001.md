@@ -1,0 +1,4 @@
+# Pasal 1
+(1) Pokok-pensiun/Onderstan Purnawirawan Militer dan pokok-pensiun/tunjangan bersifat pensiun/tunjangan Purnawirawan ABRI yang ditetapkan berdasarkan PGM-1950/P.GM.-1951/PGM-1956/PGM-1959/PGM-1961/atau PGPOL-1961 dan telah dinaikkan dengan Peraturan Pemerintah Nomor 34 Tahun 1968 ditetapkan kembali menjadi sebesar jumlah dalam lajur 8 daftar A Peraturan Pemerintah ini yang segaris dengan besar pokok pensiun/Onderstan/tunjangan bersifat pensiun/tunjangan menurut keadaan pada bulan Maret 1974.
+(2) Jika dalam daftar tidak terdapat angka yang sama dengan pokok-pensiun/tunjangan yang lama, maka angka terdekat yang lebih tinggi digunakan sebagai dasar untuk menetapkan angka pokok-pensiun/ tunjangan baru.
+(3) Pokok-pensiun/tunjangan baru tidak boleh kurang dari gaji pokok terendah menurut peraturan gaji ABRI yang berlaku.
