@@ -1,0 +1,2 @@
+# Pasal 26
+Perusahaan Pelayaran dan perusahaan penunjang angkutan laut yang telah menjalankan usahanya berdasarkan Peraturan Pemerintah Nomor 2 Tahun 1969 sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 25 Tahun 1985 wajib menyesuaikan perizinan usahanya sesuai dengan Peraturan Pemerintah ini dalam jangka waktu selambat-lambatnya 12 (dua belas) bulan sejak tanggal ditetapkannya Peraturan Pemerintah ini.
