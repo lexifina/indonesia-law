@@ -1,0 +1,3 @@
+# Pasal 14
+(1) Calon Anggota DPRD I dari golongan karya ABRI yang diangkat diusulkan oleh Panglima Angkatan Bersenjata atau oleh Pejabat yang ditunjuknya kepada Menteri Dalam Negeri/Ketua Lembaga Pemilihan Umum sebanyak-banyaknya dua kali jumlah Anggota yang ditetapkan sebagaimana dimaksud dalam Pasal 13 ayat (3) huruf b dan ayat (4) dan pengangkatannya ditetapkan dengan Keputusan Menteri Dalam Negeri atas nama Presiden.
+(2) Tata cara pengajuan calon Anggota DPRD I yang diangkat sebagaimana dimaksud dalam ayat (1) diatur lebih lanjut dengan Keputusan Menteri Dalam Negeri/Ketua Lembaga Pemilihan Umum.
