@@ -1,0 +1,7 @@
+# Pasal 22
+(1) Penyidikan sebagaimana dimaksud dalam Pasal 21 ayat (1) dan (3) wajib diselesaikan paling lambat 90 (sembilan puluh) hari terhitung sejak tanggal hasil penyelidikan diterima dan dinyatakan lengkap oleh penyidik.
+(2) Jangka waktu sebagaimana dimaksud dalam ayat (1) dapat diperpanjang untuk waktu paling lama 90 (sembilan puluh) hari oleh Ketua Pengadilan HAM sesuai dengan daerah hukumnya.
+(3) Dalam hal jangka waktu sebagaimana dimaksud dalam ayat (2) habis dan penyidikan belum dapat diselesaikan, penyidikan dapat diperpanjang paling lama 60 (enam puluh) hari oleh Ketua Pengadilan HAM sesuai dengan daerah hukumnya.
+(4) Apabila dalam jangka waktu sebagaimana dimaksud dalam ayat (1), ayat (2), dan ayat (3) dari hasil penyidikan tidak diperoleh bukti yang cukup, maka wajib dikeluarkan surat perintah penghentian penyidikan oleh Jaksa Agung.
+(5) Setelah surat perintah penghentian penyidikan dikeluarkan, penyidikan hanya dapat dibuka kembali dan dilanjutkan apabila terdapat alasan dan bukti lain yang melengkapi hasil penyidikan untuk dilakukan penuntutan.
+(6) Dalam hal penghentian penyidikan sebagaimana dimaksud dalam ayat (4) tidak dapat diterima oleh korban atau keluarganya, maka korban, keluarga sedarah atau semenda dalam garis lurus ke atas atau ke bawah sampai dengan derajat ketiga, berhak mengajukan praperadilan kepada Ketua Pengadilan HAM sesuai dengan daerah hukumnya dan sesuai dengan ketentuan peraturan perundang-undangan yang berlaku.
