@@ -1,0 +1,3 @@
+# Pasal 13
+(1) Untuk memusyawarahkan masalah-masalah politis, militer, sosial-ekonomis, sosial-kulturil dan lain-lain yang prinsipiil dan penting bagi satu atau bebarapa bidang pemerintahan Negara, maka Menteri Pertama dapat mengadakan rapat kerja Kabinet, yang dihadiri oleh Wakil Menteri Pertama atau para Wakil Menteri Pertama yang bersangkutan, begitu pula oleh Menteri-menteri yang dipandang perlu.
+(2) Dalam soal-soal termaksud pada ayat (1) pasal ini termasuk rancangan-rancangan Peraturan Negara yang prinsipiil dan penting bagi satu atau beberapa bidang pemerintahan Negara yang perlu dikeluarkan oleh Pemerintah.
