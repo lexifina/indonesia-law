@@ -1,0 +1,6 @@
+# Pasal 2
+(1) Nilai penambahan penyertaan modal Negara sebagaimana dimaksud dalam Pasal 1 adalah sebesar Rp 28.781.354.789.452,40 (dua puluh delapan triliun tujuh ratus delapan puluh satu miliar tiga ratus lima puluh empat juta tujuh ratus delapan puluh sembilan ribu empat ratus lima puluh dua rupiah empat puluh sen).
+(2) Penambahan …
+(2) Penambahan penyertaan modal Negara sebagaimana dimaksud dalam ayat (1) berupa kompensasi tagihan Pemerintah kepada Perusahaan Perseroan (PERSERO) PT Perusahaan Listrik Negara berupa tunggakan bunga dan denda pinjaman dari tahun 1998 sampai dengan tanggal 31 Desember 2000 atas hutang Perusahaan Perseroan (PERSERO) PT Perusahaan Listrik Negara kepada Pemerintah berdasarkan Sub Loan Agreement yang nomor dan tanggal jatuh temponya sebagaimana terlampir, dengan perincian sebagai berikut:
+a. tunggakan bunga pinjaman sebesar Rp 15.744.405.955.300,20 (lima belas triliun tujuh ratus empat puluh empat miliar empat ratus lima juta sembilan ratus lima puluh lima ribu tiga ratus rupiah dua puluh sen);
+b. tunggakan denda pinjaman sebesar Rp 13.036.948.834.152,20 (tiga belas triliun tiga puluh enam miliar sembilan ratus empat puluh delapan juta delapan ratus tiga puluh empat ribu seratus lima puluh dua rupiah dua puluh sen).
