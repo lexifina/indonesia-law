@@ -1,0 +1,2 @@
+# Pasal 4
+Wajib Pajak yang telah memperoleh fasilitas perpajakan atas kegiatan usaha di Kawasan Pengembangan Ekonomi Terpadu (KAPET) berdasarkan Peraturan Pemerintah Nomor 20 Tahun 2000 tentang Perlakuan Perpajakan di Kawasan Pengembangan Ekonomi Terpadu sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 147 Tahun 2000, maka atas kegiatan usaha tersebut tidak lagi diberikan fasilitas perpajakan sebagaimana dimaksud dalam Peraturan Pemerintah ini.
