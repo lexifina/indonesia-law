@@ -1,0 +1,3 @@
+# Pasal 37
+(1) Pengguna frekuensi radio harus melaporkan terjadinya gangguan terhadap frekuensi radio kepada Menteri.
+(2) Menteri melakukan upaya untuk mengatasi gangguan sebagaimana dimaksud dalam ayat (1) sesuai dengan ketentuan peraturan perundang-undangan yang berlaku. Pasal 38 …
