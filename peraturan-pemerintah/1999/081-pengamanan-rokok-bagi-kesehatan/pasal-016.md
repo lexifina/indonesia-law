@@ -1,0 +1,3 @@
+# Pasal 16
+(1) Penjualan rokok dengan menggunakan mesin layan diri hanya dapat dilakukan di tempat-tempat tertentu.
+(2) Ketentuan lebih lanjut yang diperlukan mengenai penjualan rokok dengan menggunakan mesin layan diri sebagaimana dimaksud pada ayat (1) ditetapkan dengan Peraturan Daerah. Bagian …
