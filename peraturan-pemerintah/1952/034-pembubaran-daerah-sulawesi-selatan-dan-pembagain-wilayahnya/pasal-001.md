@@ -1,0 +1,10 @@
+# Pasal 1
+Wilayah Daerah Sulawesi Selatan dibagi dalam tujuh "Daerah" yang berhak mengatur dan mengurus rumah-tangganya sendiri, yaitu:
+I. Daerah Makasar, yang meliputi daerah administratip (afdeling) Makasar menurut penetapan Gubernur Timur Besar dulu tanggal
+24 Pebruari 1940 No. 21 (Bijblad No. 14377) dan terakhir diubah dengan surat keputusan Gubernur Sulawesi tanggal 20 Oktober 1951 Nr 618 terkecuali daerah kota Makasar dan pulau-pulau Lae-lae. Samalona dan Moreaux.
+II. Daerah Bonthain, yang meliputi daerah administratip (afdeling) Bonthain menurut penetapan Gubernur Timur Besar dulu tanggal 24 Pebruari 1940 No. 21 (Bijblad No. 14377), terakhir diubah dengan surat keputusan Gubernur Sulawesi tanggal 20 Oktober 1951 Nr 618.
+III. Daerah Bone, yang meliputi daerah administratip (afdeling) Bone menurut penetapan Gubernur Timur Besar dulu tanggal 24 Pebruari 1940 No. 21 (Bijblad No. 14377), terakhir diubah dengan surat keputusan Gubernur Sulawesi tanggal 20 Oktober 1951 Nr 618.
+IV. Daerah Pare-pare, yang meliputi daerah administratip (afdeling) Pare-pare menurut penetapan Gubernur Timur Besar tanggal 24 Pebruari 1940 No. 21 (Bijblad No. 14377), terakhir diubah dengan surat keputusan Gubernur Sulawesi tanggal 20 Oktober 1951 Nr 618.
+V. Daerah Mandar, yang meliputi daerah administratip (afdeling) Mandar menurut penetapan Gubernur Timur Besar dulu tanggal 24 Pebruari 1940 No. 21 (Bijblad No. 14377), terakhir diubah dengan surat keputusan Gubernur Sulawesi tanggal 20 Oktober 1951 Nr 618.
+VI. Daerah Luwu, yang meliputi daerah administratip (afdeling) Luwu menurut penetapan Gubernur Timur Besar dulu tanggal 24 Pebruari 1940 No. 21 (Bijblad No. 14377), terakhir diubah dengan surat keputusan Gubernur Sulawesi tanggal 20 Oktober 1931 Nr 618.
+VII. Daerah Sulawesi Tenggara, yang meliputi daerah administratip (afdeling) Buton/Laiwui menurut penetapan Gubernur Timur Besar dulu tanggal 24 Pebruari 1940 No. 21 (Bijblad No. 14377), terakhir diubah dengan surat keputusan Gubernur Sulawesi tanggal 20 Oktober 1951 Nr 618.
