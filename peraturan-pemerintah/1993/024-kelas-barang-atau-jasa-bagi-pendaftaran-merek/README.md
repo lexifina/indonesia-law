@@ -1,0 +1,14 @@
+# Peraturan Pemerintah Nomor 24 Tahun 1993 tentang Kelas Barang atau Jasa bagi Pendaftaran Merek
+
+PP 24/1993 · in force 1993-04-01 (the day its commencement clause names) · signed 1993-03-31 · promulgated 1993-03-31
+
+Source: JDIH Sekretariat Negara, <https://jdih.setneg.go.id/detailperaturan?jenis=PP&nomor=24&tahun=1993> (PDF: <https://jdih.setneg.go.id/api/hukumproduk/pdf?l=uploads&f=PP0241993.pdf&fl=P03807>). Status in that database on retrieval: berlaku.
+
+The text as enacted, from the PDF's own text layer. The elucidation (Penjelasan) and annexes (Lampiran) are not included; chapter and part headings are not kept as files.
+
+| Provision | File |
+| --- | --- |
+| Pembukaan | [pembukaan.md](pembukaan.md) |
+| Pasal 1 | [pasal-001.md](pasal-001.md) |
+| Pasal 2 | [pasal-002.md](pasal-002.md) |
+| Penutup | [penutup.md](penutup.md) |
