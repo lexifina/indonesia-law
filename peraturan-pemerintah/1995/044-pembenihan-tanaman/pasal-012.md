@@ -1,0 +1,3 @@
+# Pasal 12
+(1) Untuk keperluan pemuliaan tanaman, Pemerintah dapat memanfaatkan plasma nutfah yang ada pada kebun koleksi dan atau tempat penyimpanan milik perorangan atau badan hukum dengan memberikan imbalan yang wajar.
+(2) Apabila dalam kebun koleksi dan atau tempat penyimpanan milik perorangan atau badan hukum terdapat plasma nutfah yang populasi tumbuhannya terbatas, Pemerintah dapat memanfaatkannya untuk kepentingan penggandaan tanpa memberikan imbalan. Pasal 13…
