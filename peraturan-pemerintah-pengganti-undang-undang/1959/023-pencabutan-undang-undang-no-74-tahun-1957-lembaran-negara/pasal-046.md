@@ -1,0 +1,5 @@
+# Pasal 46
+(1) Penguasa Darurat Sipil/Penguasa Darurat Militer/Penguasa Perang berhak, apabila perlu dengan memakai kekerasan meniadakan, mencegah, menjalankan atau mengembalikan dalam keadaan semula segala sesuatu yang sedang atau yang telah dibuat atau diadakan, dilakukan, diabaikan, dirusakkan atau diambil, bertentangan dengan Peraturan ini atau peraturan-peraturan atau perintah-perintah yang dikeluarkan oleh Penguasa Darurat Sipil/Penguasa Darurat Militer Penguasa Perang berdasarkan Peraturan ini.
+(2) Biaya tindakan yang diambil oleh Penguasa Darurat Sipil/Penguasa Darurat Militer/Penguasa Perang berdasarkan hak tersebut dalam ayat (1) pasal ini ditanggung oleh si pelanggar.
+Biaya ini dapat ditagih dengan surat paksaan yang sama kekuatannya dan sama cara menjalankannya seperti suatu salinan resmi dari suatu keputusan hakim dalam perkara perdata yang tidak dapat diubah lagi.
+(3) Kecuali dalam hal-hal yang memerlukan penyelesaian dengan segera maka tindakan-tindakan Penguasa Darurat Sipil/Penguasa Darurat Militer/Penguasa Perang berdasarkan hak tersebut dalam ayat (1) pasal ini, baru boleh diambil setelah dengan tulisan yang bersangkutan diberitahu.

@@ -1,0 +1,3 @@
+# Pasal 44
+(1) Pengusaha Perang berhak, dengan menyimpang dari ketentuan-ketentuan dalam peraturan perundang-undangan pusat, mengadakan peraturan atau mengambil tindakan yang bagaimanapun juga sifatnya, selain dari pada yang diperbolehkan menurut ketentuan-ketentuan dalam Bab II, Bab III dan Bab IV Peraturan ini, apabila hal itu dianggapnya perlu karena keadaan yang membahayakan keselamatan Negara yang sangat mendesak pada saat itu.
+(2) Dalam hal Penguasa Perang Daerah mengadakan,/mengambil suatu peraturan/tindakan berdasarkan ayat (1) pasal ini, maka ia dengan secepat mungkin memberitahukan hal itu kepada Presiden.

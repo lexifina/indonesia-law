@@ -1,0 +1,2 @@
+# Pasal 52
+Barangsiapa tidak menaati suatu syarat yang ditentukan oleh Penguasa Darurat Sipil/Penguasa Darurat Militer/Penguasa Perang berhubung dengan pembebasan terhadap peraturan yang diberikan oleh Penguasa tersebut, dihukum dengan hukuman kurungan selama-lamanya sembilan bulan atau denda setinggi-tingginya dua puluh ribu rupiah, apabila tindakan pidana itu tidak diancam dengan hukuman yang lebih berat dalam atau berdasarkan Peraturan ini.
