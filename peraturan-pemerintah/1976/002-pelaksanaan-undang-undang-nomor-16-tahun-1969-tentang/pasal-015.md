@@ -1,0 +1,9 @@
+# Pasal 15
+(1) Pengambilan sumpah/janji keanggotaan MPR bersama-sama dilakukan menurut masing-masing agama atau kepercayaannya kepada Tuhan Yang Mahaesa oleh Ketua Mahkamah Agung di dalam Rapat Paripurna MPR.
+(2) Pengambilan sumpah/janji keanggotaan DPR bersama-sama dilakukan menurut masing-masing agama atau kepercayaannya kepada Tuhan Yang Mahaesa oleh Ketua Mahkamah Agung di dalam Rapat Paripurna DPR.
+(3) Apabila Ketua Mahkamah Agung berhalangan dalam penyelenggaran pengambilan sumpah/janji keanggotaan MPR/DPR dapat menunjuk seorang Hakim Agung pada Mahkamah Agung untuk mewakilinya.
+(4) Pengambilan sumpah/janji keanggotaan DPRD I bersama-sama dilakukan menurut masing-masing agama atau kepercayaannya kepada Tuhan Yang Mahaesa oleh Ketua Pengadilan Tinggi atas nama Ketua Mahkamah Agung di dalam Rapat Paripuma DPRD I.
+(5) Pengambilan sumpah/janji keanggotaan DPRD II bersama-sama dilakukan menurut masing-masing agama atau kepercayaannya kepada Tuhan Yang Mahaesa oleh Ketua Pengadilan Negeri atas nama Ketua Mahkamah Agung di dalam Rapat Paripurna DPRD II.
+(6) Di Daerah Tingkat I yang tidak/belum ada Pengadilan Tinggi, pengambilan sumpah/janji keanggotaan DPRD I dilakukan oleh Ketua Pengadilan Tinggi yang daerah hukumnya meliputi Daerah Tingkat I yang bersangkutan.
+(7) Di Daerah Tingkat II yang tidak/belum ada Pengadilan Negeri, pengambilan sumpah/janji keanggotaan DPRD II dilakukan oleh Ketua Pengadilan Negeri yang daerah hukumnya meliputi Daerah Tingkat II yang bersangkutan.
+(8) Apabila penyelenggaraan pengambilan sumpah/janji sebagai dimaksud dalam ayat (4), (5), (6), dan ayat (7) harus dilakukan pada waktu yang sama atau Ketua Pengadilan Tinggi/Pengadilan Negeri berhalangan dapat menunjuk Wakil Ketua atau seorang Hakim pada Pengadilan Tinggi/Pengadilan Negeri untuk mewakilinya dalam pengambilan sumpah/janji tersebut.
