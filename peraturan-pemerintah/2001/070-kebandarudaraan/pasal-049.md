@@ -1,0 +1,3 @@
+# Pasal 49
+(1) Menteri menetapkan bandar udara yang terbuka untuk melayani angkutan udara ke/dari luar negeri sebagaimana dimaksud dalam Pasal 47.
+(2) Penetapan bandar udara yang terbuka untuk melayani angkutan udara ke/dari luar negeri sebagaimana dimaksud dalam ayat (1) dilakukan setelah mendapat pertimbangan dari Menteri yang bertanggung jawab di bidang keimigrasian serta Menteri yang bertanggung jawab di bidang bea dan cukai. BAB XI …
