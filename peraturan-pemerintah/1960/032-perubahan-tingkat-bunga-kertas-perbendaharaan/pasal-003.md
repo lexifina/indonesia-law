@@ -1,0 +1,2 @@
+# Pasal 3
+Peraturan Pemerintah ini mulai berlaku pada tanggal 25 Agustus 1960 jam 06.00 waktu Jawa.
