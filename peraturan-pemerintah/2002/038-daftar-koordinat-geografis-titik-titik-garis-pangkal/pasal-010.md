@@ -1,0 +1,2 @@
+# Pasal 10
+Apabila pada bagian Perairan Indonesia, data Koordinat Geografis Titik-titik Terluar belum termasuk dalam lampiran sebagaimana dimaksud dalam Pasal 9 ayat (2) atau apabila karena perubahan alam Koordinat Geografis Titik-titik Terluar tersebut dianggap tidak berada pada posisi seperti yang tercantum dalam lampiran tersebut, maka Koordinat Geografis Titik-titik Terluar yang dipergunakan adalah Koordinat Geografis Titik-titik Terluar yang sesuai dengan kenyataan di lapangan.
