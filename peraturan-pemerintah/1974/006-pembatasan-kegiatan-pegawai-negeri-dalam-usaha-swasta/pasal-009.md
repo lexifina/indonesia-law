@@ -1,0 +1,2 @@
+# Pasal 9
+Dengan diundangkannya Peraturan Pemerintah ini maka Peraturan Pemerintah Nomor 12 Tahun 1952 tentang Penghasilan dan Usaha Pegawai Negeri dalam lapangan Partikulir (Lembaran Negara Tahun 1952 Nomor 17; Tambahan Lembaran Negara Nomor 203) jo. Peraturan Pemerintah Nomor 8 Tahun 1956 tentang Perobahan Peraturan Pemerintah Nomor 12 Tahun 1952 mengenai Penghasilan dan Usaha Pegawai Negeri dalam lapangan Partikulir (Lembaran Negara Tahun 1956 Nomor 17; Tambahan Lembaran Negara Nomor 962), dinyatakan tidak berlaku lagi.
