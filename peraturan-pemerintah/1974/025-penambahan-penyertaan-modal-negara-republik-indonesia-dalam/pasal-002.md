@@ -1,0 +1,2 @@
+# Pasal 2
+Pelaksanaan segala sesuatu yang berhubungan dengan perubahan Anggaran Dasar Perusahaan Perseroan (PERSERO) P.T. Perikanan Samodra Besar sebagai akibat dari penambahan jumlah modal dasar dan jumlah modal yang ditempatkan tersebut pada Pasal 1 ayat (1) dan (2) Peraturan Pemerintah ini, dilakukan oleh Menteri Keuangan dengan memperhatikan ketentuan-ketentuan dalam peraturan perundang-undangan yang berlaku.
