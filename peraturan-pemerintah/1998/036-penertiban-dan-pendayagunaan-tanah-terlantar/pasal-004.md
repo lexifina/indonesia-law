@@ -1,0 +1,2 @@
+# Pasal 4
+Tanah Hak Milik, Hak Guna Bangunan atau Hak Pakai yang tidak dimaksudkan untuk dipecah menjadi beberapa bidang tanah dalam rangka … rangka penggunaannya tidak dipergunakan sesuai dengan keadaannya atau sifat dan tujuan haknya sebagaimana dimaksud dalam Pasal 3, apabila tanah tersebut tidak dipergunakan sesuai dengan peruntukannya menurut Rencana Tata Ruang Wilayah yang berlaku pada waktu permulaan penggunaan atau pembangunan fisik di atas tanah tersebut.
