@@ -1,0 +1,3 @@
+# Pasal 7
+(1) Uji mutu sebagaimana dimaksud dalam Pasal 6 ayat (1) dilakukan oleh lembaga pengujian yang telah diakreditasi.
+(2) Lembaga pengujian sebagaimana dimaksud dalam ayat (1) bertanggung jawab terhadap pelaksanaan dan hasil pengujian terhadap formula pupuk an-organik. Pasal 8 …

@@ -1,0 +1,3 @@
+# Pasal 17
+(1) Pemerintah menyelenggarakan penyuluhan penggunaan pupuk an-organik budidaya tanaman dengan memperhatikan prinsip efisiensi dan efektifitas.
+(2) Ketentuan lebih lanjut mengenai penyelenggaraan penyuluhan sebagaimana dimaksud dalam ayat (1), ditetapkan oleh Bupati/Walikota berdasarkan pedoman yang ditetapkan oleh Menteri. BAB V …
