@@ -1,0 +1,2 @@
+# Pasal 3
+Pelaksanaan penambahan penyertaan modal Negara ke dalam modal saham Perusahaan Perseroan (PERSERO) PT. Pelayaran Samudera Djakarta LLoyd sebagaimana dimaksud dalam Pasal 1, dilakukan menurut ketentuan Kitab Undang-undang Hukum Dagang (Staatsblad Tahun 1847 Nomor 23) sebagaimana telah bebcrapa kali diubah, terakhir dengan Undang-undang Nomor 4 Tahun 1971 dengan memperhatikan kctentun-ketentuan dalam Peraturan Pemerintah Nomor 12 Tahun 1969 sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 24 Tahun 1972.
