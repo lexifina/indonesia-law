@@ -1,0 +1,3 @@
+# Pasal 20
+(1) Keputusan Komisi Banding diberikan dalam waktu paling lambat 6 (enam) bulan terhitung sejak tanggal penerimaan berkas permintaan banding.
+(2) Keputusan Komisi Banding bersifat final baik secara administratif maupun secara substantif. Pasal 21…

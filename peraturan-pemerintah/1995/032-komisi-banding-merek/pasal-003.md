@@ -1,0 +1,3 @@
+# Pasal 3
+(1) Komisi Banding diketuai secara tetap oleh seorang Ketua yang merangkap sebagai Anggota.
+(2) Anggota Komisi Banding berjumlah ganjil sekurang-kurangnya 3 (tiga) orang. Pasal 4…
