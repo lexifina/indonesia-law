@@ -1,0 +1,4 @@
+# Pasal 11
+(1) Susunan organisasi Pemerintah wilayah Kecamatan Bontang yang telah ada pada saat ditetapkannya Peraturan Pemerintah ini dinyatakan tetap berlaku sampai dengan dikeluarkannya keputusan Menteri Dalam Negeri yang mengatur organisasi Pemerintah wilayah Kota Administratip Bontang.
+(2) Segala Peraturan Daerah dan Keputusan Bupati Kepala Daerah Tingkat II Kutai yang berlaku bagi Pemerintahan wilayah Kecamatan Bontang sebelum ditetapkannya Peraturan Permerintah ini tetap berlaku bagi Pemerintah wilayah Kota Administratip Bontang dan Kecamatan Sangatta.
+(3) Masalah-masalah yang menyangkut bidang kepegawaian, keuangan, materiil, dan lain-lain yang timbul sebagai akibat perubahan status dan batas wilayah sebagaimana dimaksud dalam Peraturan Pemerintah ini diselesaikan oleh Bupati Kepala Daerah Tingkat II Kutai atas nama Gubernur Kepala Daerah Tingkat I Kalimantan Timur.
