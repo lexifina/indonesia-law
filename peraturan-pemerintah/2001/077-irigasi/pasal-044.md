@@ -1,0 +1,3 @@
+# Pasal 44
+(1) Perubahan penggunaan lahan beririgasi untuk kepentingan selain pertanian dengan tujuan komersial dalam suatu daerah irigasi yang telah ditetapkan, harus memperoleh izin terlebih dahulu dari Pemerintah Daerah dengan mengacu pada tata ruang yang telah ditetapkan, serta memberikan kompensasi yang nilainya setara dengan biaya pembangunan jaringan irigasi dan setara dengan biaya pencetakan lahan beririgasi baru, yang diatur lebih lanjut dengan Peraturan Daerah.
+(2) Pemerintah Daerah melakukan penertiban pada lahan beririgasi yang tidak berfungsi dengan memfungsikan kembali sesuai dengan tata ruang yang telah ditetapkan.
