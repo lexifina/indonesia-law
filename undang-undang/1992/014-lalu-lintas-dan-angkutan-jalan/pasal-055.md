@@ -1,0 +1,2 @@
+# Pasal 55
+Barangsiapa memasukkan ke dalam wilayah Indonesia atau membuat atau merakit kendaraan bermotor, kereta gandengan, kereta tempelan, dan kendaraan khusus yang akan dioperasikan di dalam negeri yang tidak sesuai dengan peruntukan, atau tidak memenuhi persyaratan teknis dan laik jalan, atau tidak sesuai dengan kelas jalan yang akan dilaluinya sebagaimana dimaksud dalam Pasal 12 ayat (2) dipidana dengan pidana kurungan paling lama 1 (satu) tahun dan denda setinggi- tingginya Rp. 12.000.000,- (dua belas juta rupiah).
