@@ -1,0 +1,2 @@
+# Pasal 24
+Dengan berlakunya Peraturan Pemerintah ini, seluruh ketentuan Peraturan Pemerintah Nomor 17 Tahun 1963 tentang Pokok-pokok Pelaksanaan Peraturan Pemerintah Pengganti Undang-undang Perumahan kecuali ketentuan Pasal 5 dan Peraturan Pemerintah Nomor 49 Tahun 1963 tentang Hubungan Sewa Menyewa Perumahan sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 55 Tahun 1981 serta segala peraturan pelaksanaannya, sepanjang yang mengatur sewa menyewa rumah, dinyatakan tidak berlaku.
