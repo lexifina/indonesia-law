@@ -1,0 +1,2 @@
+# Pasal 77
+Apabila berdasarkan bukti serta pendapat sebagaimana dimaksud dalam Pasal 76 Direktorat Jenderal memperoleh keyakinan bahwa jangka waktu sebagaimana dimaksud dalam Pasal 75 ayat (1) belum cukup bagi Pemegang Paten untuk melaksanakannya secara komersial di Indonesia atau dalam lingkup wilayah sebagaimana dimaksud dalam Pasal 17 ayat (2), Direktorat Jenderal dapat menunda keputusan pemberian lisensi-wajib tersebut untuk sementara waktu atau menolaknya.
