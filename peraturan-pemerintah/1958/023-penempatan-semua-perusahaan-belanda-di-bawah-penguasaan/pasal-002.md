@@ -1,0 +1,3 @@
+# Pasal 2
+(1) engan tidak mengurangi ketentuan seperti tersebut dalam peraturan-peraturan tersendiri maka penguasaan perusahaan-perusahaan Belanda termaksud pada pasal 1 dijalankan oleh Kementerian yang bersangkutan dengan kerja-sama yang erat dengan Penguasa Perang Pusat.
+(2) engan tidak mengurangi ketentuan seperti tersebut dalam ayat (1) diatas, maka masing-masing Kementerian yang bersangkutan dapat mengangkat satu atau lebih anggota dari Angkatan Perang dengan persetujuan Penguasa Perang Pusat untuk diikut sertakan dalam pelaksanaan daripada penyelenggaraan penguasaan-penguasaan perusahaan-perusahaan tersebut, jika keadaan perusahaan mengidzinkan.
