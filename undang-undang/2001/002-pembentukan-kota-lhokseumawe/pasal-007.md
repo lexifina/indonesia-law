@@ -1,0 +1,3 @@
+# Pasal 7
+(1). Dengan terbentuknya Kota Lhokseumawe, Pemerintah Kota Lhokseumawe menetapkan Rencana Tata Ruang Wilayah Kota Lhokseumawe sesuai dengan peraturan perundang-undanga.
+(2) Penetapan Rencana Tata Ruang Wilayah Kota Lhokseumawe sebagaimana dimaksud pada ayat (1) dilakukan secara terpadu dab tidak terpisahkan dari Tata Ruang Wilayah Nasional, Propinsi, dan Kabupaten/Kota di sekitarnya. BAB III …
