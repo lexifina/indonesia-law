@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penambahan penyertaan modal Negara sebagaimana dimaksud dalam Pasal 1 berasal dari dana pembangunan proyek Fasilitas Perawatan Garuda.
+(2) Nilai penambahan penyertaan modal Negara sebagaimana dimaksud dalam ayat (1) sebesar Rp. 57.053.379.274 (lima puluh tujuh milyar lima puluh tiga juta tiga ratus tujuh puluh sembilan ribu dua ratus tujuh puluh empat rupiah) BAB II…
