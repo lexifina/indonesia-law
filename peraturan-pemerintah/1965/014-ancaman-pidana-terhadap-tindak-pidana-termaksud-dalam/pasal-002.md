@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Pendiri yang melalaikan kewajiban yang dimaksudkan dalam pasal-pasal 23 dan 35 Undang-undang No. 22 tahun 1961 tentang Perguruan Tinggi (Lembaran-Negara tahun 1961 No. 302) dipidana dengan pidana kurungan selama-lamanya 3 (tiga) bulan dan/atau denda sebanyak-banyaknya Rp. 300.000,- tiga ratus ribu rupiah).
+(2) Perguruan Tinggi Swasta ditutup oleh Menteri, apabila dalam jangka waktu tiga bulan setelah putusan yang dimaksudkan dalam ayat (1) pasal ini memperoleh kekutan mutlak. Pendiri atau Pimpinan tidak menjalankan kewajiban seperti yang dimaksudkan dalam pasal-pasal 23 dan 35 Undang-undang No. 22 tahun 1961 tentang Perguruan Tinggi (Lembaran-Negara tahun 1961 tentang Perguruan Tinggi (Lembaran-Negara tahun 1961 No. 302).
