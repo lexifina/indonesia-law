@@ -1,0 +1,5 @@
+# Pasal 3
+(1) Proyek Industri Telekomunikasi pada Departemen Perhubungan sebagaimana dimaksud dalam Surat Keputusan Menteri Perhubungan Nomor Km. 32/R/Phb-73, tertanggal 8 Maret 1973, dan berkedudukan di Bandung dimasukkan ke dalam dan dijadikan unit produksi dari PERSERO, dengan ketentuan bahwa bagian dari kekayaan/aktiva Perusahaan Negara Telekomunikasi yang pengurusan dan penggunaannya telah diserahkan kepada Proyek Industri Telekomunikasi, merupakan bagian dari penyertaan Negara dalam rangka pendirian PERSERO.
+(2) Sesuai dengan ketentuan tersebut pada ayat (1) pasal ini, maka :
+a. Penyelesaian pembangunan, pengurusan, pengusahaan dan pengembangan Proyek Industri Telekomunikasi diselenggarakan lebih lanjut oleh dan karena itu menjadi, hak, wewenang serta tanggung-jawab dari PERSERO.
+b. Jumlah dari modal Perusahaan Negara Telekomunikasi perlu diperhitungkan dan dikurangi dengan nilai sebesar kekayaannya yang dimasukkan kedalam PERSERO; yang besarnya ditetapkan bersamaan dengan pelaksanaan ketentuan tersebut pada Pasal 4 ayat (2) Peraturan Pemerintah ini.
