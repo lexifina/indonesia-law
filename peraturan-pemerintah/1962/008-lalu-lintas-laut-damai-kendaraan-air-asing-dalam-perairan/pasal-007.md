@@ -1,0 +1,4 @@
+# Pasal 7
+(1) Sebelum mengadakan lalu-lintas laut damai dalam laut wilayah atau perairan pedalaman Indonesia kapal perang dan kapal pemerintah bukan kapal niaga asing harus memberitahukan lebih dahulu kepada Menteri/Kepala Staf Angkatan Laut, kecuali kalau lalu-lintas itu melalui alur-alur yang telah atau akan ditetapkan oleh Menteri/Kepala Staf Angkatan Laut.
+(2) Pada waktu melintasi perairan Indonesia kapal selam asing harus berlayar dipermukaan air.
+(3) Lalu-lintas laut kapal perang dan kapal pemerintah bukan kapal niaga asing diluar alur-alur termaksud ayat (1) yang tidak didahului oleh pemberitahuan kepada Menteri/Kepala Staf Angkatan Laut, termasuk kapal-kapal selam asing yang tidak berlayar dipermukaan air pada waktu melintasi perairan Indonesia, dianggap tidak damai, dan karena itu dapat diwajibkan untuk dengan segara meninggalkan perairan Indonesia.
