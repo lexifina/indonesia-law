@@ -1,0 +1,3 @@
+# Pasal 9
+(1) Untuk kepentingan Kreditor dan anggota Koperasi, Menteri wajib segera menyelenggarakan penyelesaian pembubaran terhadap Koperasi yang dibubarkan.
+(2) Selama dalam proses penyelesaian, Koperasi tersebut tetap ada dengan sebutan "Koperasi dalam penyelesaian". BAB III…
