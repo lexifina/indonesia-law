@@ -1,0 +1,2 @@
+# Pasal 22
+Hak untuk melakukan penagihan pajak termasuk bunga denda administrasi, kenaikan dan biaya penagihan gugur setelah lampau waktu lima tahun terhitung sejak saat terhutangnya pajak atau berakhirnya Masa Pajak, Bagian Tahun Pajak, atau Tahun Pajak yang bersangkutan, kecuali apabila Wajib Pajak melakukan tindak pidana di bidang perpajakan sebagaimana dimaksud dalam Pasal 13 ayat (7) dan Pasal 15 ayat (4).

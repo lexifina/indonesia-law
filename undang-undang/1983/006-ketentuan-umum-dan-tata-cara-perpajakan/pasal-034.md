@@ -1,0 +1,7 @@
+# Pasal 34
+(1) Setiap pejabat dilarang memberitahukan kepada pihak lain yang tidak berhak segala sesuatu yang diketahui atau diberitahukan kepadanya oleh Wajib Pajak dalam rangka jabatan atau pekerjaannya untuk menjalankan ketentuan peraturan perundang-undangan perpajakan.
+(2) Larangan sebagaimana dimaksud dalam ayat (1) berlaku juga terhadap ahli yang ditunjuk oleh Direktur Jenderal Pajak untuk membantu dalam pelaksanaan ketentuan peraturan perundang-undangan perpajakan.
+(3) Menteri Keuangan berwenang memerintahkan secara tertulis kepada pejabat sebagaimana dimaksud dalam ayat (1) dan ahli- ahli sebagaimana dimaksud dalam ayat (2), supaya memberikan keterangan, memperlihatkan bukti tertulis dari Wajib Pajak kepada Pejabat Pemeriksa untuk keperluan pemeriksaan Keuangan Negara.
+Surat Perintah tersebut di atas menyebutkan nama Wajib Pajak yang dikehendaki keterangannya dan nama pemeriksa.
+(4) Untuk kepentingan pemeriksaan di Pengadilan dalam perkara pidana, atas permintaan Hakim sebagaimana dimaksud dalam Pasal 180 Undang-undang Nomor 8 Tahun 1981 tentang Hukum Acara Pidana, Menteri Keuangan dapat memberi izin tertulis untuk meminta kepada pejabat pajak sebagaimana dimaksud dalam ayat (1) dan ahli sebagaimana dimaksud dalam ayat (2), bukti tertulis dan keterangan Wajib Pajak yang ada padanya.
+(5) Permintaan Hakim sebagaimana dimaksud dalam ayat (4), harus menyebutkan nama tersangka, keterangan-keterangan yang diminta serta kaitan antara perkara pidana yang bersangkutan dengan keterangan yang diminta tersebut
