@@ -1,0 +1,3 @@
+# Pasal 12
+(1) Pada saat terbentuknya Kota Lhokseumawe, penjabat Walikato Lhokseumawe diangkat oleh Menteri dalam negeri dan Otonomi daerah atas nama Presiden.
+(2) Walikota Adminstratif Lhokseumawe diangkat sebagai penjabat walikota Lhokseumawe. Bagian Ketiga …
