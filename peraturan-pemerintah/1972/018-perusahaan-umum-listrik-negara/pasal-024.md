@@ -1,0 +1,3 @@
+# Pasal 24
+(1). Antara anggota-anggota Direksi tidak boleh ada hubungan keluarga sampai derajat ketiga, baik menurut garis lurus maupun garis ke samping termasuk menantu dan ipar, kecuali jika diizinkan oleh Presiden. Jika sesudah pengangkatan, mereka masuk dalam hubungan periparan, maka untuk dapat melanjutkan jabatannya Anggota Direksi yang bersangkutan harus memperoleh izin tertulis dari Presiden. (2). Anggota Direksi tidak boleh merangkap jabatan lain kecuali dengan izin Menteri dan atau jabatan yang diperintahkan oleh Presiden kepadanya.
+(3) Anggota Direksi tidak boleh mempunyai kepentingan pribadi langsung atau tidak langsung dalam suatu perkumpulan/perusahaan lain yang berusaha/bertujuan untuk mencari laba.
