@@ -1,0 +1,5 @@
+# Pasal 7
+(1) Semua peraturan mengenai hal-hal yang mengingat sifatnya dapat dipandang sebagai urusan rumah-tangga daerah Kota-Kecil termasuk pula "Keuren en reglementen van politie" sebagaimana dimaksud dalam Staatsblad 1938 No. 618
+jo. No. 652, yang berlaku sebelum saat mulai berlakunya undang-undang ini terus berlaku dalam daerah-hukumnya semula sebagai peraturan Kota-Kecil yang bersangkutan dan dapat diubah, ditambah atau dicabut oleh Kota-Kecil itu.
+(2) Keputusan-keputusan serta peraturan-peraturan yang dahulu ditetapkan oleh Kota Otonom Pakan Baru sebelum dibentuk menjadi Kota-Kecil menurut Undang-undang ini, sepanjang tidak bertentangan dengan peraturan-perundangan sekarang, berlaku terus sebagai peraturan Kota-Kecil Pakan Baru.
+(3) Peraturan-peraturan yang dimaksud dalam ayat 1 dan 2 pasal ini sepanjang belum diubah atau ditambah oleh Kota-Kecil yang bersangkutan, yang berlaku sebagai Peraturan Kota-Kecil tidak berlaku lagi 5 (lima) tahun sesudah tanggal berlakunya undang-undang ini.
