@@ -1,0 +1,9 @@
+# Pasal 3
+Sejak tanggal berlakunya Peraturan Pemerintah ini dinyatakan tidak berlaku lagi:
+a. Peraturan Pemerintah Nomor 10 Tahun 1970 tentang Pemberian Tunjangan Kerja Bagi Pegawai Negeri Sipil (Lembaran Negara Tahun 1970 Nomor 16, Tambhan Lembaran Negara Nomor 2925);
+b. Peraturan Pemerintah Nomor 11 Tahun 1970 tentang Pemberian Tunjangan Kerja Bagi Anggota Angkatan Bersenjata Republik Indonesia (Lembaran Negara Tahun 1970 Nomor 17, Tambahan Lembaran Negara Nomor 2926);
+c. Peraturan Pemerintah Nomor 14 Tahun 1970 tentang Pemberian Tunjangan Kerja kepada Menteri Negara Republik Indonesia (Lembaran Negara Tahun 1970 Nomor 23);
+d. Peraturan Pemerintah Nomor 15 Tahun 1970 tentang Pemberian Tunjangan Kerja kepada Pejabat Lembaga-lembaga Negara Tertinggi termaksud ayat (1) sampai dengan ayat (3) Pasal 1, Peraturan Pemerintah Nomor 23 Tahun 1969 (Lembaran Negara Tahun 1970 Nomor 24);
+e. Peraturan Pemerintah Nomor 17 Tahun 1971 tentang Perbaikan Tunjangan Kerja Bagi Pegawai Negeri dan Pejabat Negara sebagaimana ditetapkan dalam Peraturan Pemerintah Nomor 10, 11, 14 dan 15 Tahun 1970 (Lembaran Negara Tahun 1971 Nomor 22, Tambahan Lembaran Negara Nomor 2961);
+f. Perat uran Pemerintah Nomor 13 Tahun 1972 tentang Peningkatan Tunjangan Kerja Bagi Pegawai Negeri dan Pejabat Negara sebagaimana ditetapkan dalam Peraturan Pemerintah Nomor 17 Tahun 1971 (Lembaran Negara Tahun 1972 Nomor 18, Tambahan Lembaran Negara Nomor 2981) yang telah beberapa kali ditambah dan diubah terakhir dengan Peraturan Pemerintah Nomor 11 Tahun 1974 (Lembaran Negara Tahun 1974 Nomor 14, Tambahan Lembaran Negara Nomor 3027);
+g. Peraturan Pemerintah Nomor 12 Tahun 1974 tentang Tunjangan Kerja Khusus Bagi Guru, Petugas Paramedis, Peneliti, Hakim, dan Panitera (Lembaran Negara Tahun 1974 Nomor 15, Tambahan Lembaran Negara Nomor 3028).
