@@ -1,0 +1,2 @@
+# Pasal 2
+Penambahan penyertaan modal Negara Republik Indonesia sebagaimana dimaksud dalam Pasal 1 Peraturan Pemerintah ini berasal dari seluruh kekayaan Negara yang tertanam dalam Industri Karet Tafika yang pada saat ini berada di bawah pengelolaan Perusahaan Perseroan (PERSERO) PT Perkebunan III, dan kekayaan Negara lainnya sebagaimana ditetapkan oleh Menteri Keuangan berdasarkan penilaian yang dilakukan bersama oleh Departemen Pertanian dan Departemen Keuangan.
