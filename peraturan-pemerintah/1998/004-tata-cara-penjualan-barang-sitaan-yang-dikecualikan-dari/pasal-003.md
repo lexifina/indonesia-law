@@ -1,0 +1,3 @@
+# Pasal 3
+(1) Apabila Penanggung Pajak tidak melunasi utang pajak dan biaya penagihan pajak setelah 14 (empat belas) hari sejak penyitaan barang yang... yang penjualannya dikecualikan dari penjualan secara lelang sebagaimana dimaksud dalam Pasal 2 Pejabat segera menjual, menggunakan dan atau memindahbukukan barang sitaan untuk pelunasan biaya penagihan pajak dan utang pajak.
+(2) Sebelum jangka waktu 14 (empat belas) hari sebagaimana dimaksud pada ayat (1) berakhir Penanggung Pajak dapat mengajukan permohonan kepada Pejabat untuk menggunakan barang sitaan berupa uang tunai, deposito berjangka, tabungan, saldo rekening koran, giro, atau bentuk lainnya yang dipergsamakan dengan itu untuk pelunasan biaya penagihan pajak dan utang pajak.
