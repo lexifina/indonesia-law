@@ -1,0 +1,2 @@
+# Pasal 30
+Pegawai Negeri Sipil yang memangku jabatan tertentu sebagaimana dimaksud dalam Pasal 4, pada saat berlakunya Peraturan Pemerintah ini telah mencapai usia 56 (lima puluh enam) tahun atau lebih, tetapi belum dikeluarkan surat keputusan pemberhentiannya sebagai Pegawai Negeri Sipil dan tidak dibebaskan dari jabatannya, maka ketentuan-ketentuan dalam Peraturan Pemerintah ini berlaku bagi mereka.
