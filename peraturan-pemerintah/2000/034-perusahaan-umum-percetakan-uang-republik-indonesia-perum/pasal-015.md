@@ -1,0 +1,7 @@
+# Pasal 15
+(1) Pembinaan dan pelaksanaan pembinaan sehari-hari Perusahaan dilakukan oleh Menteri Keuangan.
+(2) Pembinaan Perusahaan sebagaimana dimaksud dalam ayat (1) dilakukan dengan menetapkan kebijakan pengembangan usaha.
+(3) Kebijakan pengembangan usaha merupakan arah dalam mencapai tujuan Perusahaan, baik menyangkut kebijakan investasi, pembiayaan usaha, sumber pembiayaannya, penggunaan hasil usaha Perusahaan dan kebijakan pengembangan lainnya.
+(4) Pembinaan sehari-hari sebagaimana dimaksud dalam ayat (1) dilakukan dengan memberikan pedoman bagi Direksi dan Dewan Pengawas dalam menjalankan kegiatan operasional Perusahaan.
+(5) Pedoman sebagaimana dimaksud dalam ayat (4) disusun berdasarkan kebijakan pengembangan usaha sebagaimana dimaksud dalam ayat (2).
+(6) Dalam rangka memantapkan pembinaan dan pengawasan Perusahaan, Menteri Keuangan sewaktu-waktu apabila diperlukan dapat meminta keterangan dari Direksi dan Dewan Pengawas.
