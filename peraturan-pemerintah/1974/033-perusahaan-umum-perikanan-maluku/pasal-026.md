@@ -1,0 +1,6 @@
+# Pasal 26
+(1) Dari laba bersih, yakni laba Perusahaan setelah pembayaran pajak perseroan yang terhutang sesuai dengan peraturan perundang-undangan yang berlaku, dan yang telah disahkan menurut ketentuan Pasal 25 Peraturan Pemerintah ini, disisihkan untuk:
+a. Dana Pembangunan Semesta sebesar 55% (lima puluh lima per-seratus);
+b. Cadangan umum sebesar 20% (dua puluh perseratus) sampai cadangan umum tersebut mencapai jumlah 2 (dua) kali modal Perusahaan, sedang sisanya sebesar 25% (dua puluh lima perseratus) digunakan untuk sumbangan dana sosial, dana pendidikan, dan jasa produksi, sumbangan dana pensiun dan sokongan; yang perinciannya serta perbandingan pembagiannya ditetapkan lebih lanjut oleh Menteri.
+(2) Apabila jumlah cadangan umum yang dibentuk dan dipupuk berdasarkan ketentuan tersebut pada ayat (1) huruf b pasal ini telah tercapai, maka bagian laba yang disisihkan untuk cadangan umum selanjutnya dipergunakan bagi pemupukan dana untuk pembelanjaan perluasan kapasitas Perusahaan.
+(3) Untuk kepentingan pembelanjaan perluasan kapasitas Perusahaan, Menteri Keuangan dapat langsung menanamkan kembali ke dalam Perusahaan Dana Pembangunan Semesta tersebut dalam ayat (1) huruf a pasal ini
