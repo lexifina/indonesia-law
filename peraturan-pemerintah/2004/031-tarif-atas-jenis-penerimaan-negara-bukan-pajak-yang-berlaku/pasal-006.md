@@ -1,0 +1,2 @@
+# Pasal 6
+Dengan berlakunya Peraturan Pemerintah ini, maka jenis Penerimaan Negara Bukan Pajak yang berlaku pada Departemen Pertahanan dan Keamanan sebagaimana dimaksud dalam Lampiran II A angka (2) Nomor 1, 2, 3, dan 4 Peraturan Pemerintah Nomor 22 Tahun 1997 tentang Jenis dan Penyetoran Penerimaan Negara Bukan Pajak sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 52 Tahun 1998, dinyatakan tidak berlaku.
