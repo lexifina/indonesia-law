@@ -1,0 +1,2 @@
+# Pasal 11
+Kegiatan menuai, memungut, memotong, merajang, memerah, dan mengeringkan atau mengawetkan untuk sementara barang-barang hasil pertanian, perkebunan, kehutanan, peternakan dan hasil peternakan, dan perikanan serta hasil laut lainnya, termasuk dalam pengertian memetik hasil pertanian atau memelihara hewan sebagaimana dimaksud dalam Pasal 1 huruf m Undang-undang Pajak Pertambahan Nilai 1984, dan karenanya tidak dikenakan pajak.
