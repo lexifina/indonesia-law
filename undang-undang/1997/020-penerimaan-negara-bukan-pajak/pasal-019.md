@@ -1,0 +1,13 @@
+# Pasal 19
+(1) Wajib Bayar untuk jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal 9 ayat (2) dapat mengajukan keberatan secara tertulis atas penetapan jumlah Penerimaan Negara Bukan Pajak yang Terutang dalam bahasa Indonesia kepada Instansi Pemerintah yang ditunjuk sebagaimana dimaksud dalam Pasal 6 ayat (1) dalam jangka waktu 3 (tiga) bulan sejak tanggal penetapan.
+(2) Pengajuan keberatan tidak menunda kewajiban membayar Penerimaan Negara Bukan Pajak yang Terutang dan pelaksanaan penagihan.
+(3) Instansi Pemerintah sebagaimana dimaksud pada ayat (1) melakukan penelitian atas keberatan yang diajukan setelah surat keberatan diterima secara lengkap.
+(4) Selambat-lambatnya dalam jangka waktu 12 (dua belas) bulan setelah surat keberatan diterima secara lengkap, Instansi Pemerintah sebagaimana dimaksud pada ayat (1) mengeluarkan penetapan atas keberatan.
+(5) Penetapan atas keberatan sebagaimana dimaksud pada ayat (4) merupakan penetapan yang bersifat final.
+(6) Apabila...
+(6) Apabila jangka waktu sebagaimana dimaksud pada ayat (4) telah lewat, dan Instansi Pemerintah yang ditunjuk sebagaimana dimaksud pada ayat (1) tidak memberi suatu penetapan, keberatan yang diajukan Wajib Bayar tersebut dianggap dikabulkan.
+(7) dalam hal keberatan ditolak dan ternyata masih terdapat kekurangan pembayaran terhadap jumlah Penerimaan Negara Bukan Pajak yang Terutang yang tercantum dalam penetapan sebagaimana dimaksud pada ayat (4), Wajib Bayar wajib melakukan pembayaran atas kekurangan pembayaran ditambah sanksi berupa denda bunga sebesar 2% (dua persen) sebulan dari kekurangan tersebut untuk paling lama 24 (dua puluh empat) bulan.
+(8) Dalam hal keberatan dikabulkan dan ternyata kelebihan pembayaran jumlah Penerimaan Negara Bukan Pajak yang Terutang yang tercantum dalam penetapan sebagaimana dimaksud pada ayat (4), kelebihan pembayaran tersebut diperhitungkan sebagai pembayaran dimuka atas jumlah Penerimaan Negara Bukan Pajak yang Terutang Wajib Bayar yang bersangkutan pada periode berikutnya.
+(9) Dalam hal terjadi pengakhiran kegiatan usaha Wajib Bayar, maka jumlah kelebihan pembayaran sebagaimana dimaksud pada ayat (8) dikembalikan kepada Wajib Bayar selambat-lambatnya 1 (satu) bulan sejak dikeluarkan ketetapan kelebihan pembayaran.
+(10) Dalam hal pengembalian kelebihan pembayaran dilakukan melampaui batas waktu sebagaimana dimaksud pada ayat (9), kelebihan pembayaran tersebut dikembalikan kepada Wajib Bayar dengan ditambah imbalan bunga sebesar 2% (dua persen) sebulan untuk paling lama 24 (dua puluh empat) bulan.
+(11) Ketentuan lebih lanjut mengenai pengajuan dan penyelesaian keberatan diatur dengan Peraturan Pemerintah. BAB VI…
