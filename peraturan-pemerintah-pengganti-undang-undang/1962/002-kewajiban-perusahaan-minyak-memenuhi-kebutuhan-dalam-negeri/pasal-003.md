@@ -1,0 +1,3 @@
+# Pasal 3
+(1) Perusahaan-perusahaan yang mempunyai penyulingan sendiri wajib menerima dan mengolah minyak mentah dari perusahaan-perusahaan yang tidak mempunyai penyulingan, sepanjang minyak mentah itu menjadi bagiannya untuk memenuhi kewajiban-kewajiban menurut Peraturan Pemerintah Pengganti Undang-undang ini.
+(2) Dalam hal perusahaan-perusahaan bersangkutan tidak dapat memenuhi kewajibannya sendiri sebagai tersebut dalam pasal 1 dan 2 maka perusahaan-perusahaan tersebut diwajibkan menyediakan gantinya sesuai dengan kewajibannya dengan mengutamakan pembelian Minyak Bumi dan hasil-hasilnya dari perusahaan-perusahaan Minyak Negara dengan membayar nilainya dalam valuta asing.
