@@ -1,0 +1,2 @@
+# Pasal 2
+Tugas-kewajiban Menteri Dalam Negeri (Directeur van Binnenlandsch Bestuur), tersebut dalam "Undang-undang Pilem 1940" (Filmordonnantie 1940, Staatsblad 1940 No. 507), "Peraturan Pilem 1940" (Filmverordening 1940, Staatsblad 1940 No. 539 yang telah diubah dengan Staatsblad 1948 No. 155 dan Lembaran Negara No. 38/1951) dan "Keputusan pilem 1940" (Film besluit 1940, Bijblad 14490, yang telah diubah dengan Putusan Menteri Dalam Negeri No.S.U.4/2/41 tahun 1951), dijalankan oleh Menteri Pendidikan, Pengajaran dan kebudayaan.
