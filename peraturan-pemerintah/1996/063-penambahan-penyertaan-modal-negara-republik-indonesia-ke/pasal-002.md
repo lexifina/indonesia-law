@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penambahan penyertaan modal Negara Republik Indonesia sebagaimana dimaksud dalam Pasal 1, berasal dari hasil bunga/ jasa giro Dana Reboisasi yang telah ditetapkan sebagai penerima-an Negara yang sebelumnya merupakan pinjaman kepada Per-usahaan Perseroan (PERSERO) PT Industri Pesawat Terbang Nusantara untuk membiayai penyelesaian program pembuatan prototipe pesawat N-250.
+(2) Nilai penambahan penyertaan modal Negara Republik Indonesia ke dalam modal saham Perusahaan Perseroan (PERSERO) PT Industri Pesawat Terbang Nusantara sebagaimana dimaksud dalam ayat (1) sebesar Rp 400.000.000.000,00 (empat ratus miliar rupiah).
