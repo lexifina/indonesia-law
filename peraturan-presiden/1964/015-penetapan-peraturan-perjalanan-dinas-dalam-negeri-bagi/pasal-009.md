@@ -1,0 +1,4 @@
+# Pasal 9
+(1) Pejabat tinggi pada Bidang/Departemen/Bagian Pemerintahan dan Badan Pemerintahan Tertinggi termaksud dalam Peraturan-peraturan Presiden No. 4 dan 5 tahun 1962 (disempurnakan) yo Peraturan Presiden No. 1 tahun 1963 (disempurnakan). Lembaga Negara Tertinggi dan Kepala Kantor Daerah dari Direktorat yang mempunyai Organisasi vertikal, sebagai pejabat yang bertanggung-jawab, wajib mengamat-amati, supaya dalam lingkungan instansinya tidak diadakan perjalanan dinas yang tidak perlu. Pegawai negeri yang melakukan perjalanan jabatan harus meminta kepada kepala Kantor di tempat yang dikunjunginya pernyataan tentang hari tiba dan hari berangkat dari tempat itu.
+(2) Instansi yang diminta pernyataan tersebut di atas wajib memberikan pernyataan yang diminta itu.
+Tanggung-jawab atas kerugian Negara.

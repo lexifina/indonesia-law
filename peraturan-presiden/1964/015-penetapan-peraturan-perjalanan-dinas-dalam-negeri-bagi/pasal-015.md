@@ -1,0 +1,10 @@
+# Pasal 15
+(1) Sementara belum diatur dalam peraturan tersendiri peraturan ini berlaku juga bagi:
+a. pegawai negeri yang diberhentikan dengan hormat dari jabatan negeri dengan mendapat hak pensiun atau tunjangan yang disamakan dengan pensiun itu, dari tempat kedudukannya kesesuatu tempat ia hendak tinggal menetap di dalam Negara Republik Indonesia;
+b. pegawai negeri yang dengan izin pembesar yang bersangkutan diberhentikan dari jabatannya dengan diberi uang tunggu, dari tempat kedudukannya ke suatu tempat di dalam Negara Republik Indonesia dimana ia hendak menetap;
+c. keluarga yang sah menurut peraturan ini dari pegawai negeri yang meninggal dunia, dari tempat kedudukannya pegawai yang terakhir ke suatu tempat keluarga tersebut hendak tinggal menetap di dalam Negara Republik Indonesia;
+d. keluarga yang sah menurut peraturan ini dari pegawai pensiunan yang meninggal dunia, dari tempat tinggalnya ke suatu tempat keluarga itu hendak tinggal menetap di dalam Negara Republik Indonesia;
+e. pegawai negeri yang sewaktu melakukan perjalanan dinas meninggal dunia di luar tempat kedudukannya dari tempat meninggalnya ke tempat kedudukannya, dengan ketentuan bahwa ongkos-ongkos pengangkutan jenazah serta mereka yang menguruskan jenazah itu dibayar oleh Pemerintah;
+f. ongkos pengangkutan pulang-pergi pegawai negeri yang diberi cuti sakit dan menurut surat keterangan dokter, harus dirawat di luar tempat kedudukannya, dari tempat kedudukannya ke tempat ia harus menjalankan perawatan itu:
+g. pegawai negeri yang diberi cuti besar dalam negeri menurut peraturan yang berlaku, beserta keluarganya yang sah menurut peraturan ini dari tempat kedudukannya ke tempat yang dituju dan kembali, dengan ketentuan bahwa yang dibayar oleh Negara hanya ongkos pengangkutan dengan kapal, kereta-api atau bus.
+(2) Pegawai negeri dan bekas pegawai negeri termaksud dalam ayat 1 pasal ini, dimasukkan dalam golongan menurut pangkat/jabatan yang terakhir, sedangkan keluarga pegawai negeri atau pegawai pensiunan yang meninggal dunia dimasukkan dalam golongan menurut pangkat yang terakhir dari pegawai yang meninggal itu.
