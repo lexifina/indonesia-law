@@ -1,0 +1,2 @@
+# Pasal 10
+Atas persetujuan Perusahaan dan sesuai dengan ketentuan-ketentuan yang diatur dalam peraturan tersebut pada Pasal 8 huruf c.2. Peraturan Pemerintah ini, setiap badan atau perorangan dapat menyerahkan pusat pembangkit, jaringan-jaringan transmisi dan distribusi yang mereka miliki dan yang pada waktu berlakunya Peraturan Pemerintah ini atau yang didirikan setelah waktu itu, kepada Perusahaan.
