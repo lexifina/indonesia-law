@@ -1,0 +1,2 @@
+# Pasal 5
+Pelaksanaan dari penyertaan Negara Republik Indonesia dilakukan menurut ketentuan-ketentuan Kitab Undang-undang Hukum Dagang Stbl. 1847 : 23 sebagaimana telah beberapa kali diubah dan ditambah terakhir dengan Undang-undang Nomor 4 Tahun 1971 (Lembaran Negara Tahun 1971 Nomor 20, Tambahan Lembaran Negara Nomor 2959) dengan memperhatikan ketentuan-ketentuan yang termaktub dalam Peraturan Pemerintah Nomor 12 Tahun 1969 (Lembaran Negara Tahun 1969 Nomor 21: Tambahan Lembaran Negara Nomor 2894).
