@@ -1,0 +1,3 @@
+# Pasal 6
+1. Selisih lebih nilai konversi obligasi yang dapat dipertukarkan dengan saham (convertible bond) di atas nilai buku obligasi tersebut pada saat terjadi pertukaran, merupakan keuntungan modal (capital gain) bagi pemilik obligasi.
+2. Atas penghasilan yang berupa keuntungan modal (capital gain) sebagaimana dimaksud dalam ayat (1) dikenakan pajak sesuai dengan Undang-undang Pajak Penghasilan. Pasal 7 …
