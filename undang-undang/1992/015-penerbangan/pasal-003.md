@@ -1,0 +1,2 @@
+# Pasal 3
+Tujuan penerbangan adalah untuk mewujudkan penyelenggaraan penerbangan yang selamat, aman, cepat, lancar, tertib dan teratur, nyaman dan berdayaguna, dengan biaya yang terjangkau oleh daya beli masyarakat, dengan mengutamakan dan melindungi penerbangan nasional, menunjang pemerataan, pertumbuhan dan stabilitas, sebagai pendorong, penggerak, dan penunjang pembangunan nasional serta mempererat hubungan antar bangsa.

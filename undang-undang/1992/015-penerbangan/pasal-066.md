@@ -1,0 +1,2 @@
+# Pasal 66
+Barangsiapa tanpa hak berada di tempat-tempat tertentu di bandar udara, mendirikan bangunan atau melakukan kegiatan lain di dalam atau di sekitar bandar udara yang dapat membahayakan keamanan dan keselamatan penerbangan sebagaimana dimaksud dalam Pasal 28, dipidana dengan pidana kurungan paling lama 6 (enam) bulan atau denda setinggi-tingginya Rp. 18.000.000,- (delapan belas juta rupiah).
