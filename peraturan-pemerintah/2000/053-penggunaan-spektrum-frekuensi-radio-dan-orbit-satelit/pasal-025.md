@@ -1,0 +1,3 @@
+# Pasal 25
+(1) Pemegang alokasi frekuensi radio tidak dapat mengalihkan alokasi frekuensi radio yang telah diperolehnya kepada pihak lain.
+(2) Izin stasiun radio tidak dapat dialihkan kepada pihak lain kecuali ada persetujuan dari Menteri. Pasal 26 …
