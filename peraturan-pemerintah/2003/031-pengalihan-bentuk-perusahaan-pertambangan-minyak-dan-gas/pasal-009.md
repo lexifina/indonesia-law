@@ -1,0 +1,2 @@
+# Pasal 9
+(1)Dengan pengalihan bentuk sebagaimana dimaksud dalam Pasal 1, seluruh pekerja Pertamina beralih menjadi pekerja Perusahaan Perseroan (PERSERO). (2)Dengan peralihan sebagaimana dimaksud dalam ayat (1), hak dan kewajiban antara Pertamina dengan pekerja Pertamina yang menyangkut status, norma dan syarat kerja, upah dan penghasilan lain, pesangon dan/atau penghargaan atas pengabdian, serta manfaat pensiun beralih menjadi hak dan kewajiban antara Perusahaan Perseroan (PERSERO) dengan pekerja Perusahaan Perseroan (PERSERO).
