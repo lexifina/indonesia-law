@@ -1,0 +1,7 @@
+# Pasal 58
+(1) Notaris membuat daftar akta, daftar surat di bawah tangan yang disahkan, daftar surat di bawah tangan yang dibukukan, dan daftar surat lain yang diwajibkan oleh Undang-Undang ini.
+(2) Dalam daftar akta sebagaimana dimaksud pada ayat (1), Notaris setiap hari mencatat semua akta yang dibuat oleh atau di hadapannya, baik dalam bentuk Minuta Akta maupun originali, tanpa sela-sela kosong, masing-masing dalam ruang yang ditutup dengan garis-garis tinta, dengan mencantumkan nomor urut, nomor bulanan, tanggal, sifat akta, dan nama semua orang yang bertindak baik untuk dirinya sendiri maupun sebagai kuasa orang lain.
+(3) Akta yang dikeluarkan dalam bentuk originali yang dibuat dalam rangkap 2 (dua) atau lebih pada saat yang sama, dicatat dalam daftar dengan satu nomor.
+(4) Setiap halaman dalam daftar diberi nomor urut dan diparaf oleh Majelis Pengawas Daerah, kecuali pada halaman pertama dan terakhir ditandatangani oleh Majelis Pengawas Daerah.
+(5) Pada halaman sebelum halaman pertama dicantumkan keterangan tentang jumlah halaman daftar akta yang ditandatangani oleh Majelis Pengawas Daerah.
+(6) Dalam daftar surat di bawah tangan yang disahkan dan daftar surat di bawah tangan yang dibukukan sebagaimana dimaksud pada ayat (1), Notaris setiap hari mencatat surat di bawah tangan yang disahkan atau dibukukan, tanpa sela-sela kosong, masing-masing dalam ruang yang ditutup dengan garis-garis tinta, dengan mencantumkan nomor urut, tanggal, sifat surat, dan nama semua orang yang bertindak baik untuk dirinya sendiri maupun sebagai kuasa orang lain.
