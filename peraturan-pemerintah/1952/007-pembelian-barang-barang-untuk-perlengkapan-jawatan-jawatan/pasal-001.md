@@ -1,0 +1,2 @@
+# Pasal 1
+Pembelian barang-barang dan lain-lain pemesanan di luar negeri untuk perlengkapan jawatan-jawatan dan organisasi-organisasi Pemerintah hanya diperkenankan, jikalau menurut pertimbangan "Panitia Pembelian Negara" tersebut dalam pasal 2, kebutuhan akan barang-barang itu tidak dapat dicukupi dalam waktu dengan harga dan kwalitet yang layak, oleh perusahaan-perusahaan perindustrian di dalam negeri.
