@@ -1,0 +1,3 @@
+# Pasal XVIII
+(1) Gaji, pensiun dan sokongan serta penghasilan lain dari pegawai/pekerja Otorita diatur dengan peraturan yang dibuat oleh Dewan Direksi yang berlaku setelah mendapat persetujuan Menteri Jalan Raya Sumatera dengan memperhatikan ketentuan- ketentuan pokok yang ditetapkan dengan atau berdasarkan peraturan/ perundangan mengenai pegawai/pekerja Perusahaan Negara.
+(2) Dewan Direksi mengangkat dan memberhentikan pegawai/ pekerja Otorita menurut prosedur dan atas dasar pertimbangan yang tidak menyalahi garis-garis kebijaksanaan Menteri Jalan Raya Sumatera serta berdasarkan peraturan pokok kepegawaian yang ditetapkan oleh Pemerintah.
