@@ -1,0 +1,6 @@
+# Pasal 40
+(1) Barangsiapa dengan sengaja melakukan pelanggaran terhadap ketentuan sebagaimana dimaksud dalam Pasal 19 ayat (1) dan Pasal 33 ayat (1) dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun dan denda paling banyak Rp 200.000.000,00 (dua ratus juta rupiah).
+(2) Barangsiapa dengan sengaja melakukan pelanggaran terhadap ketentuan sebagaimana dimaksud dalam Pasal 21 ayat (1) dan ayat (2) serta Pasal 33 ayat (3) dipidana dengan pidana penjara paling lama 5 (lima) tahun dan denda paling banyak Rp 100.000.000,00(seratusjuta rupiah).
+(3) Barangsiapa karena kelalaiannya melakukan pelanggaran terhadap ketentuan sebagaimana dimaksud dalam Pasal 19 ayat (1) dan Pasal 32 ayat (1) dipidana dengan pidana kurungan paling lama 1 (satu) tahun dan denda paling banyak Rp. 100.000.000,00 (seratusjuta rupiah).
+(4) Barangsiapa karena kelalaiannya melakukan pelanggaran terhadap ketentuan sebagaimana dimaksud dalam Pasal 21 ayat (1) dan ayat (2) serta Pasal 33 ayat (3) dipidana dengan pidana kurungan paling lama 1 (satu) tahun dan denda paling banyak Rp 50.000.000,00 (lima puluh juta rupiah).
+(5) Tindak pidana sebagaimana dimaksud dalam ayat (1) dan ayat (2) adalah kejahatan dan tindak pidana sebagaimana dimaksud dalam ayat (2) dan ayat (4) adalah pelanggaran.
