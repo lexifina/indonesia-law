@@ -1,0 +1,4 @@
+# Pasal 16
+Dengan berlakunya Peraturan Pemerintah ini, maka:
+a. Peraturan Pemerintah Nomor 142 Tahun 2000 tentang Tarif Atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Departemen Kelautan dan Perikanan;
+b. Tarif Atas Jenis Penerimaan Negara Bukan Pajak yang berlaku pada Departemen Pertanian sebagaimana dimaksud dalam Lampiran II A angka (7) Peraturan Pemerintah Nomor 22 Tahun 1997 tentang Jenis dan Penyetoran Penerimaan Negara Bukan Pajak sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 52 Tahun 1998 yaitu pungutan perikanan yang berasal dari hasil pembudidayaan, penjualan hasil pendidikan dan pelatihan, balai benih ikan dan udang, jasa tambat labuh, jasa pengadaan es, jasa pengadaan air sumur dan air minum, jasa penyewaan fasilitas, serta jasa karantina ikan; dinyatakan tidak berlaku.
