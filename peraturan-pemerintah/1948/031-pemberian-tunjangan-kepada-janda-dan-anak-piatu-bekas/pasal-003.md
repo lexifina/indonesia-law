@@ -1,0 +1,3 @@
+# Pasal 3
+(1) Perhitungan tunjangan termasuk dalam pasal 1 didasarkan pada jumlah yang dapat diterima menurut peraturan dahulu yang bersangkutan, dan ditetapkan sebagai berikut: ================================================================= Dari jumlah |Jumlah| Aturan khusus pensiun/onderstand |% | -----------------------------------------------------------------bagian pertama s/d Rp. 100,- |100% | Paling rendah Rp. 30,-bagian kedua s/d. Rp. 100,- | 75% | dan paling tinggi Rp.350,-seterusnya. | 50% | sebulan.
+(2) Untuk menetapkan jumlah yang dapat diterima menurut peraturan dahulu, bagi semua golongan diambil dasar perhitungan menurut peraturan tersebut sub a atau b dalam pasal 1 diatas.

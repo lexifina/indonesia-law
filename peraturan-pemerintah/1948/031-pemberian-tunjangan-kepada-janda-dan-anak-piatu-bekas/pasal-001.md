@@ -1,0 +1,6 @@
+# Pasal 1
+Kepada janda dan anak-piatu bekas pensiunan militer, yang berhak menerima tunjangan menurut Maklumat Menteri Keuangan No. 4 tahun 1946 jo. Peraturan Menteri Keuangan No. 8 tahun 1947, yang meninggal dunia sesudah tanggal 9 Maret 1942, dapat diberikan tunjangan menurut pasal 3, jika janda dan anak-piatu termaksud menurut:
+a. Reglement op het verlenen van pensioenen aan Weduwen van niet-Europeesche militairen van het leger in Nederlandsch-Indie en van Inlandsche schepelingen der Koninklijke Marine (Stbl. 1933 No. 462, dirubah dan ditambah menurut ordonnantie termuat dalam Stbl. 1937 No. 656);
+b. Reglement op het verlenen van pensioenen aan Weduwen en van onderstand aan wezen van niet-Europeesche militairen van het Koninklijke Nederlandsch Indische Leger en van Inlandsche schepelingen der Koninklijke Marine (Stbl. 1940 No. 544);
+c. Reglement voor het Weduwen en Wezenfonds van Europeesche militairen beneden den rang van officier bij de Koloniale troepen (Stbl. 1924 No. 419, dirubah dan ditambah terakhir menurut Stbl. 1939 No. 713);
+d. Reglement voor het Weduwen en Wezenfonds van Europeesche Officieren van het Koninklijke Nederlandsch-Indische Leger (Stbl. 1923 No. 543, dirubah dan ditambah terakhir dalam Stbl. 1939 No. 713), berhak menerima pensiun atau onderstand.
