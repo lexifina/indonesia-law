@@ -1,0 +1,2 @@
+# Pasal 55
+Perorangan, keluarga, kelompok dan organisasi sosial dan/atau organisasi kemasyarakatan yang telah memperoleh Penghargaan Kesejahteraan Sosial Lanjut Usia dapat diberikan Penghargaan Kesejahteraan Sosial Lanjut Usia secara berulang apabila perorangan, keluarga, kelompok dan organisasi sosial dan/atau organisasi kemasyarakatan memenuhi persyaratan kembali sebagaimana dimaksud dalam Pasal 48.
