@@ -1,0 +1,3 @@
+# Pasal 9
+(1) Dengan dibentuknya Kabupaten Buol, Kabupaten Morowali, dan Kabupaten Banggai Kepulauan sebagaimana dimaksud dalam Pasal 2, dan mempunyai wilayah sebagaimana dimaksud dalam Pasal 3, Pasal 4, dan Pasal 5, Pemerintah Kabupaten Buol, Pemerintah Kabupaten Morowali dan Pemerintah Kabupaten Banggai Kepulauan wajib menetapkan Tata Ruang Wilayah Kabupaten Buol, Kabupaten Morowali, dan Kabupaten Banggai Kepulauan sesuai dengan peraturan perundang-undangan.
+(2) Penetapan Tata Ruang Wilayah Kabupaten Buol, Kabupaten Morowali, dan Kabupaten Banggai Kepulauan, sebagaimana dimaksud pada ayat (1), dilakukan secara terpadu dan tidak terpisahkan dari Tata Ruang Wilayah Nasional, Propinsi, dan Kabupaten/Kota.
