@@ -1,0 +1,3 @@
+# Pasal 4
+(1) Sebagian urusan pemerintahan yang diserahkan kepada Daerah Tingkat II adalah sebagaimana tercantum pada Lampiran Peraturan Pemerintah ini.
+(2) Bupati Kepala Daerah Tingkat II menyusun rencana operasional, melaksanakan, mengawasi dan mengendalikan penyelenggaraan urusan yang diserahkan kepada Daerah Tingkat II dengan sebaik-baiknya. BAB IV…
