@@ -1,0 +1,2 @@
+# Pasal 9
+Dalam hal Arsip Nasional menilai bahwa Dokumen Perusahan yang diserahkan kepada Arsip Nasional sebagaimana dimaksud dalam Pasal 7 bukan merupakan dokumen yang wajib diserahkan kepada Arsip Nasional sesuai dengan ketentuan Undang-undang Nomor 7 Tahun 1971 tentang Ketentuan-ketentuan Pokok Kearsipan, maka Arsip Nasional dapat menyerahkan kembali dokumen tersebut kepada perusahaan untuk dimusnahkan.
