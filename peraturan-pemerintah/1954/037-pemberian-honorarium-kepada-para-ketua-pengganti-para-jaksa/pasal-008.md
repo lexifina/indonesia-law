@@ -1,0 +1,2 @@
+# Pasal 8
+Selama pengisian selanjutnya dari formasi suatu badan pengadilan/kejaksaan dilingkungan peradilan ketentaraan dengan tenaga administrasi (komis, klerk dstt.), supir dan pesuruh belum mencukupi juga guna penyelenggaraan pekerjaan sehari-hari dari pada badan tersebut, maka Menteri Pertahanan dapat meminjam tenaga dari badan/pengadilan umum atau dari instansi lain dan menetapkan tunjangan yang diberikan kepada masing-masing yang dipekerjakan secara pinjam itu.
