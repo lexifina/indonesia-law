@@ -1,0 +1,3 @@
+# Pasal 42
+(1) Tenaga kerja atau isteri tenaga kerja yang memerlukan pelayanan pemeriksaan kehamilan dan atau persalinan, memperoleh pelayanan pemeliharaan kesehatan dari Rumah Bersalin yang ditunjuk.
+(2) Dalam hal menurut pemeriksaan akan terjadi persalinan dengan penyulit, maka tenaga kerja atau isteri tenaga kerja dapat di rujuk ke Rumah Sakit. Pasal 43…
