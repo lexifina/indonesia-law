@@ -1,0 +1,4 @@
+# Pasal 7
+Untuk dapat diangkat menjadi anggauta Dewan Perusahaan Pusat selainnya harus memenuhi persyaratan keanggautaan Front Nasional, sebagaimana tercantum dalam Undang-undang Nomor 45 Prp. tahun 1960 tentang Dewan Perusahaan Pusat, harus pula dipenuhi syarat-syarat sebagai berikut :
+(a). Untuk wakil Pimpinan Badan Pimpinan Umum, harus Pemimpin Badan Pimpinan Umum sendiri atau wakil Pemimpin. (b). Untuk wakil buruh, seorang yang bekerja pada Badan Pimpinan Umum atau salah satu perusahaan yang tergabung dalam Badan Pimpinan Umum terletak. (c). Untuk wakil tani, ialah seorang wakil organisasi tani yang ada hubungan langsung dengan perusahaan.
+(d) Untuk ahli, seorang yang mempunyai keahlian dalam persoalan-persoalan yang diperlukan bagi kepentingan perusahaan yang tergabung dalam Badan Pimpinan Umum yang bersangkutan, baik karena pengalamannya atau pendidikannya.
