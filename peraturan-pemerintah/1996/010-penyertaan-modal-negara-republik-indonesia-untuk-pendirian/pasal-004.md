@@ -1,0 +1,2 @@
+# Pasal 4
+Pelaksanaan pendirian PERSERO dilakukan menurut ketentuan Kitab Undang-undang Hukum Dagang (Staatsblad 1847 Nomor 23) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-undang Nomor 4 Tahun 1971 dengan memperhatikan ketentuan yang tercantum dalam Peraturan Pemerintah Nomor 12 Tahun 1969 sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 24 Tahun 1972 dan peraturan perundang-undangan lainnya yang berlaku.
