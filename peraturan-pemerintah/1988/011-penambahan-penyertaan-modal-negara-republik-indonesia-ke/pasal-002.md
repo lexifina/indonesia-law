@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penambahan penyertaan modal Negara Republik Indonesia sebagaimana dimaksud dalam Pasal 1 berasal dari pemisahan sebagian kekayaan Negara yang pada saat ini berada di bawah pengelolaan Direktorat Jenderal Bina Marga Departemen Pekerjaan Umum, berupa nilai dari pada : - Ruas Jalan Tol Surabaya - Gempol - Jembatan Tol Mojokerto - Jembatan Tol Tello Lama - Jembatan Tol Kapuas/Sungai Landak.
+(2) Besarnya nilai penambahan penyertaan modal Negara Republik Indonesia ke dalam modal saham Perusahaan Perseroan (PERSERO) PT. Jasa Marga sebagaimana dimaksud dalam ayat (1) ditetapkan oleh Menteri Keuangan berdasarkan perhitungan yang dilakukan bersama Departemen Pekerjaan Umum dan Departemen Keuangan.
