@@ -1,0 +1,2 @@
+# Pasal 40
+Apabila pada saat diundangkannya Peraturan Pemerintah ini telah ditetapkan baku mutu limbah cair yang dibuang ke dalam air oleh suatu kegiatan lebih longgar dibandingkan dengan perhitungan menurut baku mutu limbah cair sebagaimana dimaksud dalam Pasal 15, maka baku mutu limbah cair kegiatan tersebut wajib disesuaikan dengan baku mutu limbah cair sebagaimana dimaksud dengan Pasal 15 dalam jangka waktu selambat-lambatnya satu tahun terhitung sejak diundangkannya Peraturan Pemerintah ini.
