@@ -1,0 +1,7 @@
+# Pasal 39
+(1) Penyelenggara pembangunan wajib memisahkan rumah susun atas satuan-satuan rumah susun meliputi bagian bersama, benda bersama dan tanah bersama dengan pertelaan yang jelas dalam bentuk gambar, uraian, dan batas-batasnya dalam arah vertikal dan horizontal sebagaimana dimaksud dalam Pasal 31, dengan penyesuaian seperlunya sesuai kenyataan yang dilakukan dengan pembuatan akta pemisahan.
+(2) Pertelaan sebagaimana dimaksud dalam ayat (1) yang berkaitan dengan satuan-satuan yang terjadi karena pemisahan rumah susun menjadi hak milik atas satuan rumah susun, mempunyai nilai perbandingan proporsional yang sama, kecuali ditentukan lain yang dipakai sebagai dasar untuk mengadakan pemisahan dan penerbitan sertifikat hak milik atas satuan rumah susun.
+(3) Akta pemisahan sebagaimana dimaksud dalam ayat (1) disahkan oleh Pemerintah Daerah dilampiri gambar, uraian, dan batas-batas sebagaimana dimaksud dalam Pasal 30 dan Pasal 31.
+(4) Akta pemisahan sebagaimana dimaksud dalam ayat (3) harus didaftarkan oleh penyelenggara pembangunan pada Kantor Agraria Kabupaten atau Kotamadya dengan melampirkan sertifikat hak atas tanah, izin layak huni, beserta warkah-warkah lainnya.
+(5) Hak milik atas satuan rumah susun terjadi sejak didaftarkannya akta pemisahan dengan dibuatnya Buku Tanah untuk setiap satuan rumah susun yang bersangkutan.
+(6) Bentuk dan tata cara pembuatan Buku Tanah dan penerbitan sertifikat hak milik atas satuan rumah susun, diatur oleh Menteri Dalam Negeri.

@@ -1,0 +1,3 @@
+# Pasal 11
+(1) Semua ruang yang dipergunakan untuk kegiatan sehari-hari harus mempunyai hubungan langsung maupun tidak langsung dengan udara luar dan pencahayaan langsung maupun tidak langsung secara alami, dalam jumlah yang cukup, sesuai dengan persyaratan yang berlaku.
+(2) Dalam hal hubungan langsung maupun tidak langsung dengan udara luar dan pencahayaan langsung maupun tidak langsung secara alami sebagaimana dimaksud dalam ayat (1) tidak mencukupi atau tidak memungkinkan, harus diusahakan adanya pertukaran udara dan pencahayaan buatan yang dapat bekerja terus menerus selama ruangan tersebut digunakan, sesuai dengan persyaratan yang berlaku.
