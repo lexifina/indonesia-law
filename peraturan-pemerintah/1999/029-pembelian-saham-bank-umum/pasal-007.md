@@ -1,0 +1,5 @@
+# Pasal 7
+(1) Apabila pihak yang membeli saham Bank tidak memenuhi persyaratan sebagai pemegang saham yang ditetapkan oleh Bank Indonesia, maka saham yang dibeli tersebut wajib dialihkan kepada pihak lain yang memenuhi persyaratan sebagai pemegang saham selambat-lambatnya dalam waktu 90 (sembilan puluh) hari sejak pemberitahuan dari Bank Indonesia kepada pembeli saham yang bersangkutan.
+(2) Apabila dalam jangka waktu sebagaimana dimaksud dalam ayat (1) pihak yang membeli saham tidak mengalihkan kepemilikan saham tersebut, maka pembeli yang bersangkutan dilarang melakukan tindakan sebagai pemegang saham Bank.
+(3) Bank yang sahamnya dibeli oleh pihak sebagaimana dimaksud dalam ayat (1), dilarang melakukan pencatatan atas pembelian saham tersebut dan atau memberikan hak-hak apapun sebagai pemegang saham kepada pembeli saham dimaksud.
+(4) Pelanggaran terhadap ketentuan sebagaimana dimaksud dalam ayat (3) dikenakan sanksi administratif oleh Bank Indonesia sebagaimana diatur dalam Pasal 52 ayat (2) Undang-undang Nomor 7 Tahun 1992 tentang Perbankan sebagaimana telah diubah dengan Undang-undang Nomor 10 Tahun 1998.
