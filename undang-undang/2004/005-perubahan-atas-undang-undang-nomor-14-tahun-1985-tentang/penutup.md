@@ -1,0 +1,10 @@
+# Penutup
+Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.
+Disahkan di Jakarta pada tanggal 15 Januari 2004
+PRESIDEN REPUBLIK INDONESIA,
+ttd.
+MEGAWATI SOEKARNOPUTRI
+Diundangkan di Jakarta pada tanggal 15 Januari 2004
+SEKRETARIS NEGARA REPUBLIK INDONESIA,
+BAMBANG KESOWO
+LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2004 NOMOR 9
