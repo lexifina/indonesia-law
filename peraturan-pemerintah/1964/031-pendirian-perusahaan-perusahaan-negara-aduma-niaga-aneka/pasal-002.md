@@ -1,0 +1,2 @@
+# Pasal 2
+(1)P.N.-P.N.1.Aduma Niaga 2.Aneka Niaga 3.Panca Niaga 4.Satya Niaga 5.Darma Niaga 6.Pembangunan Niaga adalah badan hukum yang berhak melakukan usaha-usaha berdasarkan Peraturan Pemerintah ini. (2)Dalam Peraturan Pemerintah ini yang dimaksud dengan: a."Pemerintah" ialah Presiden Republik Indonesia; b."Menteri" ialah Menteri Perdagangan; c."Perusahaan" ialah P.N.; d."Direksi" ialah Direksi Perusahaan; e."B.P.U." ialah Badan Pimpinan Umum Perusahaan Dagang Negara yang didirikan dengan Peraturan Pemerintah No. 68 tahun 1961.

@@ -1,0 +1,3 @@
+# Pasal 10
+(1)Antara anggauta Direksi tidak boleh ada hubungan keluarga sampai derajat ketiga, baik menurut garis lurus maupun garis kesamping termasuk menantu dan ipar, kecuali jika diijinkan oleh Pemerintah. Jika sesudah pengangkatan mereka masuk periparan yang terlarang itu, maka untuk dapat melanjutkan jabatannya diperlukan idzin Pemerintah. (2)Anggauta tidak boleh merangkap jabatan lain, kecuali dengan idzin Menteri.
+Tidak termasuk dalam hal ini ialah jabatan yang dipikulkan oleh Pemerintah kepadanya. (3)Anggauta Direksi tidak boleh mempunyai kepentingan pribadi, langsung atau tidak langsung pada perkumpulan/perusahaan lain yang berusaha dalam lapangan yang bertujuan mencari laba.

@@ -1,0 +1,2 @@
+# Pasal 8
+(1)Perusahaan dipimpin oleh seorang Presiden Direktur dan dibantu oleh sebanyak-banyaknya 3 (tiga) orang Direktur yang bertanggungjawab atas bidangnya masing-masing. (2)Presiden Direktur bertanggung jawab dalam tingkat pertama pada Direksi B.P.U. sesuai dengan pasal 14 dan selanjutnya kepada Menteri, dan para Direktur bertanggungjawab kepada Presiden Direktur. (3)Gaji dan penghasilan lain anggauta Direksi ditetapkan oleh Menteri dengan mengingat ketentuan yang ditetapkan dengan atau berdasarkan Peraturan Pemerintah.
