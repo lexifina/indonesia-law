@@ -1,0 +1,2 @@
+# Pasal 13
+Segala ketentuan dalam peraturan perundang-undangan yang mengatur tentang pembentukan dan perubahan batas Kecamatan dalam Wilayah Daerah Tingkat I Nusa Tenggara Timur yang tidak sesuai dengan ketentuan dalam Peraturan Pemerintah ini dinyatakan tidak berlaku.
