@@ -1,0 +1,5 @@
+# Pasal 8
+Pengalihan status sebagaimana dimaksud dalam Pasal 7 ayat (1) ditetapkan oleh:
+a. Presiden bagi yang diangkat dalam jabatan struktural Eselon I untuk menjadi Pegawai Negeri Sipil Pusat dalam pangkat Pembina Utama Muda golongan ruang IV/c sampai dengan Pembina Utama golongan ruang IV/e berdasarkan usul dari Pejabat Pembina Kepegawaian Pusat setelah mendapat pertimbangan teknis Kepala Badan Kepegawaian Negara;
+b. Pejabat Pembina Kepegawaian Pusat bagi yang diangkat dalam jabatan struktural Eselon II untuk menjadi Pegawai Negeri Sipil Pusat dalam pangkat Pembina Tingkat I golongan ruang IV/b sampai dengan Pembina Utama Muda golongan ruang IV/c setelah mendapat pertimbangan Kepala Badan Kepegawaian Negara;
+c. Pejabat Pembina Kepegawaian Daerah bagi yang diangkat dalam jabatan struktural Eselon II dan Eselon I untuk menjadi Pegawai Negeri Sipil Daerah dalam pangkat Pembina Tingkat I golongan ruang IV/b sampai dengan Pembina Utama golongan ruang IV/e setelah mendapat pertimbangan Kepala Badan Kepegawaian Negara.
