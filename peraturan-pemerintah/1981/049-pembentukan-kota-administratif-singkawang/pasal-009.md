@@ -1,0 +1,4 @@
+# Pasal 9
+(1) Struktur Organisasi Pemerintahan Wilayah Kecamatan Singkawang yang berlaku sebelum berlakunya Peraturan Pemerintah ini tetap berlaku sampai dengan waktu berlakunya Peraturan Menteri Dalam Negeri yang mengatur tentang Pola Organisasi Pemerintahan Wilayah Kota Administratif Singkawang.
+(2) Segala Peraturan Daerah dan Keputusan-keputusan Pemerintah Daerah yang berlaku bagi Pemerintahan Wilayah Kecamatan Singkawang sebelum berlakunya Peraturan Pemerintah ini tetap berlaku bagi Pemerintahan Wilayah Kota Administratif Singkawang.
+(3) Masalah-masalah yang menyangkut bidang kepegawaian, keuangan, materiil, dan lain-lain yang timbul sebagai akibat perubahan status wilayah sebagaimana dimaksud dalam Peraturan Pemerintah ini diselesaikan oleh Bupati Kepala Daerah Tingkat II Sambas atas nama Gubernur Kepala Daerah Tingkat I Kalimantan Barat.
