@@ -1,0 +1,4 @@
+# Pasal 23
+(1) Izin lepas karantina diberikan oleh dokter pelabuhan setelah dilakukan pemeriksaan-pemeriksaan dan terdapat bahwa kapal itu sehat atau kalau segala tindakan yang dianggap perlu oleh dokter pelabuhan telah selesai dilakukan.
+(2) Jika kepada suatu kapal tidak dapat diberikan izin lepas karantina, tetapi dokter pelabuhan berpendapat bahwa bahaya kemasukan serangga suatu penyakit karantina tidak seberapa membahayakan, maka dokter pelabuhan dapat memberikan izin terbatas karantina kepada kapal yang bersangkutan untuk jangka waktu yang tertentu.
+(3) Jika dalam waktu berlakunya izin lepas dan/atau izin lepas terbatas karantina timbul suatu kematian atau penyakit karena suatu penyakit karantina, izin yang dimaksud pada ayat (1)dan ayat (2) tidak berlaku lagi. Dalam hal itu kapal menuju kesuatu pelabuhan karantina untuk mendapat tindakan-tindakan karantina yang diperlukan.
