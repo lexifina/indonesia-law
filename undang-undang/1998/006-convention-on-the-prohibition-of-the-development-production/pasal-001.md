@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Convention on the Prohibition of the Development, Production, Stockpiling and Use of Chemical Weapons and on their Destruction (Konvensi tentang Pelarangan Pengembangan, Produksi, Penimbunan, dan Penggunaan Senjata Kimia serta tentang Pemusnahannya) yang salinan naskah asli beserta lampiran-lampirannya dalam bahasa Inggeris, dan terjemahannya dalam bahasa Indonesia sebagaimana terlampir merupakan bagian yang tidak terpisahkan dari Undang-undang ini.
