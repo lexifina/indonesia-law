@@ -1,0 +1,3 @@
+# Pasal 55
+(1) Dalam hal suatu piutang Dalam Penyehatan adalah merupakan bagian dari piutang yang timbul dari suatu pembiayaan secara bersama dengan bank-bank lain, BPPN dapat mewakili bank-bank tersebut untuk melakukan penagihan piutang Bank Dalam Penyehatan bersama-sama dengan piutang bank-bank tersebut terhadap Debitur, tanpa mengesampingkan kewenangan BPPN untuk melakukan upaya penagihan piutang yang merupakan bagian Bank Dalam Penyehatan sendiri.
+(2) Penagihan piutang sebagaimana dimaksud dalam ayat (1) dilakukan dengan mengeluarkan Surat Paksa dan melakukan tindakan hukum lain sesuai dengan kewenangan BPPN.
