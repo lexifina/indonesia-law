@@ -1,0 +1,44 @@
+# Pasal 3
+(1) Kecamatan Jailolo di wilayah Kabupaten Daerah Tingkat II Maluku Utara setelah dikurangi Desa-desa sebagaimana dimaksud dalam Pasal 1 ayat (2) huruf c, wilayahnya meliputi:
+1. Desa Gufasa;
+2. Desa Akeara;
+3. Desa Akediri;
+4. Desa Akejailolo;
+5. Desa Akelaha;
+6. Desa Biamaahi;
+7. Desa Bobanehena;
+8. Desa Babo;
+9. Desa Bukubaulawa;
+10. Desa Bukumatiti;
+11. Desa Dodinga;
+12. Desa Domato;
+13. Desa Galala;
+14. Desa Gamlange;
+15. Desa Gamlamo;
+16. Desa Gamlata;
+17. Desa Guaemaadu;
+18. Desa Acango;
+19. Desa Hoku-hoku Kie;
+20. Desa Idamdehe;
+21. Desa Idamdehe Gamsungi;
+22. Desa Jalan Baru;
+23. Desa Lolori;
+24. Desa Marimabati;
+25. Desa Mutui;
+26. Desa Payo;
+27. Desa Porniti;
+28. Desa Rioribati;
+29. Desa Saria;
+30. Desa Sidangoli Dehe;
+31. Desa Sidangoli Gam;
+32. Desa Soakonora;
+33. Desa Taboso;
+34. Desa Tataleka;
+35. Desa Tauro;
+36. Desa Tedeng;
+37. Desa Tewe;
+38. Desa Todowongi;
+39. Desa Toguraci;
+40. Desa Toniku;
+41. Desa Tuada;
+(2) Pusat Pemerintahan Kecamatan Jailolo sebagaimana dimaksud dalam ayat (1), berada di Desa Jailolo.
