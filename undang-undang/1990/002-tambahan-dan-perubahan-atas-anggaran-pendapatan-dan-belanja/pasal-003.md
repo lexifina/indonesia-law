@@ -1,0 +1,3 @@
+# Pasal 3
+(1) Kredit anggaran proyek-proyek pada Anggaran Pembangunan Tahun Anggaran 1989/1990 yang telah disahkan dalam Undang-undang Nomor 1 Tahun 1989 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1989/1990 yang pada akhir Tahun Anggaran 1989/1990 menunjukkan sisa yang masih diperlukan untuk penyelesaian proyek, dengan Peraturan Pemerintah dipindahkan ke Tahun Anggaran 1990/1991 menjadi kredit anggaran Tahun Anggaran 1990/1991.
+(2) Sisa-anggaran-lebih Tahun Anggaran 1989/1990 dipergunakan untuk membiayai Anggaran Belanja Tahun Anggaran 1990/1991 dan/atau Tahun-tahun Anggaran berikutnya.
