@@ -1,0 +1,7 @@
+# Pasal 3
+(1) Dengan berlakunya Peraturan Pemerintah ini, maka:
+a. Peraturan Pemerintah Nomor 50 Tahun 1998 tentang Pengalihan Kedudukan, Tugas dan Kewenangan Menteri Keuangan selaku Pemegang Saham atau Rapat Umum Pemegang Saham (RUPS) pada Perusahaan Perseroan (PERSERO) kepada Menteri Negara Pendayagunaan Badan Usaha Milik Negara (Lembaran Negara Tahun 1998 Nomor 82, Tambahan Lembaran Negara Nomor 3758);
+b. Keputusan Presiden Nomor 38 Tahun 1999 tentang Jenis dan Kriteria Perusahaan Perseroan Tertentu Yang Dapat Dikecualikan Dari Pengalihan Kedudukan, Tugas dan Kewenangan Menteri Keuangan selaku Pemegang Saham atau Rapat Umum Pemegang Saham (RUPS) kepada Menteri Negara Pendayagunaan Badan Usaha Milik Negara;
+c. Instruksi Presiden Nomor 15 Tahun 1998 tentang Pengalihan Pembinaan Terhadap Perusahaan Perseroan (PERSERO) dan Perseroan Terbatas Yang Sebagian Sahamnya Dimiliki Oleh Negara Republik Indonesia kepada Menteri Negara Pendayagunaan Badan Usaha Milik Negara;
+d. Ketentuan peraturan perundang-undangan yang bertentangan dengan Peraturan Pemerintah ini.
+(2) Segala ketentuan yang dikeluarkan oleh Menteri Keuangan atau Menteri Negara Pendayagunaan Badan Usaha Milik Negara dalam kedudukan selaku Wakil Pemerintah sebagai Rapat Umum Pemegang Saham (RUPS) atau Pemegang Saham pada PERSERO dan Perseroan Terbatas yang sebagian sahamnya dimiliki oleh Negara Republik Indonesia, tetap berlaku sepanjang tidak bertentangan dan/atau belum diganti berdasarkan Peraturan Pemerintah ini.
