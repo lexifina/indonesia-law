@@ -1,0 +1,9 @@
+# Pasal 1
+1. Kepada tenaga bangsa Asing yang didatangkan dari luar negeri dan bekerja aktip pada Pemerintah Republik Indonesia, yang karena keakhliannya dibutuhkan untuk jabatan-jabatan Negeri di Indonesia, yang akan ditunjuk kemudian oleh Perdana-Menteri, dapat diberikan tunjangan-luar biasa tiap-tiap bulan yang bebas dari pajak sebesar:
+a. Dua puluh lima perseratus dari pendapatan bersih bulanan, yang diperoleh di negeri ini, dibayarkan di Indonesia dengan mata uang Indonesia;
+b. Dua puluh perseratus, dengan maksimum R. 500,-, dari gaji-pokok bulanan, dibayarkan, di negeri asal dan dengan mata uang negeri itu, sedangkan penukaran dari mata uang Indonesia ke mata uang tersebut dilakukan menurut koers resmi dan biaya sertifikat deviden ditanggung oleh Pemerintah.
+2. Tunjangan luar biasa itu diberikan oleh Perdana Menteri atas usul Menteri atau Badan yang bersangkutan.
+3. Dengan pendapatan bersih, dimaksud gaji yang diberikan oleh Pemerintah ditambah dengan tunjangan kemahalan dan tunjangan anak dan dikurangi dengan iuran-iuran yang diwajibkan untuk dana pensiun, pajak peralihan dan delegasi-delegasi.
+4. Apabila di antara mata uang Indonesia dan sesuatu mata uang asing tidak terdapat perbandingan nilai resmi, maka penukaran dilakukan dengan memperhatikan nilai rupiah Indonesia dan mata uang asing itu terhadap rupiah Belanda, atau mata uang lainnya, yang terhadapnya nilai rupiah Indonesia dan mata uang asing itu keduanya telah ditetapkan dengan resmi.
+5. Selama belum ditetapkan peraturan-peraturan selanjutnya mengenai gaji para pegawai negeri, maka gaji sebagai termaksud dalam ayat 1 dan 2 diartikan : gaji, upah atau uang bulanan, yang diberikan berdasar atas pasal 1 surat-putusan tanggal 6 Januari 1949 No. 2 (Staatsblad 1949 No. 2).
+6. Kepada para pegawai, yang mendapat hak atas pemberian tunjangan luar biasa itu, akan diberikan gaji, jika hal ini belum dilakukan, sebagai termaksud dalam ayat 5 pasal ini.

@@ -1,0 +1,3 @@
+# Pasal 3
+1. Tenaga-tenaga bangsa Asing yang telah didatangkan dari luar negeri dan sekarang masih bekerja aktip, yang tidak dapat diberi tunjangan-luar biasa termaksud dalam pasal 1 ayat 1, akan tetapi karena kecakapannya atau pengalamannya masih dibutuhkan untuk jabatan Negeri, dapat diberikan tunjangan luar biasa tiap-tiap bulan dua puluh lima perseratus dari pendapatan bersih bulanan yang diperoleh di negeri ini, dibayarkan di Indonesia dengan mata uang Indonesia.
+2. Tunjangan luar biasa termaksud dalam pasal ini diberikan oleh Perdana Menteri atas usul Menteri atau Badan yang bersangkutan.

@@ -1,0 +1,3 @@
+# Pasal 2
+1. Untuk tenaga-tenaga bangsa Asing yang didatangkan dalam ikatan dinas untuk waktu terbatas menurut peraturan termuat dalam Bijbiad No. 15098, dan yang diberikan tunjangan luar biasa seperti dimaksudkan dalam pasal 1 ayat 1, pembayaran termaksud dalam kalimat kedua ayat 1 pasal 7 peraturan dalam Bijblad tersebut (bonus) dihapuskan.
+2. Gaji sementara dan biaya-biaya perlengkapan serta tunjangan ikatan dinas terbatas, yang diberikan kepada tenaga-tenaga termaksud dalam ayat 1 akan dibayarkan di negeri asal dengan mata uang negeri tersebut, sedangkan biaya sertifikat deviden ditanggung oleh Negeri dan penukaran dari mata uang Indonesia ke mata uang asing itu, jika perlu, akan dilakukan atas cara sebagai ditetapkan dalam ayat 4 pasal 1 Peraturan ini.
