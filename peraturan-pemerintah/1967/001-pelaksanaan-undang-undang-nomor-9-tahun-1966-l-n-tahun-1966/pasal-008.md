@@ -1,0 +1,2 @@
+# Pasal 8
+Menteri Keuangan dengan ini diberi kuasa untuk melakukan segala sesuatu, termasuk mengeluarkan peraturan-peraturan yang perlu dikeluarkan atau sebaiknya dikeluarkan dengan maksud melaksanakan kewajiban-kewajiban dan menjalankan hak-hak Pemerintah Republik Indonesia sesuai dengan Persetujuan-persetujuan Dana dan Bank dan Resolusi-resolusi dari Dewan Gubernur Dana dan Bank yang dilampirkan pada Undang-undang Nomor 9 tahun 1966 pada Pasal 2 ayat (2) sebagai Lampiran A dan Lampiran B.

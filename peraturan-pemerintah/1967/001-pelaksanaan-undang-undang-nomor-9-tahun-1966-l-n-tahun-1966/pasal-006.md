@@ -1,0 +1,3 @@
+# Pasal 6
+1. Menteri Keuangan dengan ini diberi kuasa untuk atas nama Pemerinah Republik Indonesia, mengeluarkan surat-surat perbendaharaan atau pernyataan hutang sejenis yang tidak dapat diperjualbelikan, tidak berbunga dan setiap waktu dapat ditagih sebagaimana ditetapkan dalam ayat 5 pasal III persetujuan Dana dan ayat 12 pasal V Persetujuan Bank.
+2. Semua surat perbendaharaan yang hingga kini telah dikeluarkan berdasarkan pengembalian bagian Indonesia dalam modal Bank dengan ini ditegaskan sebagai tetap berlaku dan merupakan kewajiban mengikat untuk Republik Indonesia dan yang akan digantikan dengan surat perbendaharaan baru sesuai dengan syarat-syarat persetujuan Bank sesudah Indonesia menjadi anggota lagi dari Bank.

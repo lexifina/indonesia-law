@@ -1,0 +1,2 @@
+# Pasal 7
+Ketentuan-ketentuan dalam ayat-ayat 2 sampai dengan ayat 9 Pasal II, mengenai kedudukan, kekebalan-kekebalan dan hak-hak istimewa dari Dana, dan kalimat pertama dari Ayat 2 (b) Pasal VIII Persetujuan Dana, mengenai kontrak-kontrak valuta yang bertentangan dengan peraturan-peraturan pengawasan devisa, dan ayat-ayat 2 sampai dengan ayat 9 Pasal VII dari Persetujuan Bank, mengenai kedudukan, kekebalan-kekebalan dan hak-hak istimewa Bank akan mempunyai kekuatan hukum dan pengaruh sebagai Undang-undang.

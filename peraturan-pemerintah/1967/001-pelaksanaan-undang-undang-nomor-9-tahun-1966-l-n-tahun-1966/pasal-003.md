@@ -1,0 +1,3 @@
+# Pasal 3
+1. Menteri Keuangan diberi kuasa, dengan mengadakan pinjaman atau dengan cara-cara lain yang layak, untuk mendapatkan dan membayarkan atas nama Pemerintah Republik Indonesia jumlah-jumlah yang sewaktu-waktu harus dibayar kepada Dana dan Bank menurut Persetujuan Dana dan Bank dan berdasarkan Resolusi-resolusi dari Dewan Gubernur Dana dan Bank yang dilampirkan pada Undang-undang Nomor 9 tahun 1966 pada pasal 2 ayat (2) sebagai Lampiran A dan Lampiran B.
+2. Pembayaran daripada semua jumlah yang hingga kini telah dibayarkan oleh Pemerintah Republik Indonesia kepada Bank untuk memenuhi bagiannya dalam modal Bank, dengan ini ditegaskan, sebagai pemenuhan sebagian daripada kewajiban Indonesia terhadap Bank.
