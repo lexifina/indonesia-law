@@ -1,0 +1,3 @@
+# Pasal 12
+(1) Dalam menjalankan tugasnya Badan Pengawas Bank-Bank Belanda Pusat dibantu oleh Badan Pengawas Bank-Bank Belanda Daerah, yang dibentuk di masing-masing daerah dimana ada bank-bank atau cabang bank-bank Belanda.
+(2) Badan Pengawas Bank-Bank Belanda Daerah dibentuk oleh Badan Pengawas Bank-Bank Belanda Pusat setelah mendengar Penguasa Perang Daerah yang bersangkutan dan dengan mengambil pedoman ketentuan tersebut dalam pasal 3 diatas, dengan catatan bahwa sebagai anggota badan pengawas tersebut tidak boleh ditunjuk wakil/wakil-wakil dari badan-badan/organisasi-organisasi partikelir.
