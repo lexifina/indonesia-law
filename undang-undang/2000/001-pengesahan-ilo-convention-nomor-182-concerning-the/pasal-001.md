@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan ILO Convention Nomor 182 concerning The Prohibition and Immediate Action for the Elimination of the Worst Forms of Child Labour (Konvensi ILO Nomor 182 mengenai Pelarangan dan Tindakan Segera Penghapusan Bentuk-Bentuk Pekerjaan Terburuk untuk Anak) yang naskah aslinya dalam bahasa Inggris dan terjemahannya dalam bahasa Indonesia sebagaimana terlampir merupakan bagian tidak terpisahkan dari Undang-undang ini.
