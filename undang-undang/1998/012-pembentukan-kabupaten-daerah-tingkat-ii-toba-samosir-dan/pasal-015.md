@@ -1,0 +1,2 @@
+# Pasal 15
+Semua ketentuan peraturan perundang-undangan yang saat ini berlaku bagi Kabupaten Daerah Tingkat II Tapanuli Utara tetap berlaku bagi Kabupaten Daerah Tingkat II Toba Samosir dan semua ketentuan peraturan perundang-undangan yang berlaku bagi Kabupaten Daerah Tingkat II Tapanuli Selatan tetap berlaku bagi Kabupaten Daerah Tingkat II Mandailing Natal, sebelum diubah, diganti atau dibuat berdasarkan Undang-undang ini.
