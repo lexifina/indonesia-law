@@ -1,0 +1,2 @@
+# Pasal 22
+(1). Setiap hari Pemegang Kas Daerah harus mengirimkan petikan (extra set) dari buku-kas rangkap dua kepada Sekretariat Daerah dengan melampirkan surat-surat bukti penerimaan/pengeluaran yang telah memenuhi syarat-syarat pelunasan. (2). Jika dalam pemeriksaan petikan buku-kas terdapat perbedaan-perbedaan atau hal yang tidak jelas, kepada Pemegang-Kas Daerah selekas mungkin diberi kabar.
