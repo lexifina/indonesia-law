@@ -1,0 +1,4 @@
+# Pasal 34
+(1) Pelaksanaan pengaturan tata tempat, tata upacara, dan tata penghormatan dalam acara kenegaraan atau acara resmi yang diselenggarakan oleh Lembaga Tertinggi/Tinggi Negara diatur oleh masing-masing Lembaga tersebut dengan berpedoman kepada Peraturan Pemerintah ini.
+(2) Pelaksanaan tata tempat, tata upacara dan tata penghormatan di lingkungan Angkatan Bersenjata Republik Indonesia diatur lebih lanjut oleh Panglima Angkatan Bersenjata dengan berpedoman kepada Peraturan Pemerintah ini.
+(3) Ketentuan pelaksanaan acara kenegaraan sebagaimana diatur dalam Peraturan Pemerintah ini diatur lebih lanjut oleh Menteri/Sekretaris Negara selaku Ketua Panitia Negara dengan memperhatikan serta kebiasaan yang berlaku di kalangan internasional, dan pelaksanaan ketentuan acara resmi yang diselenggarakan oleh Departemen/Instansi/Lembaga diatur oleh Menteri atau Pimpinan Lembaga/Pemerintah Daerah yang bersangkutan.
