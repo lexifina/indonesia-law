@@ -1,0 +1,2 @@
+# Pasal 1
+R. Soemantri Soerjoadiprodjo, bekas pemimpin Kantor Pembantu Kas Negara di Tuban, dibebaskan dari kewajiban untuk membayar kembali uang sebesar Rp. 29.798,45 (dua puluh sembilan ribu tujuh ratus sembilan puluh delapan & 45/100 rupiah), yaitu sisa penggantian uang sejumlah Rp. 30.218,45 yang telah ditetapkan dengan surat-keputusan Dewan Pengawas Keuangan di Bogor tanggal 27 Maret 1952 No. G. 882/52, dikurangi dengan jumlah uang penggantian yang telah diangsur oleh yang bersangkutan sebesar Rp. 420,-.
