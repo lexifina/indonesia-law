@@ -1,0 +1,3 @@
+# Pasal 23
+(1) PPAT dilarang membuat akta, apabila PPAT sendiri, suami atau isterinya, keluarganya sedarah atau semenda, dalam garis lurus tanpa pembatasan... pembatasan derajat dan dalam garis ke samping sampai derajat kedua, menjadi pihak dalam perbuatan hukum yang bersangkutan, baik dengan cara bertindak sendiri maupun melalui kuasa, atau menjadi kuasa dari pihak lain.
+(2) Di daerah kecamatan yang hanya terdapat seorang PPAT yaitu PPAT Sementara dan di wilayah desa yang Kepala Desanya ditunjuk sebagai PPAT Sementara, Wakil Camat atau Sekretaris Desa dapat membuat akta untuk keperluan pihak-pihak sebagaimana dimaksud pada ayat (1) setelah mengucapkan sumpah jabatan PPAT didepan PPAT Sementara yang bersangkutan.
