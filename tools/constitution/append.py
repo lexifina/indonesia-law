@@ -10,6 +10,10 @@
    sistem-pemerintahan.md (SISTIM PEMERINTAHAN NEGARA) and pasal-demi-pasal.md (PENJELASAN SEPASAL DEMI SEPASAL).
 2. uud-1945/notes.json: status of the Penjelasan and of the time-limited transitional rules, with sources, and one
    line about it in uud-1945/README.md.
+3. ketetapan-mpr/2003/001-.../: Ketetapan MPR No. I/MPR/2003 (review of the material and legal status of the MPRS
+   and MPR decrees of 1960-2002), named by Aturan Tambahan Pasal I. Not regenerated here: tools/constitution/tap.py
+   splits the text layer of the MPR Secretariat General edition (2011, peraturan.bpk.go.id/Download/86368/...)
+   into pembukaan.md, pasal-001..007.md and penutup.md and checks every word against it.
 Standard library only.
 """
 import argparse, hashlib, html, json, os, re, subprocess, urllib.request
