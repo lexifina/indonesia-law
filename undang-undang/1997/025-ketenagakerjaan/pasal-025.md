@@ -1,0 +1,4 @@
+# Pasal 25
+(1) Hubungan Industrial Pancasila diarahkan untuk menumbuhkembangkan hubungan yang harmonis atas dasar kemitraan yang sejajar dan terpadu diantara para pelaku dalam proses produksi barang atau jasa yang didasarkan atas nilai-nilai yang terkandung dalam sila-sila Pancasila dan Undang-Undang Dasar 1945.
+(2) Dalam melaksanakan Hubungan Industrial Pancasila setiap pekerja diarahkan untuk mempunyai sikap merasa ikut memiliki serta mengembangkan sikap memelihara dan mempertahankan kelangsungan usaha.
+(3) Dalam melaksanakan Hubungan Industrial Pancasila, setiap pengusaha mengembangkan sikap memperlakukan pekerja sebagai manusia atas dasar kemitraan yang sejajar sesuai dengan kodrat, harkat, martabat, dan harga diri, serta meningkatkan profesionalisme dan kesejahteraan pekerja beserta keluarganya.
