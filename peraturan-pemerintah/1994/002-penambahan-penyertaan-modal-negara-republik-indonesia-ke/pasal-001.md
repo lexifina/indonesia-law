@@ -1,0 +1,2 @@
+# Pasal 1
+Kekayaan Negara berupa tanah, gedung beserta fasilitas pendukung lainnya sebagaimana tercantum dalam Lampiran Peraturan Pemerintah ini yang dananya berasal dari Departemen Pariwisata, Pos dan Telekomunikasi dan sumber Anggaran Pendapatan dan Belanja Negara lainnya untuk Tahun 1991 dan Tahun 1992 yang pada saat ini digunakan oleh Perusahaan Umum (PERUM) Pos dan Giro ditetapkan menjadi tambahan penyertaan modal Negara ke dalam modal Perusahaan Umum (PERUM) Pos dan Giro.
