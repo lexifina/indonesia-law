@@ -1,0 +1,5 @@
+# Pasal 11
+(1) Apabila analisis dampak lingkungan menyimpulkan bahwa dampak negatif tidak dapat ditanggulangi berdasarkan ilmu dan teknologi atau biaya penanggulangan dampak negatif lebih besar di-bandingkan dengan hasil dampak positifnya, maka instansi yang bertanggung jawab memutuskan menolak rencana usaha atau kegiatan yang bersangkutan.
+(2) Terhadap keputusan penolakan sebagaimana dimaksud dalam ayat (1), pemrakarsa dapat mengajukan keberatan kepada pejabat yang lebih tinggi dari instansi yang bertanggung jawab dengan menyam-paikan tembusannya kepada instansi yang ditugasi mengendalikan dampak lingkungan dalam waktu selambat-lambatnya 14 (empat belas) hari sejak diterimanya keputusan penolakan.
+(3) Pejabat yang lebih tinggi dari instansi yang bertanggung jawab memberi keputusan atas pernyataan keberatan pemrakarsa sebagaimana dimaksud dalam ayat (2) setelah mendapat pertimbangan instansi yang ditugasi mengendalikan dampak lingkungan.
+(4) Keputusan sebagaimana dimaksud dalam ayat (3) diberikan selambat-lambatnya 30 (tiga puluh) hari sejak diterimanya pernyataan keberatan dan merupakan keputusan terakhir.
