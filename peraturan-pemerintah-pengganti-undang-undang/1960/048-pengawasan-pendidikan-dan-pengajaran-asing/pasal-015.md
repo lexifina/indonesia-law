@@ -1,0 +1,2 @@
+# Pasal 15
+Barangsiapa melanjutkan usaha melunaskan pendidikan dan pengajaran asing kepada para murid warga-negara Indonesia dan sesuatu sekolah asing yang ditutup atau dilarang berdasarkan Peraturan Pemerintah pengganti Undang-undang ini dipecah-pecah menjadi beberapa golongan kurang dari sepuluh orang murid, sehingga maksud Peraturan ini tidak tercapai, diancam dengan hukuman kurungan, selama-lamanya lima belas bulan atau denda sebanyak-banyaknya tujuh puluh lima ribu rupiah.

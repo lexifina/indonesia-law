@@ -1,0 +1,3 @@
+# Pasal 18
+(1) Keadaan pada bidang pendidikan dan pengajaran asing yang telah ada berdasarkan Peraturan Penguasa Perang Pusat Angkatan Darat tanggal 14 April 1958 No. Prt/Peperpu/09/1958 dan Peraturan Penguasa Perang Pusat/Kepala Staf Angkatan Laut tanggal 16 April 1958 No. Z.1/l/10 tentang Pengawasan Pengajaran Asing pada saat mulai berlakunya Peraturan Pemerintah Pengganti Undang-undang ini tetap diakui dan berlaku, selama dan sekedar tidak bertentangan dengan peraturan ini atau ditentukan lain.
+(2) Semua ketentuan atau peraturan mengenai sekolah asing yang ada dan tidak bertentangan dengan ataupun tidak terdapat dalam ketentuan Peraturan Pemerintah Pengganti Undang-undang ini tetap berlaku.

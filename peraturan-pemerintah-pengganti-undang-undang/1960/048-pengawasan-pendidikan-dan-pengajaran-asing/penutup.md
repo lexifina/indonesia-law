@@ -1,0 +1,8 @@
+# Penutup
+Agar supaya setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah Pengganti Undang-undang ini dengan penempatan dalam Lembaran-Negara Republik Indonesia.
+Ditetapkan di Jakarta pada tanggal 14 Desember 1960. Presiden Republik Indonesia,
+SUKARNO
+Diundangkan di Jakarta pada tanggal 14 Desember 1960.
+Pejabat Sekretaris Negara,
+SANTOSO
+LEMBARAN NEGARA TAHUN 1960 NOMOR 155.
