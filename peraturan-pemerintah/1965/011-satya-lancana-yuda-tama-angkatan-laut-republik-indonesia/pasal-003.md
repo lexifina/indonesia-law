@@ -1,0 +1,2 @@
+# Pasal 3
+,,Satya Lancana Yuda Tama Angkatan Laut" diberikan dengan Keputusan Presiden/Panglima Tertinggi Angkatan Perang Republik Indonesia atas usul Menteri/Panglima Angkatan Laut Republik Indonesia dan setelah mendapat pertimbangan dari Dewan Tanda-tanda Kehormatan termaksud dalam pasal 10 Undang-undang No. 4 Drt tahun 1959 tentang ketentuan-ketentuan Umum Tanda-tanda Kehormatan (Lembaran-Negara tahun 1959 No. 44).
