@@ -1,0 +1,2 @@
+# Pasal 2
+Maksud dan tujuan PERSERO sebagaimana dimaksud dalam Pasal 1 adalah untuk mengusahakan lingkungan Candi Borobudur dan Prambanan yaitu suatu jalur di sekeliling Candi Borobudur dan Prambanan yang meliputi tanah dan bangunan-bangunan diatasnya serta segala fasilitas teknis lainnya yang diperlukan untuk kepariwisataan sebagai Taman Wisata yang batas-batasnya ditetapkan sesuai dengan ketentuan peraturan perundang-undangan yang berlaku.
