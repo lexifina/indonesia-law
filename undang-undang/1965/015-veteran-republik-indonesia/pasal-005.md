@@ -1,0 +1,3 @@
+# Pasal 5
+1. Veteran Republik Indonesia adalah golongan masyarakat yang berwatak revolusioner dan demokratis serta pernah berjuang dalam kesatuan-kesatuan bersenjata dalam mempertahankan Negara Proklamasi 17 Agustus 1945, dan oleh karena itu berkewajiban tetap melanjutkan perjuangan anti-imperialisme, kolonialisme, kapitalisme dan feodalisme menuju pelaksanaan Amanat Penderitaan Rakyat, yaitu Sosialisme Indonesia berdasarkan Pancasila.
+2. Veteran Republik Indonesia adalah golongan masyarakat yang pernah berjuang dalam kesatuan-kesatuan bersenjata dan oleh karena itu berkewajiban berusaha untuk menjadikan dirinya unsur masyarakat yang aktip dalam melaksanakan pertahanan rakyat dan program pembangunan Nasional.

@@ -1,0 +1,4 @@
+# Pasal 9
+1. Seseorang Veteran Republik Indonesia yang berhubung dengan peri kehidupannya ternyata membutuhkan bantuan, harus diberi bantuan menurut ketentuan yang ditetapkan dengan keputusan Presiden yang mengatur cara pemberian serta bentuk bantuan bagi Veteran Republik Indonesia.
+2. Warakawuri dan anak-anak yatim-piatu dati Veteran Republik Indonesia yang gugur sewaktu ia masih bertugas dalam lingkungan kesatuan seperti tersebut dalam pasal 1, diberi tunjangan menurut ketentuan-ketentuan yang ditetapkan dalam keputusan Presiden.
+3. Seseorang Veteran Republik Indonesia serta keluarganya, yang ternyata harus mengadakan bantuan menurut ayat 1 pasal ini diberi pertolongan dokter/perawatan menurut peraturan tentang pertolongan dokter/perawatan yang berlaku bagi pegawai, negeri yang dipensiunkan.

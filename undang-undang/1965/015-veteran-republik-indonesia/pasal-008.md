@@ -1,0 +1,3 @@
+# Pasal 8
+1. Jika seseorang Veteran Republik Indonesia itu pegawai negeri atau menjadi pegawai negeri, maka waktu selama ia turut dalam kesatuan-kesatuan seperti tersebut dalam pasal 1 dihitung sebagai masa kerja apabila ia termasuk Veteran Pembela Kemerdekaan sedangkan apabila ia termasuk Veteran Pejuang Kemerdekaan dihitung 2 kali lipat sebagai masa kerja penuh dan untuk perhitungkan pensiun.
+2. Seseorang Veteran Republik Indonesia, apabila ia pegawai negeri atau buruh Swasta harus diterima kembali dalam lapangan pekerjaannya semula dengan tidak dirugikan hak-haknya setelah menjelaskan tugasnya.
