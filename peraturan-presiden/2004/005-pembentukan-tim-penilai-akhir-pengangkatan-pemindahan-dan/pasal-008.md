@@ -1,0 +1,2 @@
+# Pasal 8
+Sebelum terbentuknya Komisi Kepegawaian Negara sesuai dengan ketentuan peraturan perundang-undangan yang berlaku, Tim Penilai Akhir melakukan tugas penilaian sesuai dengan tugas Badan Pertimbangan Jabatan Tingkat Nasional yang ditetapkan berdasarkan Keputusan Presiden Nomor 47 Tahun 1994 tentang Badan Pertimbangan Jabatan Tingkat Nasional sebagaimana telah diubah dengan Keputusan Presiden Nomor 51 Tahun 1998.
