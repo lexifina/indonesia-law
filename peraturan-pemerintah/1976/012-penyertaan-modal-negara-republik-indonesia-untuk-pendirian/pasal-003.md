@@ -1,0 +1,7 @@
+# Pasal 3
+(1) Modal PERSERO yang ditempatkan dan disetor pada saat pendiriannya seluruhnya merupakan penyertaan Negara Republik Indonesia sebagai kekayaan Negara yang dipisahkan, ialah :
+a. bagian kekayaan Negara yang semula berada dibawah pengurusan dan penguasaan Lembaga Industri Penerbangan Nurtanio pada Departemen Pertahanan-Keamanan sebagaimana dimaksud dalam Surat Keputusan Menteri/Panglima Angkatan Udara Nomor 76 Tahun 1966 tanggal 26 Juli 1966 berhubungan dengan Surat Keputusan Menteri/Kepala Staf Angkatan Udara Nomor 488 Tahun 1960 tanggal 1 Agustus 1960 sesuai dengan keadaannya pada tanggal 31 Januari 1976; seperti tercantum dalam Lampiran I Peraturan Pemerintah ini;
+b. bagian kekayaan PERTAMINA yang semula disediakan untuk pembangunan industri pesawat terbang dalam lingkungan PERTAMINA, dan yang telah diserahkan kepada Negara sesuai dengan keadaannya pada tanggal 31 Januari 1976; seperti tercantum dalam Lampiran 11 Peraturan Pemerintah ini.
+(2) Nilai dari kekayaan tersebut pada ayat ( 1) sebagaimana yang akan dipergunakan sebagai penyertaan Negara dalam modal saham PERSERO serta besarnya modal dasar dari PERSERO ditetapkan oleh Menteri Keuangan dengan memperhatikan peraturan perundang-undangan yang berlaku.
+(3) Ketentuan-ketentuan lain mengenai permodalan PERSERO
+ditentukan dalam Anggaran Dasarnya, termasuk ketentuan mengenai modal dasar PERSERO yang terbagi-bagi atas saham sesuai dengan ketentuan Pasal I Peraturan Pemerintah Nomor 24 Tahun 1972.
