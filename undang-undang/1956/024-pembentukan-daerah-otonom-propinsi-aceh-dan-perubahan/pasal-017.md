@@ -1,0 +1,2 @@
+# Pasal 17
+Semua peraturan daerah termasuk pula "Keuren en reglementen van politie" sebagai dimaksud dalam Staatsblad 1938 No. 618 jo. Staatsblad 1938 No. 652 yang masih belum diubah, ditambah atau diganti oleh Propinsi Sumatera Utara (lama) dan yang masih berlaku sampai saat mulai berlakunya undang-undang ini, sepanjang peraturan-peraturan dimaksud mengatur hal-hal yang berdasarkan undang-undang ini termasuk tugas kewajiban Propinsi, berlaku terus dalam daerah hukumnya semula sebagai peraturan daerah Propinsi dan dapat dicabut, ditambah atau diubah oleh Propinsi.

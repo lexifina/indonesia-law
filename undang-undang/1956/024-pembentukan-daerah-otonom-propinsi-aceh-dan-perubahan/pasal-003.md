@@ -1,0 +1,4 @@
+# Pasal 3
+(1) Dewan Perwakilan Rakyat Daerah Propinsi Aceh dari Propinsi Sumatera-Utara masing-masing terdiri dari 30 anggota, dengan ketentuan, bahwa apabila pada waktu diadakan pemilihan anggota-anggota Dewan Perwakilan Rakyat Daerah Propinsi ternyata banyaknya jumlah anggota tersebut tidak lagi seimbang dengan banyaknya penduduk dalam Propinsi, maka atas usul Dewan Perwakilan Rakyat Daerah Propinsi yang bersangkutan jumlah tersebut dengan Keputusan Menteri Dalam Negeri dapat diubah.
+(2) Jumlah anggota Dewan Pemerintah Daerah Propinsi Aceh dan Propinsi Sumatera-Utara masing-masing terdiri sekurang-kurangnya dari 3 dan sebanyak-banyaknya dari 5 orang, dengan ketentuan bahwa dalam jumlah tersebut tidak termasuk Kepala Daerah Propinsi, yang menjabat Ketua merangkap anggota Dewan Pemerintah Daerah Propinsi.
+Tentang Urusan Rumah Tangga Propinsi

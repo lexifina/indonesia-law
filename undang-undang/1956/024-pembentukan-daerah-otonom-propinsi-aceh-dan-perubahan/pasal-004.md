@@ -1,0 +1,5 @@
+# Pasal 4
+(1) Pemerintah Daerah Propinsi mengatur dan mengurus hal-hal yang dahulu diserahkan kepada Pemerintah daerah Propinsi Sumatera-Utara (lama) menurut ketentuan-ketentuan dalam Peraturan-peraturan Pemerintah tentang pelaksanaan penyerahan urusan-urusan dari Pemerintah Pusat kepada pemerintah daerah Propinsi Sumatera-Utara (lama) yang kini masih berlaku, dengan ketentuan bahwa dimana dalam Peraturan-peraturan Pemerintah itu masih disebut "Propinsi" atau "Propinsi Sumatera-Utara" harus diartikan "Propinsi Aceh" atau "Propinsi Sumatera Utara" (baru).
+(2) Ketentuan-ketentuan dalam Peraturan-peraturan Pemerintah tersebut dalam ayat 1 di atas dapat diubah pula dengan Peraturan Pemerintah.
+(3) Hal-hal lain yang masih dikuasai oleh Pemerintah Pusat dan yang dipandang sebagai tugas-tugas yang termasuk urusan rumah-tangga dan kewajiban Propinsi pada waktunya dapat diatur dalam Peraturan Pemerintah untuk diserahkan kepada Propinsi sebagai urusan rumah-tangga dan kewajiban Propinsi.
+Tentang hal penguburan mayat.

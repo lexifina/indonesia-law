@@ -1,0 +1,4 @@
+# Pasal 11
+(1) Dalam hutan-hutan yang tidak ditunjuk oleh Menteri Pertanian, sebagai hutan-hutan yang dipertahankan untuk kepentingan tata-air dan pemeliharaan tanah, Pemerintah Daerah Propinsi menjalankan kewenangan, hak, tugas dan kewajiban tentang pemberian izin menebang kayu hutan dan memungut lain-lain hasil hutan, yang dahulu dijalankan oleh "Hoofdvan Gewestelik Bestuur" berdasarkan peraturan dalam Bijblad 6075, sebagaimana bunyinya setelah diubah dan ditambah, terakhir dengan Bijblad 14432, dan hak, kewenangan, tugas dan kewajiban Hoofd van Gewestelijk Bestuur menurut peraturan dalam Lembaran-Negara 1927 No. 283.
+(2) Dalam menjalankan kewenangan, hak, tugas dan kewajiban termaksud dalam ayat 1 Pemerintah Daerah mengindahkan petunjuk-petunjuk Menteri Pertanian, baik petunjuk yang bersifat teknis kehutanan, maupun petunjuk tentang teknik penjualan hasil hutan.
+Tentang hal pembikinan dan penjualan es dan barang-barang cair yang mengandung zat arang.
