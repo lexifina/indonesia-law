@@ -1,0 +1,10 @@
+# Pasal 63
+(1) Pemerintah mengenakan sanksi administratif atas pelanggaran terhadap ketentuan-ketentuan sebagaimana dimaksud dalam Pasal 11 ayat (3); Pasal 12 ayat (1); Pasal 12 ayat (2); Pasal 13 ayat (1); Pasal 13 ayat (2); Pasal 13 ayat (3), Pasal 14; Pasal 16 ayat (3); Pasal 17 ayat (4) Pasal 17 ayat (5); Pasal 22 ayat (1), jo. Pasal 11 ayat (3); Pasal 22 ayat (1), jo. Pasal 12 ayat (1); Pasal 22 (1), jo. Pasal 12 ayat (2); Pasal 22 ayat (1), jo. Pasal 13 ayat (1); Pasal 22 ayat (1), jo. Pasal 13 ayat (2); Pasal 22 ayat (1), jo. Pasal 13 ayat (3); Pasal 22 ayat (1), jo. Pasal 14; Pasal 22 ayat (1), jo. Pasal 17 ayat (4); Pasal 22 ayat (1), jo. Pasal 17 ayat (5); Pasal 22 ayat (2); Pasal 23 ayat (1); Pasal 23 ayat (3); Pasal 24 ayat (1); Pasal 24 ayat (2); Pasal 25; Pasal 27 ayat (3); Pasal 27 (4); Pasal 27 ayat (6); Pasal 30 ayat (3); Pasal 31 ayat (1); Pasal 32 ayat (1); Pasal 32 ayat (2); Pasal 32 ayat (4); Pasal 32 ayat (5); Pasal 33; Pasal 34 ayat (3); Pasal 34 ayat (4); Pasal 34 ayat (5); Pasal 35 ayat (1); Pasal 35 ayat (3); Pasal 38 ayat (2); Pasal 39 ayat (1); Pasal 39 ayat (2); Pasal 40 ayat (2); Pasal 40 ayat (3); Pasal 40 ayat (4); Pasal 42 ayat (1); Pasal 42 ayat (7); Pasal 42 ayat (8); Pasal 43; Pasal 46 ayat (1); Pasal 46 ayat (2); Pasal 47 ayat (5); Pasal 48 ayat (1); Pasal 48 ayat (2); Pasal 50 ayat (2) huruf b; Pasal 51 ayat (1); Pasal 51 ayat (2); Pasal 52 ayat (1); Pasal 52 ayat (2); Pasal 52 ayat (1); atau Pasal 58 ayat (1) Undang-undang ini serta peraturan pelaksanaannya.
+(2) Sanksi administratif sebagaimana dimaksud dalam ayat (1), dapat berupa:
+a. peringatan tertulis;
+b. pembatasan pelayanan administrasi tertentu;
+c. pembatasan kegiatan siaran;
+d. pembekuan kegiatan siaran untuk waktu tertentu;
+e. pencabutan izin penyelenggara penyiaran.
+(3) Dalam pengenaan sanksi administratif sebagaimana dimaksud dalam ayat (2) huruf b, huruf c, huruf d, dan huruf e, Pemerintah memperhatikan pertimbangan BP3N.
+(4) Ketentuan lebih lanjut mengenai sanksi administratif sebagaimana dimaksud dalam ayat (1) dan ayat (2), ditetapkan dengan Peraturan Pemerintah.
