@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penambahan penyertaan modal Negara Republik Indonesia sebagaimana dimaksud dalam Pasal 1 berupa Unit Pabrik Gula Cot Girek beserta lahannya yang telah dikonversi dari tanaman tebu menjadi tanaman kelapa sawit, dan berasal dari pemisahan sebagian kekayaan Negara yang pada saat ini telah berada di bawah pengelolaan Perusahaan Perseroan (PERSERO) PT. Perkebunan IX.
+(2) Besarnya nilai penambahan penyertaan modal Negara Republik Indonesia ke dalam modal saham Perusahaan Perseroan (PERSERO) PT. Perkebunan IX sebagaimana dimaksud dalam ayat (1) ditetapkan oleh Menteri Kuangan berdasarkan perhitungan yang dilakukan bersama Departemen Keuangan dan Departemen Pertanian.
