@@ -1,0 +1,3 @@
+# Pasal 5
+(1) Dalam hal barang-barang jenis golongan barang 111, di- ekspor dalam rangka pendirian Proyek-proyek BERDIKARI maka Presidium Kabinet Dwikora Republik Indonesia, setelah mendengar Menteri yang bersangkutan, dapat menetapkan pemberian Bonus Ekspor yang jumlahnya lebih besar daripada 50% yang khususnya akan dipergunakan untuk membiayai proyek-proyek BERDIKARI yang bersangkutan.
+(2) Yang dimaksudkan dengan proyek-proyek BERDIKARI adalah proyek-proyek yang dalam waktu yang singkat akan menambah penerimaan devisa negara dan/atau menimbulkan penghematan pemakaian devisa tanpa merupakan beban atas sumber-sumber yang tradisionil dari Dana Devisa.
