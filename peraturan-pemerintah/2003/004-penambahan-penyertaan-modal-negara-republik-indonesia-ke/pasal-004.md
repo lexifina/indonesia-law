@@ -1,0 +1,2 @@
+# Pasal 4
+Pelaksanaan penambahan penyertaan modal Negara Republik Indonesia ke dalam modal saham Perusahaan Perseroan (PERSERO) PT Jaminan Sosial Tenaga Kerja sebagaimana dimaksud dalam Pasal 1, dilakukan menurut ketentuan Undang-undang Nomor 1 Tahun 1995 tentang Perseroan Terbatas dengan memperhatikan ketentuan-ketentuan yang tercantum dalam Peraturan Pemerintah Nomor 12 Tahun 1998 sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 45 Tahun 2001 dan Peraturan Pemerintah Nomor 64 Tahun 2001 serta peraturan perundang-undangan lainnya yang berlaku.
