@@ -1,0 +1,6 @@
+# Pasal 37
+Dikecualikan dari ujian dinas :
+a. Pegawai Negeri Sipil yang memperoleh kenaikan pangkat istimewa dalam pangkat yang setingkat lebih tinggi dari Juru Tingkat I golongan ruang I/d, Pengatur Tingkat I golongan ruang II/d, dan Penata Tingkat I golongan.ruang III/d;
+b. Pegawai Negeri Sipil yang telah lulus dari pendidikan/latihan jabatan tertentu yang ditetapkan oleh Menteri yang bertanggungjawab dalam bidang penertiban dan penyempurnaan Aparatur Negara;
+c. Pegawai Negeri Sipil yang telah memiliki Ijazah Sarjana, Ijazah Dokter, Ijazah Apoteker, Ijasah Pasca Sarjana, Ijazah Spesialis I, atau Akta IV untuk kenaikan pangkat dari Pengatur Tingkat I golongan ruang II/d menjadi Penata Muda golongan ruang III/a;
+d. Pegawai Negeri Sipil yang Memiliki Surat Tanda Tamat Belajar Sekolah Menengah Umum Tingkat Atas, Surat Tanda Tamat Belajar Sekolah Menengah Kejuruan Tingkat Atas Non Guru 3 Tahun, Ijazah Diploma I, Surat Tanda Tamat Belajar Sekolah Menengah Kejuruan Tingkat Atas. Non Guru 4 Tahun, Surat Tanda Tamat Belajar Sekolah Menengah Kejuruan Tingkat Atas Guru 3 Tahun, atau Akta I untuk kenaikan pangkat dari pangkat Juru Tingkat I golongan ruang I/d menjadi Pengatur Muda golongan ruang II/a.
