@@ -1,0 +1,3 @@
+# Pasal 1
+Pasal 4 ayat (1) Peraturan Pemerintah Nomor 8 tahun 1952 (Lembaran Negara Nomor 13 tahun 1952) diubah sehingga berbunyi sebagai berikut:
+(1) Kepada Pegawai Negeri yang diberhentikan untuk sementara waktu dari pekerjaannya menurut Pasal 3 ayat (2) dan kepada Pegawai Negeri yang diberhentikan dari jabatan Negeri atau dari pekerjaannya menurut pasal 3 ayat (3) dan (4) dari peraturan ini, mulai bulan berikutnya ia diberhentikan, diberikan bagian gaji sebesar 50% dari gaji pokok yang terakhir akan tetapi paling rendah Rp. 45,- (empat puluh lima rupiah) dan paling tinggi Rp. 450,-(empat ratus lima puluh rupiah) sebulan.
