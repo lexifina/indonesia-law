@@ -1,0 +1,3 @@
+# Pasal 22
+(1)Dari laba rugi bersih yang telah disahkan menurut pasal 21, disisihkan untuk: a.dana pembangunan semesta sebesar 55%, b.untuk cadangan umum sebesar 20% sampai jumlah tersebut mencapai jumlah dua kali modal perusahaan, c.ganti rugi sebesar 3%, d.sisanya dipisahkan untuk sumbangan dana pensiun dan sokongan pegawai, sosial dan pendidikan, jasa produksi, yang jumlah persentasenya masing-masing akan diteapkan oleh Pemerintah. (2)Penggunaan laba untuk cadangan umum dan ganti rugi bilamana telah tercapai tujuannya dapat dialihkan kepada penggunaan lain dengan Peraturan Pemerintah. (3)Cara mengurus dan menggunakan dana penyusutan dan cadangan tujuan dimaksud pada pasal 18 ayat (2) Undang-undang No. 19 Prp tahun 1960 ditentukan dengan Peraturan Menteri.
+Pembubaran.
