@@ -1,0 +1,2 @@
+# Pasal 3
+Dengan tidak mengurangi yang tersebut dalam pasal 4, kepada pemilik-pemilik saham De Javasche Bank N.V., yang sahamnya menurut pasal 2 tersebut di atas dicabut haknya, diberi pengganti kerugian sebesar 120% dari harga nominal sahamnya dalam mata-uang Belanda atau terhadap Warga Negara Indonesia, yang menurut peraturan devisen berkedudukan di Indonesia, 360% dari harga tersebut dalam mata-uang Indonesia.
