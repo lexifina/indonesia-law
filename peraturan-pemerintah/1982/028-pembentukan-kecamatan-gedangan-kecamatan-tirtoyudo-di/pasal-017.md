@@ -1,0 +1,2 @@
+# Pasal 17
+Setiap perubahan Desa/Kelurahan sebagaimana dimaksud dalam Pasal 1, Pasal 2, Pasal 3, Pasal 4, Pasal 5, Pasal 6, Pasal 7, Pasal 8, Pasal 9, Pasal 10 Pasal 11, Pasal 12, Pasal 13, Pasal 14, dan Pasal 15 Peraturan Pemerintah ini, baik karena pemekaran, penggabungan, penghapusan, perubahan nama, dan batas-batas desa/kelurahan sepanjang tidak mengakibatkan perubahan batas-batas wilayah kecamatan, ditetapkan oleh Menteri Dalam Negeri.
