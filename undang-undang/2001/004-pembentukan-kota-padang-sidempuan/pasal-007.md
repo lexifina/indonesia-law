@@ -1,0 +1,3 @@
+# Pasal 7
+(1) Dengan terbentuknya Kota Padang Sidempuan, Pemerintah Kota Padang Sidempuan menetapkan Rencana Tata Ruang Wilayah Kota Padang Sidempuan sesuai dengan peraturan perundang-undangan.
+(2) Penetapan Rencana Tata Ruang Wilayah Kota Padang Sidempuan sebagaimana dimaksud pada ayat (1) dilakukan secara terpadu dan tidak terpisahkan dari Tata Ruang Wilayah Nasional, Provinsi, dan Kabupaten/Kota di sekitarnya. BAB III …
