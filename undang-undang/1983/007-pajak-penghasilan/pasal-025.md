@@ -1,0 +1,4 @@
+# Pasal 25
+(1) Besarnya angsuran pajak dalam tahun berjalan yang harus dibayar sendiri oleh Wajib Pajak untuk setiap masa pajak, adalah sebesar pajak yang terhutang pada tahun pajak yang lalu dikurangi dengan pemotongan dan pemungutan pajak serta pajak yang dibayar atau terhutang di luar negeri sebagaimana dimaksud masing-masing dalam Pasal 21, Pasal 22, Pasal 23, dan Pasal 24, dibagi dengan banyaknya masa pajak.
+(2) Yang dimaksud dengan pajak yang terhutang dalam ayat (1) adalah pajak menurut Surat Pemberitahuan Tahunan terakhir, kecuali apabila pajak yang ditetapkan terakhir oleh Direktur Jenderal Pajak jumlahnya lebih besar.
+(3) Besarnya angsuran pajak dalam tahun berjalan yang harus dibayar sendiri oleh Wajib Pajak tertentu untuk setiap masa pajak diatur lebih lanjut dengan Peraturan Pemerintah.

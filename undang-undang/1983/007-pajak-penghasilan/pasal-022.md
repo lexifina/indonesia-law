@@ -1,0 +1,3 @@
+# Pasal 22
+(1) Menteri Keuangan dapat menetapkan badan-badan tertentu untuk memungut pajak dari Wajib Pajak yang melakukan kegiatan usaha di bidang impor atau kegiatan usaha di bidang lain yang memperoleh pembayaran untuk barang dan jasa dari Belanja Negara.
+(2) Dasar pemungutan dan besarnya pungutan ditetapkan dengan Keputusan Menteri Keuangan berdasarkan pertimbangan, bahwa jumlah pungutan itu diperkirakan mendekati jumlah pajak yang terhutang atas penghasilan dari kegiatan usaha yang bersangkutan. Pasal 23 …
