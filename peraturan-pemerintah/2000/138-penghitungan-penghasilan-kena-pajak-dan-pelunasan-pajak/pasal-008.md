@@ -1,0 +1,5 @@
+# Pasal 8
+(1) Pemotongan Pajak Penghasilan oleh pihak-pihak sebagaimana dimaksud dalam Pasal 21 ayat (1) Undang-undang Pajak Penghasilan terutang pada akhir bulan dilakukannya pembayaran atau pada akhir bulan terutangnya penghasilan yang bersangkutan, tergantung peristiwa yang terjadi terlebih dahulu.
+(2) Pemungutan Pajak Penghasilan oleh pihak-pihak sebagaimana dimaksud dalam Pasal 22 ayat (1) Undang-undang Pajak Penghasilan, terutang pada saat pembayaran, kecuali ditetapkan lain oleh Menteri Keuangan.
+(3) Pemotongan Pajak Penghasilan oleh pihak-pihak sebagaimana dimaksud dalam Pasal 23 Undang-undang Pajak Penghasilan, terutang pada akhir bulan dilakukannya pembayaran atau akhir bulan terutangnya penghasilan yang bersangkutan, tergantung peristiwa yang terjadi terlebih dahulu.
+(4) Pemotongan Pajak Penghasilan atas penghasilan sebagaimana dimaksud dalam Pasal 26 ayat (1) dan ayat (2) Undang-undang Pajak Penghasilan, terutang pada akhir bulan dilakukannya pembayaran atau akhir bulan terutangnya penghasilan yang bersangkutan, tergantung peristiwa yang terjadi terlebih dahulu. Pasal 9 …
