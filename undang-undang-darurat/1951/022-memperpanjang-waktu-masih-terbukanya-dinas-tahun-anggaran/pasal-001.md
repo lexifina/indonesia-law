@@ -1,0 +1,2 @@
+# Pasal 1
+Menyimpang dari ayat terakhir dari pasal 11 "Indische Comptabiliteitswet" (Staatsblad 1925 No. 448 sebagaimana diubah dengan Staatsblad 1935 No. 1), menetapkan, bahwa terhadap anggaran belanja buat tahun 1950, dinas masih terbuka sampai tanggal 1 Januari dari tahun kedua yang berikut pada tahun dinas untuk menyelesaikan segala sesuatu yang berhubungan dengan menjalankan penerimaan-penerimaan, penglunasan dan pembayaran pengeluaran-pengeluaran.
