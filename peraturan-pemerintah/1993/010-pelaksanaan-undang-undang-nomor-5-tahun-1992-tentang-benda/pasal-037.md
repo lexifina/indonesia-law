@@ -1,0 +1,3 @@
+# Pasal 37
+(1) Terhadap benda cagar budaya yang masih dimanfaatkan untuk kepentingan agama, masyarakat dapat tetap melakukan pemanfaatan dan pemeliharaan sesuai dengan fungsinya.
+(2) Pemanfaatan dan pemeliharaan sebagaimana dimaksud dalam ayat (1) dilakukan dengan tetap memperhatikan kelestarian benda cagar budaya. Pasal 38…

@@ -1,0 +1,2 @@
+# Pasal 46
+Pada saat berlakunya Peraturan Pemerintah ini semua ketentuan yang mengatur penguasaan, pemilikan, pendaftaran, pengalihan, penemuan, pencarian, perlindungan, pemeliharaan, pemanfaatan, pembinaan, dan pengawasan benda cagar budaya, benda yang diduga benda cagar budaya atau situs, dan ketentuan pencarian benda berharga masih tetap berlaku sepanjang tidak bertentangan atau belum diganti berdasarkan Peraturan Pemerintah ini.
