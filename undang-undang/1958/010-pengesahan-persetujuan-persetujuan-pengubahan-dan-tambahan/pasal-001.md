@@ -1,0 +1,2 @@
+# Pasal 1
+Persetujuan perubahan yang dibuat antara Republik Indonesia dengan Export-Import Bank of Washington tertanggal 21 Juni 1956 dan persetujuan-persetujuan perubahan dan tambahan yang dibuat antara Republik Indonesia dengan Export-Import Bank of Washington tertanggal 23 Agustus 1956, tertanggal 17 Desember 1956 dan 3 Mei 1957 yang disertakan sebagai lampiran-lampiran pada undang-undang ini, dengan ini disahkan.
