@@ -1,0 +1,2 @@
+# Pasal 2
+Dengan ketentuan-ketentuan dalam Peraturan Pemerintah Pengganti Undang-undang ini maka nilai mata uang asing terhadap rupiah sebagaimana ditetapkan dalam Peraturan Pemerintah No. 43 tahun 1959 (Lembaran-Negara 1959 No. 93) tentang Penetapan Mata Uang Rupiah, selanjutnya disebut kurs dasar rupiah, dipergunakan untuk semua transaksi-transaksi devisen, baik dalam sektor ekspor dan impor maupun jasa-jasa.
