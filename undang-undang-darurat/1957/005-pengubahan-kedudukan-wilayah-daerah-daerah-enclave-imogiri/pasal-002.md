@@ -1,0 +1,2 @@
+# Pasal 2
+Pada waktu mulai berlakunya Undang-undang Darurat ini peraturan-perturan Daerah dari Daerah Istimewa Yogyakarta dan Daerah-daerah otonom tingkat II yang bersangkutan, apabila oleh Dewan Pemerintah Daerah yang bersangkutan tidak dinyatakan sebaliknya, berlaku di dalam wilayah Imogiri, Kota Gede dan Ngawen dimaksud dalam Pasal 1, dan pada waktu itu peraturan-peraturan lama bagi wilayah itu yang mengatur hal-hal yang sama, tidak berlaku lagi.
