@@ -1,0 +1,3 @@
+# Pasal 3
+(1) Pejabat yang menerima permohonan pendaftaran Jaminan Fidusia memeriksa kelengkapan persyaratan permohonan pendaftaran Jaminan Fidusia.
+(2) Dalam hal kelengkapan persyaratan permohonan pendaftaran Jaminan Fidusia tidak lengkap, Pejabat harus langsung mengembalikan berkas permohonan tersebut kepada pemohon untuk dilengkaspi. Pasal 4 …
