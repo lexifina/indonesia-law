@@ -1,0 +1,13 @@
+# Penutup
+Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-undang ini dengan penempatannya dalam Lembaran Negara
+Disahkan di Jakarta pada tanggal 7 Mei 1997
+PRESIDEN REPUBLIK INDONESIA
+ttd.
+SOEHARTO
+Diundangkan di Jakarta pada tanggal 7 Mei 1997
+MENTERI NEGARA SEKRETARIS NEGARA
+REPUBLIK INDONESIA
+ttd.
+MOERDIONO
+PENJELASAN
+ATAS
