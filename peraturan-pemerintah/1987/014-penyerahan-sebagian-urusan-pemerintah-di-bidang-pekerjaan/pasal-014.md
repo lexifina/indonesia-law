@@ -1,0 +1,2 @@
+# Pasal 14
+Dengan ditetapkannya Peraturan Pemerintah ini, maka Peraturan Pemerintah Nomor 18 Tahun 1953 tentang Pelaksanaan Penyerahan Sebagian dari Urusan Pemerintah Pusat mengenai Pekerjaan Umum kepada Propinsi-propinsi dan penegasan urusan mengenai Pekerjaan Umum dari Daerah-daerah Otonom Kabupaten, Kota Besar dan Kota Kecil di Jawa (Lembaran Negara Tahun 1953 Nomor 31, Tambahan Lembaran Negara Nomor 395) dinyatakan tidak berlaku lagi.
