@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam menentukan kebijaksanaan penguasaan dalam keadaan Bahaya didaerah, Penguasa Keadaan Bahaya didaerah, baik Penguasa Darurat Sipil Daerah, Penguasa Darurat Militer Daerah, maupun Penguasa Perang Daerah, masing-masing dibantu oleh Badan Pembantu sebagaimana yang dmaksudkan masing-masing berturut-turut dalam pasal 4 ayat (2), pasal 5 ayat (2) dan pasal 6 ayat (2) Peraturan Pemerintah Pengganti Undang-undang No. 23 tahun 1959.
