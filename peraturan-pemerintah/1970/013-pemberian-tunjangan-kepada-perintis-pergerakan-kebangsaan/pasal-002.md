@@ -1,0 +1,2 @@
+# Pasal 2
+Besarnya tunjangan pokok tersebut dalam pasal 1 Peraturan Pemerintah ini ditetapkan sedikit-dikitnya Rp. 1000,- (seribu rupiah) dan sebanyak-banyaknya Rp. 2.500,- (dua ribu lima ratus rupiah) sebulan, ditambah dengan tunjangan lain sesuai dengan ketentuan yang berlaku terhadapnya, dengan ketentuan bahwa jumlah bersih seluruh tunjangan yang diterimanya ditetapkan sedikit-dikitnya Rp. 2.500,- (dua ribu lima ratus rupiah).
