@@ -1,0 +1,4 @@
+# Pasal 16
+(1) Dalam hal Badan Usaha melakukan kegiatan usaha Pengolahan dengan kegiatan pengangkutan, penyimpanan, dan/atau niaga sebagai kelanjutan kegiatan usaha Pengolahannya, maka kepada Badan Usaha hanya diwajibkan mempunyai Izin Usaha Pengolahan.
+(2) Dalam hal Badan Usaha sebagaimana dimaksud dalam ayat (1) melakukan kegiatan usaha niaga umum wajib mendapatkan Izin Usaha Niaga Umum (Wholesale) terlebih dahulu.
+(3) Dalam hal Badan Usaha melakukan kegiatan usaha Pengolahan dengan kegiatan usaha pengangkutan, penyimpanan, dan niaga tidak sebagai kelanjutan kegiatan usaha Pengolahannya, maka kepada Badan Usaha wajib mempunyai Izin Usaha Pengolahan, Izin Usaha Pengangkutan, Izin Usaha Penyimpanan, dan Izin Usaha Niaga Umum (Wholesale) atau Izin Usaha Niaga Terbatas (Trading) secara terpisah.

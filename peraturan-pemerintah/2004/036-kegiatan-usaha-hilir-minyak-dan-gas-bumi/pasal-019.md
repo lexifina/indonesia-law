@@ -1,0 +1,3 @@
+# Pasal 19
+(1) Dalam hal Badan Usaha melakukan kegiatan usaha Niaga dengan kegiatan penyimpanan, dan/atau pengangkutan sebagai penunjang kegiatan usaha Niaganya, maka kepada Badan Usaha diberikan Izin Usaha Niaga dan tidak diperlukan Izin Usaha Penyimpanan dan/atau Izin Usaha Pengangkutan.
+(2) Dalam hal Badan Usaha melakukan kegiatan usaha Niaga dengan kegiatan penyimpanan, dan/atau pengangkutan tidak sebagai penunjang kegiatan usaha Niaganya, maka kepada Badan Usaha wajib memperoleh Izin Usaha Niaga Umum (Wholesale) atau Izin Usaha Niaga Terbatas (Trading), Izin Usaha Penyimpanan, dan/atau Izin Usaha Pengangkutan secara terpisah.
