@@ -1,0 +1,3 @@
+# Pasal 47
+(1) Besarnya pokok Pajak Restoran yang terutang dihitung dengan cara mengalikan tarif sebagaimana dimaksud dalam Pasal 46 ayat (2) dengan dasar pengenaan pajak sebagaimana dimaksud dalam Pasal 45
+(2) Pajak Restoran yang terutang dipungut di wilayah Daerah tempat restoran berlokasi. BAB VIII …
