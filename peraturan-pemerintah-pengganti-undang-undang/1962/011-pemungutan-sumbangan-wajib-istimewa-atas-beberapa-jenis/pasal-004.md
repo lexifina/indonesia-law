@@ -1,0 +1,5 @@
+# Pasal 4
+(1) Atas minuman-minuman gezeuse, sirup, sari buah, anggur dan sebagainya, yang tidak mengandung alkohol dan diimpor untuk dipakai kedalam daerah pabean Indonesia dipungut "Sumbangan Wajib Istimewa" sejumlah sebagai ditetapkan dalam pasal 6 dari Peraturan Pemerintah Pengganti Undang-undang ini.
+(2) Semua ketentuan dari atau berdasarkan Undang-undang Tarip Bea Indonesia (Lembaran-Negara tahun 1924 No. 487) sebagaimana telah diubah dan ditambah mengenai pemungutan, pengembalian dan pembebasan bea masuk berlaku terhadap Sumbangan Wajib Istimewa yang dimaksud dalam ayat (1) pasal ini.
+(3) Atas minuman-minuman gezeuse, sirup, sari buah, anggur dan sebagainya yang dihasilkan didalam daerah pabean Indonesia, baik yang mengandung ataupun yang tidak mengandung alkohol dipungut "Sumbangan Wajib Istimewa" sejumlah sebagai ditetapkan dalam pasal 6 dari Peraturan Pemerintah Pengganti Undang-undang ini.
+(4) Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan menetapkan peraturan-peraturan lebih lanjut tentang cara pemungutan, pengembalian dan pembebasan Sumbangan Wajib Istimewa yang dimaksud dalam ayat (3) pasal ini.

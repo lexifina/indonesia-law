@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Disamping pemungutan cukai alkohol sulingan berdasarkan pasal 1 dari Undang-undang Cukai Alkohol Sulingan (Lembaran-Negara tahun 1898 No. 90) sebagaimana telah diubah dan ditambah dipungut "Sumbangan Wajib Istimewa" sejumlah seribu lima ratus rupiah setiap hektoliter, yang mengandung lima puluh liter alkohol pada suhu limabelas derajat dari pengukur suhu yang berpembagian seratus.
+(2) Semua ketentuan dari Undang-undang Cukai Alkohol Sulingan tersebut mengenai pemungutan, pengembalian dan pembebasan cukai alkohol sulingan berlaku terhadap Sumbangan Wajib Istimewa yang dimaksud dalam ayat (1) pasal ini.
