@@ -1,0 +1,4 @@
+# Pasal 2
+(1) Penambahan penyertaan modal Negara sebagaimana dimaksud dalam Pasal 1 dilakukan dengan cara mengalihkan pemilikan saham-saham milik Negara pada PT. Phillips Ralin Electronics kepada Perusahaan Perseroan (PERSERO) PT. Rajawali Nusantara Indonesia.
+(2) Nilai saham-saham milik Negara pada PT. Philips Ralin Electronics yang dialihkan pemilikannya dan ditetapkan sebagai tambahan penyertaan modal Negara ke dalam modal saham Perusahaan Perseroan (PERSERO) PT. Rajawali Nusantara Indonesia sebesar Rp. 14.956.500.000,- (empat belas milyar sembilan ratus lima puluh enam juta lima ratus ribu rupiah).
+(3) Dengan dialihkannya pemilikan saham milik Negara pada PT. Philips Ralin Electronics kepada Perusahaan Perseroan (PERSERO) PT. Rajawali Nusantara Indonesia, maka kedudukan sebagai pemegang saham pada PT. Philips Ralin Electronics beralih kepada Perusahaan Perseroan (PERSERO) PT. Rajawali Nusantara Indonesia.
