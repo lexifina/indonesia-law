@@ -1,0 +1,2 @@
+# Pasal 40
+Setiap orang yang melanggar ketentuan Pasal 4, Pasal 6 ayat (1), Pasal 11, Pasal 12, Pasal 13 ayat (1), Pasal 14, Pasal 15 ayat (1), Pasal 16 ayat (1), Pasal 17 ayat (1), Pasal 18 ayat (1) dan ayat (2), Pasal 19, Pasal 20, Pasal 22, dan Pasal 24 yang mengakibatkan terjadinya pencemaran dan atau perusakan lingkungan hidup, diancam dengan pidana sebagaimana dimaksud dalam Pasal 41, Pasal 42, Pasal 43, Pasal 44, Pasal 45, Pasal 46, dan Pasal 47 Undang-undang Nomor 23 Tahun 1997 tentang Pengelolaan Lingkungan Hidup.

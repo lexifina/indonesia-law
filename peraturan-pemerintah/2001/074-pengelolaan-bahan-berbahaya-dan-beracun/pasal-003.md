@@ -1,0 +1,2 @@
+# Pasal 3
+Pengelolaan B3 yang tidak termasuk dalam lingkup Peraturan Pemerintah ini adalah pengelolaan bahan radioaktif, bahan peledak, hasil produksi tambang serta minyak dan gas bumi dan hasil olahannya, makanan dan minuman serta bahan tambahan makanan lainnya, perbekalan kesehatan rumah tangga dan kosmetika, bahan sediaan farmasi, narkotika, psikotropika, dan prekursornya serta zat adiktif lainnya, senjata kimia dan senjata biologi.
