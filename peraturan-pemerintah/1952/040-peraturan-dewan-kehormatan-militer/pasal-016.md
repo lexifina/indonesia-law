@@ -1,0 +1,2 @@
+# Pasal 16
+Peninjauan kembali atas pertimbangan yang diberikan oleh Dewan dapat dilakukan : a.jika pertimbangan itu berhubungan dengan keputusan pengadilan dalam tingkatan terakhir yang kemudian dibatalkan; b.jika ada sesuatu keadaan, yang tidak diketahui oleh Dewan pada waktu memberikan pertimbangan dan keadaan itu sendiri atau dihubungkan dengan keadaan-keadaan lain menimbulkan kesangsian terhadap kebenaran pertimbangan tersebut.

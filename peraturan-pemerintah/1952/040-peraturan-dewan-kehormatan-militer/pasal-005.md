@@ -1,0 +1,7 @@
+# Pasal 5
+1.Dewan terdiri dari tujuh orang anggauta yang sedapat-dapatnya dipilih dari antara perwira-perwira yang dalam dinas aktif. 2.Jika perwira-perwira dalam dinas aktif tidak mencukupi jumlah yang ditetapkan, maka dapat diambil berturut-turut dari perwira dalam dinas non-aktif dan perwira-wira yang telah dipensiun.
+3.Dewan disusun sebagai berikut: a.tiga orang perwira yang berpangkat lebih tinggi dari pada yang diperiksa, dan b.empat orang perwira yang berpangkat sama dengan yang diperiksa, dan yang sedapat-dapatnya lebih tua dalam pangkat itu.
+4.Jika jumlah perwira yang sama pangkatnya tidak mencukupi jumlah yang ditetapkan, maka kekurangan ini dapat diisi dengan perwira yang pangkatnya setingkat lebih tinggi.
+5.Anggota yang tertua dalam pangkat, dengan sendirinya menjadi Ketua merangkap anggota Dewan. Anggota yang berikutnya tertua dalam pangkat, dengan sendirinya menjadi wakil Ketua merangkap anggota Dewan.
+6.Semua anggota Dewan adalah perwira-perwira dari angkatan yang sama dengan yang diperiksa Jika berhubung dengan sesuatu keadaan, hal itu tidak mungkin, maka kekurangan anggota dapat diisi dari angkatan lain.
+7.Pembentukan Dewan dinyatakan dengan keputusan Menteri. 8.Apabila berhubung dengan sesuatu keadaan, susunan tersebut dalam ayat-ayat diatas tidak dapat dipenuhi, maka dengan surat keputusan Presiden dapat diadakan susunan yang menyimpang dari susunan yang ditentukan dalam pasal ini.
