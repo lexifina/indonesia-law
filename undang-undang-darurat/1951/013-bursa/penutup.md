@@ -1,0 +1,11 @@
+# Penutup
+Ditetapkan di Jakarta pada tanggal 1 September 1951.
+PRESIDEN REPUBLIK INDONESIA,
+SOEKARNO
+MENTERI KEUANGAN,
+JOESOEF WIBISONO
+MENTERI KEHAKIMAN a. i.,
+M. A. PELLAUPESSY.
+Diundangkan pada tanggal 8 September 1951.
+MENTERI KEHAKIMAN a. i.,
+M. A. PELLAUPESSY.
