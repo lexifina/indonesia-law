@@ -1,0 +1,2 @@
+# Pasal 8
+Di samping wewenang dimaksud dalam pasal-pasal terdahulu, Presidium Kabinet Dwikora Republik Indonesia, serta di mana perlu dengan bekerjasama dengan Panitya Anggaran D.P.R.-G.R. mempunyai hak dan wewenang untuk menetapkan dan melaksanakan peraturan-peraturan penyelenggaraan Anggaran Moneter yang mengikat segala pihak, satu dan lain dengan tetap mengindahkan ketentuan-ketentuan disebut dalam undang-undang ini.
