@@ -1,0 +1,3 @@
+# Pasal 3
+(1) Dengan penggabungan Perusahaan Perseroan (PERSERO) PT. Dok dan Galangan Kapal Nusantara ke dalam Perusahaan Perseroan (PERSERO) PT. Dok dan Perkapalan Kodja Bahari sebagaimana dimaksud dalam Pasal 1, maka semua kekayaan, hak dan kewajiban serta pegawai Perusahaan Perseroan (PERSERO) PT. Dok dan Galangan Kapal Nusantara dialihkan kepada Perusahaan Perseroan (PERSERO) PT. Dok dan Perkapalan Kodja Bahari.
+(2) Nilai tambahan kekayaan Negara yang dijadikan penyertaan dalam modal saham Perusahaan Perseroan (PERSERO) PT. Dok dan Perkapalan Kodja Bahari setelah diadakan penggabungan sebagaimana dimaksud dalam Pasal 1 ditetapkan oleh Menteri Keuangan berdasarkan perhitungan bersama yang dilakukan oleh Departemen Perindustrian dan Departemen Keuangan.
