@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Pemerintah ini yang dimaksud dengan Kotamadya Daerah Tingkat II Salatiga dan Kabupaten Daerah Tingkat II Semarang adalah sebagaimana dimaksud dalam Undang-undang Nomor 17 Tahun 1950 tentang Pembentukan Daerah-daerah Kota Kecil dalam Lingkungan Propinsi Jawa Timur/Tengah/Barat sebagaimana telah diubah dengan Undang-undang Nomor 13 Tahun 1954 tentang Perubahan-perubahan Undang-undang Nomor 16 dan 17 Tahun 1950 tentang Pembentukan Kota-kota Besar dan Kota-kota Kecil di Jawa.
