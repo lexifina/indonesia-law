@@ -1,0 +1,2 @@
+# Pasal 132
+Tindakan kepolisian terhadap pejabat negara sebagaimana diatur dalam Undang-undang Nomor 13 Tahun 1970 tentang Tata Cara Tindakan Kepolisian terhadap Anggota-anggota/Pimpinan Majelis Permusyawaratan Rakyat Sementara dan Dewan Perwakilan Rakyat Gotong Royong tidak berlaku bagi anggota/pimpinan Majelis Permusyawaratan Rakyat dan Dewan Perwakilan Rakyat yang melakukan tindak pidana yang diatur dalam undang-undang ini.

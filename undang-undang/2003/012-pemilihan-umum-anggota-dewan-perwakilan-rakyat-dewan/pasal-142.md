@@ -1,0 +1,2 @@
+# Pasal 142
+Partai Politik Peserta Pemilu tahun 1999 yang memperoleh 2% (dua persen) atau lebih dari jumlah kursi DPR atau memperoleh sekurang-kurangnya 3% (tiga persen) jumlah kursi DPRD Provinsi atau DPRD Kabupaten/Kota yang tersebar sekurang-kurangnya di ½ (setengah) jumlah provinsi dan di ½ (setengah) kabupaten/kota seluruh Indonesia, ditetapkan sebagai Partai Politik Peserta Pemilu setelah Pemilu tahun 1999.
