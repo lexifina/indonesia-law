@@ -1,0 +1,3 @@
+# Pasal 8
+(1) Pelaksanaan pemusnahan arsip yang mempunyai jangka retensi 10 (sepuluh) tahun atau lebih ditetapkan oleh Pimpinan Lembaga-lembaga Negara atau Badan-badan Pemerintahan setelah mendengar pertimbangan Panitia Penilai Arsip yang dibentuk olehnya dengan terlebih dahulu memperhatikan pendapat dari Ketua Badan Pemeriksa Keuangan sepanjang menyangkut arsip keuangan dan dari Kepala Badan Administrasi Kepegawaian Negara sepanjang menyangkut arsip kepegawaian.
+(2) Pimpinan Lembaga Negara atau Badan Pemerintahan menetapkan keputusan sebagaimana dimaksud dalam ayat (1) setelah mendapat persetujuan Kepala Arsip Nasional.
