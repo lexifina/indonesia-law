@@ -1,0 +1,3 @@
+# Pasal 9
+Pada waktu Lagu Kebangsaan diperdengarkan/dinyanyikan pada kesempatan-kesempatan yang dimaksud dalam peraturan ini, maka orang yang hadir berdiri tegak ditempat masing-masing. Mereka yang berpakaian seragam dari sesuatu organisasi memberi hormat dengan cara yang telah ditetapkan untuk organisasi itu.
+Mereka yang tidak berpakaian seragam, memberi hormat dengan meluruskan lengan kebawah dan melekatkan tapak tangan dengan jari-jari rapat pada paha, sedang penutup kepala harus dibuka, kecuali kopiah, ikat kepala sorban dan kudung atau topi wanita yang dipakai menurut agama atau adat-kebiasaan.
