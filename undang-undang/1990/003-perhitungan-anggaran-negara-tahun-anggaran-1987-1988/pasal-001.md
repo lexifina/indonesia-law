@@ -1,0 +1,5 @@
+# Pasal 1
+(1) Pendapatan Negara dalam Tahun Anggaran 1987/1988 adalah sebesar Rp 27.286.330.944.996,70 (dua puluh tujuh trilyun dua ratus delapan puluh enam milyar tiga ratus tiga puluh juta sembilan ratus empat puluh empat ribu sembilan ratus Sembilan puluh enam dan tujuh puluh perseratus rupiah).
+(2) Belanja Negara dalam Tahun Anggaran 1987/1988 adalah sebesar Rp 27.110.498.229.396,07 (dua puluh tujuh trilyun seratus sepuluh milyar empat ratus sembilan puluh delapan juta dua ratus dua puluh Sembilan ribu tiga ratus sembilan puluh enam dan tujuh perseratus rupiah).
+(3) Sisa - anggaran - lebih Perhitungan Anggaran Tahun Anggaran 1987/1988 adalah sebesar Rp 175.832.715.600,63 (seratus tujuh puluh lima milyar delapan ratus tiga puluh dua juta tujuh ratus lima belas ribu enam ratus dan enam puluh tiga perseratus rupiah).
+(4) Perincian pendapatan, belanja, dan sisa - anggaran - lebih sebagaimana dimaksud dalam ayat (1) sampai dengan ayat (3), adalah seperti tersebut pada Lampiran Undang-undang ini.
