@@ -1,0 +1,9 @@
+# Pasal 226
+(1) Ketentuan dalam Undang-Undang ini berlaku bagi Provinsi Daerah Khusus Ibukota Jakarta, Provinsi Nanggroe Aceh Darussalam, Provinsi Papua, dan Provinsi Daerah Istimewa Yogyakarta sepanjang tidak diatur secara khusus dalam Undang-Undang tersendiri.
+(2) Keistimewaan untuk Provinsi Daerah Istimewa Yogyakarta sebagaimana dimaksud dalam Undang-Undang Nomor 22 Tahun 1999, adalah tetap dengan ketentuan bahwa penyelenggaraan pemerintahan Provinsi Daerah Istimewa Yogyakarta didasarkan pada Undang-Undang ini.
+(3) Khusus untuk Provinsi Nanggroe Aceh Darussalam pemilihan kepala daerah dan wakil kepala daerah diselenggarakan sesuai ketentuan dalam Undang-Undang Nomor 18 Tahun 2001 tentang Otonomi Khusus bagi Provinsi Daerah Istimewa Aceh sebagai Provinsi Nanggroe Aceh Darussalam, dengan penyempurnaan:
+a. Pemilihan kepala daerah yang berakhir masa jabatannya sampai dengan bulan April 2005, diselenggarakan pemilihan secara langsung sebagaimana dimaksud Undang-Undang Nomor 18 Tahun 2001 tentang Otonomi Khusus bagi Provinsi Daerah Istimewa Aceh sebagai provinsi Nanggroe Aceh Darussalam paling lambat pada bulan Mei 2005.
+b. Kepala daerah selain yang dinyatakan pada huruf (a) diatas diselenggarakan pemilihan kepala daerah sesuai dengan periode masa jabatannya.
+c. Kepala daerah dan wakil kepala daerah yang berakhir masa jabatannya sebelum Undang-Undang ini disahkan sampai dengan bulan April 2005, sejak masa jabatannya berakhir diangkat seorang penjabat kepala daerah.
+d. Penjabat kepala daerah tidak dapat menjadi calon kepala daerah atau calon wakil kepala daerah yang dipilih secara langsung sebagaimana dimaksud Undang-Undang Nomor 18 Tahun 2001 tentang Otonomi Khusus bagi Provinsi Daerah Istimewa Aceh sebagai Provinsi Nanggroe Aceh Darussalam.
+e. Anggota Komisi Independen Pemilihan dari unsur anggota Komisi Pemilihan Umum Republik Indonesia diisi oleh Ketua dan anggota Komisi Pemilihan Umum Daerah Provinsi Nanggroe Aceh Darussalam.

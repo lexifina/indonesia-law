@@ -1,0 +1,8 @@
+# Pasal 99
+(1) Setelah menerima berita acara dan sertifikat hasil penghitungan suara, KPU kabupaten/kota membuat berita acara penerimaan dan melakukan rekapitulasi jumlah suara untuk tingkat kabupaten/kota dan dapat dihadiri oleh saksi pasangan calon, panitia pengawas, pemantau, dan warga masyarakat.
+(2) Saksi pasangan calon harus membawa surat mandat dari Tim Kampanye yang bersangkutan dan menyerahkannya kepada KPU kabupaten/kota.
+(3) Pasangan calon dan warga masyarakat melalui saksi pasangan calon yang hadir dapat mengajukan keberatan terhadap jalannya penghitungan suara oleh KPU kabupaten/kota apabila ternyata terdapat hal-hal yang tidak sesuai dengan peraturan perundang-undangan.
+(4) Dalam hal keberatan yang diajukan oleh atau melalui saksi pasangan calon, sebagaimana dimaksud pada ayat (3) dapat diterima, KPU kabupaten/kota seketika itu juga mengadakan pembetulan.
+(5) Setelah selesai melakukan rekapitulasi hasil penghitungan suara di semua PPK dalam wilayah kerja kecamatan yang bersangkutan, KPU kabupaten/kota membuat berita acara dan sertifikat rekapitulasi hasil penghitungan suara yang ditandatangani oleh ketua dan sekurang-kurangnya 2 (dua) orang anggota KPU kabupaten/kota serta ditandatangani oleh saksi pasangan calon.
+(6) KPU kabupaten/kota wajib memberikan 1 (satu) eksemplar salinan berita acara dan sertifikat rekapitulasi hasil penghitungan suara di KPU kabupaten/kota kepada saksi pasangan calon yang hadir dan menempelkan 1 (satu) eksemplar sertifikat hasil penghitungan suara di tempat umum.
+(7) KPU kabupaten/kota wajib menyerahkan 1 (satu) eksemplar berkas berita acara dan sertifikat rekapitulasi hasil penghitungan suara di KPU kabupaten/kota kepada KPU provinsi.

@@ -1,0 +1,5 @@
+# Pasal 34
+(1) Apabila kepala daerah diberhentikan sementara sebagaimana dimaksud dalam Pasal 30 ayat (1), Pasal 31 ayat (1), dan Pasal 32 ayat (5), wakil kepala daerah melaksanakan tugas dan kewajiban kepala daerah sampai dengan adanya putusan pengadilan yang telah memperoleh kekuatan hukum tetap.
+(2) Apabila wakil kepala daerah diberhentikan sementara sebagaimana dimaksud Pasal 30 ayat (1), Pasal 31 ayat (1), dan Pasal 32 ayat (5), tugas dan kewajiban wakil kepala daerah dilaksanakan oleh kepala daerah sampai dengan adanya putusan pengadilan yang telah memperoleh kekuatan hukum tetap.
+(3) Apabila kepala daerah dan wakil kepala daerah diberhentikan sementara sebagaimana dimaksud dalam Pasal 30 ayat (1), Pasal 31 ayat (1), dan Pasal 32 ayat (5), Presiden menetapkan penjabat Gubernur atas usul Menteri Dalam Negeri atau penjabat Bupati/Walikota atas usul Gubernur dengan pertimbangan DPRD sampai dengan adanya putusan pengadilan yang telah memperoleh kekuatan hukum tetap.
+(4) Tata cara penetapan, kriteria calon, dan masa jabatan penjabat sebagaimana dimaksud pada ayat (3) diatur dalam Peraturan Pemerintah.

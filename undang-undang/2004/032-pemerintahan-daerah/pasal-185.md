@@ -1,0 +1,7 @@
+# Pasal 185
+(1) Rancangan Perda provinsi tentang APBD yang telah disetujui bersama dan rancangan Peraturan Gubernur tentang penjabaran APBD sebelum ditetapkan oleh Gubernur paling lambat 3 (tiga) hari disampaikan kepada
+Menteri Dalam Negeri untuk dievaluasi.
+(2) Hasil evaluasi sebagaimana dimaksud pada ayat (1) disampaikan oleh Menteri Dalam Negeri kepada Gubernur paling lambat 15 (lima belas) hari terhitung sejak diterimanya rancangan dimaksud.
+(3) Apabila Menteri Dalam Negeri menyatakan hasil evaluasi rancangan Perda tentang APBD dan rancangan Peraturan Gubernur tentang penjabaran APBD sudah sesuai dengan kepentingan umum dan peraturan perundang-undangan yang lebih tinggi, Gubernur menetapkan rancangan dimaksud menjadi Perda dan Peraturan Gubernur.
+(4) Apabila Menteri Dalam Negeri menyatakan hasil evaluasi rancangan Perda tentang APBD dan rancangan Peraturan Gubernur tentang penjabaran APBD bertentangan dengan kepentingan umum dan peraturan perundang-undangan yang lebih tinggi, Gubernur bersama DPRD melakukan penyempurnaan paling lama 7 (tujuh) hari terhitung sejak diterimanya hasil evaluasi.
+(5) Apabila hasil evaluasi tidak ditindaklanjuti oleh Gubernur dan DPRD, dan Gubernur tetap menetapkan rancangan Perda tentang APBD dan rancangan Peraturan Gubernur tentang penjabaran APBD menjadi Perda dan Peraturan Gubernur, Menteri Dalam Negeri membatalkan Perda dan Peraturan Gubernur dimaksud sekaligus menyatakan berlakunya pagu APBD tahun sebelumnya.
