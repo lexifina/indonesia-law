@@ -1,0 +1,2 @@
+# Pasal 16
+Apabila penetapan pensiun janda atau tunjangan anak yatim-piatu dikemudian hari ternyata salah, maka penetapan tersebut harus diubah sebagaimana mestinya, dengan surat keputusan baru yang memuat alasan-alasan perubahan itu, dengan ketentuan, bahwa kelebihan pensiun/tunjangan yang mungkin telah dibayarkan, tidak dipungut kembali sedangkan yang kurang diterima selama 5 tahun terakhir diberikan kepada yang berkepentingan degan tidak ditambah bunga.
