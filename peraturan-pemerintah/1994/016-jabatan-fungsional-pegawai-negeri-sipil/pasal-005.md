@@ -1,0 +1,2 @@
+# Pasal 5
+Penetapan jabatan dan angka kredit jabatan fungsional dilakukan oleh Menteri yang bertanggung jawab di bidang pendayagunaan aparatur negara dengan memperhatikan usul dari pimpinan instansi pemerintah yang bersangkutan setelah terlebih dahulu mendapat pertimbangan teknis secara tertulis dari Kepala Badan Administrasi Kepegawaian Negara, dengan mengacu pada rumpun jabatan yang ditetapkan oleh Presiden sebagaimana dimaksud dalam Pasal 4.
