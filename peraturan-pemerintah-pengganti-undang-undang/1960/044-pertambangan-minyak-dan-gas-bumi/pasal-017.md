@@ -1,0 +1,4 @@
+# Pasal 17
+(1) Departemen yang dimaksud dalam pasal 16 tersbut diatas melakukan pengawasan dan penelitian, begitu pula menentukan syarat-syarat dan ijin penempatan terhadap tenaga-tenaga ahli asing yang akan dipekerjakan dalam perusahaan-perusahaan minyak dan gas bumi, dengan tidak mengurangi tugas dari lain jawatan/instansi.
+(2) Syarat-syarat dan ijin penempatan terhadap tenaga-tenaga tersebut dalam ayat (1) pasal ini, diberikan dengan memperhatikan keadaan dan keahliannya serta semangat dan cita-cita nasional untuk menduduki jabatan-jabatan penting dalam perusahaan-perusahaan minyak dan gas bumi sesuai dengan rencana pendidikan kejuruan dan keadaan yang nyata dalam masyarakat.
+(3) Dalam melakukan tugas tersebut dalam ayat (1) dan ayat (2) pasal ini, maka perusahaan-perusahaan minyak dan gas bumi berkewajiban untuk memberikan laporan dan bantuannya dan menaati perintah-perintah yang diberikan Departemen tersebut diatas.

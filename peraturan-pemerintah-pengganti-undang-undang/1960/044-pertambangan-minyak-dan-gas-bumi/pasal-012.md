@@ -1,0 +1,4 @@
+# Pasal 12
+(1) Apabila ada hak yang bukan hak Negara atas sebidang tanah yang bersangkutan dengan wilayah kuasa pertambangan, maka kepada yang berhak diberikan ganti kerugian dan/atau sumbangan yang jumlahnya ditentukan oleh Menteri, untuk penggantian sekali dan/atau untuk selama hak itu tidak dapat dipergunakannya.
+(2) Apabila yang bersangkutan tidak dapat menerima penentuan Menteri yang dimaksud dalam ayat (1) pasal ini, maka sumbangan dan/atau ganti kerugian itu ditentukan oleh Pengadilan Negeri yang daerah hukumnya meliputi wilayah pertambangan tempat pelaksanaan usaha pertambangan minyak dan gas bumi yang bersangkutan.
+(3) Sumbangan dan/atau ganti kerugian yang dimaksud dalam pasal ini beserta segala biaya yang berhubungan dengan itu dibebankan pada pemegang kuasa pertambangan yang bersangkutan.
