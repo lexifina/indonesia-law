@@ -1,0 +1,3 @@
+# Pasal 19
+(1) Komisi Pemberantasan Korupsi berkedudukan di ibukota negara Republik Indonesia dan wilayah kerjanya meliputi seluruh wilayah negara Republik Indonesia.
+(2) Komisi Pemberantasan Korupsi dapat membentuk perwakilan di daerah provinsi. Pasal 20…

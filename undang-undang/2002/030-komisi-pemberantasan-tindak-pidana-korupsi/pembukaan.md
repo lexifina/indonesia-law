@@ -1,0 +1,12 @@
+# Pembukaan
+Menimbang: a. bahwa dalam rangka mewujudkan masyarakat yang adil, makmur, dan sejahtera berdasarkan Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, pemberantasan tindak pidana korupsi yang terjadi sampai sekarang belum dapat dilaksanakan secara optimal. Oleh karena itu pemberantasan tindak pidana korupsi perlu ditingkatkan secara profesional, intensif, dan berkesinambungan karena korupsi telah merugikan keuangan negara, perekonomian negara, dan menghambat pembangunan nasional;
+b. bahwa lembaga pemerintah yang menangani perkara tindak pidana korupsi belum berfungsi secara efektif dan efisien dalam memberantas tindak pidana korupsi;
+c. bahwa sesuai dengan ketentuan Pasal 43 Undang-Undang Nomor 31 Tahun 1999 tentang Pemberantasan Tindak Pidana Korupsi sebagaimana telah diubah dengan Undang-Undang Nomor 20 Tahun 2001 tentang Perubahan atas Undang-Undang Nomor 31 Tahun 1999 tentang Pemberantasan Tindak Pidana Korupsi, perlu dibentuk Komisi Pemberantasan Tindak Pidana Korupsi yang independen dengan tugas dan wewenang melakukan pemberantasan tindak pidana korupsi;
+d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c perlu membentuk Undang-Undang tentang Komisi Pemberantasan Tindak Pidana Korupsi;
+Mengingat: 1. Pasal 5 ayat (1) dan Pasal 20 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 8 Tahun 1981 tentang Hukum Acara Pidana (Lembaran Negara Republik Indonesia Tahun 1981 Nomor 76, Tambahan Lembaran Negara Republik Indonesia Nomor 3209);
+3. Undang-Undang Nomor 28 Tahun 1999 tentang Penyelenggara Negara yang Bersih dan Bebas dari Korupsi, Kolusi, dan Nepotisme (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 75, Tambahan Lembaran Negara Republik Indonesia Nomor 3851);
+4. Undang-Undang Nomor 31 Tahun 1999 tentang Pemberantasan Tindak Pidana Korupsi (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 140, Tambahan Lembaran Negara Republik Indonesia Nomor 3874) sebagaimana telah diubah dengan Undang-Undang Nomor 20 Tahun 2001 tentang Perubahan atas Undang-Undang Nomor 31 Tahun 1999 tentang Pemberantasan Tindak Pidana Korupsi (Lembaran Negara Republik Indonesia Tahun 2001 Nomor 134, Tambahan Lembaran Negara Republik Indonesia Nomor 4150);
+Dengan Persetujuan Bersama DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA
+MEMUTUSKAN:
+Menetapkan: UNDANG-UNDANG TENTANG KOMISI PEMBERANTASAN TINDAK PIDANA KORUPSI.
