@@ -1,0 +1,3 @@
+# Pasal 113
+(1) Pelanggaran terhadap ketentuan mengenai penyelenggaraan kepariwisataan yang meliputi kegiatan usaha jasa pariwisata, pengusahaan objek dan daya tarik wisata dan sarana pariwisata sebagaimana diatur dalam Peraturan Pemerintah ini, dikenakan sanksi pidana sebagaimana dimaksud dalam Undang-undang Nomor 9 Tahun 1990 tentang Kepariwisataan.
+(2) Selain sanksi pidana sebagaimana dimaksud dalam ayat (1), pelanggaran terhadap ketentuan mengenai penyelenggaraan kepariwisataan dapat dikenakan sanksi administrasi yang berupa pencabutan izin usaha yang didahului dengan peringatan tertulis. BAB VIII…
