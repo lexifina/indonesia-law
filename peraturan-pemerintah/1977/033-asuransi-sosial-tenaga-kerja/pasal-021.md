@@ -1,0 +1,6 @@
+# Pasal 21
+(1) Perusahaan yang sebelum berlakunya Peraturan Pemerintah ini telah mempertanggungkan tenaga kerjanya terhadap kecelakaan kerja pada suatu perusahaan asuransi, dengan berlakunya Peraturan Pemerintah ini dibebaskan dari kewajiban mempertanggungkan tenaga kerjanya terhadap kecelakaan kerja pada Badan Penyelenggara sampai berakhirnya masa pertanggungan.
+(2) Perusahaan yang telah mempertanggungkan tenaga kerjanya terhadap kecelakaan kerja dengan masa pertanggungan lebih dari 1
+(satu) tahun, wajib mempertanggungkan tenaga kerjanya pada Badan Penyelenggara paling lama 1(satu) tahun sejak berlakunya Peraturan Pemerintah ini.
+(3) Selama PERUM TASPEN belum menyelenggarakan program asuransi kecelakaan kerja, Perusahaan Umum (PERUM), Perusahaan Perseroan (PERSERO), dan Perusahaan milik Negara yang didirikan dengan atau berdasarkan Undang-undang tersendiri, wajib mempertanggungkan karyawan-karyawannya pada PERUM ASTEK.
+(4) Tenaga kerja yang telah menjadi tertanggung atau peserta dalam suatu program tabungan hari tua, program asuransi kematian, program asuransi kecelakaan kerja, dan program kesejahteraan,tenaga kerja lainnya, dengan berlakunya Peraturan Pemerintah ini tidak boleh dirugikan hak-haknya.
