@@ -1,0 +1,3 @@
+# Pasal 8
+(1) Kepala Badan kepegawaian Negara menetapkan kenaikan pangkat anumerta dan kenaikan pangkat pengabdian bagi Pegawai Negeri Sipil untuk menjadi Juru Muda Tingkat I golongan ruang I/b sampai dengan Pembina Tingkatt I golongan ruang IV/b.
+(2) Pejabat sebagaimana dimaksud dalam ayat (1), dapat mendelegasikan wewenangnya atau memberikan kuasa kepada pejabat lain dilingkungannya. BAB IV …
