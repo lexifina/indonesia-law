@@ -1,0 +1,3 @@
+# Pasal 16
+(1) Permintaan pengesahan perubahan anggaran dasar Koperasi yang melakukan pembagian diajukan sekaligus dengan permintaan pengesahan akta pendirian Koperasi baru hasil pembagian.
+(2) Pengesahan perubahan anggaran dasar Koperasi dan pengesahan akta pendirian Koperasi sebagaimana dimaksud dalam ayat (1) diberikan dalam waktu yang bersamaan. Pasal 17…
