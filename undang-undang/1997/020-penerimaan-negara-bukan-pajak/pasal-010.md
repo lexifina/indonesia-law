@@ -1,0 +1,3 @@
+# Pasal 10
+(1) Penetapan jumlah Penerimaan Negaran Bukan Pajak yang Terutang oleh Instansi Pemerintah terhadap Wajib Bayar untuk jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal 9 ayat (2) menjadi kedaluwarsa setelah 10 (sepuluh) tahun terhitung sejak saat terutangnya Penerimaan Negara Bukan Pajak yang bersangkutan
+(2) Ketentuan kedaluwarsa sebagaimana dimaksud pada ayat (1) tertunda apabila Wajib Bayar melakukan tindak pidana di bidang Penerimaan Negara Bukan Pajak. Pasal 11…
