@@ -1,0 +1,3 @@
+# Pasal 14
+(1) Dewan Perwakilan Rakyat Daerah Kabupaten Halmahera Utara, Dewan Perwakilan Rakyat Daerah Kabupaten Halmahera Selatan, Dewan Perwakilan Rakyat Daerah Kabupaten Kepulauan Sula, Dewan Perwakilan Rakyat Daerah Kabupaten Halmahera Timur, dan Dewan Perwakilan Rakyat Daerah Kota Tidore Kepulauan dibentuk melalui hasil Pemilihan Umum Tahun 2004.
+(2) Jumlah dan tata cara pengisian keanggotaan Dewan Perwakilan Rakyat Daerah Kabupaten Halmahera Utara, Dewan Perwakilan Rakyat Daerah Kabupaten Halmahera Selatan, Dewan Perwakilan Rakyat Daerah Kabupaten Kepulauan Sula, Dewan Perwakilan Rakyat Daerah Kabupaten Halmahera Timur, dan Dewan Perwakilan Rakyat Daerah Kota Tidore Kepulauan, sebagaimana dimaksud pada ayat (1), sesuai dengan peraturan perundang-undangan.
