@@ -1,0 +1,5 @@
+# Pasal 17
+(1) Di dalam hal tanah perkebunan yang haknya dibatalkan atau dikuasai oleh Negara termaksud dalam Pasal 16 dipertahankan sebagai perusahaan perkebunan, maka ditetapkan pula oleh Menteri Agraria surat keputusan penyerahan tanah perkebunan itu kepada Pusat Perkebunan Negara (PPN) untuk dilanjutkan pengusahaannya.
+(2) Pengusahaan oleh Pusat Perkebunan Negara tersebut dalam ayat (1) di atas bersifat sementara dan dibiayai dari mata anggaran yang khusus untuk itu serta dilakukan scara terpisah dari pengusahaan perusahaan-perusahaan perkebunan Pusat Perkebunan Negara lainnya.
+(3) Pengusahaan termaksud dalam ayat (2) di atas berakhir jika atas usul Menteri Pertanian tanah perkebunan yang bersangkutan oleh Menteri Agraria secara tetap diserahkan kepada Pusat Perkebunan Negara untuk diusahakan sebagai salah satu perkebunan dalam lingkungan "Indonesische Bedrijven Wet" (Staatsblad 1927 No. 419) atau diberikan dengan sesuatu hak kepada pihak lain.
+(4) Sebelum mengajukan usulnya kepada Menteri Agraria tersebut pada ayat (3) di atas, Menteri Pertanian minta pertimbangan Panitia Perkebunan Daerah yang bersangkutan dan Panitia Perkebunan Pusat.

@@ -1,0 +1,2 @@
+# Pasal 9
+Para Notaris, pejabat notaris dan penguasa-penguasa yang menurut peraturan-peraturan yang berlaku ditugaskan untuk mengesahkan atau menyaksikan penandatanganan akte-akte di bawah tangan, wajib melaporkan kepada Menteri Pertanian segala akte-akte yang dibuat dihadapan mereka atau yang pendatangannya disaksikan atau dikuatkan oleh mereka dengan tembusan kepada Menteri Agraria sepanjang akte itu mengenai pemindahan hak atau serah pakai tanah perkebunan.
