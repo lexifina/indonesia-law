@@ -1,0 +1,2 @@
+# Pasal 14
+Dengan berlakunya Peraturan Pemerintah ini, maka ketentuan-ketentuan mengenai tata cara pembinaan dan pengawasan Badan Usaha Milik Negara, pengadaan barang dan jasa, penjualan dan pemindahtanganan barang-barang yang dimiliki/dikuasai Badan Usaha Milik Negara, keharusan penggunaan kredit ekspor luar negeri, dan keharusan meminta ijin Menteri Keuangan untuk melakukan pinjaman luar negeri tidak berlaku bagi Perusahaan.
