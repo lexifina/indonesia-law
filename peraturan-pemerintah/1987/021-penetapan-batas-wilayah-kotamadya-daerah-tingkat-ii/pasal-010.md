@@ -1,0 +1,4 @@
+# Pasal 10
+(1) Semua Peraturan Daerah dan Keputusan Walikotamadya Kepala Daerah Tingkat II Samarinda, Walikotamadya Kepala Daerah Tingkat II Balikpapan, Bupati Kepala Daerah Tingkat II Kutai dan Bupati Kepala Daerah Tingkat II Pasir, yang mengatur desa/kelurahan sebelum ditetapkannya Peraturan Pemerintah ini tetap berlaku sampai diubah dan diatur kembali berdasarkan Peraturan Pemerintah ini.
+(2) Peraturan Daerah dan Keputusan Kepala Daerah sebagaimana dimaksud dalam ayat (1) dapat diubah atau dicabut oleh Peraturan Daerah dan Keputusan Kepala Daerah yang bersangkutan berdasarkan Peraturan Pemerintah ini.
+(3) Masalah yang menyangkut bidang kepegawaian, kependudukan, penghasilan daerah, keuangan, materiil dan lain-lain yang timbul sebagai akibat penetapan batas wilayah sebagaimana dimaksud dalam Peraturan Pemerintah ini diselesaikan oleh Gubernur Kepala Daerah Tingkat I Kalimantan Timur dan disesuaikan dengan peraturan perundang-undangan yang berlaku.
