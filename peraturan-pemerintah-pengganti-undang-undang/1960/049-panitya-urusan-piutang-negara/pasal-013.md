@@ -1,0 +1,4 @@
+# Pasal 13
+(1) Selama Panitya Urusan Piutang Negara berdasarkan Peraturan ini belum dibentuk, maka Panitya Penyelesaian Piutang Negara berdasarkan keputusan Penguasa Perang Pusat Kepala Staf Angkatan Darat Nomor Kpts/Peperpu/0241/1958 dan No. Kpts/ Peperpu/0242/1958 berikut Instruksi Penguasa Perang Pusat Kepala Staf Angkatan Darat No. Instr./Peperpu/032/1958 menjalankan tugas Panitya Urusan Piutang Negara berdasarkan Peraturan ini.
+(2) Semua tindakan-tindakan tentang piutang-piutang Negara beserta akibat-akibatnya yang dilakukan oleh Panitya Penyelesaian Piutang Negara berdasarkan Keputusan Penguasa Perang Pusat Kepala Staf Angkatan Darat No. Kpts/Peperpu/0241/1958 dan Instruksi Penguasa Perang Pusat Kepala Staf Angkatan Darat No.
+Instr/Peperpu/032/1958 tetap berlaku, hingga diubah oleh Panitya Urusan Piutang Negara ini.

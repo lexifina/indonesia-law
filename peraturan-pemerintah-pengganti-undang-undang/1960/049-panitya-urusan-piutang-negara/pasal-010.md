@@ -1,0 +1,3 @@
+# Pasal 10
+(1) Setelah durundingkan oleh Panitya dengan penanggung hutang dan diperoleh kata sepakat tentang jumlah hutangnya yang masih harus dibayar,termasuk bunga uang,denda yang tidak bersifat pidana,serta biaya-biaya yang bersangkutan dengan piutang ini,maka oleh Ketua Panitya dan penanggung hutang dibuat suatu pernyataan bersama yang memuat jumlah tersebut dan memuat kewajiban penanggung hutang untuk melunasinya.
+(2) Pernyataan bersama ini mempunyai kekuatan pelaksanaan seperti suatu keputusan hakim dalam perkara perdata yang berkekuatan pasti,untuk mana pernyataan bersama itu berkepala "Atas Nama Keadilan ".
