@@ -1,0 +1,3 @@
+# Pasal 60
+(1) Penghasil, pengumpul, pemanfaat, pengangkut, pengolah dan penimbun limbah B3 wajib segera menanggulangi pencemaran atau kerusakan lingkungan akibat kegiatannya.
+(2) Apabila penghasil, pemanfaat, pengumpul, pengangkut, pengolah dan penimbun limbah B3 tidak melakukan penanggulangan sebagaimana dimaksud pada ayat (1), atau tidak dapat menanggulangi sebagaimana mestinya, maka instansi yang bertanggung jawab dapat melakukan penanggulangan dengan biaya yang dibebankan kepada penghasil, dan/atau pemanfaat, dan/atau pengumpul, dan/atau pengangkut, dan/atau pengolah, dan/atau penimbun limbah B3 yang bersangkutan melalui Gubernur Kepala Daerah Tingkat I.

@@ -1,0 +1,2 @@
+# Pasal 66
+Dengan berlakunya Peraturan Pemerintah ini maka Peraturan Pemerintah Nomor 19 Tahun 1994 tentang Pengelolaan Limbah Bahan Berbahaya dan Beracun (Lembaran Negara Tahun 1994 Nomor 26, Tambahan Lembaran Negara Nomor 3551) yang telah diubah dengan Peraturan Pemerintah Nomor 12 Tahun 1995 tentang Perubahan Peraturan Pemerintah Nomor 19 Tahun 1994 tentang Pengelolaan Limbah Bahan Berbahaya dan Beracun (Lembaran Negara Tahun 1995 Nomor 24, Tambahan Lembaran Negara Nomor 3595) dinyatakan tidak berlaku lagi dan mengacu kepada Peraturan Pemerintah ini.
