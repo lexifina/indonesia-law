@@ -1,0 +1,6 @@
+# Pasal 14
+(1) Persyaratan arsitektur bangunan gedung sebagaimana dimaksud dalam Pasal 9 ayat (1) meliputi persyaratan penampilan bangunan gedung, tata ruang dalam, keseimbangan, keserasian, dan keselarasan bangunan gedung dengan lingkungannya, serta pertimbangan adanya keseimbangan antara nilai-nilai sosial budaya setempat terhadap penerapan berbagai perkembangan arsitektur dan rekayasa.
+(2) Persyaratan penampilan bangunan gedung sebagaimana dimaksud dalam ayat (1) harus memperhatikan bentuk dan karakteristik arsitektur dan lingkungan yang ada di sekitarnya.
+(3) Persyaratan tata ruang dalam bangunan sebagaimana dimaksud dalam ayat (1) harus memperhatikan fungsi ruang, arsitektur bangunan gedung, dan keandalan bangunan gedung.
+(4) Persyaratan keseimbangan, keserasian, dan keselarasan bangunan gedung dengan lingkungannya sebagaimana dimaksud dalam ayat (1) harus mempertimbangkan terciptanya ruang luar bangunan gedung, ruang terbuka hijau yang seimbang, serasi, dan selaras dengan lingkungannya.
+(5) Ketentuan mengenai penampilan bangunan gedung, tata ruang dalam, keseimbangan, dan keselarasan bangunan gedung dengan lingkungannya sebagaimana dimaksud dalam ayat (1), ayat (2), ayat (3), dan ayat (4) diatur lebih lanjut dengan Peraturan Pemerintah.

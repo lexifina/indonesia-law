@@ -1,0 +1,6 @@
+# Pasal 46
+(1) Setiap pemilik dan/atau pengguna bangunan gedung yang tidak memenuhi ketentuan dalam undang-undang ini, diancam dengan pidana penjara paling lama 3 (tiga) tahun dan/atau denda paling banyak 10% (sepuluh per seratus) dari nilai bangunan, jika karenanya mengakibatkan kerugian harta benda orang lain.
+(2) Setiap pemilik dan/atau pengguna bangunan gedung yang tidak memenuhi ketentuan dalam undang-undang ini, diancam dengan pidana penjara paling lama 4 (empat) tahun dan/atau denda paling banyak 15% (lima belas per seratus) dari nilai bangunan gedung, jika karenanya mengakibatkan kecelakaan bagi orang lain yang mengakibatkan cacat seumur hidup.
+(3) Setiap pemilik dan/atau pengguna bangunan gedung yang tidak memenuhi ketentuan dalam undang-undang ini, diancam dengan pidana penjara paling lama 5 (lima) tahun dan/atau denda paling banyak 20% (dua puluh per seratus) dari nilai bangunan gedung, jika karenanya mengakibatkan hilangnya nyawa orang lain.
+(4) Dalam proses peradilan atas tindakan sebagaimana dimaksud dalam ayat (1), ayat (2), dan ayat (3) hakim memperhatikan pertimbangan dari tim ahli bangunan gedung.
+(5) Ketentuan mengenai tata cara pengenaan sanksi sebagaimana dimaksud dalam ayat (1), ayat (2), dan ayat (3) diatur lebih lanjut dengan Peraturan Pemerintah.
