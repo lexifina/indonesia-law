@@ -1,0 +1,9 @@
+# Pasal 2
+(1) Pensiun diberikan dengan sendirinya kepada Militer yang diberhentikan dengan hormat dari dinas militer dan yang memenuhi syarat-syarat untuk mendapatkan hak penerimaan pensiun.
+Syarat-syarat dan perhitungan ditentukan sebagai berikut:
+a. telah mencapai usia pensiun minimum menurut golongan kepangkatannya dan mempunyai masa kerja dalam dinas militer sekurang-kurangnya 15 tahun; perhitungan dan besarnya pensiun pokok dalam syarat yang dapat dipenuhi ialah, untuk tiap tahun masa kerja diberikan 21/2 gaji pokok terakhir dengan ketentuan, bahwa jumlah pensiun pokok tidak boleh lebih dari 75% gaji pokok terakhir.
+b. telah mempunyai masa kerja dalam dinas militer sekurang-kurangnya 20 tahun akan tetapi belum mencapai usia pensiun minimum; perhitungan dan besarnya pensiun pokok dalam syarat yang dapat dipenuhi ialah, untuk tiap tahun masa kerja diberikan 21/2 gaji pokok terakhir dengan ketentuan, bahwa jumlah pensiun pokok tidak boleh lebih dari 75% gaji pokok terakhir.
+c. tidak mampu lagi untuk bekerja baik dalam dinas militer maupun lapang-kerja apapun atau masih dapat bekerja dilapang-kerja diluar dinas militer,berhubung dengan cacad berat jasmaniah atau rohaniah, yang disebabkan di dalam dan/atau oleh karena dinas, menurut pernyataan resmi dan Komandan/Kepala serta Majelis Penguji Badan Militer yang bersangkutan; perhitungan dan besarnya pensiun pokok dalam hal ini i ialah:
+1. kepada mereka yang sama sekali tidak mampu lagi untuk bekerja disegala lapang kerja apapun, dengan tidak mengingat usia dan masa kerjanya, di beri pensiun pokok 100% gaji pokok terakhir.
+2. kepada mereka yang tidak mampu lagi bekerja dalam dinas militer, akan tetapi masih dapat bekerja di lapang kerja di luar dinas militer, dengan tidak mengingat usia dan masa kerja yang baru dicapainya, mendapat pensiun pokok 75% gaji pokok terakhir.
+(2) Hak penerimaan pensiun berlaku mulai bulan berikutnya bulan ia diberhentikan dari dinas militer.

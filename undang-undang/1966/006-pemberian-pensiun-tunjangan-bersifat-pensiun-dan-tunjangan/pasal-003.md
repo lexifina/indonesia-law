@@ -1,0 +1,13 @@
+# Pasal 3
+(1) Tunjangan bersifat pensiun di berikan dengan sendirinya kepada Militer yang diberhentikan dengan hormat dari dinas militer dan yang memenuhi syarat-syarat untuk mendapatkan hak penerimaan tunjangan bersifat pensiun
+Syarat-syarat dan perhitungan ditentukan sebagai berikut:
+a. telah mencapai usia tunjangan bersifat pensiun minimum menurut golongan kepangkatannya dan mempunyai masa kerja dalam dinas militer sekurang-kurangnya 10 tahun dan sebanyak-banyaknya 14 tahun; perhitungan dan besarnya tunjangan bersifat pensiun pokok dalam syarat yang dapat dipenuhi ialah, untuk tiap tahun masa kerja diberikan 21/2% gaji pokok terakhir;
+b. belum mencapai usia tunjangan bersifat pensiun minimum menurut golongan kepangkatannya, akan tetapi telah mempunyai masa kerja dalam dinas militer sekurang-kurangnya 15 tahun dan sebanyak-banyaknya 19 tahun; perhitungan dan besarnya tunjangan bersifat pensiun pokok dalam syarat yang dapat dipenuhi ialah, untuk tiap tahun masa kerja diberikan 21/2% gaji pokok terakhir;
+c. tidak mampu lagi untuk bekerja baik dalam dinas militer maupun lapang-kerja apapun atau masih dapat bekerja di lapang-kerja di luar dinas militer, berhubung dengan cacad berat jasmaniah atau rohaniah, yang disebabkan tidak di dalam dan/atau oleh karena dinas, menurut pernyataan resmi dari Komandan/Kepala serta Majelis Penguji Badan Militer yang bersangkutan; perhitungan dan besarnya tunjangan bersifat pensiun pokok dalam hal ini ialah:
+1. kepada mereka yang sama sekali tidak mampu lagi untuk bekerja di segala lapang kerja apapun, dengan mengingat:
+a. belum mencapai usia pensiun minimum menurut golongan kepangkatannya;
+b. telah mempunyai masa kerja dalam dinas militer sekurang-kurangnya 4 tahun akan tetapi belum mempunyai masa kerja 20 tahun, untuk tiap tahun masa kerja diberikan 21/2% gaji pokok terakhir dengan ketentuan, bahwa jumlah tunjangan bersifat pensiun pokok tidak boleh kurang dari 40% gaji pokok terakhir.
+2. kepada mereka yang tidak mampu lagi bekerja dalam dinas militer, akan tetapi masih dapat bekerja di lapang kerja di luar dinas militer, dengan mengingat:
+a. belum mencapai usia pensiun minimum menurut golongan kepangkatannya;
+b. telah mempunyai masa kerja dalam dinas militer sekurang-kurangnya 10 tahun, akan tetapi belum mempunyai masa kerja 20 tahun, untuk tiap tahun masa kerja diberikan 21/2 % gaji pokok terakhir dengan ketentuan, bahwa jumlah tunjangan bersifat pensiun pokok tidak boleh kurang dari 30% gaji pokok terakhir.
+(2) Hak penerimaan tunjangan bersifat pensiun berlaku mulai bulan berikutnya bulan ia diberhentikan dari dinas militer.

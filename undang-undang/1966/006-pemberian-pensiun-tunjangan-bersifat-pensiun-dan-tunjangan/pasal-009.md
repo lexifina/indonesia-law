@@ -1,0 +1,2 @@
+# Pasal 9
+Apabila yang berhak menerima pensiun, tunjangan bersifat pensiun atau tunjangan meninggal dunia, maka pembayaran pensiun, tunjangan bersifat pensiun atau tunjangan tersebut dihentikan pada akhir bulan berikutnya bulan yang bersangkutan meninggal dunia; selanjutnya berlaku ketentuan-ketentuan pemberian pensiun warakawuri dan tunjangan anak yatim/piatu bagi mereka yang berhak pensiun dan pemberian jaminan sosial bagi mereka yang berhak tunjangan bersifat pensiun.
