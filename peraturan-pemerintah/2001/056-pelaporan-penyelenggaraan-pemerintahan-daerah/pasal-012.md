@@ -1,0 +1,3 @@
+# Pasal 12
+(1) Biaya yang berkaitan dengan pembangunan dan pengembangan sistem pelaporan dan evaluasi penyelenggaraan Pemerintahan Daerah tingkat nasional dibebankan kepada Anggaran Pendapatan dan Belanja Negara.
+(2) Biaya yang berkaitan dengan pembangunan dan pengembangan sistem informasi pelaporan penyelenggaraan Pemerintahan Daerah di Propinsi, Kabupaten dan Kota dibebankan pada Anggaran Pendapatan dan Belanja Daerah masing-masing. BAB V …

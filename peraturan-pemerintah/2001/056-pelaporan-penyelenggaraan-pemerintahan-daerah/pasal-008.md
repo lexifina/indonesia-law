@@ -1,0 +1,3 @@
+# Pasal 8
+(1) Hasil evaluasi sebagaimana dimaksud dalam Pasal 7 disampaikan kepada Presiden dengan tembusan kepada Departemen Teknis/Lembaga Pemerintah Non Departemen terkait.
+(2) Hasil evaluasi sebagaimana dimaksud pada ayat (1) dijadikan sebagai bahan pertimbangan dan arahan bagi Pemerintah dan Pemerintah Daerah dalam rangka pengambilan keputusan atau penyusunan kebijakan selanjutnya. BAB III …
