@@ -1,0 +1,3 @@
+# Pasal 16
+(1) Setiap film dan reklame film yang akan diedarkan, diekspor, dipertunjukkan dan/atau ditayangkan kepada umum harus disensor terlebih dahulu oleh LSF.
+(2) Ketentuan lebih lanjut mengenai tata laksana penyensoran film dan reklame film sebagaimana dimaksud dalam ayat (1) diatur dengan Keputusan Menteri. BAB IV…
