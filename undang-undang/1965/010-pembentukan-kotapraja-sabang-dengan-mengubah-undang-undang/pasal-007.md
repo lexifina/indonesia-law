@@ -1,0 +1,6 @@
+# Pasal 7
+(1) Pada saat Undang-undang ini berlaku, anggota Dewan Perwakilan Rakyat Daerah Gotong Royong Daerah Tingkat II Aceh Besar lama, tetap sebagai anggota Dewan Perwakilan Rakyat Daerah Tingkat II Aceh Besar, dengan ketentuan bahwa:
+a. anggota Dewan Perwakilan Rakyat Daerah Gotong Royong Daerah Tingkat II Aceh Besar lama, yang pada saat Undang-undang ini berlaku, bertempat tinggal pokok di dalam wilayah Kotapraja Sabang, berhenti sebagai anggota;
+b. anggota Dewan Perwakilan Rakyat Daerah Gotong Royong Daerah Tingkat II Aceh Besar yang tidak memenuhi syarat tersebut dalam Penetapan Presiden No. 5 tahun 1960 (disempurnakan), atas usul Kepala Daerah Tingkat II Aceh Besar diperhentikan oleh Kepala Daerah Istimewa Aceh.
+(2) Lowongan keanggotaan yang terjadi berdasarkan ketentuan pada ayat (1) huruf a dan b, diisi menurut ketentuan yang berlaku.
+(3) Anggota Dewan Perwakilan Rakyat Daerah Gotong Royong dimaksud pada ayat (1) huruf a, oleh Kepala Daerah Istimewa Aceh diangkat menjadi anggota Dewan Perwakilan Rakyat Daerah Gotong Royong dari Kotapraja Sabang yang wilayahnya mencakup tempat tinggal pokok anggota yang bersangkutan, kecuali apabila ia tidak lagi memenuhi syarat tersebut pada ayat (1) huruf b.

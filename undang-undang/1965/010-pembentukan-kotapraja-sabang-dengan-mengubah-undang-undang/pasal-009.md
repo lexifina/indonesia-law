@@ -1,0 +1,6 @@
+# Pasal 9
+(1) Pada saat Undang-undang ini berlaku anggota Badan Pemerintah Harian Daerah Tingkat II Aceh Besar lama tetap sebagai anggota Badan Pemerintah Harian Daerah Tingkat II Aceh Besar, dengan ketentuan bahwa:
+a. anggota Badan Pemerintah Harian Daerah Tingkat II Aceh Besar lama yang diangkat pada kedudukan itu semata-mata karena mengingat kepentingan wilayah yang kini telah diliputi oleh Kotapraja Sabang, atas usul Kepala Daerah Tingkat II Aceh Besar diperhentikan sebagai anggota;
+b. anggota Badan Pemerintah Harian Daerah Tingkat II Aceh Besar lama yang tidak memenuhi syarat dimaksud pada pasal 10 Penetapan Presiden No. 6 tahun 1959 (disempurnakan), serta syarat sebagaimana berlaku bagi keanggotaan Dewan Perwakilan Rakyat Daerah Gotong Royong dimaksud pada pasal 7, atas usul kepala Daerah Tingkat II Aceh Besar setelah mendengar pertimbangan Dewan Perwakilan Rakyat Daerah Gotong Royong yang bersangkutan, diperhentikan oleh Kepala Daerah Istimewa Aceh.
+(2) Lowongan keanggotaan yang terjadi berdasarkan ketentuan pada ayat (1) huruf a dan b, diisi menurut ketentuan yang berlaku.
+(3) Anggota Badan Pemerintah Harian seperti dimaksud pada ayat (1) huruf a, oleh Kepala Daerah istimewa Aceh diangkat menjadi anggota Badan Pemerintah Harian dari Kotapraja Sabang, kecuali apabila ia tidak lagi memenuhi syarat tersebut pada ayat (1) huruf b.
