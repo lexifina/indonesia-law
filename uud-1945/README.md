@@ -82,3 +82,5 @@ UUD 1945 · 2 versions, from 1945-08-18 (latest in force: 2002-08-10) · <https:
 | Pasal 36C | [pasal-036c.md](pasal-036c.md) | 1 | 2002-08-10 |
 | Pasal 37 | [pasal-037.md](pasal-037.md) | 1 | 2002-08-10 |
 | Pembukaan | [pembukaan.md](pembukaan.md) | 0 |  |
+
+Status notes (Penjelasan no longer part of the Constitution since 2002; Aturan Tambahan Pasal I spent by TAP MPR I/MPR/2003): [notes.json](notes.json). The original Penjelasan: [penjelasan/](penjelasan/README.md).
