@@ -1,0 +1,3 @@
+# Pasal 28
+(1) Tugas-tugas Fakultas dalam penyelenggaraan akademi dilakukan oleh Jurusan/Bagian;
+(2) Organisasi dan tata cara penyelenggaraan Jurusan/Bagian diatur dalam Anggaran Rumah Tangga. BAB XIII …
