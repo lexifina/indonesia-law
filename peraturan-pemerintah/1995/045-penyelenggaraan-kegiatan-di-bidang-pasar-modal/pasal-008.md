@@ -1,0 +1,6 @@
+# Pasal 8
+(1) Perusahaan Efek yang telah menjadi pemegang saham Bursa Efek tetapi kemudian syarat untuk menjadi Anggota Bursa Efek wajib mengalihkan saham Bursa Efek yang dimilikinya kepada Perusahaan Efek lain yang memenuhi persyaratan sebagai Anggota Bursa Efek selambat-lambatnya dalam jangka waktu 3 (tiga) bulan terhitung sejak tanggal saham Bursa Efek tersebut dimiliki oleh Perusahaan Efek dimaksud.
+(2) Perusahaan Efek yang tidak lagi menjadi Anggota Bursa Efek wajib mengalihkan saham Bursa Efek yang dimilikinya kepada Perusahaan Efek lain yang memenuhi persyaratan sebagai Anggota Bursa Efek selambat-lambatnya dalam jangka waktu 3 (tiga) bulan sejak saat Perusahaan Efek tersebut tidak lagi menjadi Anggota Bursa Efek.
+(3) Dalam...
+(3) Dalam hal Perusahaan Efek tidak mengalihkan saham Bursa Efek yang memilikinya kepada Perusahaan Efek lain sebagaimana dimaksud dalam ayat (1) dan ayat (2), maka Bursa Efek melelang saham Bursa Efek dimaksud pada tingkat harga terbaik dalam jangka waktu sebagaimana dimaksud dalam ayat (1) dan ayat (2).
+(4) Dalam hal saham Bursa Efek tidak dapat dialihkan dalam batas waktu sebagaimana dimaksud dalam ayat (3), maka Perusahaan Efek yang memiliki saham Bursa Efek wajib menjual saham tersebut kepada Bursa Efek dan Bursa Efek wajib memberi saham tersebut pada harga nominal.
