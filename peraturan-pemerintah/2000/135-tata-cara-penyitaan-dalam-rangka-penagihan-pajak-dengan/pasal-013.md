@@ -1,0 +1,3 @@
+# Pasal 13
+(1) Pihak-pihak yang terkait dengan pelaksanaan penyitaan atas barang-barang sebagaimana dimaksud dalam Pasal 25 ayat (3) huruf b, huruf c, huruf d, huruf e dan huruf f Undang-undang Nomor 19 Tahun 1997 tentang Penagihan Pajak dengan Surat Paksa sebagaimana telah diubah dengan Undang-undang Nomor 19 Tahun 2000, wajib membantu pelaksanaan penyitaan.
+(2) Setiap orang dilarang dengan sengaja untuk tidak menuruti perintah atau permintaan yang dilakukan menurut undang-undang, atau dengan sengaja mencegah, menghalang-halangi atau menggagalkan tindakan penagihan pajak yang dilakukan oleh Juru Sita Pajak.
