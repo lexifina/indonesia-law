@@ -1,0 +1,2 @@
+# Pasal 31
+Penanggulangan pencemaran udara dari sumber bergerak meliputi pengawasan terhadap penaatan ambang batas emisi gas buang, pemeriksaan emisi gas buang untuk kendaraan bermotor tipe baru dan kendaraan bermotor lama, pemantauan mutu udara ambien di sekitar jalan, pemerksaan emisi gas buang kendaraan bermotor di jalan dan pengadaan bahan bakar minyak bebas timah hitam serta solar berkadar belerang rendah sesuai standar internasional.
