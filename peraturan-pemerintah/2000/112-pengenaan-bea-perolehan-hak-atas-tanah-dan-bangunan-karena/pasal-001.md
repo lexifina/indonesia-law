@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Pemerintah ini, yang dimaksud dengan Hak Pengelolaan adalah hak menguasai dari Negara atas tanah yang kewenangan pelaksanaannya sebagian dilimpahkan kepada pemegang haknya untuk merencanakan peruntukan dan penggunaan tanah, menggunakan tanah untuk keperluan pelaksanaan tugasnya, menyerahkan bagian-bagian tanah tersebut kepada pihak ketiga dan atau bekerja sama dengan pihak ketiga.
