@@ -1,0 +1,2 @@
+# Pasal 2
+Pengalihan kedudukan, tugas dan kewenangan Menteri Keuangan sebagaimana dimaksud dalam Pasal 1 ayat (1) tidak meliputi kegiatan penatausahaan setiap penyertaan modal Negara tidak berikut perubahannya ke dalam PERSERO dan Perseroan Terbatas yang sebagian sahamnya dimiliki oleh Negara Republik Indonesia, yang tetap dilaksanakan oleh Menteri Keuangan." Pasal II Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan.
