@@ -1,0 +1,4 @@
+# Pasal 7
+(1) Kecuali untuk pemakaian permukaan tanah bagi bangunan-bangunan dan atau fasilitas-fasilitas yang terbuka untuk umum, Perusahaan wajib membayar IPEDA dan pungutan-pungutan sehubungan dengan penggunaan permukaan tanah untuk bangunan-bangunan, pabrik-pabrik dalam wilayah kontrak karya, kuasa pertambangan dan wilayah izin pertambangan lainnya sesuai dengan undang-undang dan peraturan-peraturan yang berlaku.
+(2) Untuk penggunaan permukaan tanah yang telah dikenakan pungutan luran Tetap dan luran Pembangunan Daerah (IPEDA), masing-masing sesuai dengan ketentuan peraturan perundang-undangan yang berlaku, tidak dikenakan lagi pungutan lain.
+(3) Kecuali ditetapkan lain sesuai dengan ketentuan Pasal 1 ayat (2), tatacara pengenaan pungutan luran Tetap dan luran Pembangunan Daerah (IPEDA) diatur sesuai dengan ketentuan peraturan perundang-undangan yang berlaku.
