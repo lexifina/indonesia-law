@@ -1,0 +1,2 @@
+# Pasal 3
+Dengan berlakunya Peraturan Pemerintah ini, maka ketentuan mengenai besarnya gaji pokok Ketua, Wakil Ketua, Ketua Muda, dan Hakim Anggota Mahkamah Agung sebagaimana ditetapkan dalam Peraturan Pemerintah Nomor 10 Tahun 1985 tentang Gaji Pokok Pimpinan Lembaga Tertinggi/Tinggi Negara dan Anggota Lembaga Tinggi Negara Serta Uang Kehormatan Anggota Lembaga Tertinggi/Tinggi Negara sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Pemerintah Nomor 19 Tahun 1993, dinyatakan tidak berlaku.
