@@ -1,0 +1,3 @@
+# Pasal 72
+(1) Yayasan yang sebagian kekayaannya berasal dari bantuan Negara, bantuan luar negeri, dan/atau sumbangan masyarakat yang diperolehnya sebagai akibat berlakunya suatu peraturan perundang-undangan wajib mengumumkan ikhtisar laporan tahunan sebagaimana dimaksud dalam Pasal 52 ayat (1) yang mencakup kekayaannya selama 10 (sepuluh) tahun sebelum Undang-undang ini diundangkan.
+(2) Pengumuman ikhtisar laporan tahunan sebagaimana dimaksud dalam ayat (1) tidak menghapus hak dari pihak yang berwajib untuk melakukan pemeriksaan, penyidikan dan penuntutan apabila ada dugaan terjadi pelanggaran hukum.
