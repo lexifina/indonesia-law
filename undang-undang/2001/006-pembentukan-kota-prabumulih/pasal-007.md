@@ -1,0 +1,3 @@
+# Pasal 7
+(1). Dengan terbentuknya Kota Prabumulih Pemerintah Kota Prabumulih menetapkan Rencana Tata Ruang Wilayah Kota Prabumulih sesuai dengan peraturan perundang-undanga.
+(2) Penetapan Rencana Tata Ruang Wilayah Kota Prabumulih sebagaimana dimaksud pada ayat (1) dilakukan secara terpadu dan tidak terpisahkan dari Tata Ruang Wilayah Nasional, Propinsi, dan Kabupaten/Kota di sekitarnya. BAB III …
