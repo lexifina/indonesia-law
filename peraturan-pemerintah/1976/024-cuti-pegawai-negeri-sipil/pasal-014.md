@@ -1,0 +1,9 @@
+# Pasal 14
+(1) Pegawai Negeri Sipil yang sakit selama 1 (satu) atau 2 (dua) hari berhak atas cuti sakit, dengan ketentuan, bahwa ia harus memberitahukan kepada atasannya.
+(2) Pegawai Negeri Sipil yang sakit lebih dari 2 (dua) hari sampai dengan 14 (empat belas) hari berhak atas cuti sakit, dengan ketentuan bahwa Pegawai Negeri Sipil yang bersangkutan harus mengajukan permintaan secara tertulis kepada pejabat yang berwenang memberikan cuti dengan melampirkan surat keterangan dokter.
+(3) Pegawai Negeri Sipil yang menderita sakit lebih dari 14 (empat belas) Hari berhak cuti sakit, dengan ketentuan bahwa Pegawai Negeri Sipil yang bersangkutan harus mengajukan permintaan secara tertulis kepada pejabat yang berwenang memberikan cuti dengan melampirkan surat keterangan dokter yang ditunjuk oleh Menteri Kesehatan.
+(4) Surat keterangan dokter sebagaimana dimaksud dalam ayat (3) antara lain menyatakan tentang perlunya diberikan cuti, lamanya cuti dan keterangan lain yang dipandang perlu.
+(5) Cuti sakit sebagaimana dimaksud dalam ayat (3) diberikan untuk waktu paling lama 1 (satu) tahun.
+(6) Jangka waktu cuti sakit sebagaimana dimaksud dalam ayat (5) dapat ditambah untuk paling lama 6 (enam) bulan apabila dipandang perlu berdasarkan surat keterangan dokter yang ditunjuk oleh Menteri Kesehatan.
+(7) Pegawai Negeri Sipil yang tidak sembuh dari penyakitnya dalam jangka Waktu sebagaimana dimaksud dalam ayat (5) dan atau ayat (6), harus Diuji kembali kesehatannya oleh dokter yang ditunjuk oleh Menteri Kesehatan.
+(8) Apabila berdasarkan hasil pengujian kesehatan sebagaimana dimaksud dalam ayat (7) Pegawai Negeri Sipil yang bersangkutan belum sembuh dari penyakitnya, maka ia diberhentikan dengan hormat dari jabatannya karena sakit dengan mendapat uang tunggu berdasarkan peraturan perundang-undangan yang berlaku.
