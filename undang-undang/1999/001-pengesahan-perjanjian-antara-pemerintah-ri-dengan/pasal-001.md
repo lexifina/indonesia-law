@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Perjanjian Kerjasama Antara Republik Indonesia dan Australia Mengenai Bantuan Timbal Balik dalam Masalah Pidana (Treaty between the Republic of Indonesia and Australia on Mutual Assistance in Criminal Matters) yang telah ditandatangani pada tanggal 27 Oktober 1995 di Jakarta yang salinan naskah aslinya dalam bahasa Indonesia dan bahasa Inggeris sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Undang-undang ini.
