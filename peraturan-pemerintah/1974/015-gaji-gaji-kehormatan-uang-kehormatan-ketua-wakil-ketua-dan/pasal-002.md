@@ -1,0 +1,2 @@
+# Pasal 2
+Bagi Ketua, Wakil Ketua dan Anggota Lembaga Tinggi Negara yang menjabat sebagai Pegawai Negeri/Anggota ABRI, maka diatas gaji/gaji kehormatan sebagaimana dimaksudkan dalam Pasal 1 Peraturan Pemerintah ini, diberikan tunjangan-tunjangan menurut peraturan perundang-undangan yang berlaku umum untuk Pegawai Negeri Sipil yang digaji menurut Golongan II sampai dengan IV PGPS.-1968 dan menurut peraturan perundang-undangan tentang gaji untuk Anggota ABRI yang digaji menurut Golongan Bintara sampai dengan Golongan Perwira Tinggi PG.-ABRI-1968.

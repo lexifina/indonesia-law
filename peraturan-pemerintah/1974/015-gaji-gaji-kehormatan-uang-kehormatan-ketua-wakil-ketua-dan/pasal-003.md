@@ -1,0 +1,2 @@
+# Pasal 3
+Bagi Ketua, Wakil Ketua dan Anggota Lembaga Tinggi Negara yang bukan Pegawai Negeri/bukan Anggota ABRI mendapat tunjangan kehormatan sebesar kekurangannya, sehingga mereka akan mendapatkan tunjangan kehormatan yang sama dengan tunjangan yang diterima oleh Ketua, Wakil Ketua dan Anggota Lembaga Tinggi Negara yang menjabat sebagai Pegawai Negeri/Anggota ABRI sebagaimana dimaksudkan dalam Pasal 2 Peraturan Pemerintah ini.
