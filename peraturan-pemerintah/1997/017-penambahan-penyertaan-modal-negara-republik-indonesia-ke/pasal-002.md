@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penambahan penyertaan modal Negara Repulik Indonesia sebagaimana dimaksud dalam Pasal 1, berasal dari sebagian pokok pinjaman eks kredit Exim Bank of Japan dan Long Term Credit Bank (LTCB) di Bank Indonesia yang dipergunakan untuk membiayai proyek Pusri-IB dan dibukukan mulai tanggal 14 September 1990 pada saat penarikan pertama pinjaman.
+(2) Nilai penambahan penyertaan modal Negara Republik Indonesia ke dalam modal saham Perusahaan Perseroan (PERSERO) PT Pupuk Sriwijaya sebagaimana dimaksud dalam ayat (1) Rp 50.724.670.393,00 (lima puluh miliar tujuh ratus dua puluh empat juta enam ratus tujuh puluh ribu tiga ratus sembilan puluh tiga rupiah).
