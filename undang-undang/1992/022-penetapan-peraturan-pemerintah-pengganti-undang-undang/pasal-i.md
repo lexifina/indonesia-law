@@ -1,0 +1,2 @@
+# Pasal I
+Peraturan Pemerintah Pengganti Undang-undang Nomor 1 Tahun 1992 tentang Penangguhan Mulai Berlakunya Undang-undang Nomor 14 Tahun 1992 tentang Lalu Lintas dan Angkutan Jalan ditetapkan menjadi Undang-undang, dengan ketentuan yang berbunyi sebagai berikut: "Menangguhkan mulai berlakunya Undang-undang Nomor 14 Tahun 1992 tentang Lalu Lintas dan Angkutan Jalan (Lembaran Negara Tahun 1992 Nomor 49, Tambahan Lembaran Negara Nomor 3480) selama satu tahun dari tanggal 17 September 1992 sampai tanggal 17 September 1993."
