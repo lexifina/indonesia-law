@@ -1,0 +1,5 @@
+# Pasal 10
+(1) Dengan terbentuknya Kabupaten Kepulauan Talaud, jumlah dan komposisi anggota Dewan Perwakilan Rakyat Daerah Kabupaten Kepulauan Sangihe dan Talaud tidak berubah sampai dengan terbentuknya Dewan Perwakilan Rakyat Daerah Kabupaten Kepulauan Sangihe dan Talaud sebagai hasil pemilihan umum berikutnya.
+(2) Anggota Dewan Perwakilan Rakyat Daerah Kabupaten Kepulauan Sangihe dan Talaud, yang keanggotaannya mewakili kecamatan yang termasuk dalam wilayah Kabupaten Kepulauan Talaud dengan sendirinya menjadi anggota Dewan Perwakilan Rakyat Daerah Kabupaten Kepulauan Talaud.
+(3) Pengisian kekurangan anggota Dewan Perwakilan Rakyat Daerah Kabupaten Kepulauan Sangihe dan Talaud ditetapkan berdasarkan jumlah dan komposisi anggota yang berpindah ke Kabupaten Kepulauan Talaud.
+(4) Pengisian kekurangan anggota Dewan Perwakilan Rakyat Daerah Rakyat Kabupaten Kepulauan Sangihe dan Talaud, sebagaimana dimaksud pada ayat (3), dilaksanakan setelah pengucapan sumpah/janji anggota Dewan Pewakilan Rakyat Daerah Kabupaten Kepulauan Talaud.
