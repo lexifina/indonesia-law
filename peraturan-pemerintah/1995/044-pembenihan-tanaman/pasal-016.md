@@ -1,0 +1,3 @@
+# Pasal 16
+(1) Introduksi benih atau materi induk dari luar negeri dilakukan dalam jumlah sesuai dengan kebutuhan pemuliaan tanaman.
+(2) Ketentuan lebih lanjut mengenai jumlah sebagaimana dimaksud dalam ayat (1), diatur oleh Menteri. Pasal 17…

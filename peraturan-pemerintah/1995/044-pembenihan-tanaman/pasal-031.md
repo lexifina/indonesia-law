@@ -1,0 +1,3 @@
+# Pasal 31
+(1) Menteri menetapkan standar mutu untuk setiap jenis benih bina.
+(2) Dalam hal benih bina terdiri lebih dari satu kelas, penetapan standar mutu dilakukan untuk setiap kelas dari masing-masing jenis. Pasal 32…
