@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Prajurit Angkatan Bersenjata Republik Indonesia adalah warga negara yang memenuhi persyaratan yang ditentukan dalam peraturan perundang-undangan dan diangkat oleh pejabat yang berwenang untuk mengabdikan diri dalam usaha pembelaan negara dengan menyandang senjata, rela berkorban jiwa raga dan berperan serta dalam pembangunan nasional serta tunduk kepada hukum tentara.
+(2) Prajurit Angkatan Bersenjata Republik Indonesia terdiri atas prajurit Tentara Nasional Indonesia Angkatan Darat, prajurit Tentara Nasional Indonesia Angkatan Laut, prajurit Tentara Nasional Indonesia Angkatan Udara dan prajurit Kepolisian Negara Republik Indonesia.
