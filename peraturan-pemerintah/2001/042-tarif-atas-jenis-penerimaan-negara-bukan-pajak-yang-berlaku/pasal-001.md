@@ -1,0 +1,2 @@
+# Pasal 1
+Tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Badan Koordinasi Survei dan Pemetaan Nasional sebagaimana dimaksud dalam lampiran IIB angka (8) pada Peraturan Pemerintah Nomor 22 Tahun 1997 tentang Jenis dan Penyetoran Penerimaan Negara Bukan Pajak sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 52 Tahun 1998 adalah sebagaimana ditetapkan dalam Lampiran Peraturan Pemerintah ini.
