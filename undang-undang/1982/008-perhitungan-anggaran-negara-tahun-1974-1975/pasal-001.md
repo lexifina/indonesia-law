@@ -1,0 +1,4 @@
+# Pasal 1
+(1) Penerimaan Negara dalam Tahun Anggaran 1974/1975 adalah sebesar Rp 1.977.635.671.339,96 (satu triliyun sembilan ratus tujuh puluh tujuh milyar enam ratus tiga puluh lima juta enam ratus tujuh puluh satu ribu tiga ratus tiga puluh sembilan sembilan puluh enam perseratus rupiah).
+(2) Pengeluaran Negara dalam Tahun Anggaran 1974/1975 adalah sebesar Rp 1.970.877.873.321,51 (satu trilyun sembilan ratus tujuh puluh milyar delapan ratus tujuh puluh tujuh juta delapan ratus tujuh puluh tiga ribu tiga ratus dua puluh satu lima puluh satu perseratus rupiah).
+(3) Sisa lebih Perhitungan Anggaran Negara Tahun 1974/1975 adalah sebesar Rp, 6.757.798.018,45 (eram milyar tujuh ratus lima puluh tujuh juta tujuh ratus sembilan puluh delapan ribu delapan belas empat puluh lima perseratus rupiah).
