@@ -1,0 +1,3 @@
+# Pasal 14
+(1) Pegawai Negeri Sipil yang diangkat dalam jabatan struktural, diberikan tunjangan jabatan sesuai dengan peraturan perundang-undangan yang berlaku.
+(2) Tunjangan jabatan sebagaimana dimaksud dalam ayat (1), diberikan sejak pelantikan. BAB VII…
