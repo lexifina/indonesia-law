@@ -1,0 +1,2 @@
+# Pasal 36
+Biaya untuk membuat penyajian informasi lingkungan, kerangka acuan bagi pembuatan analisis dampak lingkungan, analisis dampak lingkungan, rencana pengelolaan lingkungan, dan rencana pemantauan lingkungan, begitu pula biaya pembuatan penyajian evaluasi lingkungan, kerangka acuan bagi pembuatan studi evaluasi lingkungan, dan studi evaluasi lingkungan yang merupakan bagian dari biaya kegiatan yang direncanakan dan/atau kegiatan yang sedang dilaksanakan dibebankan kepada pemrakarsa atau penanggung jawab kegiatan.
