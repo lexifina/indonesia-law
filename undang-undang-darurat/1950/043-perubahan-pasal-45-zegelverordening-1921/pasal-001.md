@@ -1,0 +1,5 @@
+# Pasal 1
+Pasal 45, ayat 1 dan 2 "Zegelverordening 1921 " (Staatsblad 1921 No. 498) diubah sebagai berikut :
+(1) a. Visum-visum, paspor-paspor biasa, paspor orang-asing, surat izin kembali pas-pas Mekah dan lain-lain surat perjalanan yang akan diberikan, surat izin mendarat, surat izin masuk, surat izin penduduk dan surat-surat keterangan kependudukan dan juga pengembalian surat izin penduduk yang telah dicabut, pemberian duplikat surat izin masuk, duplikat surat izin penduduk dan duplikat surat-surat keterangan kependudukan dan juga perpanjangan-waktu dokumen-dokumen Imigrasi yang diperlukan untuk itu, dikenakan bea meterai tetap sebanyak dengan jumlah yang diharuskan untuk masing-masing surat-surat itu, sesuai dengan peraturan-peraturan yang berkenaan dengan itu.
+b. Selanjutnya semua surat-surat yang diberikan berdasarkan peraturan-peraturan yang sah mengenai perjalanan dalam Indonesia dikenakan bea-tetap sebesar R. 0,30 (tiga puluh sen).
+(2) Pembayaran-pembayaran bea meterai dikembalikan dalam hal-hal yang ditetapkan dalam peraturan-peraturan yang bersangkutan.
