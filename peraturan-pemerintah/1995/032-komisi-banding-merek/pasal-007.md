@@ -1,0 +1,3 @@
+# Pasal 7
+(1) Dalam hal Ketua Komisi Banding mengundurkan diri atau meninggal dunia atau karena sesuatu hal tidak mampu menjalankan tugas sebagai Ketua atau diberhentikan sebelum masa jabatannya berakhir, pimpinan Kantor Merek mengusulkan calon penggantinya kepada Menteri.
+(2) Menteri menetapkan pengganti Ketua Komisi Banding sebagaimana dimaksud dalam ayat (1). Pasal 8…
