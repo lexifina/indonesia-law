@@ -1,0 +1,3 @@
+# Pasal 13
+(1) Unsur SAR negara lain yang akan ditugaskan untuk pelaksanaan operasi SAR ke wilayah kesatuan Republik Indonesia, terlebih dahulu wajib mendapat izin (clearance) dari negara Republik Indonesia.
+(2) Untuk mendapat izin (clearance) sebagaimana dimaksud dalam ayat (1), Rescue Coordination Centre (RCC) atau Perwakilan negara yang bersangkutan di Indonesia melakukan koordinasi dengan Basarnas atau Perwakilan Indonesia di negara yang bersangkutan untuk pengurusannya. Pasal 14 …
