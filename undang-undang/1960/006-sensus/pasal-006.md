@@ -1,0 +1,3 @@
+# Pasal 6
+(1) Dengan menunjukkan surat penetapan pengangkatan di maksud dalam pasal 5 ayat (2) diatas, khusus untuk keperluan pelaksanaan sensus, petugas sensus mendapat kebebasan memasuki halaman, pelataran, tanah-tanah tempat peribadatan, tanah-tanah pertanian, perkebunan dan tanah-tanah perusahaan lainnya, demikian pula masuk kedalam alat-alat pengangkutan yang terletak didalam daerah kerja yang telah ditetapkan baginya.
+(2) Kebebasan tersebut diatas diatur lebih lanjut didalam Peraturan Pemerintah, sehingga sesuai dengan tujuannya, dan selanjutnya kepada petugas sensus dapat diberikan wewenang-wewenang lain yang perlu guna melaksanakan tugasnya, dengan mengingat ketertiban umum dan tata-susila.
