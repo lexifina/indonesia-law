@@ -1,0 +1,3 @@
+# Pasal 11
+(1) Untuk terjaminnya kelangsungan pembiayaan, maka selama 2 (dua) tahun terhitung sejak berlakunya Peraturan Pemerintah ini, Anggaran Belanja Rutin Inspektorat Perkebunan Besar masih dibebankan pada Anggaran Rutin Departemen Pertanian cq. Direktorat Jenderal Perkebunan.
+(2) Ketentuan yang tersebut dalam ayat (1) berlaku untuk belanja Pegawai Negeri Departemen Pertanian pada Inspektorat-inspektorat Perkebunan Besar Daerah, sebagaimana yang secara berangsur-angsur akan dipindahkan status kepegawaiannya dari Pegawai Negeri yang dipekerjakan menjadi Pegawai Negeri yang diperbantukan pada Pemerintah Daerah.
