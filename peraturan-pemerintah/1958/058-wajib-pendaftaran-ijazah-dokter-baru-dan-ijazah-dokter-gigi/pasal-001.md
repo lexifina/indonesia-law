@@ -1,0 +1,4 @@
+# Pasal 1
+(1) Barang siapa yang memperoleh ijazah dokter atau ijazah dokter gigi di Indonesia, yang memberikan hak kepadanya untuk menjalankan pekerjaan dokter atau dokter gigi, maka selambat-lambatnya dalam waktu satu bulan sesudah menerima ijazah itu ia diwajibkan mendaftarkan ijazahnya kepada Menteri Kesehatan.
+(2) Barang siapa yang telah memperoleh ijazah dokter atau ijazah dokter gigi, sebagaimana dimaksud ayat (1) diatas, sebelum berlakunya Peraturan Pemerintah ini, maka satu bulan sesudah Peraturan Pemerintah ini berlaku, ia diwajibkan mendaftarkan ijazahnya kepada Menteri Kesehatan.
+(3) Warga negara R.I. yang dinegeri lain memperoleh ijazah dokter atau ijazah dokter gigi, yang memberikan hak kepadanya untuk menjalankan pekerjaan dokter atau dokter gigi, maka selambat-lambatnya dalam waktu satu bulan, setelah berada kembali diwilayah Republik Indonesia ia diwajibkan mendaftarkan ijazahnya kepada Menteri Kesehatan.
