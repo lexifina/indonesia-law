@@ -1,0 +1,3 @@
+# Pasal 12
+(1) Pada saat terbentuknya Kota Pagar Alam, penjabat Walikota Pagar Alam diangkat oleh Menteri Dalam Negeri dan Otonomi Daerah atas nama Presiden.
+(2) Walikota Adminstratif Pagar Alam diangkat sebagai penjabat Walikota Pagar Alam. Bagian Ketiga …
