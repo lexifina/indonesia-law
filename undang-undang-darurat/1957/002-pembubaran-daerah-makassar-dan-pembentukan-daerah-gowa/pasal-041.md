@@ -1,0 +1,2 @@
+# Pasal 41
+Urusan-urusan Swapraja Gowa dan Swapraja-Swapraja tidak sejati Maros, Pangkajene, Jonoponto dan Takalar yang masih dijalankan oleh Swapraja-swapraja tersebut dan yang sesudah mulai berlakunya Undang-undang Darurat ini tidak lagi termasuk urusan rumah tangga dan kewajiban Daerah Gowa, Daerah Makassar dan Daerah Jonoponto-Takalar, kecuali yang telah dijalankan oleh instansi-instansi lain untuk sementara waktu sampai diadakan ketentuan Pemerintah Pusat dijalankan terus oleh Pemerintah daerah masing-masing yang bersangkutan.

@@ -1,0 +1,3 @@
+# Pasal 40
+(1) Apabila sesudah mulai berlakunya Undang-undang Darurat ini dalam waktu yang singkat penyusunan Dewan Perwakilan Rakyat Daerah masih belum dapat dilaksanakan menurut Undang-undang pemilihan anggota DPRD yang berlaku untuk seluruh Indonesia, maka untuk secepat-cepatnya dapat mengatasi kekosongan pemerintahan Daerah, Dewan Perwakilan Rakyat Daerah yang pertama dibentuk menurut Undang-undang No. 14 tahun 1956 (Lembaran Negara No. 37 tahun 1956).
+(2) Menanti tersusunnya Dewan Perwakilan Rakyat Daerah dimaksud di atas maka untuk sementara waktu segala tugas-kewajiban pemerintah Daerah dijalankan menurut Undang-undang No. 10 tahun 1956.

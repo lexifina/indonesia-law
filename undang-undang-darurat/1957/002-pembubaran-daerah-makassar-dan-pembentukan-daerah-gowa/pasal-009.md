@@ -1,0 +1,4 @@
+# Pasal 9
+(1) Rumah sakit dan balai pengobatan yang dimaksud dalam Pasal 8 diwajibkan memberi pertolongan kedokteran dan kebidanan kepada orang-orang sakit yang menurut syarat yang ditentukan dalam Peraturan Pemerintah dan peraturan-peraturan lain, berhak menerima pertolongan tersebut dengan percuma, kecuali di tempat-tempat yang tertentu dimana oleh Pemerintah Pusat diberikan pertolongan yang dimaksud.
+(2) Pemerintah Pusat tidak memberikan pengganti kerugian kepada Daerah untuk pertolongan yang diberikan oleh rumah sakit dan balai pengobatan menurut ayat (1) pasal ini.
+(3) Untuk pertolongan klinik yang diberikan kepada anggota-anggota tentara yang tidak dapat dirawat di rumah sakit tentara atau kepada orang-orang hukuman, Kementerian Pertahanan atau Kementerian Kehakiman membayar pengganti kerugian untuk pertolongan, menurut tarip yang berlaku di rumah sakit Daerah.
