@@ -1,0 +1,3 @@
+# Pasal 1
+(1) Perusahaan Umum Kehutanan Negara (PERUM PERHUTANI) yang didirikan dengan Peraturan Pemerintah Nomor 15 Tahun 1972 sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Pemerintah Nomor 53 Tahun 1999 dialihkan bentuknya menjadi Perusahaan Perseroan (PERSERO) sebagaimana dimaksud dalam Undang-undang Nomor 9 Tahun 1969.
+(2) Dengan pengalihan bentuk sebagaimana dimaksud dalam ayat (1), Perusahaan Umum Kehutanan Negara (PERUM PERHUTANI) dinyatakan bubar pada saat pendirian Perusahaan Perseroan (PERSERO) tersebut dengan ketentuan bahwa segala hak dan kewajiban, kekayaan serta pegawai Perusahaan Umum Kehutanan Negara (PERUM PERHUTANI) yang ada pada saat pembubarannya beralih kepada Perusahaan Perseroan (PERSERO) yang bersangkutan.
