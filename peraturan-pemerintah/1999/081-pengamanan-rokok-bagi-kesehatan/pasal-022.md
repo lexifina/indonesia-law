@@ -1,0 +1,3 @@
+# Pasal 22
+(1) Setiap orang yang memproduksi rokok dan atau memasukkan rokok ke dalam wilayah Indonesia, dalam melakukan promosi rokok pada suatu kegiatan harus memenuhi ketentuan sebagaimana dimaksud dalam Pasal 18 dan Pasal 20.
+(2) Pimpinan atau penanggung jawab suatu kegiatan berkewajiban menolak bentuk promosi rokok yang tidak memenuhi ketentuan Pasal 17 dan Pasal 20. Bagian …
