@@ -1,0 +1,5 @@
+# Pasal 8
+(1)Kepala Inspeksi Pajak memberi keputusan atas surat keberatan tersebut dalam pasal 7 ayat (1) dalam waktu tiga bulan setelah tanggal diterimanya surat keberatan.
+Jika setelah lewat jangka waktu tersebut diatas tidak diambil suatu keputusan oleh Kepala Inspeksi Pajak yang bersangkutan, maka keberatan dianggap telah ditolak. (2)Atas penolakan seluruh atau sebagian oleh Kepala Inspeksi Pajak berdasarkan ayat (1) pasal ini, wajib pajak MPS dapat memasukkan surat sanggahan kepada Direktur Jenderal Pajak dalam waktu satu bulan setelah tanggal penyerahan salinan surat keputusan atas surat keberatan atau terhitung semenjak saat dimana keberatan dianggap telah ditolak. (3)Direktur Jenderal Pajak memberikan keputusan atas surat sanggahan tersebut pada ayat (2) pasal ini, dimana perlu dengan mendengar saran dan pendapat dari wakil golongan wajib pajak MPS yang bersangkutan. (4)Penyelesaian atas keberatan tersebut dalam pasal 7 ayat (2) dilakukan menurut ketentuan-ketentuan dalam Ordonansi Pajak yang bersangkutan.
+Bagian VII.
+Penagihan.
