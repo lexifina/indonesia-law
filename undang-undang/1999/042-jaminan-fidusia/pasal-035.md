@@ -1,0 +1,2 @@
+# Pasal 35
+Setiap orang yang dengan sengaja memalsukan, mengubah, menghilangkan atau dengan cara apapun memberikan keterangan secara menyesatkan, yang jika hal tersebut diketahui oleh salah satu pihak tidak melahirkan perjanjian Jaminan Fidusia, dipidana dengan pidana penjara paling singkat 1 (satu) tahun dan paling lama 5 (lima) tahun dan denda paling sedikit Rp.10.000.000,-(sepuluh juta rupiah) dan paling banyak Rp.100.000.000,- (seratus juta rupiah).
