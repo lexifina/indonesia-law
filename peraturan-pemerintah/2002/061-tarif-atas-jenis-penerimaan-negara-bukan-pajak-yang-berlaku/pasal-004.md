@@ -1,0 +1,4 @@
+# Pasal 4
+(1) Tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Pusat Penelitian dan Pengembangan Sumber Daya Air, Pusat Penelitian dan Pengembangan Permukiman, Pusat Penelitian dan Pengembangan Prasarana Transportasi sebagaimana dimaksud dalam Lampiran Peraturan Pemerintah ini tidak termasuk biaya transportasi peralatan dan orang, akomodasi, dan asuransi.
+(2) Tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Pusat Pendidikan dan Pelatihan Pegawai dan Pusat Pendidikan Keahlian Teknik sebagaimana dimaksud dalam Lampiran Peraturan Pemerintah ini tidak termasuk biaya transportasi dan konsumsi.
+(3) Biaya transportasi peralatan dan orang, akomodasi, dan asuransi sebagaimana dimaksud dalam ayat (1), dan biaya transportasi dan konsumsi sebagaimana dimaksud dalam ayat (2) dibebankan kepada Wajib Bayar.
