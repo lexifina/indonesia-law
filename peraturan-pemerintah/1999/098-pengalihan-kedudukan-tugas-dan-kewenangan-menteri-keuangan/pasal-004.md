@@ -1,0 +1,2 @@
+# Pasal 4
+Dengan berlakunya Peraturan Pemerintah ini, maka Peraturan Pemerintah Nomor 96 Tahun 1999 tentang Pengalihan Kedudukan, Tugas dan Kewenangan Menteri Keuangan Selaku Rapat Umum Pemegang Saham (RUPS) atau Pemegang Saham pada Perusahaan Perseroan (PERSERO) dan Perseroan Terbatas yang Sebagian Sahamnya Dimiliki oleh Negara Republik Indonesia kepada Menteri Negara Penanaman Modal dan Pembinaan Badan Usaha Milik Negara dan ketentuan peraturan perundang-undangan lainnya yang bertentangan dengan Peraturan Pemerintah ini dinyatakan tidak berlaku lagi.
