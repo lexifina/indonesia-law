@@ -1,0 +1,2 @@
+# Pasal 14
+Perusahaan dan badan-badan yang berkewajiban untuk melakukan pemotongan pajak sebagaimana dimaksud dalam Pasal 21 ayat (1) huruf d Undang-undang Pajak Penghasilan 1984 antara lain yayasan, badan-badan usaha milik Negara dan Daerah dengan nama dan dalam bentuk apapun, badan Pemerintah Republik Indonesia, badan perwakilan negara asing, badan perwakilan organisasi internasional dan badan atau organisasi lain dengan sifat dan dalam bentuk apapun.
