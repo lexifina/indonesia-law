@@ -1,0 +1,2 @@
+# Pasal 1
+atas Penghasilan yang diterima atau diperoleh Wajib Pajak orang pribadi dalam negeri berupa uang pesangon, uang tebusan pensiun yang dibayar oleh dana pensiun yang pendiriannya telah disahkan oleh Menteri Keuangan, dan Tunjangan Hari Tua atau Jaminan Hari Tua yang dibayarkan sekaligus oleh Badan Penyelenggara Pensiun atau Badan Penyelenggara Jaminan Sosial Tenaga Kerja, dipotong Pajak Penghasilan yang bersifat final oleh pihak-pihak yang membayarkan.
