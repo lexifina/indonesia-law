@@ -1,0 +1,2 @@
+# Pasal 1
+Kekayaan Negara berupa tanah, gedung, kendaraan bermotor dan inventaris sebagaimana tercantum dalam Lampiran Peraturan pemerintah ini yang dananya berasal dari Anggaran Belanja Departemen Pariwisata, Pos dan Telekomunikasi untuk Tahun 1993 yang pada saat ini digunakan oleh Perusahaan Umum (PERUM) Pos dan Giro ditetapkan menjadi tambahan penyertaan modal Negara Republik Indonesia ke dalam modal Perusahaan Umum (PERUM) Pos dan Giro.
