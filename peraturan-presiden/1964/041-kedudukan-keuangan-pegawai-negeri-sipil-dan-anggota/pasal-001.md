@@ -1,0 +1,4 @@
+# Pasal 1
+(1) Kepada pegawai Negeri sipil/anggota Angkatan Kepolisian yang dipindahkan ke Propinsi Irian Barat dan digaji berturut- turut menurut "P.G.P.N. 1961" "P.G.POL - 1961" dibayarkan dalam mata uang rupiah Irian Barat (I.B. Rp.) berturut-turut menurut daftar lampiran A-1 dan A-2 peraturan ini ditambah dengan tunjangan kemahalan daerah.
+(2) Tunjangan kemahalan daerah tersebut dalam ayat (1) diatas dihitung menurut persentasi yang pada tanggal 30 April 1964 berlaku bagi masing-masing daerah/tempat di Propinsi Irian Barat dari 54% X gaji pokok berturut-turut menurut "P.G.P.N' 1961" dan "P.G.POL-1961" ditambah dengan persentasi tersebut X 10% X 54% gaji pokok tersebut X jumlah anak yang berhak atas tunjangan anak.
+(3) Jumlah 10% X 54% gaji pokok termaksud dalam ayat (2) di atas sekurang-kurangnya I.B. Rp. 10,- dan setinggi-tingginya I B. Rp. 100,-
