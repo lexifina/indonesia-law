@@ -1,0 +1,2 @@
+# Pasal 19
+Dengan berlakunya Peraturan Pemerintah ini, maka Peraturan Pemerintah Nomor 18 Tahun 1977 tentang Peraturan Gaji Anggota Angkatan Bersenjata Republik Indonesia (Lembaran Negara Tahun 1977 Nomor 23, Tambahan Lembaran Negara Nomor 3103) sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Pemerintah Nomor 7 Tahun 1997 (Lembaran Negara Tahun 1997 Nomor 20) sepanjang mengenai Anggota Kepolisian Negara Republik Indonesia, dinyatakan tidak berlaku.
