@@ -1,0 +1,2 @@
+# Pasal 28
+Dalam hal Manajer Investasi dan atau direktur Reksa dana berbentuk Perseroan melakukan pelanggaran terhadap Undang-undang Nomor 8 Tahun 1995 tentang Pasar Modal, peraturan pelaksanaannya, kontrak pengelolaan Reksa Dana dan atau anggaran dasar Reksa Dana, Bapepam berwenang membekukan kegiatan usaha Reksa Dana, mengamankan kekayaan, dan menunjuk Manajer Investasi lain untuk mengelola kekayaan Reksa Dana, atau mencabut izin usaha Reksa Dana dimaksud.

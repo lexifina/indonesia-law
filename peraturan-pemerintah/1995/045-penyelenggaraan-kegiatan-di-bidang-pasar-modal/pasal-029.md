@@ -1,0 +1,2 @@
+# Pasal 29
+Dalam hal Manajer Investasi untuk Reksa Dana berbentuk kontrak investasi kolektif melakukan pelanggaran terhadap Undang-undang Nomor 8 Tahun 1995 tentang Pasar Modal, peraturan pelaksanaannya, dan atau kontrak investasi kolektif, Bapepam berwenang membekukan kegiatan usaha Reksa Dana, mengamankan kekayaan, dan menunjuk Manajer Investasi lain untuk mengelola kekayaan, dan menunjuk Manajer Investasi lain untuk mengelola kekayaan Reksa Dana, atau membubarkan Reksa Dana dimaksud.
