@@ -1,0 +1,3 @@
+# Pasal 6
+(1) Dengan dibentuknya Kabupaten Daerah Tingkat II Luwu Utara, sebagaimana dimaksud dalam Pasal 2, dan mempunyai wilayah sebagaimana dimaksud dalam Pasal 3, Pemerintah Kabupaten Daerah Tingkat II Luwu Utara, wajib menetapkan Tata Ruang Wilayah Kabupaten Daerah Tingkat II Luwu Utara, sesuai dengan peraturan perundang yang berlaku.
+(2) Penetapan Tata Ruang Wilayah Kabupaten Daerah Tingkat II Luwu Utara sebagaimana dimaksud pada ayat (1), dilakukan secara terpadu dan tidak dipisahkan dengan Penataan Ruang Wilayah Nasional, Wilayah Propinsi Daerah Tingkat I Sulawesi Selatan, dan Wilayah Kabpaten/Kotamadya Daerah Tingkat II di sekitarnya.
