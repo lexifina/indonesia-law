@@ -1,0 +1,3 @@
+# Pasal 1
+(1) Pada hari Undang-undang ini mulai berlaku "Indische Muntwet 1912" (Staatsblad Negeri Belanda No. 325, Staatsblad Indonesia No. 610) seperti kemudian telah diubah dan ditambah, terakhir dengan ordonansi tanggal 23 November 1944 (Staatsblad Indonesia No. 6), dihentikan berlakunya; akan tetapi ketentuan-ketentuan yang bersangkutan tetap berlaku sepanjang dan selama seperti ditetapkan dalam pasal-pasal yang berikut ini.
+(2) Sisa kekayaan dana (dana uang), yang dibentuk berdasarkan pasal 4 "Indische Muntwet 1912", diurus oleh Menteri Keuangan menurut peraturan yang akan ditetapkan tersendiri, sedangkan kewajiban-kewajiban yang masih ada timbal-balik antara dana tersebut dan Negara ditiadakan.
