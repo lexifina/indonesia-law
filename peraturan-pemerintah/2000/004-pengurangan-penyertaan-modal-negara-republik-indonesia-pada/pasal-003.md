@@ -1,0 +1,2 @@
+# Pasal 3
+Penyertaan modal Negara yang dikurangkan sebagaimana dimaksud dalam Pasal 1 adalah sebesar Rp 453.077.440.036,00 (empat ratus lima puluh tiga miliar tujuh puluh tujuh juta empat ratus empat puluh ribu tiga puluh enam rupiah), dilakukan dengan cara mengurangi sebagian nilai penyertaan modal Negara Republik Indonesia ke dalam modal saham Perusahaan Perseroan (PERSERO) PT Tambang Batubara Bukit Asam sebagaimana ditetapkan dalam Peraturan Pemerintah Nomor 27 Tahun 1993.
