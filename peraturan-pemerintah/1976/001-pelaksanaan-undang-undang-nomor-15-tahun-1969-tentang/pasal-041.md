@@ -1,0 +1,3 @@
+# Pasal 41
+(1) Penetapan jumlah Anggota DPR yang dipilih untuk Daerah Pemilihan diatur menurut ketentuan sebagai dimaksud dalam Pasal 7 Peraturan Pemerintah Nomor 2 Tahun 1976 tentang Pelaksanaan Undang-undang Nomor 16 Tahun 1969, sebagaimana telah diubah dengan Undang-undang Nomor 5 Tahun 1975.
+(2) Penetapan jumlah Anggota DPRD I dan DPRD II yang dipilih untuk masing-masing daerah pemilihan diatur menurut ketentuan sebagai dimaksud dalam Pasal 9 Peraturan Pemerintah Nomor 2 Tahun 1976 tentang Pelaksanaan Undang-undang Nomor 16 Tahun 1969, sebagai- mana telah diubah dengan Undang-undang Nomor 5 Tahun 1975.

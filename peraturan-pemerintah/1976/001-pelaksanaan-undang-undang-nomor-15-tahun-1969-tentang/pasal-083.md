@@ -1,0 +1,3 @@
+# Pasal 83
+(1) Pemungutan Suara yang terhenti sebagai dimaksud dalam Pasal 82 dilanjutkan sedapat-dapatnya pada hari itu juga atau hari berikutnya dan jika tidak mungkin, pada hari yang ditetapkan dan diumumkan oleh Panitia Pemungutan Suara, apabila Pemungutan Suara yang telah dimulai dan terhenti itu oleh Panitia Pemungutan Suara dapat dipertanggung-jawabkan.
+(2) Bilamana pemungutan suara sebagai dimaksud dalam ayat (1) tidak dapat dipertanggungjawabkan, maka Panitia Pemungutan Suara menetapkan, bahwa pemungutan suara diulangi seluruhnya dan menetapkan serta mengumumkan hari pemungutan suara ulangan itu.
