@@ -1,0 +1,3 @@
+# Pasal 22
+(1) Anak Pidana memperoleh hak-hak sebagaimana dimaksud dalam Pasal 14 kecuali huruf g.
+(2) Ketentuan mengenai syarat-syarat dan tata cara pelaksanaan hak-hak Anak Pidana sebagaimana dimaksud dalam ayat (1) diatur lebih lanjut dengan Peraturan Pemerintah. Pasal 23…
