@@ -1,0 +1,10 @@
+# Penutup
+Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Undang-undang ini dengan penempatan dalam Lembaran-Negara Republik Indonesia.
+Disahkan di Jakarta pada tanggal 27 Maret 1970
+PRESIDEN REPUBLIK INDONESIA,
+SOEHARTO.
+Jenderal TNI.
+Diundangkan di Jakarta. pada tanggal 27 Maret 1970.
+SEKRETARIS NEGARA REPUBLIK INDONESIA,
+ALAMSJAH
+Mayor Jenderal TNI.
