@@ -1,0 +1,5 @@
+# Pasal 6
+(1) Pengusaha wajib membayar upah yang biasa dibayarkan kepada buruh yang tidak dapat melakukan pekerjaannya karena sedang menjalankan kewajiban Negara, jika dalam menjalankan kewajiban Negara tersebut buruh tidak mendapatkan upah atau tunjangan lainnya dari Pemerintah tetapi tidak melebihi 1 (satu) tahun.
+(2) Pengusaha wajib membayar kekurangan atas upah yang biasa dibayarkannya kepada buruh yang dalam menjalankan kewajiban Negara sebagaimana dimaksud dalam ayat (1), bilamana jumlah upah yang diperolehnya kurang dari upah yang biasa diterima dari perusahaan yang bersangkutan, tetapi tidak melebihi 1 (satu) tahun.
+(3) Pengusaha tidak diwajibkan untuk membayar upah, bilamana buruh yang dalam menjalankan kewajiban Negara tersebut telah memperoleh upah serta tunjangan lainnya yang besarnya sama atau lebih dari upah yang biasa ia terima dari perusahaan yang bersangkutan.
+(4) Pengusaha wajib untuk tetap membayar upah kepada buruh yang tidak dapat menjalankan pekerjaannya karena memenuhi kewajiban ibadah menurut agamanya selama waktu yang diperlukan, tetapi tidak melebihi 3 (tiga) bulan.
