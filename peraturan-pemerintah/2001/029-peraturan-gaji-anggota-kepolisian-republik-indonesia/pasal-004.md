@@ -1,0 +1,4 @@
+# Pasal 4
+(1) Anggota yang diangkat dalam suatu pangkat yang lebih tinggi dari pangkat semula termasuk dalam golongan yang sama atau yang lebih tinggi, diberikan gaji pokok baru yang segaris dengan gaji pokok dan masa kerja golongan dalam golongan ruang menurut pangkat lama.
+(2) Apabila yang bersangkutan mempunyai masa kerja golongan yang lebih tinggi dari jumlah masa kerja golongan yang disyaratkan untuk menentukan gaji pokok menurut ayat (1), maka kelebihan masa kerja golongan itu diperhitungkan untuk kenaikan gaji berkala berikutnya.
+(3) Apabila dalam golongan ruang gaji pokok baru tidak terdapat angka masa kerja yang segaris dengan masa kerja golongan dalam pangkat lama, maka kepadanya diberikan gaji pokok permulaan yang ditentukan untuk pangkat baru dan masa kerja golongan yang sesuai dengan gaji pokok permulaan itu.
