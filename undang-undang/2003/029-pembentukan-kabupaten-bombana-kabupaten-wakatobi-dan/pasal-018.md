@@ -1,0 +1,3 @@
+# Pasal 18
+(1) Sebelum Kabupaten Bombana, Kabupaten Wakatobi, dan Kabupaten Kolaka Utara dapat menetapkan Peraturan Daerah dan membuat Keputusan Bupati sebagai pelaksanaan Undang-undang ini, semua Peraturan Daerah dan Keputusan Bupati Buton, dan Bupati Kolaka berlaku dan dilaksanakan di Kabupaten Bombana, Kabupaten Wakatobi, dan Kabupaten Kolaka Utara.
+(2) Semua Peraturan Daerah dan Keputusan Bupati Buton yang berlaku di Kabupaten Bombana dan Kabupaten Wakatobi, serta semua Peraturan Daerah dan Keputusan Bupati Kolaka yang berlaku di Kabupaten Kolaka Utara, harus disesuaikan dengan Undang-undang ini.
