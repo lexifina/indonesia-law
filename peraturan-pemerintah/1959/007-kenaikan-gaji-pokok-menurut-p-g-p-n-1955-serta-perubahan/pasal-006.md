@@ -1,0 +1,2 @@
+# Pasal 6
+Peraturan Pemerintah No. 10 tahun 1957 (Lembaran-Negara tahun 1957 No. 19) sebagaimana telah diubah dengan Peraturan Pemerintah No. 25 tahun 1957 (Lembaran-Negara tahun 1957 No. 67) tentang pemberian tunjangan keahlian dan Peraturan Pemerintah No. 9 tahun 1958 (Lembaran-Negara tahun 1958 No. 16) tentang pemberian tunjangan-kejuruan kepada Mualim Pelayaran Besar, Ahli-mesin-kapal dan Markonis Pelayaran Negara, dicabut.

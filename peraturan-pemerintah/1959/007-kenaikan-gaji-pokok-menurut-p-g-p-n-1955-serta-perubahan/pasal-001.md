@@ -1,0 +1,2 @@
+# Pasal 1
+Angka-angka gaji pokok menurut golongan-golongan gaji PGPN 1955 yang berlaku, sebagaimana yang terakhir ditetapkan dengan Peraturan Pemerintah No. 19 tahun 1957 (Lembaran-Negara tahun 1957 No. 49) dirubah menjadi angka-angka gaji pokok yang dalam lampiran No 1 Peraturan ini untuk golongan gaji masing-masing terletak segaris dengan angka-angka gaji pokok menurut Peraturan Pemerintah tersebut di atas.
