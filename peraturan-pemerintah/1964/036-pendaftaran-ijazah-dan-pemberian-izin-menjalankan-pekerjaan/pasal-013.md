@@ -1,0 +1,2 @@
+# Pasal 13
+(1)Dalam waktu setahun sesudah berlakunya Peraturan Pemerintah ini, dokter/dokter-gigi/apoteker yang ijazahnya terdaftar dan memperoleh izin menjalankan pekerjaan dokter/dokter-gigi/apoteker menurut peraturan yang lama harus sudah memiliki surat keterangan yang dimaksudkan dalam pasal 4, 6 dan 9 dari pada Peraturan Pemerintah ini. (2)Bagi dokter/dokter-gigi/apoteker di luar Jawa jangka waktu dalam ayat (1) pasal ni ditetapkan 18 (delapan belas) bulan.
