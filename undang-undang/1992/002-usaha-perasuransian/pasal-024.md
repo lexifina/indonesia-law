@@ -1,0 +1,2 @@
+# Pasal 24
+Dalam hal tindak pidana sebagaimana dimaksud dalam Pasal 21 dilakukan oleh atau atas nama suatau badan hukum atau badan usaha yang bukan merupakan badan hukum, maka tuntutan pidana dilakukan terhadap badan tersebut atau terhadap mereka yang memberikan perintah untuk melakukan tindak pidana itu atau yang bertindak sebagai pimpinan dalam melakukan tindak pidana itu maupun terhadap kedua-duanya.
