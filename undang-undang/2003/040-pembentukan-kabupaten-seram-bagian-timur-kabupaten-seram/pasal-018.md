@@ -1,0 +1,3 @@
+# Pasal 18
+(1) Sebelum Kabupaten Seram Bagian Timur, Kabupaten Seram Bagian Barat, dan Kabupaten Kepulauan Aru dapat menetapkan Peraturan Daerah dan membuat Keputusan Bupati sebagai pelaksanaan Undang-undang ini, semua Peraturan Daerah dan Keputusan Bupati Maluku Tengah dan Bupati Maluku Tenggara tetap berlaku dan dilaksanakan di Kabupaten Seram Bagian Timur, Kabupaten Seram Bagian Barat, dan Kabupaten Kepulauan Aru.
+(2) Semua Peraturan Daerah dan Keputusan Bupati Maluku Tengah dan Bupati Maluku Tenggara yang berlaku di Kabupaten Seram Bagian Timur, Kabupaten Seram Bagian Barat, dan Kabupaten Kepulauan Aru harus disesuaikan dengan Undang-undang ini.
