@@ -1,0 +1,2 @@
+# Pasal 55
+Dengan berlakunya Peraturan Pemerintah ini, ketentuan mengenai tata cara pengelolaan pemeliharaan kesehatan Pegawai Negeri Sipil dan Penerima Pensiun beserta anggota keluarganya yang telah ada sebagai pelaksanaan Keputusan Presiden Nomor 230 Tahun 1968 dan Keputusan Presiden Nomor 13 Tahun 1981 tetap berlaku, sepanjang tidak bertentangan dan belum diganti dengan ketentuan baru yang dikeluarkan berdasarkan Peraturan Pemerintah ini.
