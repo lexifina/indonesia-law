@@ -1,0 +1,2 @@
+# Pasal 15
+Penanggung jawab usaha sebagaimana dimaksud dalam Pasal 13 wajib melakukan pemantauan untuk mencegah terjadinya kebakaran hutan dan atau lahan di lokasi usahanya dan melaporkan hasilnya secara berkala sekurang-kurangnya 6 (enam) bulan sekali yang dilengkapi dengan data penginderaan jauh dari satelit kepada Gubernur/ Bupati/Walikota dengan tembusan kepada instansi teknis dan instansi yang bertanggung jawab.
