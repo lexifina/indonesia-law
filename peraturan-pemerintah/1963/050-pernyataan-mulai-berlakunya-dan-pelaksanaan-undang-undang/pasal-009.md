@@ -1,0 +1,2 @@
+# Pasal 9
+Peraturan-peraturan dan Keputusan-keputusan dengan segala akibat hukumnya mengenai Pemerintahan Umum yang menjadi urusan Daerah, yang dahuluu ditetapkan oleh pengusaha-pengusaha berwenang didaerah, mulai saat pelaksanaan penyerahan termaksud dalam pasal 8 berlaku terus sebagai peraturan dan keputusan Pemerintah Daerah yang bersangkutan, sepanjang tidak bertentangan dengan peraturan-perundang-undangan yang berlaku, hingga diubah, ditambah, dicabut atau ditetapkan kembali oleh Pemerintah Daerah termaksud.
