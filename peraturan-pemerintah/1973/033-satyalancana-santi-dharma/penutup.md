@@ -1,0 +1,10 @@
+# Penutup
+Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatan dalam Lembaran Negara Republik Indonesia.
+Ditetapkan di Jakarta pada tanggal 8 Agustus 1973
+PRESIDEN REPUBLIK INDONESIA
+SOEHARTO
+JENDERAL TNI.
+Diundangkan di Jakarta pada tanggal 8 Agustus 1973
+MENTERI/SEKRETARIS NEGARA REPUBLIK INDONESIA,
+SUDHARMONO, SH.
+MAYOR JENDERAL TNI.
