@@ -1,0 +1,6 @@
+# Pasal 5
+(1) Dengan tidak mengurangi hak Daerah untuk mengangkat Pegawai Daerah sebagaimana dimaksud dalam Pasal 50 dan Pasal 51 Undang-undang Nomor 5 Tahun 1974, maka untuk menyelenggarakan wewenang, tugas, dan kewajiban Daerah mengenai urusan-urusan sebagaimana dimaksud dalam Pasal 3, setelah mendengar pertimbangan Pemerintah Daerah dengan Keputusan Menteri Perhubungan, dapat :
+a. Diserahkan kepada Daerah Pegawai-pegawai Negeri dari Direktorat Jenderal Pariwisata, Departemen Perhubungan yang pada saat pelaksanaan penyerahan berkedudukan dalam wilayah Daerah, untuk diangkat menjadi Pegawai Daerah, kecuali pegawai-pegawai sebagaimana dimaksud dalam huruf b.
+b. Diperbantukan kepada Daerah Pegawai-pegawai Negeri golongan teknis dari Direktorat Jenderal Pariwisata, Departemen Perhubungan yang berpangkat golongan II/b keatas PGPS-1968.
+(2) Dengan tidak mengurangi ketentuan-ketentuan dalam peraturan perundang-undangan yang berlaku bagi Pegawai Negeri, maka dengan Peraturan Menteri Perhubungan dapat diadakan ketentuan tentang kedudukan dan jaminan-jaminan Pegawai Negeri yang diperbantukan pada Daerah.
+(3) Hal-hal yang berhubungan dengan pelaksanaan ketentuan sebagaimana dimaksud dalam ayat (1), diatur lebih lanjut oleh Menteri Perhubungan dan Kepala.Badan Administrasi Kepegawaian Negara.
