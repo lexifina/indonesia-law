@@ -1,0 +1,4 @@
+# Pasal 9
+(1) Struktur Organisasi Pemerintahan wilayah Kecamatan Prabumulih yang berlaku sebelum berlakunya Peraturan Pemerintah ini tetap berlaku sampai dengan waktu berlakunya Peraturan Menteri Dalam Negeri yang mengatur tentang Pola Organisasi Pemerintahan wilayah Kota Administratif Prabumulih.
+(2) Segala Peraturan Daerah dan Keputusan-keputusan Kepala Daerah yang berlaku bagi Pemerintahan wilayah Kecamatan Prabumulih sebelum berlakunya Peraturan Pemerintah ini tetap berlaku bagi Pemerintahan wilayah Kota Administratif Prabumulih.
+(3) Masalah-masalah yang menyangkut bidang kepegawaian, keuangan, materiil dan lain-lain yang timbul sebagai akibat perubahan status wilayah dimaksud dalam Peraturan Pemerintah ini diselesaikan oleh Bupati Kepala Daerah Tingkat II Muara Enim atas nama Gubernur Kepala Daerah Tingkat I Sumatera Selatan.
