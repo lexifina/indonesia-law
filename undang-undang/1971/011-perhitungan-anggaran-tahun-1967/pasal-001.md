@@ -1,0 +1,3 @@
+# Pasal 1
+(1). Penerimaan Negara dalam tahun 1967 adalah sebesar Rp. 83.727. 240.662,37 (delapan puluh tiga milyar tujuh ratus dua puluh tujuh juta dua ratus empat puluh ribu enam ratus enam puluh dua dan tiga puluh tujuh perseratus rupiah); (2). Pengeluaran Negara dalam tahun 1967 adalah sebesar Rp. 87.634. 810.982,60 (delapan puluh tujuh milyar enam ratus tiga puluh empat juta delapan ratus sepuluh ribu sembilan ratus delapan puluh dua dan enam puluh perseratus rupiah);
+(3). Sisa kurang Perhitungan Anggaran tahun 1967 adalah sebesar Rp. 3.907.570.320,23 (tiga miliar sembilan ratus tujuh juta lima ratus tujuh puluh ribu tiga ratus dua puluh dan dua puluh tiga perseratus rupiah).
