@@ -1,0 +1,4 @@
+# Pasal 6
+(1) Peraturan Daerah dan Keputusan Kepala Daerah Tingkat II Bangka yang telah berlaku dan tidak bertentangan dengan ketentuan Peraturan Pemerintah ini, dinyatakan tetap berlaku bagi desa-desa yang semula merupakan wilayah Kabupaten Daerah Tingkat II Bangka dan dengan Peraturan Pemerintah ini dimasukkan ke dalam wilayah Kotamadya Daerah Tingkat II Pangkal Pinang, sampai diubah dan diatur kembali berdasarkan Peraturan Pemerintah ini.
+(2) Peraturan Daerah dan Keputusan Kepala Daerah sebagaimana dimaksud dalam ayat (1) dapat diubah atau dicabut oleh Peraturan Daerah Kotamadya Daerah Tingkat II Pangkal Pinang.
+(3) Masalah yang menyangkut bidang kepegawaian, kependudukan, penghasilan daerah, keuangan, perlengkapan, dan lain-lain yang timbul sebagai akibat perubahan batas wilayah sebagaimana dimaksud dalam Pasal 2, diselesaikan oleh Gubernur Kepala Daerah tingkat I Sumatera Selatan dan disesuaikan dengan peraturan perundang-undangan yang berlaku.
