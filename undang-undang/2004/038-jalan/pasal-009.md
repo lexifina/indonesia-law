@@ -1,0 +1,8 @@
+# Pasal 9
+(1) Jalan umum menurut statusnya dikelompokkan ke dalam jalan nasional, jalan provinsi, jalan kabupaten, jalan kota, dan jalan desa.
+(2) Jalan nasional sebagaimana dimaksud pada ayat (1) merupakan jalan arteri dan jalan kolektor dalam sistem jaringan jalan primer yang menghubungkan antaribukota provinsi, dan jalan strategis nasional, serta jalan tol.
+(3) Jalan provinsi sebagaimana dimaksud pada ayat (1) merupakan jalan kolektor dalam sistem jaringan jalan primer yang menghubungkan ibukota provinsi dengan ibukota kabupaten/ kota, atau antaribukota kabupaten/kota, dan jalan strategis provinsi.
+(4) Jalan kabupaten sebagaimana dimaksud pada ayat (1) merupakan jalan lokal dalam sistem jaringan jalan primer yang tidak termasuk pada ayat (2) dan ayat (3), yang menghubungkan ibukota kabupaten dengan ibukota kecamatan, antaribukota kecamatan, ibukota kabupaten dengan pusat kegiatan lokal, antarpusat kegiatan lokal, serta jalan umum dalam sistem jaringan jalan sekunder dalam wilayah kabupaten, dan jalan strategis kabupaten.
+(5) Jalan kota sebagaimana dimaksud pada ayat (1) adalah jalan umum dalam sistem jaringan jalan sekunder yang menghubung-kan antarpusat pelayanan dalam kota, menghubungkan pusat pelayanan dengan persil, menghubungkan antarpersil, serta menghubungkan antarpusat permukiman yang berada di dalam kota.
+(6) Jalan desa sebagaimana dimaksud pada ayat (1) merupakan jalan umum yang menghubungkan kawasan dan/atau antar-permukiman di dalam desa, serta jalan lingkungan.
+(7) Ketentuan lebih lanjut mengenai status jalan umum sebagaimana dimaksud pada ayat (2), ayat (3), ayat (4), ayat (5), dan ayat (6) diatur dalam Peraturan Pemerintah.
