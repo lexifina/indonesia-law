@@ -1,0 +1,2 @@
+# Pasal 1
+Peraturan tentang pengangkutan dari kebutuhan dan hasil-hasil perusahaan-perusahaan industri dan tambang negara diselenggarakan dalam rangka meningkatkan produksi perusahaan-perusahaan industri dan tambang negara dengan memperlancar pengangkutan yang merupakan bagian yang integral dari kegiatan-kegiatan dalam mencapai peningkatan produksi, serta menampung kebutuhan akan angkutan barang-barang industri dan tambang sesuai dengan rencana pembangunan nasional semesta berencana.
