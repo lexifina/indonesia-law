@@ -1,0 +1,2 @@
+# Pasal 2
+Para pegawai yang memang pegawai bekas Negara Bagian sendiri, selama terhadapnya belum ada ketentuan lain, terhitung mulai tanggal 17 Agustus 1950 dianggap telah berpindah dalam jabatan Negeri, dengan pengertian, bahwa selama terhadap mereka belum ada ketentuan lain, mereka itu tetap diwajibkan menjalankan pekerjaan-pekerjaan semula, dengan perjanjian-perjanjian dinas yang berlaku baginya sebelum tanggal 17 Agustus 1950, dengan tidak mengurangi yang tersebut dalam pasal 3 di bawah ini.

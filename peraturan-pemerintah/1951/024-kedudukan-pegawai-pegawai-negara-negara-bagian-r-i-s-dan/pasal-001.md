@@ -1,0 +1,2 @@
+# Pasal 1
+Segala surat putusan yang menetapkan perbantuan pegawai Negeri pada Negara-negara Bagian dulu dianggap telah batal terhitung mulai tanggal 17 Agustus 1950 dengan pengertian bahwa pegawai-pegawai yang bersangkutan, selama terhadapnya belum ada ketentuan lain, tetap diwajibkan melakukan pekerjaan dulu dalam jabatan dan pangkat seperti yang dipangkunya dalam waktu mereka diperbantukan pada Negara-negara Bagian itu.
