@@ -1,0 +1,2 @@
+# Pasal 3
+Terhitung sejak disahkannya Undang-undang ini, menyatakan Penetapan-penetapan Presiden dan Peraturan-peraturan Presiden sebagaimana termaksud dalam Lampiran IIIA dan IIIB Undang-undang ini, diserahkan kewenangannya untuk meninjau lebih lanjut dan mengaturnya kembali kepada Pemerintah guna menuangkannya dalam peraturan perundang-undangan atau dijadikan bahan bagi peraturan perundang-undangan yang sesuai dengan materi masing-masing.
