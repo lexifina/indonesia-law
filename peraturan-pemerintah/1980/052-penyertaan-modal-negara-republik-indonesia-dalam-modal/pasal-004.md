@@ -1,0 +1,2 @@
+# Pasal 4
+Pelaksanaan segala sesuatu yang berhubungan dengan penyertaan modal Negara dalam modal saham PT. INDOSAT sebagaimana dimaksud dalam Pasal 1 termasuk panyesuaian Anggaran Dasar badan hukum tersebut terhadap ketentuan-ketentuan Peraturan Pemerintah Nomor 12 Tahun 1969 sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 24 Tahun 1972, dilakukan oleh Menteri Keuangan, dengan memperhatikan peraturan perundang-undangan yang berlaku.
