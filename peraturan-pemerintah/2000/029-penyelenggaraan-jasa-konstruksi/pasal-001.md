@@ -1,0 +1,8 @@
+# Pasal 1
+Dalam Peraturan Pemerintah ini yang dimaksud dengan:
+1. Pelelangan umum adalah pelelangan yang dilakukan secara terbuka dengan pengumuman secara luas melalui media massa, sekurang-kurangnya 1 (satu) media cetak dan papan pengumuman resmi untuk umum sehingga masyarakat luas dunia usaha yang berminat dan memenuhi kualifikasi dapat mengikutinya.
+2. Pelelangan terbatas adalah pelelangan untuk pekerjaan tertentu yang diikuti oleh penyedia jasa yang dinyatakan telah lulus prakualifikasi dan jumlahnya diyakini terbatas dengan pengumuman secara luas melalui media massa, sekurang-kurangnya 1 (satu) media cetak dan papan pengumuman resmi untuk umum sehingga masyarakat luas dunia usaha yang berminat dan memenuhi kualifikasi dapat mengikutinya.
+3. Pemilihan langsung adalah pengadaan jasa konstruksi tanpa melalui pelelangan umum atau pelelangan terbatas, yang dilakukan dengan membandingkan sekurang-kurangnya 3 (tiga) penawar dari penyedia jasa dan dapat dilakukan negosiasi, baik dari segi teknis maupun harga, sehingga diperoleh harga yang wajar dan secara teknis dapat dipertanggungjawabkan.
+4. Penunjukan langsung adalah pengadaan jasa konstruksi yang dilakukan tanpa melalui pelelangan umum, pelelangan terbatas, atau pemilihan langsung yang dilakukan hanya terhadap 1 (satu) penyedia jasa dengan cara melakukan negosiasi baik dari segi teknis maupun harga sehingga diperoleh harga yang wajar dan secara teknis dapat dipertanggungjawabkan.
+5. Lembaga adalah organisasi sebagaimana dimaksud dalam Undang-undang Nomor 18 Tahun 1999 tentang Jasa Konstruksi, yang bertujuan untuk mengembangkan kegiatan jasa konstruksi nasional.
+6. Menteri adalah Menteri yang bertanggung jawab dalam bidang konstruksi.

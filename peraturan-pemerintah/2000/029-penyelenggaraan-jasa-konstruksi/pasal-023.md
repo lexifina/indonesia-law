@@ -1,0 +1,27 @@
+# Pasal 23
+(1) Kontrak kerja konstruksi sebagaimana dimaksud dalam Pasal 20 ayat (1) sekurang-kurangnya harus memuat uraian mengenai:
+a. Para pihak yang meliputi: 1) akta badan usaha atau usaha orang perseorangan; 2) nama wakil/kuasa badan usaha sesuai kewenangan pada akta badan usaha atau sertifikat keahlian kerja dan sertifikat keterampilan kerja bagi usaha orang perseorangan; dan 3) tempat kedudukan dan alamat badan usaha atau usaha orang perseorangan;
+b. Rumusan pekerjaan yang meliputi: 1) pokok-pokok pekerjaan yang diperjanjikan; 2) volume atau besaran pekerjaan yang harus dilaksanakan; 3) nilai pekerjaan dan ketentuan mengenai penyesuaian nilai pekerjaan akibat fluktuasi harga untuk kontrak kerja konstruksi bertahun jamak; 4) tata cara penilaian hasil pekerjaan dan pembayaran; dan 5) jangka waktu pelaksanaan;
+c. Pertanggungan dalam kontrak kerja konstruksi meliputi: 1) jenis pertanggungan yang menjadi kewajiban penyedia jasa yang berkaitan dengan pembayaran uang muka, pelaksanaan pekerjaan, hasil pekerjaan, tenaga kerja, tuntutan pihak ketiga dan kegagalan bangunan; 2) pertanggungan … 2) pertanggungan sebagaimana dimaksud dalam angka 1) memuat: a) nilai jaminan; b) jangka waktu pertanggungan; c) prosedur pencairan; dan d) hak dan kewajiban masing-masing pihak; dan 3) Dalam hal penyedia jasa tidak memenuhi kewajiban sesuai dengan kontrak kerja konstruksi, pengguna jasa dapat mencairkan dan selanjutnya menggunakan jaminan dari penyedia jasa sebagai kompensasi pemenuhan kewajiban penyedia jasa;
+d. Tenaga ahli yang meliputi: 1) persyaratan klasifikasi dan kualifikasi tenaga ahli; 2) prosedur penerimaan dan atau pemberhentian tenaga ahli yang dipekerjakan; dan 3) jumlah tenaga ahli sesuai dengan jenis pekerjaan;
+e. Hak dan kewajiban para pihak dalam kontrak kerja konstruksi meliputi: 1) hak dan kewajiban pengguna jasa; dan 2) hak dan kewajiban penyedia jasa;
+f. Cara pembayaran memuat: 1) volume/besaran fisik; 2) cara pembayaran hasil pekerjaan; 3) jangka waktu pembayaran; 4) denda keterlambatan pembayaran; dan 5) jaminan pembayaran;
+g. Ketentuan mengenai cidera janji yang meliputi: 1) Bentuk cidera janji: a) oleh penyedia jasa yang meliputi: - tidak menyelesaikan tugas; - tidak memenuhi mutu; - tidak memenuhi kuantitas; dan - tidak menyerahkan hasil pekerjaan; dan b) oleh pengguna jasa yang meliputi: - terlambat membayar; - tidak membayar; dan - terlambat menyerahkan sarana pelaksanaan pekerjaan; dan 2) Dalam hal terjadi cidera janji yang dilakukan oleh penyedia jasa atau pengguna jasa, pihak yang dirugikan berhak untuk memperoleh kompensasi, penggantian biaya dan atau perpanjangan waktu, perbaikan atau pelaksanaan ulang hasil pekerjaan yang tidak sesuai dengan yang diperjanjikan atau pemberian ganti rugi;
+h. Penyelesaian …
+h. Penyelesaian perselisihan memuat: 1) penyelesaian di luar pengadilan melalui alternatif penyelesaian sengketa, atau arbitrase; dan 2) penyelesaian melalui pengadilan sesuai dengan Hukum Acara Perdata yang berlaku;
+i. Ketentuan pemutusan kontrak kerja konstruksi memuat: 1) bentuk pemutusan yang meliputi pemutusan yang disepakati para pihak atau pemutusan secara sepihak; dan 2) hak dan kewajiban pengguna jasa dan penyedia jasa sebagai konsekuensi dari pemutusan kontrak kerja konstruksi;
+j. Keadaan memaksa mencakup kesepakatan mengenai: 1) risiko khusus; 2) macam keadaan memaksa lainnya; dan 3) hak dan kewajiban pengguna jasa dan penyedia jasa pada keadaan memaksa;
+k. Kewajiban para pihak dalam kegagalan bangunan meliputi: 1) jangka waktu pertanggungjawaban kegagalan bangunan; dan 2) bentuk tanggung jawab terhadap kegagalan bangunan;
+l. Perlindungan pekerja memuat: 1) kewajiban terhadap pemenuhan ketentuan peraturan perundang-undangan yang berlaku; dan 2) bentuk tanggung jawab dalam perlindungan pekerja; dan
+m. Aspek lingkungan memuat: 1) kewajiban terhadap pemenuhan ketentuan undang-undang yang berlaku; dan 2) bentuk tanggung jawab mengenai gangguan terhadap lingkungan dan manusia.
+(2) Kontrak kerja konstruksi harus memuat ketentuan tentang Hak Atas Kekayaan Intelektual yang mencakup:
+a. kepemilikan hasil perencanaan, berdasarkan kesepakatan; dan
+b. pemenuhan kewajiban terhadap hak cipta atas hasil perencanaan yang telah dimiliki oleh pemegang hak cipta dan hak paten yang telah dimiliki oleh pemegang hak paten sesuai undang-undang tentang hak cipta dan undang-undang tentang hak paten.
+(3) Kontrak kerja konstruksi dapat memuat ketentuan tentang insentif yang mencakup persyaratan pemberian insentif, dan bentuk insentif.
+(4) Kontrak kerja konstruksi dapat memuat ketentuan tentang sub penyedia jasa dan atau pemasok bahan dan atau komponen bangunan dan atau peralatan mengenai hal-hal:
+a. pengusulan oleh penyedia jasa dan pemberian izin oleh pengguna jasa untuk sub penyedia jasa/pemasok bahan dan atau komponen bangunan dan atau peralatan;
+b. tanggung jawab penyedia jasa dalam kaitan penggunaan sub penyedia jasa/pemasok terhadap pemenuhan ketentuan kontrak kerja konstruksi; dan
+c. hak …
+c. hak intervensi pengguna jasa dalam hal: 1) pembayaran dari penyedia jasa kepada sub penyedia jasa/pemasok terlambat; dan 2) sub penyedia jasa/pemasok tidak memenuhi ketentuan kontrak kerja konstruksi.
+(5) Pada kontrak kerja konstruksi dengan mempergunakan 2 (dua) bahasa harus dinyatakan secara tegas hanya 1 (satu) bahasa yang mengikat secara hukum.
+(6) Kontrak kerja konstruksi tunduk pada hukum yang berlaku di Indonesia.
