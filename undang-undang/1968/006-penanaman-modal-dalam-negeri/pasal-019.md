@@ -1,0 +1,2 @@
+# Pasal 19
+Perusahaan-perusahaan, baik nasional maupun asing, wajib menggunakan tenaga ahli bangsa Indonesia, kecuali apabila jabatan-jabatan yang diperlukan belum dapat diisi dengan tenaga bangsa Indonesia, dalam hal mana dapat digunakan tenaga ahli warga-negara asing satu dan lain menurut Penggunaan tenaga kerja warga-negara asing penduduk Indonesia harus memenuhi ketentuan-ketentuan Pemerintah.

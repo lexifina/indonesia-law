@@ -1,0 +1,3 @@
+# Pasal 1
+(1)Yang dimaksud dalam Undang-undang ini dengan "Modal Dalam Negeri ialah :
+Bagian daripada kekayaan masyarakat Indonesia, termasuk hak-hak dan benda-benda, baik yang dimiliki oleh Negara maupun swasta nasional atau swasta asing yang berdomisili di Indonesia, yang disisihkan/disediakan guna menjalankan sesuatu usaha sepanjang modal tersebut tidak diatur oleh ketentuan-ketentuan pasal 2 Undang-undang No. 1 tahun 1967 tentang Penanaman Modal Asing. (2)Pihak swasta yang memiliki modal dalam negeri tersebut dalam ayat 1 pasal ini dapat terdiri atas perorangan dan/atau badan hukum yang didirikan berdasarkan hukum yang berlaku di Indonesia.

@@ -1,0 +1,2 @@
+# Pasal 24
+Pada saat berlakunya Undang-undang ini tidak berlaku lagi: a.Undang-undang No. 26 tahun 1964 tentang Pemberian Perangsang Penanaman Modal; b.Undang-undang No. 27 tahun 1964 tentang Pemberian Pembebasan Pajak Perseroan/Pajak Pendapatan; c.Semua ketentuan-ketentuan dalam perundang-undangan yang bertentangan dengan apa yang ditentukan dalam Undang-undang ini, kecuali ketentuan seperti tercantum dalam dalam pasal 23 ajat (2).

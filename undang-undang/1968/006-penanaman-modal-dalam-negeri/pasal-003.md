@@ -1,0 +1,2 @@
+# Pasal 3
+(1)Perusahaan nasional adalah perusahaan yang sekurang- kurangnya 51% daripada modal dalam negeri yang ditanam didalammnya dimiliki oleh Negara dan/atau, swasta nasional Persentase itu senantiasa harus ditingkatkan sehingga pada tanggal 1 Januari 1974 menjadi tidak kurang dari 75%. (2)Perusahaan asing adalah perusahaan yang tidak memenuhi ketentuan dalam ayat 1 pasal ini. (3)Jika usaha yang dimaksudkan dalam ayat 1 pasal ini berbentuk perseroan terbatas masa sekurang-kurangnya persentase tersebut dalam ayat 1 dari jumlah saham harus atas nama.

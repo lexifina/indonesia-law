@@ -1,0 +1,2 @@
+# Pasal 9
+(1)Modal yang ditanam dalam usaha-usaha rehabilitasi, pembaharuan, perluasan dan pembangunan baru dibidang-bidang pertanian, perkebunan, kehutanan, perikanan, peternakan, pertambangan, perindustrian, pengangkutan, perumahan rakyat, kepariwisataan, prasarana dan usaha-usaha produktip lainya menurut ketentuan Pemerintah. oleh Instansi Pajak tidak diusut asal-usulnya dan tidak dikenakan pajak. (2)Kelonggaran tersebut pada ayat 1 pasal ini berlaku untuk jangka waktu lima tahun dari berlakunya Undang-undang ini.
