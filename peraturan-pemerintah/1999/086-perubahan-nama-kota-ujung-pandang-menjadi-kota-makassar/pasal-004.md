@@ -1,0 +1,2 @@
+# Pasal 4
+Dengan berlakunya Peraturan Pemerintah ini maka ketentuan pasal 3 Peraturan Pemerintah Nomor 51 Tahun 1971 tentang Perubahan Batas-batas Daerah Kotamadya Makassar dan Kabupaten-kabupaten Gowa, Maros, dan Pangkajene, dan Kepulauan dalam Lingkungan Daerah Propnsi Sulawesi Selatan (Lembaran Negara Republik Indonesia Tahun 1971 Nomor 65, Tambahan Lembaran Negara Nomor 2970), dinyatakan tidak berlaku.
