@@ -1,0 +1,2 @@
+# Pasal 5
+Terhitung mulai saat berdirinya Perusahaan Perseroan (PERSERO) serta dibubarkannya Perusahaan Umum Asuransi Kerugian "Jasa Raharja" sebagaimana dimaksud dalam Pasal 1 ayat (2), maka Peraturan Pemerintah Nomor 8 Tahun 1965 (Lembaran Negara Tahun 1965 Nomor 14) jo. Peraturan Pemerintah Nomor 34 Tahun 1978 (Lembaran Negara Tahun 1978 Nomor 49) dan semua peraturan pelaksanaannya dinyatakan tidak berlaku lagi.
