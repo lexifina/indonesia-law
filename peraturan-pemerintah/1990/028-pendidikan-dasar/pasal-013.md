@@ -1,0 +1,7 @@
+# Pasal 13
+(1) Kepala Sekolah dari satuan pendidikan yang diselenggarakan oleh Pemerintah bertanggung jawab atas penyelenggaraan kegiatan pendidikan, administrasi sekolah, pembinaan tenaga kependidikan lainnya, dan pendayagunaan sarana dan prasarana kepada Menteri.
+(2) Kepala Sekolah dari satuan pendidikan yang diselenggarakan oleh masyarakat bertanggung jawab tentang penyelenggaraan kegiatan pendidikan, administrasi sekolah, pembinaan tenaga kependidikan lainnya, dan pendayagunaan sarana dan prasarana kepada badan yang menyelenggarakan satuan pendidikan yang bersangkutan dan kepada Menteri.
+(3) Kepala Sekolah dari Madrasah yang diselenggarakan oleh Pemerintah bertanggung jawab tentang penyelenggaraan kegiatan pendidikan, administrasi sekolah, pembinaan tenaga kependidikan lainnya, dan pendayagunaan sarana dan prasarana kepada Menteri Agama.
+(4) Kepala Sekolah Dasar yang diselenggarakan oleh Pemerintah bertanggung jawab atas pemeliharaan dan perbaikan gedung serta pemeliharaan tanah kepada Gubernur/Kepala Daerah Tingkat I.
+(5) Kepala Sekolah Lanjutan Tingkat Pertama yang diselenggarakan oleh Pemerintah bertanggung jawab atas pemeliharaan dan perbaikan gedung serta pemeliharaan tanah kepada Menteri.
+(6) Pelaksanaan ketentuan sebagaimana dimaksud dalam ayat (1), ayat (2), ayat (3), dan ayat (4) diatur oleh Menteri dan khusus untuk satuan pendidikan di lingkungan Departemen Agama diatur oleh Menteri Agama setelah mendengar pertimbangan Menteri.
