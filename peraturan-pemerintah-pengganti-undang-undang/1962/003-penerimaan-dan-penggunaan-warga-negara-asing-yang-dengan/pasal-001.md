@@ -1,0 +1,2 @@
+# Pasal 1
+Sukarelawan asing adalah seorang warga-negara dari sesuatu negara asing, berjenis kelamin laki-laki atau perempuan, yang karena keyakinannya terhadap tujuan perjuangan nasional Indonesia, secara sukarela, tulus dan ikhlas tanpa mengharapkan sesuatu apapun juga dari Pemerintah Republik Indonesia turut serta dalam perjuangan Pembebasan Irian Barat menurut ketentuan-ketentuan dari Peraturan Pemerintah Pengganti Undang-undang ini.
