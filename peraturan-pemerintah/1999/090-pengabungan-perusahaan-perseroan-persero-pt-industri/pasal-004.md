@@ -1,0 +1,2 @@
+# Pasal 4
+Pelaksanaan penggabungan Perusahaan Perseroan (PERSERO) PT Industri Sandang I ke dalam Perusahaan Perseroan (PERSERO) PT Industri Sandang II sebagaimana dimaksud dalam Bab I, dilakukan menurut ketentuan Undang-undang nomor 1 Tahun 1995 dan peraturan-peraturan pelaksanaannya dengan memperhatikan ketentuan Peraturan pemerintah Noor 12 Tahun 1998 dan Peraturan Pemerintah nomor 12 Tahun 1998 dan Peraturan Pemerintah nomor 50 Tahun 1998 serta peraturan perundang-undangan lainnya yang berlaku.
