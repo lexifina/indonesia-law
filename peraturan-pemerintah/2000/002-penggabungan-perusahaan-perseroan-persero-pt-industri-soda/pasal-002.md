@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Dengan penggabungan sebagaimana dimaksud dalam Pasal 1, maka seluruh kekayaan, hak dan kewajiban serta karyawan Perusahaan Perseroan (PERSERO) PT. Industri Soda Indonesia beralih karena hukum kepada Perusahaan Perseroan (PERSERO) PT. garam.
+(2) Besarnya nilai kekayaan sebagaimana dimaksud dalam ayat (1) ditetapkan oleh Menteri Keuangan Pasal 3 …

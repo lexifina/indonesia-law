@@ -1,0 +1,2 @@
+# Pasal 4
+Pelaksanaan penggabungan Perusahaan Perseroan (PERSERO) PT. Industri Soda Indonesia ke dalam Perusahaan Perseroan (PERSERO) PT. Garam sebagaimana dimaksud dalam Bab I, dilakukan menurut ketentuan Undang-undang Nomor 1 Tahun 1995 dan peraturan-peraturan pelaksanaannya dengan memperhatikan ketentuan Peraturan Pemerintah Nomor 12 Tahun 1998 dan Peraturan Pemerintah Nomor 98 Tahun 1999 serta peraturan perundang-undangan lainnya yang berlaku.
