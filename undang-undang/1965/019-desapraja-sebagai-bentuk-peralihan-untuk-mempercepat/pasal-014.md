@@ -1,0 +1,9 @@
+# Pasal 14
+(1) Sebelum memangku jabatannya, Kepala Desapraja mengangkat sumpah menurut cara agamanya atau mengucapkan janji menurut kepercayaannya dalam Sidang Badan Musyawarah Desapraja dihadapan Kepala Daerah tingkat II atau petugas yang ditunjuknya.
+(2) Susunan kata-kata sumpah atau janji termaksud dalam ayat (1) adalah sebagai berikut:
+"Saya bersumpah (berjanji), bahwa saya untuk dipilih dan diangkat menjadi Kepala Desapraja .................. langsung atau tidak langsung dengan nama atau dalih apapun, tidak memberikan atau menjanjikan atau akan memberikan sesuatu kepada siapapun juga.
+Saya bersumpah (berjanji), bahwa saya untuk melakukan atau tidak melakukan sesuatu dalam jabatan ini, tidak sekali-kali akan menerima langsung ataupun tidak langsung dari siapapun juga sesuatu janji atau pemberian.
+Saya bersumpah (berjanji), bahwa saya akan memenuhi kewajiban saya sebagai Kepala Desapraja dengan sebaik-baiknya dan sejujur-jujurnya, bahwa saya senantiasa akan membantu memelihara Undang-undang Dasar 1945 dan segala peraturan-perundangan yang berlaku bagi Republik Indonesia.
+Saya bersumpah (berjanji), bahwa saya akan memegang rahasia sesuatu yang menurut sifatnya atau menurut perintah harus saya rahasiakan.
+Saya bersumpah (berjanji), bahwa saya dalam menjalankan jabatan atau pekerjaan saya, senantiasa akan lebih mementingkan kepentingan Negara, Daerah dan Desapraja dari pada kepentingan saya sendiri, seseorang atau golongan dan akan menjunjung tinggi kehormatan Negara, Daerah, Desapraja, Pemerintah dan Petugas Negara.
+Saya bersumpah (berjanji), bahwa saya akan berusaha sekuat tenaga membantu memajukan kesejahteraan Rakyat Indonesia pada umumnya dan memajukan kesejahteraan Rakyat dalam daerah Desapraja pada khususnya dan akan setia kepada Negara, Bangsa dan Republik Indonesia".
