@@ -1,0 +1,3 @@
+# Pasal 14
+(1) Tim Gabungan menyusun prosedur tetap penyidikan dan penuntutan.
+(2) Ketentuan mengenai prosedur tetap penyidikan dan penuntutan sebagaimana dimaksud dalam ayat (1) ditetapkan dengan Keputusan Jaksa Agung. BAB V …
