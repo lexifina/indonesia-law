@@ -1,0 +1,2 @@
+# Pasal 44
+Apabila seseorang disangka melakukan sesuatu kejahatan atau harus menjalani pidana karena melakukan sesuatu kejahatan yang dapat diekstradisikan di dalam yurisdiksi Negara Republik Indonesia dan diduga berada di negara asing, maka atas permintaan Jaksa Agung Republik Indonesia atau Kepala Kepolisian Republik Indonesia, Menteri Kehakiman Republik Indonesia atas nama Presiden dapat meminta ekstradisi orang tersebut yang diajukannya melalui saluran diplomatik.
