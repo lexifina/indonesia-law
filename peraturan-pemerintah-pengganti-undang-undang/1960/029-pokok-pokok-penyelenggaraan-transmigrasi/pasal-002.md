@@ -1,0 +1,3 @@
+# Pasal 2
+Transmigrasi bertujuan:
+Mempertinggi taraf keamanan, kemakmuran dan kesejahteraan seluruh rakyat dan memperkokoh rasa persatuan dan kesatuan bangsa Indonesia dengan jalan; (a)Membuka sumber-sumber alam dan mengusahakan tanah secara teratur; (b)Mengurangi tekanan penduduk didaerah-daerah yang padat penduduknya dan mengisi daerah-daerah yang kosong atau tipis penduduknya; (c)Mengisi dan membangun daerah-daerahnya yang mempunyai arti vital sehingga tercapainya tingkat ketahanan bangsa yang lebih tinggi dalam segala bidang penghidupan, dalam rangka pembentukan masyarakat sosialis Indonesia yang adil dan makmur.
