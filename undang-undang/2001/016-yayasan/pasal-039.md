@@ -1,0 +1,4 @@
+# Pasal 39
+(1) Dalam hal kepailitan terjadi karena kesalahan atau kelalaian Pengurus dan kekayaan Yayasan tidak cukup untuk menutup kerugian akibat kepailitan tersebut, maka setiap Anggota Pengurus secara tanggung renteng bertanggung jawab atas kerugian tersebut.
+(2) Anggota Pengurus yang dapat membuktikan bahwa kepailitan bukan karena kesalahan atau kelalaiannya tidak bertanggung jawab secara tanggung renteng atas kerugian sebagaimana dimaksud dalam ayat (1).
+(3) Anggota Pengurus yang dinyatakan bersalah dalam melakukan pengurusan Yayasan yang menyebabkan kerugian bagi Yayasan, masyarakat, atau Negara berdasarkan putusan pengadilan, maka dalam jangka waktu 5 (lima) tahun terhitung sejak tanggal putusan tersebut memperoleh kekuatan hukum yang tetap, tidak dapat diangkat menjadi Pengurus Yayasan manapun. Bagian Ketiga …
