@@ -1,0 +1,3 @@
+# Pasal 17
+(1) Kontraktor wajib menyerahkan dari bagiannya sebagaimana dimaksud dalam Pasal 16 ayat (3) secara prorata untuk memenuhi kebutuhan bahan bakar minyak dan atau gas dalam negeri sesuai kebijaksanaan yang ditetapkan Menteri.
+(2) Kontraktor wajib membayar pajak-pajak sesuai peraturan perundang-undangan yang berlaku atas perolehan bagiannya sebagaimana dimaksud dalam Pasal 16 ayat (3). Pasal 18…
