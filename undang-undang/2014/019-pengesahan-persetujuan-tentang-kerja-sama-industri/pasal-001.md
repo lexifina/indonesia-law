@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Persetujuan tentang Kerja Sama Industri Pertahanan antara Pemerintah Republik Indonesia dan Pemerintah Republik Turki (Agreement on Defense Industry Cooperation between the Government of the Republic of Indonesia and the Government of the Republic of Turkey) yang telah ditandatangani pada tanggal 29 Juni 2010 di Ankara yang naskah aslinya dalam bahasa Indonesia, bahasa Turki, dan bahasa Inggris sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Undang-Undang ini.
