@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang: a. bahwa untuk lebih mendorong peningkatan ekspor dipandang perlu untuk memberikan fasilitas pengecualian dari kewajiban pembayaran Pajak Penghasilan bagi anggota misi dagang atau pameran yang mewakili Pemerintah Republik Indonesia, pada saat bertolak ke luar negeri;
+b. bahwa sehubungan dengan perubahan struktur Kabinet, dipandang perlu untuk mengatur kembali persyaratan persetujuan dari pejabat yang berwenang bagi anggota misi kesenian, misi olahraga dan misi keagamaan yang mewakili Pemerintah Republik Indonesia ke luar negeri;
+c. bahwa sehubungan dengan hal tersebut, dipandang perlu untuk menetapkan Peraturan Pemerintah tentang Perubahan atas Peraturan Pemerintah Nomor 42 Tahun 2000 tentang Pembayaran Pajak Penghasilan Orang Pribadi yang Akan Bertolak ke Luar Negeri;
+Mengingat: 1. Pasal 5 ayat (2) Undang-Undang Dasar 1945 sebagaimana telah diubah dengan Perubahan Kedua Undang-Undang Dasar 1945;
+2. Undang-undang Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan (Lembaran Negara Republik Indonesia Tahun 1983 Nomor 49, Tambahan Lembaran Negara Nomor 3262) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-undang Nomor 16 Tahun 2000 (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 126, Tambahan Lembaran Negara Nomor 3984);
+3. Undang-undang Nomor 7 Tahun 1983 tentang Pajak Penghasilan (Lembaran Negara Republik Indonesia Tahun 1983 Nomor 50, Tambahan Lembaran Negara Nomor 3263) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-undang Nomor 17 Tahun 2000 (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 127, Tambahan Lembaran Negara Nomor 3985);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 42 TAHUN 2000 TENTANG PEMBAYARAN PAJAK PENGHASILAN ORANG PRIBADI YANG AKAN BERTOLAK KE LUAR NEGERI.
