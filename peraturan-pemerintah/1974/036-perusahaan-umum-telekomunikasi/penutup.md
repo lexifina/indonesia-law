@@ -1,0 +1,11 @@
+# Penutup
+Agar supaya setiap orang dapat mengetahuinya, memerintahkan pengundangan Peraturan Pamerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.
+Ditetapkan di Jakarta, pada tanggal 11 Oktober 1974
+PRESIDEN REPUBLIK INDONESIA,
+SOEHARTO
+JENDERAL TNI.
+Diundangkan di Jakarta pada tanggal 11 Oktober 1974
+MENTERI/SEKRETARIS NEGARA
+REPUBLIK INDONESIA,
+SUDHARMONO, S.H.
+LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1974 NOMOR 50
