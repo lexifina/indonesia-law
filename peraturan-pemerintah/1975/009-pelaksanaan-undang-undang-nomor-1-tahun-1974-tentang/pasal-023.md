@@ -1,0 +1,2 @@
+# Pasal 23
+Gugatan perceraian karena alasan salah seorang dari suami-isteri mendapat hukuman penjara 5 (lima) tahun atau hukuman yang lebih berat sebagai dimaksud dalam Pasal 19 huruf c maka untuk mendapatkan putusan perceraian sebagai bukti penggugat cukup menyampaikan salinan putusan Pengadilan yang memutuskan perkara disertai keterangan yang menyatakan bahwa putusan itu telah mempunyai kekuatan hukum yang tetap.
