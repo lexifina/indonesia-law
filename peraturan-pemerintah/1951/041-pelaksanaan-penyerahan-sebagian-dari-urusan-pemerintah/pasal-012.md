@@ -1,0 +1,2 @@
+# Pasal 12
+Bilamana berjangkit penyakit atau gangguan-gangguan tanam-tanaman dengan hebat, sehingga sangat dikuatirkan akan membahayakan keadaan makanan rakyat, maka Dewan Pemerintah Daerah Propinsi, selekas-lekasnya mengadakan perundingan dengan Menteri Pertanian untuk membicarakan bersama-sama tentang tindakan-tindakan yang dipandang perlu diadakan untuk membrantas dan mencegah penyakit atau gangguan tersebut.
