@@ -1,0 +1,2 @@
+# Pasal 6
+Pelaksanaan pasal 2 sampai dengan pasal 5 peraturan ini diserahkan kepada Menteri yang diseram Urusan Pegawai setelah mendapat pertimbangan dari pada suatu Panitia Antar Departemen yang terdiri 5 (lima) orang yaitu wakil-wakil yang ditunjuk oleh Menteri yang diserahi Urusan Pegawai, Menteri Koordinator Kompatimen Keuangan, Menteri Sosial, Menteri Dalam Negeri dan Menteri Pekerjaan Umum dan Tenaga.
