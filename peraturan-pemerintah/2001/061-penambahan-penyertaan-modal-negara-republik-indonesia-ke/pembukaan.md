@@ -1,0 +1,12 @@
+# Pembukaan
+Menimbang: a. bahwa untuk lebih meningkatkan dan mengembangkan kegiatan usaha Perusahaan Perseroan (PERSERO) PT Perusahaan Listrik Negara serta pelayanan kepada masyarakat, dipandang perlu untuk melakukan penambahan penyertaan modal Negara Republik Indonesia ke dalam modal saham Perusahaan Perseroan (PERSERO) PT Perusahaan Listrik Negara;
+b. bahwa hutang Perusahaan Perseroan (PERSERO) PT Perusahaan Listrik Negara kepada Pemerintah berupa tunggakan bunga dan denda pinjaman dari tahun 1998 sampai dengan tahun 2000, dapat dikompensasikan dan ditetapkan sebagai penyertaan modal Negara ke dalam modal saham Perusahaan Perseroan (PERSERO) PT Perusahaan Listrik Negara;
+c. bahwa untuk penambahan penyertaan modal Negara tersebut, perlu ditetapkan dengan Peraturan Pemerintah;
+Mengingat: 1. Pasal 5 ayat (2) Undang-Undang Dasar 1945 sebagaimana telah diubah dengan Perubahan Kedua Undang-Undang Dasar 1945;
+2. Undang-undang Nomor 9 Tahun 1969 tentang Penetapan Peraturan Pemerintah Pengganti Undang-undang Nomor 1 Tahun 1969 tentang Bentuk-bentuk Usaha Negara (Lembaran Negara Republik Indonesia Tahun 1969 Nomor 16, Tambahan Lembaran Negara Nomor 2890) menjadi Undang-undang (Lembaran Negara Republik Indonesia Tahun 1969 Nomor 40, Tambahan Lembaran Negara Nomor 2904);
+3. Undang-undang Nomor 1 Tahun 1995 tentang Perseroan Terbatas (Lembaran Negara Republik Indonesia Tahun 1995 Nomor 13, Tambahan Lembaran Negara Nomor 3587);
+4. Peraturan Pemerintah Nomor 23 Tahun 1994 tentang Pengalihan Bentuk Perusahaan Umum (PERUM) Listrik Negara menjadi Perusahaan Perseroan (PERSERO) (Lembaran Negara Republik Indonesia Tahun 1994 Nomor 34);
+5. Peraturan Pemerintah Nomor 12 Tahun 1998 tentang Perusahaan Perseroan (PERSERO) (Lembaran Negara Republik Indonesia Tahun 1998 Nomor 15, Tambahan Lembaran Negara Nomor 3731) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 45 Tahun 2001 (Lembaran Negara Republik Indonesia Tahun 2001 Nomor 68, Tambahan Lembaran Negara Nomor 4101);
+6. Peraturan Pemerintah Nomor 15 Tahun 1999 tentang Bentuk-bentuk Tagihan Tertentu Yang Dapat Dikompensasikan Sebagai Setoran Saham (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 28, Tambahan Lembaran Negara Nomor 3812);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PENAMBAHAAN PENYERTAAN MODAL NEGARA REPUBLIK INDONESIA KE DALAM MODAL SAHAM PERUSAHAAN PERSEROAN (PERSERO) PT PERUSAHAAN LISTRIK NEGARA.
