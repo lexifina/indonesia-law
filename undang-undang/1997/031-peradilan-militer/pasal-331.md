@@ -1,0 +1,5 @@
+# Pasal 331
+(1) Pengadilan Militer Utama memeriksa dan memutus perkara banding dengan sekurang-kurangnya 3 (tiga) orang Hakim.
+(2) Apabila Pengadilan Militer Utama berpendapat bahwa pemeriksaan Pengadilan Militer Tinggi kurang lengkap, Pengadilan Militer Utama tersebut dapat menagdakan sidang sendiri untuk melakukan pemeriksaan tambahan atau memerintahkan Pengadilan Militer Tinggi yang bersangkutan melaksanakan pemeriksaan tambahan itu.
+(3) Terhadap putusan Pengadilan Militer Tinggi yang menyatakan tidak berwenang memeriksa perkara yang diajukan kepadanya, sedangkan Pengadilan Militer Utama berpendapat lain, Pengadilan Militer Utama tersebut dapat memeriksa dan memutus sendiri perkara itu atau memerintahkan Pengadilan Militer Tinggi yang bersangkutan supaya memeriksa dan memutuskannya.
+(4) Panitera Pengadilan Militer Utama dalam waktu 30 (tiga puluh) hari mengirimkan salinan putusan Pengadilan Militer Utama beserta surat pemeriksaan dan surat lain kepada Pengadilan Militer Tinggi yang memutus pada pemeriksaan tingkat pertama.
