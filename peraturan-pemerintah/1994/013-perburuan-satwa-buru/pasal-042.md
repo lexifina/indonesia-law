@@ -1,0 +1,3 @@
+# Pasal 42
+(1) Pengawasan pemburuan satwa buru bertujuan untuk mengendalikan kegiatan berburu agar perburuan berjalan sesuai dengan peraturan perundang-undangan yang berlaku.
+(2) Ketentuan lebih lanjut sebagaimana dimaksud dalam ayat (1) diatur oleh Menteri. BAB IX…

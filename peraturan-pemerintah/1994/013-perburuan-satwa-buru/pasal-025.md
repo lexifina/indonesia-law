@@ -1,0 +1,3 @@
+# Pasal 25
+(1) Pengusaha taman buru tidak dapat mengagunkan kawasan taman buru yang diusahakannya.
+(2) Izin pengusahaan taman buru tidak dapat dipindahtangankan pada pihak lain tanpa persetujuan Menteri. Bagian…
