@@ -1,0 +1,4 @@
+# Pasal 17
+(1) Biaya pegawai kecuali yang tersebut dalam pasal 18, ongkos kantor, pembelian inventaris, ongkos latihan, ongkos perjalanan, dan pengeluaran lainnya yang berhubungan dengan pelaksanaan sensus penduduk, dibebankan pada anggaran belanja Pemerintah Agung dan Badan-badan Pemerintah Tertinggi i.c. Biro Pusat Statistik.
+(2) Dalam pengeluaran lainnya yang berhubungan dengan pelaksanaan sensus penduduk termasuk juga honorarium, premi, uang duka, uang tunjangan dan sebagainya yang jumlahnya dan kepada siapa diberikan, ditetapkan oleh Kepala Biro Pusat Statistik dengan berpedoman pada peraturan-peraturan umumnya yang berlaku.
+(3) Kepala petugas sensus bukan pegawai Negeri/pegawai Daerah dan yang merupakan tenaga lepas untuk waktu pendek yang meninggal dunia dalam dan karena melakukan pekerjaan jabatannya diberikan uang duka/penghibur pada janda/ahliwarisnya yang besarnya disesuaikan dengan ketentuan yang berlaku untuk pegawai negeri.

@@ -1,0 +1,2 @@
+# Pasal 19
+Menteri Pertama mengeluarkan surat putusan otorisasi dan anggaran belanja Biro Pusat Statistik untuk keperluan sensus kepada Gubernur Kepala Daerah yang bertanggung-jawab penuh mengenai segenap pengeluaran biaya bertalian dengan sensus didaerahnya; dalam hal ini Gubernur Kepala Daerah mengangkat seorang pegawai Kantor Gubernur yang ditunjuk/ditugaskan sebagai Kepala Kantor Sensus sebagai bendaharawan untuk Kantor Sensus di Daerah tingkat I dan menunjuk Bupati/Walikota Kepala Daerah sebagai bendaharawan untuk daeranya masing-masing.
