@@ -1,0 +1,2 @@
+# Pasal 37
+Barangsiapa membangun gedung, membuat tembok, pagar tanggul dan bangunan lainnya, menanam jenis pohon yang tinggi serta menempatkan barang pada jalur kereta api, baik yang dapat mengganggu pandangan bebas maupun yang dapat membahayakan keselamatan kereta api sebagaimana dimaksud dalam Pasal 14, dipidana dengan pidana kurungan paling lama 3 (tiga) bulan atau denda setinggi-tingginya Rp 3.000.000,- (tiga juta rupiah) dan diwajibkan membayar ganti rugi kepada badan penyelenggara serta wajib membongkar ataupun menghilangkan gangguan dimaksud.
