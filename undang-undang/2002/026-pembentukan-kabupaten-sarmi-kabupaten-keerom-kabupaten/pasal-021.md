@@ -1,0 +1,2 @@
+# Pasal 21
+Kewenangan Kabupaten Sarmi, Kabupaten Keerom, Kabupaten Sorong Selatan, Kabupaten Raja Ampat, Kabupaten Pegunungan Bintang, Kabupaten Yahukimo, Kabupaten Tolikara, Kabupaten Waropen, Kabupaten Kaimana, Kabupaten Boven Digoel, Kabupaten Mappi, Kabupaten Asmat, Kabupaten Teluk Bintuni, dan Kabupaten Teluk Wondama mencakup seluruh kewenangan bidang pemerintahan, sesuai dengan peraturan perundang-undangan.

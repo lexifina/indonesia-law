@@ -1,0 +1,2 @@
+# Pasal 2
+Dengan Undang-undang ini dibentuk Kabupaten Sarmi, Kabupaten Keerom, Kabupaten Sorong Selatan, Kabupaten Raja Ampat, Kabupaten Pegunungan Bintang, Kabupaten Yahukimo, Kabupaten Tolikara, Kabupaten Waropen, Kabupaten Kaimana, Kabupaten Boven Digoel, Kabupaten Mappi, Kabupaten Asmat, Kabupaten Teluk Bintuni, dan Kabupaten Teluk Wondama di Provinsi Papua dalam Negara Kesatuan Republik Indonesia.

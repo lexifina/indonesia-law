@@ -1,0 +1,2 @@
+# Pasal 23
+Untuk memimpin penyelenggaraan pemerintahan di Kabupaten Sarmi, Kabupaten Keerom, Kabupaten Sorong Selatan, Kabupaten Raja Ampat, Kabupaten Pegunungan Bintang, Kabupaten Yahukimo, Kabupaten Tolikara, Kabupaten Waropen, Kabupaten Kaimana, Kabupaten Boven Digoel, Kabupaten Mappi, Kabupaten Asmat, Kabupaten Teluk Bintuni, dan Kabupaten Teluk Wondama dipilih dan disahkan seorang Bupati dan Wakil Bupati, sesuai dengan peraturan perundang-undangan, paling lambat 6 (enam) bulan setelah peresmian anggota Dewan Perwakilan Rakyat Daerah hasil Pemilihan Umum Tahun 2004.
