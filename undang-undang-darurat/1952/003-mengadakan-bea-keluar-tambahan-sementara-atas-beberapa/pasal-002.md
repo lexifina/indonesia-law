@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Bea-keluar-tambahan dikenakan pula pada pengeluaran karet dan timah putih dari bagian-bagian wilayah Indonesia yang tidak termasuk daerah pabean keluar negeri, dengan memperhatikan peraturan-peraturan yang dibuat oleh Menteri Keuangan.
+(2) Peraturan-peraturan, termaktub dalam "Rechtenordonnantie" (Ind. Stbl. 1931 No. 47 1) dan "Reglement B" yang dilampirkan pada ordonansi itu, sebagaimana telah atau akan diubah atau ditambah, berlaku serupa dalam bagian-bagian wilayah termaktub pada ayat (1), sekedar mengenai pengeluaran dan pengiriman karet dan timah putih dan yang berhubungan dengan itu.
