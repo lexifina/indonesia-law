@@ -1,0 +1,5 @@
+# Pasal 10
+Tentang hal tanah, bangunan, gedung dan lain-lain sebagainya yang turut diserahkan.
+(1) Tanah, bangunan, gedung dan barang-barang tidak bergerak lainnya yang sampai pada saat mulai dilaksanakannya penyerahan dikuasai dan telah dipergunakan untuk kepentingan penyelenggaraan urusan-urusan tersebut dalam Q I dan Q 2 di atas, oleh Jawatan Lalu-Lintas Jalan (Kementerian Perhubungan) yang menjadi urusan daerah, diserahkan kepadanya untuk dikuasai dan dipergunakan oleh daerah guna kepentingan penyelenggaraan urusan-urusan tersebut.
+(2) Bahan perkakas, alat perlengkapan kantor dan barang bergerak lainnya yang ada pada saat mulai dilaksanakan penyerahan dan dipergunakan untuk kepentingan penyelenggaraan urusan-urusan tersebut di atas yang menjadi urusan daerah diserahkan kepada darah untuk menjadi miliknya.
+(3) Hutan-piutang yang bersangkutan dengan urusan yang diserahkan kepada daerah, mulai pada saat dilakukan pelaksanaan penyerahan menjadi urusan dan tanggungan daerah, dengan ketentuan bahwa penyelesaian soal-soal yang timbul mengenai hal itu dapat diminta pada Menteri Perhubungan.
