@@ -1,0 +1,2 @@
+# Pasal 107
+Setiap Pihak yang dengan sengaja bertujuan menipu atau merugikan Pihak lain atau menyesatkan Bapepam, menghilangkan, memusnahkan, menghapuskan, mengubah, mengaburkan, menyembunyikan, atau memalsukan catatan dari Pihak yang memperoleh izin, persetujuan, atau pendaftaran termasuk Emiten dan Perusahaan Publik diancam dengan pidana penjara paling lama 3 (tiga) tahun dan denda paling banyak Rp5.000.000.000,00 (lima miliar rupiah).
