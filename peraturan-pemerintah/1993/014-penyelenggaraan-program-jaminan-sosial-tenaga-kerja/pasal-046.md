@@ -1,0 +1,3 @@
+# Pasal 46
+(1) Dalam menjaga mutu pelayanan, Badan Penyelenggara melakukan pemantauan pemberian pelayanan kesehatan yang dilakukan oleh Pelaksana Pelayanan Kesehatan dengan mengutamakan kepentingan peserta.
+(2) Pegawai Pengawas Ketenagakerjaan dapat melakukan pemantauan pemberian pelayanan kesehatan yang dilakukan oleh Pelaksana Pelayanan Kesehatan. BAB V…
