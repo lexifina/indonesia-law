@@ -1,0 +1,2 @@
+# Pasal 7
+(1)Pada saat Perusahaan Perseroan (PERSERO) berdiri, kegiatan usaha di bidang panas bumi yang dilaksanakan sendiri oleh Pertamina, dan yang dilaksanakan melalui kerja sama operasi oleh Pertamina, beralih kepada Perusahaan Perseroan (PERSERO). (2)Dalam jangka waktu paling lama 2 (dua) tahun sejak Perusahaan Perseroan (PERSERO) didirikan, kegiatan usaha di bidang panas bumi yang dilaksanakan oleh Perusahaan Perseroan (PERSERO) sebagaimana dimaksud dalam ayat (1), dialihkan kepada anak perusahaan yang dibentuk oleh Perusahaan Perseroan (PERSERO).
