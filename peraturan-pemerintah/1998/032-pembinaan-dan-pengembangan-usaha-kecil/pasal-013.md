@@ -1,0 +1,2 @@
+# Pasal 13
+Untuk lebih mendorong terwujudnya upaya pembinaan dan pengembangan usaha kecil oleh dunia usaha dan masyarakat, kepada dunia usaha dan masyarakat yang melakukan pembinaan dan pengembangan usaha kecil sebagaimana dimaksud dalam Peraturan Pemerintah ini diberikan perlakuan di bidang perpajakan berupa diperhitungkannya pengeluaran dalam rangka pembinaan dan pengembangan usaha kecil yang dilakukan sebagai biaya yang dapat dikurangkan dari penghasilan bruto dalam rangka penentuan besarnya Penghasilan Kena Pajak.
