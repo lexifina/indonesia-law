@@ -1,0 +1,4 @@
+# Pasal I
+(1) Pelanggar tindak pidana ekonomi seperti dimaksud dalam Undang-undang Darurat No. 7 tahun 1955 (Lembaran-Negara tahun 1955 No.
+27) sebagai ditambah dengan Undang-undang Darurat No. 8 tahun 1958 (Lembaran-Negara tahun 1958 No. 156) dihukum dengan hukuman penjara atau hukuman kurungan selama-lamanya seperti ditetapkan dalam Undang-undang Darurat itu dan hukuman denda setinggi-tingginya 30 kali jumlah yang ditetapkan dalam Undang-undang Darurat tersebut diatas.
+(2) Jikalau tindak pidana yang dilakukan itu dapat menimbulkan kekacauan dibidang perekonomian dalam masyarakat, maka pelanggar dihukum dengan hukuman mati atau hukuman penjara seumur hidup atau hukuman penjara sementara selama-lamanya 20 tahun dan hukuman denda yang besarnya 30 kali jumlah yang ditetapkan dalam Undang-undang Darurat tersebut dalam ayat (1).
