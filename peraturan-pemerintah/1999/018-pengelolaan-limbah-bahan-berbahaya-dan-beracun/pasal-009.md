@@ -1,0 +1,7 @@
+# Pasal 9
+(1) Setiap orang yang melakukan usaha dan/atau kegiatan yang menggunakan bahan berbahaya dan beracun dan/atau menghasilkan limbah B3 wajib melakukan reduksi limbah B3, mengolah limbah B3 dan/atau menimbun limbah B3.
+(2) Apabila kegiatan reduksi sebagaimana dimaksud pada ayat (1) masih menghasilkan limbah B3, dan limbah B3 tersebut masih dapat dimanfaatkan, penghasil dapat memanfaatkannya sendiri atau menyerahkan pemanfaatannya kepada pemanfaat limbah B3.
+(3) Setiap orang yang menghasilkan limbah B3 wajib mengolah limbah B3 yang dihasilkannya sesuai dengan teknologi yang ada dan jika tidak mampu diolah di dalam negeri dapat diekspor ke negara lain yang memiliki teknologi pengolahan limbah B3.
+(4) Pengolahan dan/atau penimbunan limbah B3 sebagaimana dimaksud pada ayat (1) dapat dilakukan sendiri oleh penghasil limbah B3 atau penghasil limbah B3 dapat menyerahkan pengolahan dan/atau penimbunan limbah B3 yang dihasilkannya itu kepada pengolah dan/atau penimbun limbah B3.
+(5) Penyerahan limbah B3 kepada pemanfaat sebagaimana dimaksud pada ayat (2), untuk diekspor sebagaimana dimaksud pada ayat (3), serta kepada pengolah dan/atau penimbun limbah B3 sebagaimana dimaksud pada ayat (4) tidak mengurangi tanggung jawab penghasil limbah B3 untuk mengolah limbah B3 yang dihasilkannya.
+(6) Ketentuan pengelolaan limbah B3 yang dihasilkan dari kegiatan rumah tangga dan kegiatan skala kecil ditetapkan kemudian oleh Kepala instansi yang bertanggung jawab.

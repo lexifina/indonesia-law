@@ -1,0 +1,2 @@
+# Pasal 63
+Barangsiapa yang melanggar ketentuan Pasal 3, Pasal 4, Pasal 9, Pasal 10, Pasal 14, Pasal 15, Pasal 19, Pasal 20, Pasal 29, Pasal 30, Pasal 32, Pasal 34, Pasal 36, Pasal 37, Pasal 39 dan Pasal 60 yang mengakibatkan dan/atau dapat menimbulkan pencemaran dan/atau perusakan lingkungan hidup diancam dengan pidana sebagaimana diatur pada Pasal 41, Pasal 42, Pasal 43, Pasal 44, Pasal 45, Pasal 46, dan Pasal 47 Undang-undang Nomor 23 Tahun 1997 tentang Pengelolaan Lingkungan Hidup.
