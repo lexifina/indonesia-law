@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penambahan penyertaan modal Negara Republik Indonesia sebagaimana dimaksud dalam Pasal 1 berasal dari pemisahan sebagian kekayaan Negara yang pada saat ini berada di bawah pengelolaan Departemen Keuangan berupa tanah seluas 311.930 M2 dan bangunan di atasnya yang terletak di Karet Kuningan dan Kuningan Timur, Kecamatan Setiabudi Jakarta Selatan dan tanah seluas 50.000 M2 di Kelurahan Pondok Rangon, Pasar Rebo Jakarta Timur.
+(2) Besarnya nilai penambahan penyertaan modal Negara Republik Indonesia ke dalam modal saham Perusahaan Perseroan (PERSERO) PT. Rajawali Nusantara Indonesia sebagaimana dimaksud dalam ayat (1) ditetapkan oleh Menteri Keuangan.
