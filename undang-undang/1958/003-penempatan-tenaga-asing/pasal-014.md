@@ -1,0 +1,4 @@
+# Pasal 14
+(1) Selain dari pada pegawai-pegawai yang pada umumnya diwajibkan mengusut perbuatan-perbuatan yang dapat dikenakan hukuman, diwajibkan juga mengusut perbuatan-perbuatan yang dapat dikenakan hukuman menurut undang-undang ini, Pegawai-pegawai Kementerian Perburuhan yang ditunjuk oleh Menteri.
+(2) Pegawai-pegawai termaksud pada ayat 1 berkuasa untuk minta lihat semua surat-surat yang dipandangnya perlu untuk menjalankan tugasnya dan mereka berhak memasuki semua tempat, dimana dijalankan atau dapat diduga dijalankan hal-hal yang dapat dikenakan hukuman menurut undang-undang ini.
+(3) Jikalau pegawai-pegawai termaksud pada ayat 1 ditolak untuk memasuki tempat-tempat termaksud pada ayat 2, walaupun telah menunjukkan surat keterangan atau surat perintah yang berkenaan dengan tugasnya, maka mereka dapat minta bantuan polisi, agar dapat memasuki tempat-tempat tersebut.
