@@ -1,0 +1,3 @@
+# Pasal 5
+(1) Pajak Pertambahan Nilai terutang yang telah dipungut atas impor dan atau penyerahan Barang Kena Pajak Tertentu yang bersifat strategis yang dilakukan pada atau setelah tanggal 1 Januari 2001 sampai dengan ditetapkannya Peraturan Pemerintah ini, harus disetorkan ke Kas Negara sesuai ketentuan yang berlaku.
+(2) Pajak Pertambahan Nilai terutang yang telah dipungut sebagaimana dimaksud dalam ayat (1) dapat dimintakan pengembalian oleh importir atau pembeli, sepanjang belum dikreditkan. Pasal 6 …
