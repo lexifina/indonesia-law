@@ -1,0 +1,6 @@
+# Pasal 10
+Pengawasan daftar ongkos perjalanan.
+(1) Sekretaris Jenderal Kementerian-kementerian Pemimpin Badan-badan Pemerintahan Tertinggi dan Kepala Jawatan/Kantor, sebagai penjabat yang bertanggung jawab, wajib mengamat-amati supaya dalam lingkungan Kementerian/Badan/Jawatan/ Kantornya tidak diadakan perjalanan dinas yang tidak perlu.
+Pejabat-pejabat tersebut berhak memberitahukan pegawai bawahannya yang melakukan perjalanan-jabatan supaya minta pernyataan kepada pembesar Pamong-Praja yang tertinggi di tempat yang dikunjunginya tentang hari tiba di dan hari berangkat dari tempat itu.
+Dalam mempertimbangkan permintaan penggantian biaya perjalanan, penjabat-penjabat tersebut wajib memeriksa dengan saksama, apakah perjalanan itu sungguh perlu diadakan dan dilakukan dengan cara sehemat-hematnya, mengingat maksud perjalanan tersebut; pendapat (persetujuan) penjabat-penjabat tersebut harus dinyatakan dalam daftar ongkos perjalanan.
+(2) Ketentuan-ketentuan tersebut dalam ayat (1) pasal ini tidak berlaku terhadap daftar ongkos perjalanan Sekretaris Jenderal, Pemimpin Badan-badan Pemerintahan Tertinggi, Kepala Jabatan dan penjabat-penjabat lain yang sederajat atau lebih tinggi, yang mempunyai kekuasaan sendiri.
