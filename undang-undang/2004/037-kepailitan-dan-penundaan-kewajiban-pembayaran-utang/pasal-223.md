@@ -1,0 +1,2 @@
+# Pasal 223
+Dalam hal Debitor adalah Bank, Perusahaan Efek, Bursa Efek, Lembaga Kliring dan Penjaminan, Lembaga Penyimpanan dan Penyelesaian, Perusahaan Asuransi, Perusahaan Reasuransi, Dana Pensiun, dan Badan Usaha Milik Negara yang bergerak di bidang kepentingan publik maka yang dapat mengajukan permohonan penundaan kewajiban pembayaran utang adalah lembaga sebagaimana dimaksud dalam Pasal 2 ayat (3), ayat (4), dan ayat (5).

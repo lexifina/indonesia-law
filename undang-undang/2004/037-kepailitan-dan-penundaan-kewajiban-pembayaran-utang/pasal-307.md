@@ -1,0 +1,2 @@
+# Pasal 307
+Pada saat Undang-Undang ini mulai berlaku, Undang-Undang tentang Kepailitan (Faillissements-verordening Staatsblad 1905:217 juncto Staatsblad 1906:348) dan Undang-Undang Nomor 4 Tahun 1998 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 1998 tentang Perubahan Atas Undang-Undang tentang Kepailitan menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 1998 Nomor 135, Tambahan Lembaran Negara Republik Indonesia Nomor 3778), dicabut dan dinyatakan tidak berlaku.

@@ -1,0 +1,2 @@
+# Pasal 305
+Semua peraturan perundang-undangan yang merupakan pelaksanaan dari Undang-Undang tentang Kepailitan (Faillissements-verordening Staatsblad 1905:217 juncto Staatsblad 1906:348) yang diubah dengan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 1998 tentang Perubahan Atas Undang-Undang tentang Kepailitan yang ditetapkan menjadi Undang-Undang berdasarkan Undang-Undang Nomor 4 Tahun 1998 pada saat Undang-Undang ini diundangkan, masih tetap berlaku sejauh tidak bertentangan dan/atau belum diganti dengan peraturan baru berdasarkan Undang-Undang ini.

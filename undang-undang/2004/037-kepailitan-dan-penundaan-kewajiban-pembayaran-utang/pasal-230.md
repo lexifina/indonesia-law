@@ -1,0 +1,3 @@
+# Pasal 230
+(1) Apabila jangka waktu penundaan kewajiban pembayaran utang sementara berakhir, karena Kreditor tidak menyetujui pemberian penundaan kewajiban pembayaran utang tetap atau perpanjangannya sudah diberikan, tetapi sampai dengan batas waktu sebagaimana dimaksud dalam Pasal 228 ayat (6) belum tercapai persetujuan terhadap rencana perdamaian, pengurus pada hari berakhirnya waktu tersebut wajib memberitahukan hal itu melalui Hakim Pengawas kepada Pengadilan yang harus menyatakan Debitor Pailit paling lambat pada hari berikutnya.
+(2) Pengurus wajib mengumumkan hal sebagaimana dimaksud pada ayat (1) dalam surat kabar harian di mana permohonan penundaan kewajiban pembayaran utang sementara diumumkan berdasarkan Pasal 226.

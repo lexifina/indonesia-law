@@ -1,0 +1,2 @@
+# Pasal 306
+Pengadilan Niaga pada Pengadilan Negeri Jakarta Pusat yang dibentuk berdasarkan ketentuan Pasal 281 ayat (1) Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 1998 tentang Perubahan Atas Undang-Undang tentang Kepailitan sebagaimana telah ditetapkan menjadi Undang-Undang Nomor 4 Tahun 1998, dinyatakan tetap berwenang memeriksa dan memutus perkara yang menjadi lingkup tugas Pengadilan Niaga.

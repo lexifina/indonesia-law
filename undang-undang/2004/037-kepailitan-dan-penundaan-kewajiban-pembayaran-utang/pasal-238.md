@@ -1,0 +1,5 @@
+# Pasal 238
+(1) Jika penundaan kewajiban pembayaran utang telah dikabulkan, Hakim Pengawas dapat mengangkat satu atau lebih ahli untuk melakukan pemeriksaan dan menyusun laporan tentang keadaan harta Debitor dalam jangka waktu tertentu berikut perpanjangannya yang ditetapkan oleh Hakim Pengawas.
+(2) Laporan ahli sebagaimana dimaksud pada ayat (1) harus memuat pendapat yang disertai dengan alasan lengkap tentang keadaan harta Debitor dan dokumen yang telah diserahkan oleh Debitor serta tingkat kesanggupan atau kemampuan Debitor untuk memenuhi kewajibannya kepada Kreditor, dan laporan tersebut harus sedapat mungkin menunjukkan tindakan yang harus diambil untuk dapat memenuhi tuntutan Kreditor.
+(3) Laporan ahli sebagaimana dimaksud pada ayat (2), harus disediakan oleh ahli tersebut di Kepaniteraan Pengadilan agar dapat dilihat oleh setiap orang dengan cuma-cuma dan penyediaan laporan tersebut tanpa dipungut biaya.
+(4) Ketentuan sebagaimana dimaksud dalam Pasal 236 ayat (3) berlaku mutatis mutandis bagi para ahli.

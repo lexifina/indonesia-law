@@ -1,0 +1,2 @@
+# Pasal 245
+Pembayaran semua utang, selain yang sebagaimana dimaksud dalam Pasal 244 yang sudah ada sebelum diberikannya penundaan kewajiban pembayaran utang selama berlangsungnya penundaan kewajiban pembayaran utang, tidak boleh dilakukan, kecuali pembayaran utang tersebut dilakukan kepada semua Kreditor, menurut perimbangan piutang masing-masing, tanpa mengurangi berlakunya juga ketentuan sebagaimana dimaksud dalam Pasal 185 ayat (3).

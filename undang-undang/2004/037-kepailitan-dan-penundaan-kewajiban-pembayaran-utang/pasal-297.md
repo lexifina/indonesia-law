@@ -1,0 +1,5 @@
+# Pasal 297
+(1) Pemohon peninjauan kembali wajib menyampaikan kepada Panitera Pengadilan bukti pendukung yang menjadi dasar pengajuan permohonan peninjauan kembali dan untuk termohon salinan permohonan peninjauan kembali berikut salinan bukti pendukung yang bersangkutan, pada tanggal permohonan didaftarkan sebagaimana dimaksud dalam Pasal 296 ayat (4).
+(2) Tanpa mengenyampingkan ketentuan sebagaimana dimaksud pada ayat (1), Panitera Pengadilan menyampaikan salinan permohonan peninjauan kembali berikut salinan bukti pendukung kepada termohon dalam jangka waktu paling lambat 2 (dua) hari setelah tanggal permohonan didaftarkan.
+(3) Pihak termohon dapat mengajukan jawaban terhadap permohonan peninjauan kembali yang diajukan, dalam jangka waktu 10 (sepuluh) hari setelah tanggal permohonan peninjauan kembali didaftarkan.
+(4) Panitera Pengadilan wajib menyampaikan jawaban sebagaimana dimaksud pada ayat (3) kepada Panitera Mahkamah Agung, dalam jangka waktu paling lambat 12 (dua belas) hari setelah tanggal permohonan didaftarkan.
