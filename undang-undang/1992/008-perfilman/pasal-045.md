@@ -1,0 +1,2 @@
+# Pasal 45
+Dengan berlakunya Undang-undang ini, segala peraturan pelaksanaan di bidang perfilman yang dikeluarkan berdasarkan Filmordonnantie 1940 (Staatsblad Tahun 1940 Nomor 507) dan Undang-undang Nomor 1 Pnps Tahun 1964 tentang Pembinaan Perfilman (Lembaran Negara Tahun 1964 Nomor 11, Tambahan Lembaran Negara Nomor 2622) serta badan atau lembaga yang telah ada, tetap berlaku atau tetap menjalankan fungsinya sepanjang tidak bertentangan atau belum diganti dengan yang baru berdasarkan Undang-undang ini.
