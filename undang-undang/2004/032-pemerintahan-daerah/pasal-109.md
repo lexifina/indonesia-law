@@ -1,0 +1,5 @@
+# Pasal 109
+(1) Pengesahan pengangkatan pasangan calon Gubernur dan wakil Gubernur terpilih dilakukan oleh Presiden selambat-lambatnya dalam waktu 30 (tiga puluh) hari.
+(2) Pengesahan pengangkatan pasangan calon bupati dan wakil bupati atau walikota dan wakil walikota terpilih dilakukan oleh Menteri Dalam Negeri atas nama Presiden selambat-lambatnya dalam waktu 30 (tiga puluh) hari.
+(3) Pasangan calon Gubernur dan wakil Gubernur terpilih diusulkan oleh DPRD provinsi, selambat-lambatnya dalam waktu 3 (tiga) hari, kepada Presiden melalui Menteri Dalam Negeri berdasarkan berita acara penetapan pasangan calon terpilih dari KPU provinsi untuk mendapatkan pengesahan pengangkatan.
+(4) Pasangan calon bupati dan wakil bupati atau walikota dan wakil walikota diusulkan oleh DPRD kabupaten/kota, selambat-lambatnya dalam waktu 3 (tiga) hari, kepada Menteri Dalam Negeri melalui Gubernur berdasarkan berita acara penetapan pasangan calon terpilih dari KPU kabupaten/kota untuk mendapatkan pengesahan pengangkatan.

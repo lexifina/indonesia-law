@@ -1,0 +1,3 @@
+# Pasal 64
+(1) Dalam hal salah satu calon atau pasangan calon berhalangan tetap setelah pemungutan suara putaran pertama sampai dimulainya hari pemungutan suara putaran kedua, tahapan pelaksanaan pemilihan kepala daerah dan wakil kepala daerah ditunda paling lambat 30 (tiga puluh) hari.
+(2) Partai politik atau gabungan partai politik yang pasangan calonnya berhalangan tetap mengusulkan pasangan calon pengganti paling lambat 3 (tiga) hari sejak pasangan calon berhalangan tetap sebagaimana dimaksud pada ayat (1) dan KPUD melakukan penelitian persyaratan administrasi dan menetapkan pasangan calon pengganti paling lambat 4 (empat) hari sejak pasangan calon pengganti didaftarkan.
