@@ -1,0 +1,4 @@
+# Pasal 14
+(1) Didalam hal dalam Jawatan-jawatan dan Badan Pemerintah lain yang ada dalam lingkungan kekuasaan sesuatu Departemen diadakan Bagian Dokumentasi sebagai dimakudkan dalam pasal 4 dan Bagian Perpustakaan sebagai dimaksudkan dalam pasal 9, ataupun diadakan Bagian Dokumentasi dan Perpustakaan sebagai dimaksudkan dalam pasal 13, maka dalam Departemen yang bersangkutan diadakan pusat Dokumentasi dan Perpustakaan yang dipimpin oleh seorang alih Dokumentasi atau seorang ahli Perpustakaan atapun oleh seorang ahli dalam salah satu bidang itu.
+(2) Tingkat Pusat Dokumentasi dan Perpustakaan dalam organisasi Departemen ditetapkan oleh Menteri yang bersangkutan.
+(3) Kepala Pusat Dokumentasi dan Perpustakaan bertanggung jawab atas terselenggaranya Dokumentasi dan Perpustakaan sebagai dimaksudkan pada ayat (1) dan berwenang untuk menentukan garis kebijaksanaan dalam urusan Dokumentasi dan Perpustakaan pada umumnya.
