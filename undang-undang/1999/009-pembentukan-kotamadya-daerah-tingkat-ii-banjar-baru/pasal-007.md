@@ -1,0 +1,3 @@
+# Pasal 7
+(1) Dengan dibentuknya Kotamadya Daerah Tingkat II Banjarbaru, sebagaimana dimaksud dalam Pasal 2 dan mempunyai wilayah sebagaimana dimaksud dalam Pasal 3, Pemerintah Kotamadya Daerah Tingkat II Banjarbaru, wajib menetapkan Tata Ruang Wilayah Kotamadya Daerah Tingkat II Banjarbaru sesuai dengan peraturan perundang-undangan yang berlaku.
+(2) Penetapan Tata Ruang Wilayah Kotamadya Daerah Tingkat II Banjarbaru, sebagaimana dimaksud pada ayat (1), dilakukan secara terpadu dan tidak dipisahkan dengan Penataan Ruang Nasional, Wilayah Propinsi Daerah Tingkat I Kalimantan Selatan dan Wilayah Kabupaten/Kotamadya Daerah Tingkat II di sekitarnya.
