@@ -1,0 +1,2 @@
+# Pasal 6
+Terhitung sejak tanggal mulai berlakunya penggabungan sebagaimana dimaksud dalam Pasal 2, Peraturan Pemerintah Nomor 37 Tahun 1971 tentang Pengalihan Bentuk Perusahaan Negara (PN) Pantja Niaga menjadi Perusahaan Perseroan (PERSERO) dan Peraturan Pemerintah Nomor 22 Tahun 1970 tentang Pengalihan Bentuk Perusahaan Negara (PN) Dharma Niaga menjadi Perusahaan Perseroan (PERSERO), dinyatakan tidak berlaku.
