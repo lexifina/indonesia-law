@@ -1,0 +1,2 @@
+# Pasal 1
+Menyetujui keanggotaan kembali Republik Indonesia dalam Dana Moneter Internasional (International Monetary Fund) dan Bank Internasional untuk Rekonstruksi dan Pembangunan (International Bank for Reconstruction and Development) yang telah diputuskan dalam sidang tahunan Dana Moneter Internasional dan Bank Internasional untuk Rekonstruksi dan Pembangunan pada tanggal 30 (tiga puluh) September 1966 (seribu sembilan ratus enam puluh enam) yang salinan keputusan dalam bentuk resolusi dilampirkan pada Undang-undang ini.

@@ -1,0 +1,2 @@
+# Pasal 2
+Pelaksanaan daripada penyetujuan tersebut pada pasal 1 diatur sesuai dengan ketentuan-ketentuan dan Articles of Agreement dari International Monetary Fund dan dari International bank for Reconstruction and Development dan ketentuan-ketentuan dari Resolution International Monetary Fund No. 9 dan Resolution International Bank for Reconstruction and Development No. 7 kedua-duanya yang mengatur "membership of Indonesia."
