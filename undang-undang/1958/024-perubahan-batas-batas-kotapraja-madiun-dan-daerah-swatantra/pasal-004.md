@@ -1,0 +1,2 @@
+# Pasal 4
+Mulai saat berlakunya undang-undang ini segala urusan pemerintah yang tidak termasuk dalam urusan rumah-tangga Kotapraja Madiun dan yang menurut ketentuan dalam peraturan perundangan lain yang kini masih berlaku dijalankan oleh atau atas nama pejabat yang berdasarkan instruksi Menteri Dalam Negeri berwenang di Daerah Tingkat II Madiun, diserahkan dan dijalankan oleh atau atas nama pejabat yang berdasarkan instruksi Menteri Dalam Negeri berwenang di Kotapraja Madiun.
