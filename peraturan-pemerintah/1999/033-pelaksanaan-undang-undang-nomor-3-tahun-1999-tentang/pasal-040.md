@@ -1,0 +1,2 @@
+# Pasal 40
+Pada saat Peraturan Pemerintah ini mulai berlaku, maka Peraturan Pemerintah Nomor 35 Tahun 1985 tentang Pelaksanaan Undang-undang Nomor 15 Tahun 1969 tentang Pemilihan Umum Anggota Badan Permusyawaratan/Perwakilan Rakyat sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 43 Tahun 1985, Peraturan Pemerintah Nomor 37 Tahun 1990, dan Peraturan Pemerintah Nomor 10 Tahun 1995, dinyatakan tidak berlaku lagi.
