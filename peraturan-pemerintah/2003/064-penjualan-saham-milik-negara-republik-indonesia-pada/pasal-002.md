@@ -1,0 +1,2 @@
+# Pasal 2
+(1)Saham yang dijual sebagaimana dimaksud dalam Pasal 1 maksimal sebesar 49% (empat puluh sembilan persen) dari saham Perusahaan Perseroan (Persero) PT Pembangunan Perumahan yang telah dikeluarkan dan disetor penuh. (2)Besarnya nilai saham yang akan dijual ditetapkan oleh Menteri Negara Badan Usaha Milik Negara. (3)Menteri Negara Badan Usaha Milik Negara melaporkan banyaknya dan besarnya nilai saham yang dijual kepada Menteri Keuangan setelah pelaksanaan penjualan saham.
