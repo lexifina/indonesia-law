@@ -1,0 +1,2 @@
+# Pasal 1
+Menteri Keuangan dengan ini diberi kuasa untuk mengambil segala tindakan guna memenuhi kewajiban-kewajiban dan memgunakan hak-hak Republik Indonesia menurut Persetujuan Pendirian Bank Pembangunan Asia termaksud di dalam Undang-undang Nomor 8 Tahun 1966 tentang keanggotaan Negara Republik Indonesia di, dalam Bank Pembangunan Asia (Asian Development Bank) (Lembaran Negara Tahun 1966 Nomor 35) dan resolusi-resolusi yang bertalian dengan Persetujuan tersebut.
