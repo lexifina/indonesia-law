@@ -1,0 +1,2 @@
+# Pasal 2
+Pelaksanaan segala sesuatu yang berhubungan dengan penambahan penyertaan modal Negara dalam modal saham PT' Department Store Indonesia Sarinah dimaksud dalam Pasal 1 ayat (1), termasuk penyesuaian Anggaran Dasar badan hukum tersebut terhadap ketentuan-ketentuan Peraturan Pemerintah Nomor 12 Tahun 1969 sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 24 Tahun 1972, dilakukan oleh Menteri Keuangan, dengan memperhatikan peraturan perundang-undangan yang berlaku.
