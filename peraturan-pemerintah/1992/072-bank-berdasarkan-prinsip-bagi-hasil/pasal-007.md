@@ -1,0 +1,3 @@
+# Pasal 7
+(1) Bank Umum atau Bank Perkreditan Rakyat yang telah melakukan kegiatan usaha semata-mata berdasarkan prinsip bagi hasil sebelum berlakunya Peraturan Pemerintah ini tetap dapat melakukan kegiatan usahanya, dan wajib memenuhi ketentuan dalam Peraturan Pemerintah ini dalam jangka waktu selambat-lambatnya 1 (satu) tahun sejak berlakunya Peraturan Pemerintah ini.
+(2) Bank Umum atau Bank Perkreditan Rakyat yang telah memenuhi ketentuan sebagaimana dimaksud dalam ayat (1) wajib mengajukan permohonan kepada Menteri Keuangan dengan tembusan kepada Bank Indonesia untuk memperoleh penyesuaian izin usaha.
