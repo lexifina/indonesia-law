@@ -1,0 +1,3 @@
+# Pasal 25
+(1) Pada saat ditetapkannya Peraturan Pemerintah ini, semua ketentuan pelaksanaan yagn berhubungan degan standardisasi yang telah ditetapkan oleh Pimpinan instansi teknis dan atau Dewan Standardisasi Nasional dan atau Kepala Badan Standardisasi Nasional, dinyatakan tetap berlaku sepanjang tidak bertentangn atau belum diganti dengan yang baru berdasarkan Peraturan Pemerintah ini.
+(2) Khusus untuk ketentuan pelaksanaan yang berhubungan dengan penandaan SNI yang telah ditetapkan oleh Menteri Perindustrian dan Perdagangan wajib disesuaikan paling lambat 2 (dua) tahun sejak ditetapkannya Peraturan Pemerintah ini. BAB X …
