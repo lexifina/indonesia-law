@@ -1,0 +1,3 @@
+# Pasal 15
+(1) Apabila Komisi menilai keputusan DPRD atas penolakan pertanggungjawaban akhir tahun anggaran Gubernur tidak sesuai dengan ketentuan yang berlaku, Presiden membatalkan keputusan DPRD sebagaimana dimaksud dalam Pasal 10 ayat (1).
+(2) Apabila Komisi menilai keputusan DPRD atas penolakan pertanggungjawaban akhir tahun anggaran Bupati/Walikota tidak sesuai dengan ketentuan yang berlaku, Menteri Dalam Negeri dan Otonomi Daerah membatalkan keputusan DPRD sebagaimana dimaksud dalam Pasal 10 ayat (2). Pasal 16 …
