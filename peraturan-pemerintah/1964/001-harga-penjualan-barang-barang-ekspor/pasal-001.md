@@ -1,0 +1,2 @@
+# Pasal 1
+Harga penjualan yang disetujui oleh Menteri Perdagangan atau instansi lain yang ditunjuknya bersama Menteri Urusan Bank Sentral mengenai persetujuan penjualan keluar negeri dari barang-barang yang ada di dalam daerah Indonesia atau mengenai penjualan barang-barang yang ada di luar negeri berasal dari daerah Indonesia yang belum terjual, adalah menentukan sehingga tidak dapat diganggu gugat lagi oleh pihak manapun juga.
