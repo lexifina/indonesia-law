@@ -1,0 +1,6 @@
+# Pasal 55
+(1) Peraturan yang mengatur kemungkinan pelaksanaan hak- pilih bagi kesatuan Angkatan Perang dan Polisi yang pada hari pemungutan suara dilakukan sedang menjalankan tugas operasi atau tugas biasa di luar tempat kedudukannya, baik di dalam maupun di luar daerah swatantra, dan kalau perlu mengadakan pemungutan suara susulan bagi mereka itu, dibuat oleh Dewan Perwakilan Rakyat Daerah sesudah mendengar pertimbangan dari Komandan kesatuan yang bersangkutan, dengan mengingat ketentuan dari pasal 41 s/d 53.
+(2) Pemungutan suara bagi kesatuan Angkatan Perang dan Polisi menurut ayat 1, diadakan dengan ketentuan bahwa pemungutan suara itu tidak akan melambatkan penetapan hasil pemilihan bagi daerah swatantra itu.
+(3) Kemungkinan mengadakan pemungutan suara bagi kesatuan, Angkatan Perang dan Polisi di luar daerah swatantra itu dimaksud ayat 1,harus dirundingkan dahulu oleh masing-masing Ketua Panitia Pemilihan Daerah yang bersangkutan.
+(4) Peraturan yang mengatur kemungkinan pelaksanaan hak- pilih bagi anggota Angkatan Perang dan Polisi yang pada hari pemungutan suara dilakukan harus berada di luar tempat kedudukannya dibuat oleh Dewan Perwakilan Rakyat Daerah sesudah mendengar pertimbangan dari Komandan kesatuan yang bersangkutan dan mengingat bahwa mereka harus memiliki kutipan daftar-pemilih mengenai dirinya.
+' 4. Penghitungan suara.

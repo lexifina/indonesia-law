@@ -1,0 +1,4 @@
+# Pasal 27
+(1) Pormulir surat pencalonan boleh diminta pada tiap-tiap Kantor Panitia Pemungutan Suara mulai pada hari berakhirnya waktu tersebut dalam pasal 26 ayat 1, pada tiap-tiap hari kerja antara pukul 9 dan pukul 12 siang kecuali hari Jum'at antara pukul 9 dan pukul 11 siang.
+(2) Partai atau orang yang telah menerima turunan surat ketetapan Panitia Pemilihan Daerah tersebut dalam pasal 26 ayat 3, boleh minta pormulir surat pencalonan dengan menunjukkan turunan surat ketetapan itu.
+(3) Orang yang tidak dapat menunjukkan turunan surat ketetapan dimaksud dalam ayat 2, boleh minta pormulir surat pencalonan, apabila ia menunjukkan surat kuasa untuk itu yang ditanda-tangani oleh sekurang-kurangnya 10 orang pemilih yang terdaftar dalam daftar-pemilih, yang masuk lingkungan daerah pemungutan suara Panitia Pemungutan Suara yang bersangkutan.

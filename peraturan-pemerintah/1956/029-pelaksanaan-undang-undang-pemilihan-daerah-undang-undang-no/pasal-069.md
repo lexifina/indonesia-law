@@ -1,0 +1,5 @@
+# Pasal 69
+(1) Pemilih-pemilih yang setelah didaftarkan dalam daftar-pemilih, tetapi karena gangguan keamanan terpaksa berpindah (mengungsi) ke suatu tempat lain dalam daerah swatantra itu juga, dapat memberikan suaranya pada tempat pemberian suara di tempat pengungsiannya itu, dengan menunjukkan kutipan daftar-pemilih mengenai diri mereka.
+(2) Apabila orang-orang yang terpaksa berpindah ke tempat seperti dimaksud dalam ayat 1 belum sempat atau belum lagi didaftarkan di tempat asalnya, atas ketetapan Panitia Pemilihan Daerah, tempat mereka berpindah (mengungsi) itu, dianggap sebagai tempat asalnya untuk menjalankan hak pilih.
+(3) Pemilih-pemilih yang setelah didaftarkan dalam daftar-pemilih, tetapi karena gangguan keamanan terpaksa berpindah (mengungsi) ke suatu tempat dalam daerah swatantra lain, dapat memberikan suaranya di tempat pengungsiannya itu untuk daerah asalnya.
+Pelaksanaan pemungutan suara bagi mereka itu diatur oleh Panitia. Pemilihan Daerah dari daerah asalnya dengan persetujuan Panitia Pemilihan Daerah dari daerah pengusian itu.

@@ -1,0 +1,4 @@
+# Pasal 28
+(1) Pormulir surat pencalonan disusun menurut contoh BB.
+Daftar-calon yang dikemukakan dengan surat pencalonan itu disusun menurut contoh BB 1, dan daftar-pemilih yang mengemukakan calon disusun menurut contoh BB 2.
+(2) Pormulir surat pencalonan yang diperoleh pada Kantor Panitia Pemungutan Suara dimaksud dalam pasal 27, disertai sehelai kertas kosong untuk mengisi daftar-calon dan sehelai kertas kosong lagi untuk menulis nama serta tanda-tangan pemilih yang mengemukakan calon. Untuk nama dan tanda-tangan calon atau pemilih yang tidak dapat ditulis lagi pada kertas yang diperoleh dari Panitia Pemungutan Suara dimaksud di atas, ditambahkan pada pormulir surat pencalonan sejumlah kertas kosong secukupnya, yang diadakan oleh pemilih sendiri. Tiap-tiap helai tambahan itu harus disusun menurut contoh BB 1 atau BB 2 tersebut dalam ayat 1.

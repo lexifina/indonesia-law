@@ -1,0 +1,4 @@
+# Pasal 3
+(1) Apabila suatu Panitia Pemilihan Daerah dalam menyelenggarakan pemilihan anggota Dewan Perwakilan Rakyat Daerah menganggap tidak dapat memenuhi batas waktu sebagaimana ditentukan dalam peraturan ini, maka Panitia dapat mengusulkan untuk memperpanjang batas-batas waktu itu untuk daerahnya, kepada Menteri Dalam Negeri bagi Panitia Pemilihan Daerah Propinsi, dan kepada Gubernur bagi Panitia Pemilihan Daerah Kabupaten dan Panitia Pemilihan Daerah swatantra tingkat terendah.
+(2) Menteri Dalam Negeri atau Gubernur dalam waktu seminggu sesudah menerima usul dimaksud dalam ayat 1 harus memberikan keputusannya.
+(3) Apabila perpanjangan batas waktu diberikan, perpanjangan itu tidak boleh lebih daripada waktu yang, telah ditetapkan dalam peraturan ini, untuk mana perpanjangan itu diusulkan dan dengan mengingat bahwa waktu pelantikan Dewan Perwakilan Rakyat Daerah, untuk mana pemilihan diselenggarakan, tidak akan terlambat karenanya.

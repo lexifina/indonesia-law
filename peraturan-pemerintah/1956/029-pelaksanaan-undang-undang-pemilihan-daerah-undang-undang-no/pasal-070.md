@@ -1,0 +1,4 @@
+# Pasal 70
+(1) Bagi daerah dimana jarak antara tempat kedudukan Panitia Pemilihan Daerah dan tempat kedudukan Panitia Pemungutan Suara terlalu jauh, hingga oleh karenanya pelaksanaan pemilihan di daerah itu mungkin menjadi terlambat, maka atas usul Ketua Panitia Pemilihan Daerah, Menteri Dalam Negeri menetapkan suatu Pengantara bagi beberapa Panitia Pemungutan Suara dalam daerah yang demikian dengan menunjuk seorang penjabat untuk mengepalai masing-masing Badan Pengantara itu, serta menetapkan pula tempat kedudukannya.
+(2) Kepala Badan Pengantara dimaksud dalam ayat 1 dapat mengangkat beberapa pembantunya atas persetujuan Panitia Pemilihan Daerah.
+(3) Badan Pengantara memberikan segala bantuannya untuk kelancaran jalannya pemilihan sebagaimana dikehendaki oleh Panitia Pemilihan Daerah dan Panitia Pemungutan Suara kepadanya.

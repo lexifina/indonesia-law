@@ -1,0 +1,6 @@
+# Pasal 26
+(1) Selambat-lambatnya dua minggu sesudah waktu yang ditentukan dalam pasal 24 Panitia Pemilihan Daerah harus sudah selesai dengan penetapan nama dan tanda-gambar dan sudah mengumumkan nama dan tanda gambar yang telah ditetapkan itu menurut cara yang ditetapkan dalam pasal 54 Undang-undang.
+(2) Dalam surat ketetapan yang ditanda-tangani oleh Ketua Panitia Pemilihan Daerah, dinyatakan nama dan tanda-gambar dengan nomornya yang sudah ditetapkan. Tanda-gambar ditetapkan dengan menempelkan sehelai dari 7 helai tanda-gambar yang diterima oleh Panitia Pemilihan Daerah pada surat penetapan itu dengan dibubuhi cap Panitia dan tanda-tangan Ketuanya, yang sebagian meliputi persegi empat kosong di bawah tanda-gambar dimaksud dalam asal 21 ayat 2.
+Panitia Pemilihan Daerah berusaha supaya pengumuman nama dari tanda-gambar itu disusun dengan terang.
+(3) Kepada pengirim nama dari tanda-gambar oleh Ketua Panitia Pemilihan Daerah disampaikan turunan surat ketetapan untuk dilampirkan pada surat pencalonan dimaksud dalam pasal 38 ayat 1 huruf d Undang-undang. Ketentuan dalam ayat 2 tentang tanda-gambar berlaku juga buat turunan surat ketetapan itu Terhadap pengiriman turunan surat ketetapan itu berlaku ketentuan dalam pasal 23 ayat 3.
+' 2.Surat pencalonan.

@@ -1,0 +1,5 @@
+# Pasal 56
+(1) Setelah waktu untuk pemberian suara berakhir, Ketua Penyelenggara Pemungutan Suara mempersilakan masuk pemilih yang hendak hadir pada pembukaan surat-suara dan penghitungan suara ke dalam ruangan pemungutan suara di tempat untuk duduk para pemilih, dengan mengingat jumlah sebanyak-banyaknya pemilih dimaksud dalam pasal 42 ayat 3 dan mengingat pula ketentuan dalam pasal 67 kalimat pertama Undang-undang.
+(2) Ketua menetapkan dan mengumumkan kepada hadirin jumlah pemilih yang menurut catatan dalam turunan atau kutipan daftar-pemilih, dimaksud dalam pasal 46 ayat 2 telah memberikan suaranya, jumlah surat-suara yang dikembalikan dan jumlah surat- suara yang tidak dipergunakan.
+(3) Surat-suara yang dikembalikan dan surat-suara yang tidak dipergunakan, tiap-tiap macam tersendiri, dimasukkan masing-masing ke dalam bungkusan.
+Di bagian luar dari masing-masing bungkusan itu ditulis keterangan tentang isi dan jumlahnya, dan ditanda-tangani oleh Ketua dan semua anggota Penyelenggara Pemungutan Suara yang hadir.

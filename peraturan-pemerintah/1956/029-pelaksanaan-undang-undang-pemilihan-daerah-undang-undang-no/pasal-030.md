@@ -1,0 +1,5 @@
+# Pasal 30
+(1) Surat keterangan Ketua Panitia Pemungutan suara tersebut dalam pasal 38 ayat 1 huruf b dan c Undang-undang disusun menurut contoh DD 1. Pemilih memberi nomor pada surat keterangan itu, yang angkanya cocok dengan angka nomor-suratnya dalam urutan nama pemilih yang mengemukakan calon.
+(2) Kepada pemilih surat keterangan tersebut dalam ayat I hanya diberikan satu kali dan hanya satu helai, kecuali kepada orang yang dikemukakan sebagai calon.
+Untuk mendapat lebih dari satu helai orang yang dikemukakan sebagai calon, harus menunjukkan surat pencalonan, atau jika tidak, harus menunjukkan surat yang ditanda-tangani oleh sekurang-kurangnya sepuluh orang pemilih yang terdaftar dalam daftar-pemilih yang masuk lingkungan daerah pemungutan suara Panitia Pemungutan Suara yang bersangkutan, yang menerangkan bahwa orang tersebut akan dikemukakan sebagai calon.
+(3) Surat keterangan tersebut dalam ayat 2 hanya boleh dipergunakan sebagai lampiran pada surat pencalonan seperti ditentukan dalam pasal 38 ayat 1 huruf b dan c Undang-undang.

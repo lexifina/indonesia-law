@@ -1,0 +1,3 @@
+# Pasal 13
+(1) Sampai tiga hari sebelum permulaan pencalonan diberi kesempatan kepada pemilih yang namanya belum tercatat untuk mendaftarkan diri kepada Panitia Pendaftaran Pemilih dalam suatu daftar-pemilih tambahan.
+(2) Selambat-lambatnya tiga hari sebelum permulaan pencalonan Panitia Pendaftaran Pemilih harus sudah menyusun daftar-pemilih tambahan menurut bentuk dan cara seperti dimaksud dalam pasal 10 ayat 2 dan 3. Selekas mungkin sehelai daftar-pemilih tambahan itu oleh Ketua Panitia Pendaftaran Pemilih dikirimkan kepada Ketua Panitia Pemungutan Suara untuk disahkan selambat-lambatnya pada hari permulaan pencalonan.
