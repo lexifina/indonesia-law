@@ -1,0 +1,6 @@
+# Pasal 19
+Istilah yang di bawah ini dipakai dalam Peraturan Tata tertib dalam pengertian :
+a. Rancangan dasar Undang-undang Pembangunan, ialah keputusan Presiden/Perdana Menteri untuk disampaikan ke Majelis Permusyawaratan Rakyat dengan Amanat Presiden.
+b. Usul rancangan dasar Undang-undang Pembangunan, ialah keputusan sidang pleno Dewan Perancang Nasional dalam bentuk usul Dewan Perancang Nasional kepada Presiden/Perdana Menteri supaya dirundingkan dan diputuskan menjadi rancangan dasar Undang-undang Pembangunan seperti dimaksud pada huruf a di atas.
+c. Persiapan rancangan dasar Undang-undang Pembangunan, ialah keputusan Panitia Keahlian Pembangunan yang terbagi atas tiga pola pembangunan dan disusun atas semua saran rancangan dasar Undang-undang Pembangunan dari Seksi-seksi atau atas semua usul persiapan rancangan dasar Undang-undang Pembangunan dimaksud dalam pasal 57 ayat (2) untuk dibicarakan dalam sidang pleno Dewan Perancang Nasional.
+d. Saran rancangan dasar Undang-undang Pembangunan, ialah keputusan Seksi-seksi Dewan Perancang Nasional yang akan disatukan menjadi persiapan rancangan dasar Undang-undang Pembangunan oleh Panitia Keahlian Pembangunan seperti di-maksud pada huruf c di atas.

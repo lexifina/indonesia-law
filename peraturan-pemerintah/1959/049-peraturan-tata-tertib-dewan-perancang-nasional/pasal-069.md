@@ -1,0 +1,6 @@
+# Pasal 69
+(1) Terhadap Undang-undang Dewan Perancang Nasional dan segala Peraturan Pemerintah mengenai Dewan Perancang Nasional maka tafsiran yang harus diturut oleh Dewan Perancang Nasional ialah tafsiran Pemerintah.
+(2) Dalam hal-hal seperti tersebut pada ayat (1) di atas, maka untuk melenyapkan keragu-raguan tentang pengertian beberapa istilah atau maksud pasal-pasal Undang-undang Dewan Perancang Nasional dan Peraturan Pemerintah mengenai Dewan Perancang Nasional, Ketua Dewan Perancang Nasional atas nama Pimpinan Dewan Perancang Nasional boleh menanyakan kepada Presiden/Perdana Menteri bagaimana tafsiran Pemerintah yang sebenarnya
+(3) Dalam hal-hal ada keragu-raguan tentang bidang pekerjaan dan perwatasan wewenang Dewan Perancang Nasional, maka Ketua Dewan Perancang Nasional atas nama Pimpinan boleh menanyakan kepada Presiden/Perdana Menteri apakah beberapa hal menurut kenyataannya masuk atau tidak masuk bidang-pekerjaan atau perwatasan wewenang Dewan Perancang Nasional.
+(4) Pertikaian antara suatu Seksi dengan Seksi atau Panitia Khusus lain, diputuskan ditingkat tertinggi dan paling akhir oleh Pimpinan Dewan Perancang Nasional. Pertikaian menurut ayat ini terletak dibidang tugas-pekerjaan dan wewenang Seksi.
+Pertikaian itu diajukan oleh Ketua Seksi atas nama Pimpinan Seksi kepada Ketua Dewan Perancang Nasional.
