@@ -1,0 +1,3 @@
+# Pasal 46
+(1) Struktur tarif pelayanan ekonomi dalam trayek tetap dan teratur terdiri dari tarif dasar dan tarif jarak.
+(2) Struktur tarif pelayanan non-ekonomi dalam trayek tetap dan teratur terdiri dari tarif dasar, tarif pelayanan tambahan dan tarif jarak. Pasal 47…
