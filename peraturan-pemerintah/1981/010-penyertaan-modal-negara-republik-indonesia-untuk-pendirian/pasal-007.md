@@ -1,0 +1,3 @@
+# Pasal 7
+(1) Terhitung sejak saat pendirian PERSERO dan pembubaran Perusahaan Negara Perkebunan XIV sebagaimana yang dimaksud dalam Pasal 6 ayat (1), maka Peraturan Pemerintah Nomor 14 Tahun 1968 dan semua peraturan pelaksanaannya sepanjang yang mengatur Perusahaan Negara Perkebunan XIV dinyatakan tidak berlaku lagi.
+(2) Dengan ditetapkannya penyertaan modal Negara untuk pendirian PERSERO berdasarkan Peraturan Pemerintah ini, maka Peraturan Pemerintah Nomor 45 Tahun 1973 tentang Pengalihan Bentuk Perusahaan Negara Perkebunan XIV menjadi Perusahaan Perseroan (PERSERO) dan Peraturan Pemerintah Nomor 17 Tahun 1979 tentang Penyertaan Modal- Negara Republik Indonesia untuk pendirian Perusahaan Perseroan (PERSERO) di bidang Produksi Gula dinyatakan tidak berlaku lagi.
