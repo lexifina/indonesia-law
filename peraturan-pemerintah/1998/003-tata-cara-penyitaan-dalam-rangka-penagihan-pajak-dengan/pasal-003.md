@@ -1,0 +1,5 @@
+# Pasal 3
+(1) Barang milik Penanggung Pajak yang dapat disita adalah barang yang berada di tempat tinggal, tempat usaha, tempat kedudukan, atau tempat lain, termasuk yang penguasaanya berada berada di tangan pihak lain atau yang dibebani dengan hak tanggungan sebagai jaminan pelunasan utang tertentu, berupa:
+a. barang bergerak termasuk mobil, perhiasan, uang tunai, dan deposito berjangka, tabungan, saldo rekening koran, giro, atau bentuk lainnya yang dipersamakan dengan itu, obligasi, saham, atau surat berharga lainnya, piutang, dan penyertaan modal pada perusahaan lain; dan atau b. barang tidak bergerak termasuk tanah, bangunan, dan kapal dengan isi kotor tertentu.
+(2) Penyitaan dilaksanakan dengan mendahulukan barang bergerak kecuali dalam keadaan tertentu dapat dilaksanakan langsung terhadap barang tidak bergerak.
+(3) Urutan barang bergerak dan atau barang tidak bergerak yang disita ditentukan oleh Jurusita Pajak dengan memperhatikan jumlah utang pajak dan biaya penagihan pajak, kemudahan penjualan atai pencariannya.
