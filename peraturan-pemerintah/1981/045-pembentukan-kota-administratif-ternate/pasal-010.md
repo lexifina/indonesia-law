@@ -1,0 +1,3 @@
+# Pasal 10
+(1) Dengan berlakunya Peraturan Pemerintah ini, Pemerintah Wilayah Kecamatan Kota Ternate sebagaimana yang diatur dalam Keputusan Gubernur Kepala Daerah Tingkat I Maluku tanggal 30 Maret 1965 Nomor PU.22/7/17 tentang Status Kota Ternate diubah menjadi Kecamatan Kotapraja Ternate dan tanggal 30 Juli 1966 Nomor PU. 22/7/17 tentang Penghapusan Distrik-distrik dan Kewedanan-kewedanan serta Pembentukan Kecamatan-kecamatan dalam Daerah Tingkat I, Propinsi Maluku dinyatakan tidak berlaku lagi bagi Kecamatan Kota Ternate.
+(2) Hal-hal yang timbul dalam pelaksanaan Peraturan Pemerintah ini, diselesaikan oleh Gubernur Kepala Daerah Tingkat I Maluku atas nama Menteri Dalam Negeri.
