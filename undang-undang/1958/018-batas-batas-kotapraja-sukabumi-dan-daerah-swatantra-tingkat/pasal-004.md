@@ -1,0 +1,2 @@
+# Pasal 4
+Mulai saat berlakunya undangÄundang ini segala urusan pemerintahan yang tidak termasuk dalam urusan rumahÄtangga Kotapraja Sukabumi dan yang menurut ketentuan dalam peraturan perundangan lain yang kini masih berlaku dijalankan oleh atau atas nama pejabat yang berdasarkan instruksi Menteri Dalam Negeri berwenang di Daerah Tingkat II Sukabumi, diserahkan kepada dan dijalankan oleh atau atas nama pejabat yang berdasarkan instruksi Menteri Dalam Negeri berwenang di Kotapraja Sukabumi.
