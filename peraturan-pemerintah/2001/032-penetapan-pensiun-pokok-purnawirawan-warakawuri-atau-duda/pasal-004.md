@@ -1,0 +1,2 @@
+# Pasal 4
+Bagi penerima pensiun Purnawirawan/Warakawuri atau Duda, Tunjangan Anak Yatim/Piatu dan Anak Yatim-Piatu Anggota Tentara Nasional Indonesia yang setelah berlakunya Peraturan Pemerintah ini mengalami penurunan penghasilan, kepadanya diberikan tambahan penghasilan sebesar selisih antara penerimaan penghasilan berdasarkan pensiun pokok/tunjangan pokok lama dengan penghasilan berdasarkan pensiun pokok/tunjangan pokok baru.
