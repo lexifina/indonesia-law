@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Untuk kepentingan peradilan seorang pegawai Negeri yang didakwa telah melakukan suatu kejahatan/pelanggaran jabatan dan berhubung dengan itu oleh pihak yang berwajib dikenakan tahanan sementara, mulai saat penahanannya harus dikenakan pemberhentian sementara.
+(2) Ketentuan menurut ayat (1) pasal ini dapat pula diperlakukan terhadap seorang pegawai Negeri yang oleh pihak berwajib dikenakan tahanan sementara karena didakwa telah melakukan suatu pelanggaran hukum pidana yang tidak menyangkut pada jabatannya, dalam hal pelanggaran yang dilakukan itu berakibat hilangnya pengharapan dan kepercayaan atas diri pegawai yang bersangkutan atau hilangnya martabat serta wibawa pegawai itu.
