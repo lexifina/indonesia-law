@@ -1,0 +1,4 @@
+# Pasal 330
+(1) Paling lambat 30 (tiga puluh) hari sesudah permohonan pemeriksaan banding dicatat, Panitera memberitahukan kepada kedua belah pihak bahwa mereka dapat mempelajari berkas perkara di kantor Pengadilan Militer Tinggi dalam tenggang waktu 30 (tiga puluh) hari sesudah mereka menerima pemberitahuan tersebut.
+(2) Salinan putusan, berita acara, dan surat lain yang bersangkutan harus dikirimkan kepada Panitera Pengadilan Militer Utama paling lambat 60 (enam puluh) hari sesudah pernyatakan permohonan pemeriksaan banding.
+(3) Para pihak dapat menyerahkan memori banding dan/atau kontra memori banding serta surat keterangan dan bukti kepada Panitera Pengadilan Militer Utama dengan ketentuan bahwa salinan memori dan/atau kontra memori diberikan kepada pihak lainnya dengan perantaraan Panitera Pengadilan Militer Tinggi.

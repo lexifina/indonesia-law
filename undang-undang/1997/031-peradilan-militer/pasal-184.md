@@ -1,0 +1,4 @@
+# Pasal 184
+(1) Apabila pihak yang dirugikan meminta penggabungan perkara gugatannya kepada perkara pidana sebagaimana dimaksud dalam Pasal 183, Pengadilan Militer/Pengadilan Militer Tinggi menimbang tentang kewenangannya untuk mengadili gugatan tersebut, tentang kebenaran dasar gugatan, dan tentang hukuman penggantian biaya yang sudah dikeluarkan oleh pihak yang dirugikan tersebut.
+(2) Kecuali dalam hal Pengadilan Militer/Pengadilan Militer Tinggi menyatakan tidak berwenang mengadili gugatan sebagaimana dimaksud pada ayat (1) atau gugatan dinyatakan tidak dapat diterima, putusan Hakim hanya memuat tentang penetapan hukuman penggantian biaya yang sudah dikeluarkan oleh pihak yang dirugikan.
+(3) Putusan mengenai ganti rugi dengan sendirinya mendapat kekuatan hukum tetap, apabila putusan pidananya juga sudah mendapat kekuatan hukum tetap.

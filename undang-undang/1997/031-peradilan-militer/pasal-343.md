@@ -1,0 +1,3 @@
+# Pasal 343
+(1) Dalam hal gugatan yang berkaitan dengan administrasi personel dikabulkan sesuai dengan ketentuan sebagaimana dimaksud dalam Pasal 308 ayat (4), salinan putusan pengadilan yang berisi kewajiban tentang rehabilitasi dikirimkan kepada Penggugat dan Tergugat dalam waktu 3 (tiga) sesudah putusan itu memperoleh kekuatan hukum tetap.
+(2) Salinan putusan pengadilan yang berisi kewajiban tentang rehabilitasi sebagaimana dimaksud pada ayat (1) dikirimkan pula oleh Pengadilan Militer Tinggi kepada Badan atau Pejabat Tata Usaha Angkatan Bersenjata yang dibebani kewajiban melaksanakan rehabilitasi tersebut dalam waktu 3 (tiga) hari sesudah putusan itu memperoleh kekuatan hukum tetap.

@@ -1,0 +1,6 @@
+# Pasal 250
+(1) Kepala Pengadilan tingkat pertama atau tingkat pertama dan terakhir, sesudah menerima permintaan peninjauan kembali sebagaimana dimaksud dalam Pasal 248 ayat (1), menunjuk Hakim yang tidak memeriksa perkara semula yang dimintakan peninjauan kembali itu untuk memeriksa apakah permintaan peninjauan kembali tersebut memenuhi alasan sebagaimana dimaksud dalam Pasal 248 ayat (2).
+(2) Dalam pemeriksaan sebagaimana dimaksud pada ayat (1), pemohon dan Oditur ikut hadir dan dapat menyampaikan pendapatnya.
+(3) Atas pemeriksaan tersebut dibuat berita acara pemeriksaan yang ditandatangani oleh Hakim, Oditur, pemohon, dan Panitera, dan berdasarkan berita acara itu dibuat berita acara pendapat yang ditandatangani oleh Hakim dan Panitera.
+(4) Kepala Pengadilan yang bersangkutan segera melakukan permintaan peninjauan kembali yang dilampiri berkas perkara semula, berita acara pemeriksaan, dan berita acara pendapat kepada Mahkamah Agung melalui Pengadilan Militer Utama yang tembusan surat pengantarnya disampaikan kepada pemohon dan Oditur.
+(5) Dalam hal suatu perkara yang dimintakan peninjauan kembali adalah putusan Pengadilan banding, tembusan surat pengantar tersebut harus dilampiri salinan berita acara pemeriksaan serta berita acara pendapat dan disampaikan kepada Pengadilan tingkat banding yang bersangkutan.

@@ -1,0 +1,5 @@
+# Pasal 225
+(1) Pemeriksaan pada tingkat banding dilakukan oleh Pengadilan tingkat banding atas dasar perkara yang diterima dari Pengadilan tingkat pertama yang terdiri dari berita acara pemeriksaan dari Penyidik, berita acara pemeriksaan di sidang Pengadilan tingkat pertama, beserta semua surat yang timbul di sidang yang berhubungan dengan perkara itu dan putusan Pengadilan tingkat pertama.
+(2) Wewenang untuk menentukan penahanan beralih ke Pengadilan tingkat banding sejak saat diajukan permintaan banding.
+(3) Dalam waktu 3 (tiga) hari sejak menerima berkas banding dari Pengadilan tingkat pertama, Pengadilan tingkat banding wajib mempelajarinya untuk menetapkan apakah Terdakwa perlu tetap ditahan atau tidak, baik karena wewenang jabatannya maupun karena permintaan Terdakwa.
+(4) Apabila dipandang perlu, Pengadilan tingkat banding mendengar sendiri keterangan Terdakwa atau Saksi atau Oditur dengan menjelaskan secara singkat dalam surat panggilan kepada mereka tentang apa yang ingin diketahuinya.

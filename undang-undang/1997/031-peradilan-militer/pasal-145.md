@@ -1,0 +1,3 @@
+# Pasal 145
+(1) Dalam hal Terdakwa atau penasihat hukum mengajukan keberatan bahwa Pengadilan tidak berwenang mengadili perkaranya atau dakwaan tidak dapat diterima atau surat dakwaan harus dibatalkan, sesudah diberi kesempatan kepada Oditur untuk menyatakan pendapatnya, Majelis Hakim mengadakan musyawarah untuk mempertimbangkan keberatan tersebut untuk selanjutnya mengambil putusan.
+(2) Apabila Majelis Hakim menyatakan keberatan tersebut diterima, perkara itu tidak diperiksa lebih lanjut, sebaliknya dalam hal keberatan itu tidak diterima atau Hakim berpendapat keberatan tersebut baru dapat diputuskan sesudah pemeriksaan, sidang dilanjutkan.

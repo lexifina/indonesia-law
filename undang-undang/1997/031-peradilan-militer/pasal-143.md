@@ -1,0 +1,2 @@
+# Pasal 143
+Perkara tindak pidana desersi sebagaimana dimaksud dalam Kitab Undang-undang Hukum Pidana Militer, yang Terdakwanya melarikan diri dan tidak diketemukan lagi dalam waktu 6 (enam) bulan berturut-turut serta sudah diupayakan pemanggilan 3 (tiga) kali berturut-turut secara sah, tetapi tidak hadir di sidang tanpa suatu alasan, dapat dilakukan pemeriksaan dan diputus tanpa hadirnya Terdakwa.

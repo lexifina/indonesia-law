@@ -1,0 +1,5 @@
+# Pasal 294
+(1) Untuk kepentingan pemeriksaan dan apabila Hakim Ketua memandang perlu, ia dapat memerintahkan pemeriksaan terhadap surat yang dipegang oleh Pejabat Tata Usaha Angkatan Bersenjata atau Pejabat lain yang menyimpan surat atau yang meminta penjelasan dan keterangan tentang sesuatu yang bersangkutan dengan sengketa.
+(2) Selain hal sebagaimana dimaksud pada ayat (1), Hakim Ketua dapat memerintahkan pula supaya surat tersebut diperlihatkan kepada Pengadilan Militer Tinggi dalam persidangan yang akan ditentukan untuk keperluan itu.
+(3) Apabila surat itu merupakan bagian dari sebuah daftar, sebelum diperlihatkan oleh penyimpanannya, dibuat salinan surat itu sebagai ganti yang asli selama surat yang asli belum diterima kembali dari Pengadilan Militer Tinggi.
+(4) Apabila pemeriksaan tentang kebenaran suatu surat menimbulkan suatu persangkaan bahwa surat itu dipalsukan oleh seseorang yang masih hidup, Hakim Ketua dapat mengirimkan surat tersebut kepada Penyidik yang berwenang, dan pemeriksaan sengketa Tata Usaha Angkatan Bersenjata dapat ditunda sampai putusan perkara pidananya dijatuhkan.

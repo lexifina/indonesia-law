@@ -1,0 +1,4 @@
+# Pasal 147
+(1) a. Dalam hal perlawanan diajukan bersama-sama dengan permintaan banding oleh Terdakwa atau Penasihat Hukumnya kepada Pengadilan tingkat banding, dalam waktu 14 (empat belas) hari sesudah ia menerima perkara dan membenarkan perlawanan Terdakwa, Pengadilan tingkat banding dengan putusannya membatalkan putusan Pengadilan yang bersangkutan dan menunjuk Pengadilan lain yang berwenang;
+b. Pengadlan tingkat banding menyampaikan salinan putusan tersebut kepada Pengadilan yang semula mengadili perkara yang bersangkutan dengan disertai berkas perkara untuk diteruskan kepada Oditurat yang melimpahkan perkara itu.
+(2) Apabila Pengadilan yang berwenang sebagaimana dimaksud pada ayat (1) berkedudukan di daerah hukum Pengadilan tingkat banding lain, Oditurat mengirimkan berkas perkara tersebut kepada Oditurat di daerah hukum Pengadilan yang berwenang itu.

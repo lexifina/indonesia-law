@@ -1,0 +1,5 @@
+# Pasal 144
+(1) Pada permulaan sidang, Hakim Ketua menanyakan kepada Terdakwa tentang nama lengkap, pangkat, nomor registrasi pusat, jabatan, kesatuan, tempat dan tanggal lahir/umur, jenis kelamin, kewarganegaraan, agama, dan tempat tinggal, kemudian mengingatkan Terdakwa supaya memperhatikan segala sesuatu yang didengar dan dilihatnya di sidang.
+(2) Hakim Ketua menanyakan kepada Terdakwa tentang Penasihat Hukum yang akan mendampinginya dan apabila ada, Hakim Ketua meminta surat perintah atau surat izin tentang penunjukan Penasihat Hukumnya dan surat kuasa dari Terdakwa kepada Penasihat Hukumnya supaya diserahkan dan apabila Penasihat Hukum ditunjuk oleh Pengadilan, Hakim Ketua menanyakan kepada Terdakwa tentang kesediaannya didampingi oleh Penasihat Hukum tersebut di persidangan.
+(3) Hakim Ketua memerintahkan Oditur supaya membacakan surat dakwaan dengan berdiri dan memerintahkan Terdakwa supaya berdiri dalam keadaan sikap sempurna.
+(4) Hakim Ketua menanyakan kepada Terdakwa apakah ia benar-benar mengerti isi surat dakwaan itu, dan apabila Terdakwa belum mengerti atau kurang jelas, Hakim Ketua memerintahkan supaya Oditur memberi penjelasan.
