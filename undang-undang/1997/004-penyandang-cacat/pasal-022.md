@@ -1,0 +1,3 @@
+# Pasal 22
+(1) Pemeliharaan taraf kesejahteraan sosial sebagaimana dimaksud dalam Pasal 21 diberikan kepada penyandang cacat yang derajat kecacatannya tidak dapat direhabilitasi dan kehidupannya bergantung pada bantuan orang lain.
+(2) Ketentuan mengenai bentuk, tata cara, dan syarat-syarat pemeliharaan taraf kesejahteraan sosial sebagaimana dimaksud pada ayat (1) diatur lebih lanjut dengan Peraturan Pemerintah. BAB VI…
