@@ -1,0 +1,5 @@
+# Pasal 37
+(1) Pengembangan SPAM menjadi tanggung jawab Pemerintah dan Pemerintah Daerah untuk menjamin hak setiap orang dalam mendapatkan air minum bagi kebutuhan pokok minimal sehari-hari guna memenuhi kehidupan yang sehat, bersih, dan produktif sesuai dengan peraturan perundang-undangan.
+(2) Penyelenggaraan pengembangan SPAM dilakukan oleh BUMN atau BUMD yang dibentuk secara khusus untuk pengembangan SPAM.
+(3) Dalam hal BUMN atau BUMD sebagaimana dimaksud pada ayat (2) tidak dapat meningkatkan kuantitas dan kualitas pelayanan SPAM di wilayah pelayanannya, BUMN atau BUMD atas persetujuan dewan pengawas/komisaris dapat mengikutsertakan koperasi, badan usaha swasta, dan/atau masyarakat dalam penyelenggaraan di wilayah pelayanannya.
+(4) Dalam hal pelayanan air minum yang dibutuhkan masyarakat tidak dapat diwujudkan oleh BUMN atau BUMD sebagaimana dimaksud pada ayat (2) Pemerintah atau Pemerintah Daerah dapat membangun sebagian atau seluruh PS SPAM yang selanjutnya dioperasikan oleh BUMN atau BUMD.
