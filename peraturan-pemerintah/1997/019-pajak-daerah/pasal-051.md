@@ -1,0 +1,2 @@
+# Pasal 51
+Dalam hal tidak tercapai persesuaian pendapat antara Menteri Dalam Negeri dengan Menteri Keuangan mengenai pengesahan, penolakan untuk pengesahan, atau permintaan untuk penyempurnaan Peraturan Daerah tentang Pajak, Menteri Dalam Negeri dan atau Menteri Keuangan dapat menyampaikan hal tersebut kepada Presiden. Terhadap ketidaksuaian pendapat sebagaimana dimaksud pada ayat (1) Presiden mengambilan keputusan dan dan memerintahkan Menteri Dalam Negeri untuk mengesahkan atau tidak mengesahkan Peraturan Peraturan Daerah tentang Pajak.
