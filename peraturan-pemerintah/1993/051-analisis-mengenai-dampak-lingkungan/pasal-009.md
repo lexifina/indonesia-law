@@ -1,0 +1,4 @@
+# Pasal 9
+(1) Penilaian dokumen analisis dampak lingkungan, rencana pengelolaan lingkungan dan rencana pemantauan lingkungan oleh komisi sebagaimana dimaksud dalam Pasal 17 ayat (3), Pasal 18 ayat (3), dan Pasal 19 ayat (1) dilakukan secara bersamaan.
+(2) Apabila dokumen analisis dampak lingkungan, rencana pengelolaan lingkungan, dan rencana pemantauan lingkungan dinilai belum memenuhi persyaratan dalam pedoman teknis, pemrakarsa wajib memperbaiki sesuai petunjuk komisi analisis mengenai dampak lingkungan yang bertanggung jawab.
+(3) Berdasarkan hasil penilaian komisi analisis mengenai dampak lingkungan atas dokumen analisis dampak lingkungan, rencana pengelolaan lingkungan, dan rencana pemantauan lingkungan yang diajukan pemrakarsa, instansi yang bertanggung jawab menetapkan keputusan terhadap analisis dampak lingkungan, rencana pengelolaan lingkungan dan rencana pemantauan lingkungan.

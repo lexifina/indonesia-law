@@ -1,0 +1,2 @@
+# Pasal 19
+Dalam melaksanakan tugasnya, komisi analisis mengenai dampak lingkungan pusat dan komisi analisis mengenai dampak lingkungan daerah sebagaimana dimaksud dalam Pasal 17 dan Pasal 18, wajib memperhatikan kebijaksanaan nasional pengelolaan lingkungan hidup, rencana pengembangan wilayah, rencana tata ruang, kepentingan pertahanan keamanan nasional, dan pembangunan daerah yang berwawasan lingkungan.

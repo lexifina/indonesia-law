@@ -1,0 +1,7 @@
+# Penutup
+Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.
+Ditetapkan di Jakarta pada tanggal 23 Oktober 1993
+PRESIDEN REPUBLIK INDONESIA
+ttd
+SOEHARTO
+LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1993 NOMOR 84
