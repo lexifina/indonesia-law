@@ -1,0 +1,2 @@
+# Pasal 19
+Jika pengguna jasa mengubah atau membatalkan penetapan tertulis, atau penyedia jasa mengundurkan diri setelah diterbitkannya penetapan tertulis sebagaimana dimaksud dalam Pasal 18 ayat (1) huruf b, dan hal tersebut terbukti menimbulkan kerugian bagi salah satu pihak, maka pihak yang mengubah atau membatalkan penetapan, atau mengundurkan diri wajib dikenai ganti rugi atau bisa dituntut secara hukum.
