@@ -1,0 +1,3 @@
+# Pasal 33
+(1) Menteri selaku Administrasi Telekomunikasi Indonesia mendaftarkan rencana penggunaan satelit ke International telecommunication Union.
+(2) Pendaftaran sebagaimana dimaksud dalam ayat (1) mengikuti tahapan publikasi awal, koordinasi, dan notifikasi. Pasal 34 …
