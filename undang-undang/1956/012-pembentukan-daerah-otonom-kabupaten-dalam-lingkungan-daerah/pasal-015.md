@@ -1,0 +1,5 @@
+# Pasal 15
+(1) Dewan Perwakilan Rakyat Daerah dan Dewan Pemerintah Daerah Kabupaten yang ada pada waktu mulai berlakunya undang-undang ini, untuk sementara waktu menjalankan segala hak wewenang, tugas dan kewajiban dari Dewan Perwakilan Rakyat Daerah dan Dewan Pemerintah Daerah dimaksud dalam undang-undang ini sampai dibentuk Dewan Perwakilan Rakyat Daerah Kabupaten menurut peraturan pemilihan yang sah.
+(2) Apabila pada waktu mulai berlakunya undang-undang ini Dewan Perwakilan Rakyat Daerah Kabupaten seperti dimaksud dalam ayat 1 itu belum ada, maka segala hak wewenang, tugas dan kewajiban dari Dewan Perwakilan Rakyat Daerah dan Dewan Pemerintah Daerah Kabupaten seperti dimaksud dalam undang-undang ini untuk sementara waktu dijalankan oleh Bupati Kepala Daerah Kabupaten sampai dibentuk Dewan Perwakilan Rakyat Daerah Kabupaten menurut peraturan pemilihan yang sah.
+(3) Anggota-anggota Dewan yang dimaksud dalam ayat (1) di atas, meletakkan keanggotaannya serentak pada waktu Dewan Perwakilan Rakyat Daerah yang pertama, yang tersusun menurut peraturan pemilihan yang dimaksud itu, mulai menjalankan hak, wewenang, tugas dan kewajibannya.
+Ketentuan Penutup.

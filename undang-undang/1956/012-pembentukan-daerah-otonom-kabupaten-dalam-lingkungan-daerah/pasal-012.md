@@ -1,0 +1,7 @@
+# Pasal 12
+Tentang tanah, bangunan, gedung dan lain-lain sebagainya.
+(1) Tanah, bangunan, gedung dan barang-barang tidak bergerak lainnya milik Pemerintah yang dibutuhkan oleh daerah Kabupaten untuk memenuhi tugas kewajibannya menurut undang-undang ini, diserahkan kepada daerah Kabupaten dalam hak milik atau diserahkan untuk dipakai atau diserahkan dalam pengelolaan guna keperluannya.
+(2) Barang-barang inventaris dan barang bergerak lainnya, yang dibutuhkan untuk menyelenggarakan urusan rumah-tangga dan kewajiban -daerah Kabupaten, diserahkan kepada daerah Kabupaten tersebut dalam hak milik.
+(3) Segala utang-piutang yang bersangkutan dengan hal-hal yang diserahkan kepada daerah Kabupaten, pada waktu penyerahan menjadi tanggungan daerah Kabupaten tersebut, dengan ketentuan bahwa penyelesaian soal-soal yang timbul mengenai hal itu dapat diminta pada Pemerintah Pusat.
+(4) Untuk penyelenggaraan tugas kewajiban daerah Kabupaten, Kementerian yang bersangkutan c.q. Propinsi Otonom Sumatera Tengah menyerahkan kepada daerah Kabupaten tersebut, uang sejumlah yang ditetapkan dalam ketetapan Menteri yang bersangkutan atau Dewan Perwakilan Rakyat Daerah Propinsi Sumatera Tengah, sekedar perbelanjaannya yang dimaksud sebelum diselenggarakan oleh daerah Kabupaten tersebut, termasuk dalam Anggaran Belanja Kementerian yang bersangkutan atau dalam Anggaran Belanja Sementara Propinsi Sumatera Tengah.
+Ketentuan Peralihan
