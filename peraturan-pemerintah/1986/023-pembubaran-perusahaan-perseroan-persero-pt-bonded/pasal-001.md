@@ -1,0 +1,2 @@
+# Pasal 1
+Terhitung sejak tanggal berlakunya Peraturan Pemerintah ini Perusahaan Perseroan (PERSERO) PT. Bonded Warehouses Indonesia yang didirikan berdasarkan Peraturan Pemerintah Nomor 20 Tahun 1972 sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 31 Tahun 1977, dan Perusahaan Perseroan (PERSERO) PT. Sasana Bhanda yang didirikan berdasarkan Peraturan Pemerintah Nomor 9 Tahun 1983, dibubarkan.
