@@ -1,0 +1,6 @@
+# Pasal 55
+Setiap orang yang dengan sengaja:
+a. menggunakan Surat Perjalanan Republik Indonesia sedangkan ia mengetahui atau sepatutnya menduga bahwa Surat Perjalanan itu palsu atau dipalsukan, dipidana dengan pidana penjara paling lama 5 (lima) tahun atau denda paling banyak Rp 25.000.000,- (dua puluh lima juta rupiah);
+b. menggunakan Surat Perjalanan orang lain atau Surat Perjalanan Republik Indonesia yang sudah dicabut atau dinyatakan batal, atau menyerahkan kepada orang lain Surat Perjalanan Republik Indonesia yang diberikan kepadanya, dengan maksud digunakan secara tidak berhak, dipidana dengan pidana penjara paling lama 5 (lima) tahun atau denda paling banyak Rp 25.000.000,- (dua puluh lima juta rupiah);
+c. memberikan data yang tidak sah atau keterangan yang tidak benar untuk memperoleh Surat Perjalanan Republik Indonesia bagi dirinya sendiri atau orang lain, dipidana dengan pidana penjara paling lama 2 (dua) tahun atau denda paling banyak Rp 10.000.000,- (sepuluh juta rupiah); atau
+d. memiliki atau menggunakan secara melawan hukum 2 (dua) atau lebih Surat Perjalanan Republik Indonesia yang semuanya berlaku, dipidana dengan pidana penjara paling lama 2 (dua) tahun atau denda paling banyak Rp 10.000.000,- (sepuluh juta rupiah).
