@@ -1,0 +1,3 @@
+# Pasal 4
+(1) Pensiun pokok bagi pensiunan Pimpinan dan Hakim Anggota Mahkamah Agung yang dipensiunkan sebelum bulan Januari tahun 2000, disesuaikan berdasarkan dasar pensiun sebagaimana dimaksud dimaksud dalam Pasal 2.
+(2) Pensiun pokok bagi janda/duda atau anak mantan Pimpinan dan Hakim Anggota Mahkamah Agung yang berhenti dengan hormat dari jabatannya sebelum bulan Jamuari tahun 2000, disesuaikan berdasarkan dasar pensiun sebagaimana dimaksud dalam Pasal 3. Pasal 5 …
