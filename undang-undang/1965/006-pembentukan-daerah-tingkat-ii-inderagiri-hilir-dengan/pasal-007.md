@@ -1,0 +1,6 @@
+# Pasal 7
+(1) Pada saat Undang-undang ini berlaku, anggota Dewan Perwakilan Rakyat Daerah Gotong Royong Daerah Tingkat II Inderagiri, tetap sebagai anggota Dewan Perwakilan Rakyat Daerah Gotong Royong Daerah Tingkat II Inderagiri Hulu, dengan ketentuan bahwa:
+a. anggota Dewan Perwakilan Rakyat Daerah Gotong Royong Daerah Tingkat II Inderagiri Hulu yang bertempat tinggal pokok di dalam wilayah Daerah Tingkat II Inderagiri Hilir, berhenti sebagai anggota.
+b. anggota Dewan Perwakilan Rakyat Daerah Gotong Royong Daerah Tingkat II Inderagiri Hulu yang tidak memenuhi syarat tersebut dalam Penetapan Presiden No. 5 tahun 1960 (disempurnakan); Lembaran-Negara tahun 1960 No. 6 atas usul Kepala Daerah Tingkat II Inderagiri Hulu diberhentikan oleh Kepala Daerah Tingkat I Riau.
+(2) Lowongan keanggotaan yang terjadi berdasarkan ketentuan pada ayat (1) huruf a dan b diisi menurut ketentuan yang berlaku.
+(3) Anggota Dewan Perwakilan Rakyat Daerah Gotong Royong dimaksud pada ayat (1) huruf a, oleh Kepala Daerah Tingkat I Riau diangkat menjadi anggota Dewan Perwakilan Rakyat Daerah Gotong Royong Tingkat II Inderagiri Hilir, yang wilayahnya mencakup tempat tinggal pokok anggota yang bersangkutan, kecuali, apabila ia tidak memenuhi syarat tersebut pada ayat (1) huruf b.
