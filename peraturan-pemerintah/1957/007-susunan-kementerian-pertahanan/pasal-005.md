@@ -1,0 +1,3 @@
+# Pasal 5
+(1) Sekretariat Jenderal Kementerian Pertahanan, merupakan badan pembantu bagi Menteri Pertahanan yang mempunyai fungsi sebagai badan perencana dan pelaksana mengenai tugas-tugas koordinasi dan pengawasan dalam lapangan pengurusan dan pemeliharaan serta pekerjaan-pekerjaan administrasi lainnya, pada tingkat Kementerian Pertahanan.
+(2) Sekretariat Jenderal dipimpin oleh Sekretaris Jenderal Kementerian Pertahanan dan terdiri dari bagian-bagian, yang lapangan tugasnya meliputi urusan-urusan personalia, keuangan materiil, hukum dan pekerjaan-pekerjaan lainnya yang bersifat administratief.
