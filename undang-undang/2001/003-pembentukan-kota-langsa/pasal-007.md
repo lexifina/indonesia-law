@@ -1,0 +1,3 @@
+# Pasal 7
+(1). Dengan terbentuknya Kota Langsa, Pemerintah Kota Langsa menetapkan Rencana Tata Ruang Wilayah Kota Langsa sesuai dengan peraturan perundang-undanga.
+(2) Penetapan Rencana Tata Ruang Wilayah Kota Lhokseumawe sebagaimana dimaksud pada ayat (1) dilakukan secara terpadu dab tidak terpisahkan dari Tata Ruang Wilayah Nasional, Propinsi, dan Kabupaten/Kota di sekitarnya. BAB III …
