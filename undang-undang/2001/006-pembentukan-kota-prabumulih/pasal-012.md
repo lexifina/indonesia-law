@@ -1,0 +1,3 @@
+# Pasal 12
+(1) Pada saat terbentuknya Kota Prabumulih, penjabat Walikota Prabumulih diangkat oleh Menteri Dalam Negeri dan Otonomi Daerah atas nama Presiden.
+(2) Walikota Adminstratif Prabumulih diangkat sebagai penjabat Walikota Prabumulih. Bagian Ketiga…
