@@ -1,0 +1,2 @@
+# Pasal 5
+Dengan berlakunya Peraturan Pemerintah ini, ketentuan tentang Pajak Pertambahan Nilai dan Pajak Penjualan Atas Barang Mewah yang diatur dalam Keputusan Presiden Nomor 53 Tahun1993 tentang Fasilitas dan Kemudahan Pabean, Perpajakan dan Tata Niaga Impor bagi Entrepot Produksi Untuk Tujuan Ekspor (EPTE) sebagaimana telah diubah dengan Keputusan Presiden Nomor 95 Tahun 1993, dinyatakan tidak berlaku.
