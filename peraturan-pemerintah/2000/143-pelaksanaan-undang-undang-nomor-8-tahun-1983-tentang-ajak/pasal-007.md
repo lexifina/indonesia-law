@@ -1,0 +1,7 @@
+# Pasal 7
+(1) Penghapusan piutang tidak mengakibatkan dilakukan penyesuaian Pajak yang telah dilaporkan oleh Pengusaha Kena Pajak penjual atau Pengusaha Kena Pajak pemberi jasa, dan tidak mengakibatkan dilakukan penyesuaian Pajak yang telah dikreditkan atau yang telah dibebankan sebagai biaya oleh Pengusaha Kena Pajak pembeli atau Pengusaha Kena Pajak penerima jasa.
+(2) Atas Barang Kena Pajak yang musnah atau rusak sehingga tidak dapat digunakan lagi baik karena bencana alam ataupun sebab lain di luar kekuasaan Pengusaha Kena Pajak, tidak mengakibatkan dilakukan penyesuaian Pajak yang telah dikreditkan atau yang telah dibebankan sebagai biaya untuk perolehan Barang Kena Pajak yang musnah atau rusak tersebut.
+(3) alam …
+(3) alam hal terjadi kesalahan pemungutan yang mengakibatkan Pajak yang dipungut lebih besar dari yang seharusnya atau tidak seharusnya dipungut dan Pajak yang salah dipungut tersebut telah disetorkan dan dilaporkan, maka Pengusaha Kena Pajak yang memungut Pajak tersebut tidak dapat meminta kembali Pajak yang salah dipungut tersebut.
+(4) Pajak yang salah dipungut sebagaimana dimaksud dalam ayat (3) dapat diminta kembali oleh pihak yang terpungut, sepanjang belum dikreditkan atau belum dibebankan sebagai biaya.
+(5) Pihak yang terpungut sebagaimana dimaksud dalam ayat (4) adalah importir, pembeli barang, penerima jasa, atau pihak yang memanfaatkan barang tidak berwujud atau jasa dari luar Daerah Pabean.

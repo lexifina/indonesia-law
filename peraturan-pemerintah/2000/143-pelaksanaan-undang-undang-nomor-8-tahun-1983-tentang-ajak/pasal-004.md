@@ -1,0 +1,5 @@
+# Pasal 4
+(1) Dasar Pengenaan Pajak Pertambahan Nilai adalah jumlah Harga Jual, Penggantian, Nilai Impor, Nilai Ekspor, atau Nilai Lain yang ditetapkan dengan Keputusan Menteri Keuangan, yang dipakai sebagai dasar untuk menghitung Pajak yang terutang.
+(2) Atas …
+(2) Atas penyerahan Barang Kena Pajak yang Tergolong Mewah yang dilakukan oleh Pengusaha Kena Pajak yang menghasilkan Barang Kena Pajak yang Tergolong Mewah atau atas impor Barang Kena Pajak yang Tergolong Mewah, Dasar Pengenaan Pajak sebagaimana dimaksud dalam ayat (1) tidak termasuk Pajak Pertambahan Nilai dan Pajak Penjualan atas Barang Mewah yang dikenakan atas perolehan atau atas impor Barang Kena Pajak yang Tergolong Mewah tersebut.
+(3) Atas penyerahan Barang Kena Pajak yang Tergolong Mewah yang dilakukan oleh Pengusaha Kena Pajak selain pengusaha yang menghasilkan Barang Kena Pajak yang Tergolong Mewah atau atas impor Barang Kena Pajak yang Tergolong Mewah, Dasar Pengenaan Pajak sebagaimana dimaksud dalam ayat (1) termasuk Pajak Penjualan atas Barang Mewah yang dikenakan atas perolehan atau atas impor Barang Kena Pajak yang Tergolong Mewah tersebut.
