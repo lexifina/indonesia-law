@@ -1,0 +1,2 @@
+# Pasal 2
+Perusahaan Gas Negara (PGN) yang didirikan dengan Peraturan Pemerintah Nomor 19 Tahun 1965 sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Pemerintah Nomor 30 Tahun 1970, dengan Peraturan Pemerintah ini dilanjutkan berdirinya dan ditetapkan bentuk usahanya menjadi Perusahaan Umum (PERUM) sebagaimana dimaksud dalam Pasal 2 ayat (2) Undang-undang Nomor 9 Tahun 1969, dengan nama Perusahaan Umum (PERUM) Gas Negara disingkat "PGN".
