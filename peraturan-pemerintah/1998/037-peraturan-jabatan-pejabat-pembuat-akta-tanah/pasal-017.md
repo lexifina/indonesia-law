@@ -1,0 +1,3 @@
+# Pasal 17
+(1) Sumpah jabatan PPAT dan PPAT Sementara dituangkan dalam suatu berita acara yang ditandatangani oleh PPAT atau PPAT Sementara yang bersangkutan, Kepala Kantor Pertanahan Kabupaten/Kotamadya dan para saksi.
+(2) Bantuk, susunan kata-kata berita acara pengambilan sumpah/janji diatur oleh Menteri. Pasal 18 …
