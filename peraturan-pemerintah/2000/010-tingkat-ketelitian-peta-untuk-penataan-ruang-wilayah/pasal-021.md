@@ -1,0 +1,3 @@
+# Pasal 21
+(1) Dalam hal peta rencana tata ruang wilayah daerah propinsi digambarkan dalam peta wilayah daerah propinsi yang menggunakan skala 1:100.000 sebagaimana dimaksud dalam Pasal 20 ayat (2), untuk unsur-unsur dan penggambarannya berlaku ketentuan sebagaimana dimaksud dalam Pasal 25 ayat (2) dan Pasal 26.
+(2) Dalam hal peta rencana tata ruang wilayah daerah propinsi digambarkan dalam peta wilayah daerah propinsi yang menggunakan skala 1:50.000 sebagaimana dimaksud dalam Pasal 20 ayat (3), untuk unsur-unsur dan penggambarannya berlaku ketentuan sebagaimana dimaksud dalam Pasal 32 ayat (2) dan Pasal 33.
