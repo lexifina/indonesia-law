@@ -1,0 +1,2 @@
+# Pasal 3
+Transportasi jalan diselenggarakan dengan tujuan untuk mewujudkan lalu lintas dan angkutan jalan dengan selamat, aman, cepat, lancar, tertib dan teratur, nyaman dan efisien, mampu memadukan moda transportasi lainnya, menjangkau scluruh pelosok wilayah daratan, untuk menunjang pemerataan, pertumbuhan dan stabilitas sebagai pendorong, penggerak dan penunjang pembangunan nasional dengan biaya yang terjangkau oleh daya beli masyarakat.
