@@ -1,0 +1,3 @@
+# Pasal 10
+(1) Tindakan hukum yang dilakukan para pendiri untuk kepentingan Koperasi sebelum akta pendirian Koperasi disahkan hanya mengikat Koperasi, apabila setelah akta pendirian Koperasi memperoleh pengesahan Menteri, Rapat Anggota secara bulat menyatakan menerimanya sebagai beban dan atau keuntungan Koperasi.
+(2) Dalam hal tindakan hukum tersebut tidak dinyatakan diterima sebagai beban dan atau keuntungan Koperasi oleh Rapat Anggota, maka para pendiri yang melakukan tindakan hukum tersebut masing-masing dan atau bersama-sama bertanggung jawab secara pribadi atas segala akibat yang timbul dari tindakan hukum tersebut. BAB III…
