@@ -1,0 +1,2 @@
+# Pasal 16
+(1)Direksi Perusahaan mengatur menurut petunjuk/dengan persetujuan Menteri, cara melaksanakan pembayaran Dana berdasarkan pasal 10 di atas secara mudah tanpa pembebanan pada yang berhak. (2)Untuk keperluan melayani tuntutan-tuntutan pembayaran Dana, Menteri dapat menunjuk instansi Pemerintah yang dianggap perlu berdasarkan persetujuan dengan Menteri yang bersangkutan, dan Direksi Perusahaan dapat menunjuk pihak-pihak lain untuk bertindak atas nama Perusahaan dalam pelayanan demikian.

@@ -1,0 +1,3 @@
+# Pasal 12
+(1)Yang berhak mendapat pembayaran Dana dalam hal kematian korban adalah jandanya/dudanya yang sah; dalam hal tidak ada jandanya/dudanya yang sah, anak-anaknya yang sah, dalam hal tidak ada jandanya/dudanya dan anak-anaknya yang sah, kepada orang-tuanya yang sah. (2)Dalam hal korban tidak meninggal dunia, pembayaran Dana diberikan kepada korban. (3)Hak untuk mendapat pembayaran Dana berdasarkan Undang-undang No. 34 tahun 1964 tentang Dana Kecelakaan Lalu-lintas Jalan
+jo. Peraturan Pemerintah ini, tidak boleh diserahkan kepada fihak lain, digadaikan, atau dibuat tanggungan pinjaman, pun tidak boleh disita untuk menjalankan putusan hakim ataupun menjalankan pailisemen.

@@ -1,0 +1,2 @@
+# Pasal 21
+Bagi denda yang dikenakan berdasarka pasal 19 Peraturan Pemerintah ini jo. pasal 7 Undang-undang No. 34 tahun 1964 tentang Dana Kecelakaan Lalu-lintas Jalan, demikian pula bagi sumbangan wajib yang dimaksudkan pada pasal 2 ayat (1) Peraturan Pemerintah ini, serta pembayaran uang penggantian jumlah pembayaran Dana yang dimaksudkan dalam pasal 14 Peraturan Pemerintah ini maka kendaraan bermotor yang bersangkutan menjadi tanggungan kebendaan utama.
