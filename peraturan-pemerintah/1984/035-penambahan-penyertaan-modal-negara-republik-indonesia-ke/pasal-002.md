@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penambahan penyertaan modal Negara Republik Indonesia sebagaimana dimaksud dalam Pasal 1 berasal dari pemisahan sebagian kekayaan Negara yang tertanam pada Proyek Superfosfat Cilacap yang telah dilikuidasi berdasarkan Keputusan Presiden Nomor 52 Tahun 1981, yang daftarnya sebagaimana tercantum dalam lampiran Peraturan Pemerintah ini.
+(2) Besarnya nilai penambahan penyertaan modal Negara Republik Indonesia ke dalam modal saham Perusahaan Perseroan (PERSERO) PT. Kertas Kraft Cilacap ditetapkan oleh Menteri Keuangan, berdasarkan perhitungan yang dilakukan bersama oleh Departemen Perindustrian dan Departemen Keuangan.
