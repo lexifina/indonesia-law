@@ -1,0 +1,3 @@
+# Pasal 7
+Tentang penggantian biaya pemeriksaan pengobatan dan perawatan kedokteran.
+Ketua, Wakil Ketua dan anggota-anggota yang dalam atau oleh karena menjalankan kewajibannya, jatuh sakit, dapat diberi penggantian biaya pemeriksaan, pengobatan dan perawatan kedokteran menurut peraturan-peraturan yang berlaku tentang itu bagi pegawai negeri, dengan ketentuan, bahwa gaji bersih sebagaimana dimaksud dalam peraturan-peraturan tersebut tadi dalam pemberian penggantian biaya pemeriksaan, pengobatan dan perawatan kedokteran bagi mereka itu ialah penghasilan-penghasilan yang diterima menurut pasal 1 ayat 2, pasal 2 ayat 1 dan 2 dan pasal 3 ayat 1 sub a dan b.
