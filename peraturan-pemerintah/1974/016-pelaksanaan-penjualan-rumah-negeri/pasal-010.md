@@ -1,0 +1,2 @@
+# Pasal 10
+Pelaksanaan Peraturan Pemerintah ini diatur bersama-sama oleh Menteri Pekerjaan Umum dan Tenaga Listrik dan Menteri Keuangan sebagaimana ditetapkan dalam Pasal 1 Undang-undang Nomor 72 Tahun 1957 tentang Penetapan Undang-undang Darurat Nomor 19 Tahun 1955 tentang Penjualan Rumah-rumah Negeri kepada Pegawai Negeri sebagai Undang-undang (Lembaran Negara Republik Indonesia Tahun 1957 Nomor 158).
