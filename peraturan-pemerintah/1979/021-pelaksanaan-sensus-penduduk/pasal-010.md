@@ -1,0 +1,2 @@
+# Pasal 10
+Tatacara pencacahan yang menyangkut penduduk Angkatan Bersenjata Republik Indonesia yang berada di wilayah kesatrian ditetapkan oleh Kepala Biro Pusat Statistik bersama-sama dengan Departemen Pertahanan dan Keamanan, dan tatacara pencacahan yang menyangkut warga negara asing yang berada di daerah perwakilan negara asing di Indonesia ditetapkan oleh Kepala Biro Pusat Statistik bersama-sama dengan Departemen Luar Negeri.
