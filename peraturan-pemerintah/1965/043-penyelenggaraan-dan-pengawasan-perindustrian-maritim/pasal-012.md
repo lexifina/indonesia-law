@@ -1,0 +1,2 @@
+# Pasal 12
+Izin pengusahaan tersebut di atas dicabut atas pertimbangan-pertimbangan tersebut di bawah ini: a.Tidak menjalankan usaha dengan nyata dalam jangka waktu yang ditetapkan oleh Menteri setelah memperoleh izin; b.Tidak memenuhi ketentuan-ketentuan sebagai yang disyaratkan dalam Peraturan Pemerintah ini dan peraturan-peraturan pelaksanaannya; c.Perusahaan jatuh failliet; d.Perusahaan dihukum karena suatu tindak pidana ekonomi; e.Cara yang tidak wajar dalam memperoleh izin.

@@ -1,0 +1,7 @@
+# Pasal 10
+I.Untuk mendapat izin pengusahaan harus dipenuhi syarat- syarat sebagai berikut:
+A. TERHADAP PENDIRIAN:
+a. 1.merupakan perusahaan negara bidang perindustrian maritim; 2.merupakan perusahaan daerah di bidang perindustrian maritim menurut ketentuan Undang-undang nomor 5 tahun 1962, atau; 3.merupakan badan hukum berbentuk perseroan terbatas, yang saham-saham seluruhnya dimiliki oleh warga negara Indonesia yang anggauta pengurus dan dewan komisarisnya terdiri dari warga negara-Indonesia; 4.merupakan badan hukum berbentuk koperasi. b.Memiliki alat-alat dan modal yang ditetapkan oleh Menteri dan terdiri atas: 1.Minimum modal kerja; 2.Minimum mesin-mesin, perlengkapan dan alat-alat; 3.Minimum pengalaman dalam keorganisasian/management; 4.Minimum tenaga buruh/karyawan; 5.Tanah yang mempunyai water front di tepi laut, singai atau danau khusus mengenai galangan kapal yang dinyatakan dengan surat-surat yang syah mengenai hak milik, sewa dan atau hak usaha dan lain-lain. c.Usaha utama mendasarkan atas usaha-usaha industri maritim (Bab I pasal-pasal 1 s/d 40.
+B.Terhadap perluasan: setelah syarat-syarat baik tehnis maupun ekonomis disetujui oleh Menteri.
+II.Bagi suatu perusahaan yang modalnya sebagian atau seluruhnya diperoleh secara kredit atau merupakan suatu bentuk kerja sama (dalam atau luar negeri) peraturannya ditetapkan oleh Menteri dengan mengingat peraturan-peraturan yang berlaku.
+III.Keterangan-keterangan yang bersangkutan dengan persyaratan termaksud pada ayat 1 pasal ini diajukan melalui pejabat yang ditunjuk untuk itu oleh Menteri.
