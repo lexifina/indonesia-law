@@ -1,0 +1,2 @@
+# Pasal 3
+Terhadap hak-hak pertambangan berupa konsesi-eksploitasi, kontrak 5a Eksplorasi dan kontrak 5a Eksplorasi & Ekploitasi yang diberikan kepada pengusaha-pengusaha yang khusus berusaha untuk menyelidiki dan menambang minyak bumi dan/atau persenyawaannya oleh Menteri Perindustrian dapat diadakan pengecualian berlakunya Undang-undang ini berdasarkan pertimbangan kontinuiteit produksi perusahaan, baik untuk menjamin kebutuhan akan konsumsi dalam negeri, maupun untuk penghasilan devisen negara.
