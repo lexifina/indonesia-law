@@ -1,0 +1,2 @@
+# Pasal 17
+Direktur Jenderal Imigrasi dalam waktu paling lama tujuh hari sejak tanggal menerima keputusan pencabutan pencabutan pencegahan dan atau penangkalan sebagaimana dimaksud dalam Pasal 16 ayat (3) mencoret nama orang yang terkena pencegahan atau penangkalan dari Daftar Pencegahan atau Penangkalan, dan mengirimkannya kepada Kepala Kantor Imigrasi di seluruh wilayah Negara Republik Indonesia dan atau Perwakilan-perwakilan Republik Indonesia melalui Departemen Luar Negeri untuk melaksanakan penangkalan.
