@@ -1,0 +1,3 @@
+# Pasal 8
+(1) Gubernur Kepala Daerah dan Wakil Gubernur Kepala Daerah, Anggota Badan Pemerintah Harian dan Sekretaris Daerah Propinsi Irian Barat yang ada pada saat Undang-undang ini berlaku, menjabat Kepala Daerah dan Wakil Kepala Daerah, Anggota Badan Pemerintah Harian dan Sekretaris Daerah Propinsi Irian Barat sampai diangkat pejabat-pejabat baru berdasarkan peraturan perundangan yang berlaku.
+(2) Bupati Kepala Daerah Kabupaten dan Wakilnya serta Sekretaris Kabupaten di wilayah Propinsi Irian Barat yang ada pada saat Undang-undang ini berlaku, menjabat Bupati Kepala Daerah dan Wakil Bupati Kepala Daerah serta Sekretaris Daerah Kabupaten sampai diangkat Kepala. Daerah dan Wakil Kepala Daerah serta Sekretaris Daerah baru berdasarkan peraturan perundangan yang berlaku.
