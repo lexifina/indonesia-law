@@ -1,0 +1,2 @@
+# Pasal 1
+Mencabut Peraturan Pemerintah Nomor 98 Tahun 1999 tentang Pengalihan Kedudukan, Tugas dan Kewenangan Menteri Keuangan Selaku Rapat Umum Pemegang Saham RUPS (RUPS) atau Pemegang Saham Pada Perusahaan perseroan (PERSERO) dan Perseroan Terbatas Yang Sebagian Sahamnya Dimiliki oleh Negara Republik Indonesia kepada Menteri Negara Penanaman Modal dan Pembinaan Badan Usaha Milik Negara sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Pemerintah Nomor 48 Tahun 2000.
