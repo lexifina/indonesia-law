@@ -1,0 +1,5 @@
+# Pasal 1
+Pasal 7 diubah dan ditambah sehingga seluruhnya berbunyi sebagai berikut:
+(1) Badan Pengawas terdiri dari Menteri Perhubungan Laut, Menteri Perdagangan, Menteri Urusan Bank Sentral, Menteri Luar Negeri dan Hubungan Ekonomi Luar Negeri, Menteri Perindustrian Dasar dan Pertambangan, Wakil Menteri Koordinator Kompartimen Pertanian dan Agraria, Menteri Perhubungan Darat, Pos, Telekomunikasi dan Pariwisata, Menteri Perindustrian Rakyat, Wakil dari Menteri Koordinator Kompartimen Pertahanan/Keamanan dan Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan;
+(2) Badan Pengawas diketuai oleh Menteri Perhubungan Laut, sedangkan Menteri Perdagangan dan Menteri Urusan Bank Sentral, masing-masing adalah Wakil Ketua I dan Wakil Ketua II; Para Menteri/Anggota Badan Pengawas dapat mewakilkan keanggotaannya kepada seorang pegawai tinggi Departemennya;
+(3) Badan Pengawas Harian terdiri dari Ketua dan para Wakil Ketua Badan Pengawas dan beberapa anggota yang dianggap perlu dan diangkat oleh Presidium Kabinet.
