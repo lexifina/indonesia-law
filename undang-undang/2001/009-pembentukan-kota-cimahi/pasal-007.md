@@ -1,0 +1,3 @@
+# Pasal 7
+(1) Dengan terbentuknya Kota Cimahi, Pemerintah Kota Cimahi menetapkan Rencana Tata Ruang Wilayah Kota Cimahi sesuai dengan peraturan perundang-undangan.
+(2) Penetapan Rencana Tata Ruang Wilayah Kota Cimahi, sebagaimana dimaksud dalam ayat (1), dilakukan secara terpadu dan tidak terpisahkan dari Tata Ruang Wilayah Nasional, Provinsi, dan Kabupaten/Kota di sekitarnya.
