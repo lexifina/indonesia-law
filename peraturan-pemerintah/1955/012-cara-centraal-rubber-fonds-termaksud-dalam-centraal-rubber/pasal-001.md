@@ -1,0 +1,2 @@
+# Pasal 1
+"Centraal Rubber Fonds" termaksud dalam "Centraal Rubber Fonds Ordonnantie 1948" (Lembaran Negara tahun 1948 No. 28) dalam melaksanakan tugasnya termaksud dalam pasal 2 ayat 3 sub a ordonansi itu, pertama-tama membiayai lembaga-lembaga, yang dimilikinya dan/atau diadakannya sendiri untuk menyelenggarakan pekerjaan-pekerjaan termaksud dalam pasal 2 ayat 3 sub a ordonansi itu, dan jika dipandang perlu, Fons diperkenankan membantu membiayai lembaga-lembaga yang sejenis yang tidak dimilikinya.
