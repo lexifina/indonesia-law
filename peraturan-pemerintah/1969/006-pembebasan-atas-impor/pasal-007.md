@@ -1,0 +1,8 @@
+# Pasal 7
+Menteri Keuangan setelah mendengar Menteri-menteri yang bersangkutan dapat memberikan pembebasan/pengembalian seluruh/sebagian bea-masuk dengan syarat yang ditetapkan lebih lanjut untuk:
+a. Barang-barang untuk keperluan ibadat umum;
+b. Binatang hidup, termasuk ikan, tanaman-tanaman dan bahan/biji tanaman untuk keperluan pembibitan, peternakan, perikanan, pertanian dan perkebunan;
+c. Barang-barang untuk proyek Pemerintah Pusat atau Pemerintah Daerah yang berupa "public utilities" yang diselenggarakan untuk kepentingan masyarakat tanpa mengutamakan pendapatan keuntungan langsung dibidang keuangan;
+d. Barang-barang yang berupa hadiah ataupun berdasarkan bantuan teknik kerjasama dan pemberian-pemberian lain dari Pemerintah dan/atau badan lain dari Luar Negeri kepada Pemerintah, lnstansi-instansi dan badan di dalam negeri jika pembiayaannya tidak dibebankan atas Anggaran Belanja Negara;
+e. Barang-barang hadiah untuk pemakaian atau perlengkapan lembaga-lembaga ilmu pengetahuan seperti Universitas dan sebagainya, sekedar barang-barang itu akan dipakai habis atau akan tetap menjadi bagian perlengkapan dari lembaga yang bersangkutan, dan pembiayaan barang-barang itu tidak dibebankan atas Anggaran Belanja Negara;
+f. Barang-barang yang ditujukan buat museum, kebon binatang dan lain-lain tempat pengumpulan serupa itu yang terbuka untuk umum guna disimpan/dipelihara didalamnya, dan juga barang-barang yang diimpor oleh atau untuk Pemerintah guna penghias lapangan, jalan atau gedung Pemerintah atau barang-barang yang dimasukkan untuk diserahkan kepada Pemerintah untuk tujuan yang serupa, termasuk pula maquette-maquette yang bersangkutan, segala sesuatunya sekedar pembiayaan yang berkenaan dengan itu tidak diberatkan kepada Anggaran Belanja Negara.
