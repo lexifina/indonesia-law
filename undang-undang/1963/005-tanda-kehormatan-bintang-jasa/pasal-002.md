@@ -1,0 +1,8 @@
+# Pasal 2
+(1) Bintang Jasa dibagi dalam tiga kelas, yaitu kelas satu, kelas dua dan kelas tiga.
+(2) Bintang Jasa berbentuk sebagai berikut: Berkas sinar panjang berujung lima dan berkas sinar pendek berujung lima pula, dengan lukisan setangkai padi dan tangkai daun-daun dan kembang-kembang kapas yang merupakan satu lingkaran, didalamnya terdapat lambang yang merupakan bagian dari pada Bhinneka Tunggal Ika, sedangkan huruf-huruf yang merupakan nama ,,Jasa" diletakkan pada sinar-sinar yang panjang.
+(3) Ukuran Bintang Jasa untuk semua kelas adalah sama, yaitu : jari-jari sinar yang terpanjang adalah 22,5 mm, sedangkan sinar-sinar, yang pendek seperti tersebut diatas adalah 16,5 mm panjangnya. Jari-jari lingkaran sebelah luas yang diujudkan oleh tangkai-tangkai padi dan kapas adalah 1 1,5 mm.
+(4) Perbedaan kelas diujudkan dengan perbedaan warna logam. Untuk kelas 1 sinar-sinar berwarna mas, tangkai padi dan tangkai kapas berwarna perak, demikian pula nama jasa yang terdapat diatas sinar-sinar yang panjang itu. Untuk kelas dua sinar-sinar berwarna perak, sedangkan tangkai padi dan dan kapas berwarna mas, demikian pula nama jasa. Untuk kelas tiga dipakai logam yang berwarna perak seluruhnya.
+(5) a. Pita untuk Bintang Jasa kelas I berupa pita kalung, sedang untuk kelas 2 dan 3 pita gantung, yang mempunyai warna dasar kuning dan 6 lajur yang berwarna biru untuk kelas satu, 5 untuk kelas dua dan 4 untuk kelas tiga.
+b. Pita kalung tersebut selebar 35 mm, sedangkan pita gantung berukuran lebar 35 mm dan panjang 40 mm.
+(6) Pita harian mempunyai warna dasar sama dan lajur sama banyak seperti pita diatas untuk tiap-tiap kelas, dan berukuran 35 mm panjang dan 10 mm lebar.
