@@ -1,0 +1,4 @@
+# Pasal 48
+Sebelum memangku jabatannya Wakil Sekretaris diambil sumpahnya menurut agama Islam oleh Ketua Pengadilan yang bersangkutan.
+Bunyi sumpah adalah sebagai berikut:
+"Demi Allah, saya bersumpah: bahwa saya, untuk diangkat menjadi Wakil Sekretaris, akan setia dan taat sepenuhnya kepada Pancasila, Undang-Undang Dasar 1945, Negara dan Pemerintah; bahwa saya, akan mentaati segala peraturan perundang-undangan yang berlaku dan melaksanakan tugas kedinasan yang dipercayakan kepada saya dengan penuh pengabdian, kesadaran, dan tanggung jawab; bahwa saya, akan senantiasa menjunjung tinggi kehormatan negara, Pemerintah, dan martabat Wakil Sekretaris serta akan senantiasa mengutamakan kepentingan negara daripada kepentingan saya sendiri, seseorang atau golongan; bahwa saya, akan memegang rahasia sesuatu yang menurut sifatnya atau menurut perintah harus saya rahasiakan; bahwa saya, akan bekerja dengan jujur, tertib, cermat, dan bersemangat untuk kepentingan negara".
