@@ -1,0 +1,2 @@
+# Pasal 14
+Semua ketentuan peraturan perundang-undangan yang selama ini ditetapkan oleh Gubernur Kepala Daerah Tingkat I Maluku dan atau Bupati Pemimpin Daerah Halmahera Tengah tetap berlaku di wilayah Kabupaten Daerah Tingkat II Halmahera Tengah sampai ditetapkan peraturan perundang-undangan baru yang mengatur, mengganti, dan atau mencabut peraturan perundang-undangan tersebut berdasarkan Undang-undang ini.
