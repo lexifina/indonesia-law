@@ -1,0 +1,3 @@
+# Pasal 4
+(1) Pengangkatan, pemindahan, dan pemberhentian Pegawai Negeri Sipil dalam dan dari jabatan struktural ditetapkan dengan keputusan pejabat yang berwenang.
+(2) Pegawai Negeri Sipil yang diangkat dalam jabatan struktural, wajib dilantik dan mengucapkan sumpah di hadapan pejabat yang berwenang. Pasal 5 …
