@@ -1,0 +1,4 @@
+# Pasal 92
+(1) Pengajuan permohonan peninjauan kembali berdasarkan alasan sebagaimana dimaksud dalam Pasal 91 huruf a dilakukan dalam jangka waktu paling lambat 3 (tiga) bulan terhitung sejak diketahuinya kebohongan atau tipu muslihat atau sejak putusan Hakim pengadilan pidana memperoleh kekuatan hukum tetap.
+(2) Pengajuan permohonan peninjauan kembali berdasarkan alasan sebagaimana dimaksud dalam Pasal 91 huruf b dilakukan dalam jangka waktu paling lambat 3 (tiga) bulan terhitung sejak ditemukan surat-surat bukti yang hari dan tanggal ditemukannya harus dinyatakan di bawah sumpah dan disahkan oleh pejabat yang berwenang.
+(3) Pengajuan permohonan peninjauan kembali berdasarkan alasan sebagaimana dimaksud dalam Pasal 91 huruf c, huruf d, dan huruf e dilakukan dalam jangka waktu paling lambat 3 (tiga) bulan sejak putusan dikirim.

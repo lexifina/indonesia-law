@@ -1,0 +1,6 @@
+# Pasal 30
+Sebelum memangku jabatannya, Panitera, Wakil Panitera, dan Panitera Pengganti harus bersumpah atau berjanji menurut agama atau kepercayaannya, yang berbunyi sebagai berikut:
+" Saya bersumpah/berjanji dengan sungguh-sungguh bahwa saya, untuk memangku jabatan saya ini, langsung atau tidak langsung, dengan menggunakan nama atau apa pun juga, tidak memberikan atau menjanjikan barang sesuatu kepada siapa pun";
+" Saya bersumpah/berjanji bahwa saya, untuk melakukan atau tidak melakukan sesuatu dalam jabatan ini, tidak sekali-kali akan menerima langsung atau tidak langsung dari siapa pun juga suatu janji atau pemberian";
+" Saya bersumpah/berjanji bahwa saya, akan setia kepada dan akan mempertahankan serta mengamalkan Pancasila sebagai pandangan hidup bangsa, dasar negara, dan ideologi nasional, Undang-Undang Dasar 1945, dan segala undang-undang serta peraturan lain yang berlaku bagi Negara Republik Indonesia";
+" Saya bersumpah/berjanji bahwa saya, senantiasa akan menjalankan jabatan saya ini dengan jujur, saksama dan dengan tidak membeda-bedakan orang dan akan berlaku dalam melaksanakan kewajiban saya sebaik-baiknya dan seadil-seadilnya, seperti layaknya bagi seorang Panitera, Wakil Panitera, dan Panitera Pengganti yang berbudi baik dan jujur dalam menegakkan hukum dan keadilan".

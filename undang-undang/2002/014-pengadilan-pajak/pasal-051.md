@@ -1,0 +1,6 @@
+# Pasal 51
+(1) Hakim Ketua, Hakim Anggota, atau Panitera wajib mengundurkan diri dari suatu persidangan apabila terikat hubungan keluarga sedarah atau semenda sampai derajat ketiga, atau hubungan suami istri meskipun telah bercerai dengan salah seorang Hakim atau Panitera pada Majelis yang sama.
+(2) Hakim Ketua, Hakim Anggota, atau Panitera wajib mengundurkan diri dari suatu persidangan apabila terikat hubungan keluarga sedarah atau semenda sampai derajat ketiga, atau hubungan suami istri meskipun telah bercerai dengan pemohon Banding atau penggugat atau kuasa hukum.
+(3) Hakim Ketua, Hakim Anggota, atau Panitera sebagaimana dimaksud dalam ayat (1) dan ayat (2) harus diganti, dan apabila tidak mengundurkan diri sedangkan sengketa telah diputus, putusan dimaksud tidak sah dan Ketua memerintahkan sengketa dimaksud segera disidangkan kembali dengan susunan Majelis dan/atau Panitera yang berbeda.
+(4) Dalam hal hubungan keluarga sedarah, semenda, atau hubungan suami istri sebagaimana dimaksud dalam ayat (1) dan ayat (2) diketahui sebelum melewati jangka waktu 1 (satu) tahun setelah sengketa diputus sebagaimana dimaksud dalam ayat (3), sengketa dimaksud disidangkan kembali dalam jangka waktu 3
+(tiga) bulan terhitung sejak diketahuinya hubungan dimaksud.
