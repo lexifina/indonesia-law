@@ -1,0 +1,12 @@
+# Pembukaan
+Menimbang: a. bahwa untuk lebih meningkatkan dan mengembangkan kegiatan usaha Perusahaan Perseroan (PERSERO) PT Pertani, dipandang perlu untuk penambahan penyertaan modal Negara ke dalam modal saham Perusahaan Perseroan tersebut;
+b. bahwa kekayaan Negara yang berasal dari dana bantuan Overseas Economic Cooperation Fund (OECF) berupa 2 (dua) unit pengolahan benih yang berada di Sumatera Selatan dan Daerah Istimewa Aceh yang pada saat ini dikelola Perusahaan Perseroan (PERSERO) PT Pertani, dapat ditetapkan sebagai penambahan penyertaan modal Negara ke dalam modal saham Perusahaan Perseroan tersebut;
+c. bahwa penambahan penyertaan modal Negara tersebut, perlu ditetapkan dengan Peraturan Pemerintah;
+Mengingat: 1. Pasal 5 ayat (2) Undang-Undang Dasar 1945;
+2. Undang-undang Nomor 9 Tahun 1969 tentang Penetapan Peraturan Pemerintah Pengganti Undang-undang Nomor 1 Tahun 1969 tentang Bentuk-bentuk Usaha Negara (Lembaran Negara Tahun 1969 Nomor 16, Tambahan Lembaran Negara Nomor 2890) menjadi Undang-undang (Lembaran Negara Tahun 1969 Nomor 40, Tambahan Lembaran Negara Nomor 2904);
+3. Undang-undang Nomor 1 Tahun 1995 tentang Perseroan Terbatas (Lembaran Negara Tahun 1995 Nomor 13, Tambahan Lembaran Negara Nomor 3587);
+4. Peraturan Pemerintah Nomor 21 Tahun 1973 tentang Penyertaan Modal Negara Republik Indonesia ke dalam Modal Saham Perusahaan Perseroan (PERSERO) PT Pertani (Lembaran Negara Tahun 1973 Nomor 27);
+5. Peraturan Pemerintah Nomor 12 Tahun 1998 tentang Perusahaan Perseroan (PERSERO) (Lembaran Negara Tahun 1998 Nomor 15, Tambahan Lembaran Negara Nomor 3731);
+6. Peraturan Pemerintah Nomor 50 Tahun 1998 tentang Pengalihan Kedudukan, Tugas dan Kewenangan Menteri Keuangan Selaku Pemegang Saham atau Rapat Umum Pemegang Saham (RUPS) pada Perusahaan Perseroan kepada Menteri Negara Pendayagunaan Badan Usaha Milik Negara (Lembaran Negara Tahun 1998 Nomor 82, Tambahan Lembaran Negara Nomor 3758);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PENAMBAHAN PENYERTAAN MODAL NEGARA REPUBLIK INDONESIA KE DALAM MODAL SAHAM PERUSAHAAN PERSEROAN (PERSERO) PT PERTANI.
