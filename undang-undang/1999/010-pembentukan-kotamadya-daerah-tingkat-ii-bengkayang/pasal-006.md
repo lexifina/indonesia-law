@@ -1,0 +1,3 @@
+# Pasal 6
+(1) Dengan dibentuknya Kabupaten Daerah Tingkat II Bengkayang, sebagaimana dimaksud dalam Pasal 2, dan mempunyai wilayah sebagaimana dimaksud dalam Pasal 3, Pemerintah Kabupaten Daerah Tingkat II Bengkayang wajib menetapkan Tata Ruang Wilayah Kabupaten Daerah Tingkat II Bengkayang sesuai dengan peraturan perundang-undangan yang berlaku.
+(2) Penetapan Tata Ruang Wilayah Kabupaten Daerah Tingkat II Bengkayang sebagaimana dimaksud dalam ayat (1), dilakukan secara terpadu dan tidak dipisahkan dengan Penataan Ruang Wilayah Nasional, Wilayah Propinsi Daerah Tingkat I Kalimantan Barat, dan Wilayah Kabupaten/Kotamadya Daerah Tingkat II di sekitarnya.
