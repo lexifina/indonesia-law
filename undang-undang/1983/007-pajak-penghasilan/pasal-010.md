@@ -1,0 +1,7 @@
+# Pasal 10
+(1) Dalam melakukan penyusutan dan amortisasi terhadap harta dan penghitungan keuntungan atau kerugian dalam hal penjualan yang tidak dipengaruhi hubungan istimewa. maka harga perolehannya adalah jumlah yang sesungguhnya dikeluarkan, sedangkan dalam ha] pengalihan harta nilai perolehannya adalah jumlah yang seharusnya dikeluarkan, kecuali:
+a. dalam hal pengalihan sebagaimana dimaksud dalam Pasal 4 ayat (3) huruf e, dasar penilaian saham atau penyertaan lainnya yang diterima oleh pihak yang melakukan pengalihan tersebut adalah sama dengan nilai dari harta yang dialihkan menurut pembukuan pihak yang mengalihkan;
+b. dalam hal pengalihan harta sebagaimana dimaksud dalam Pasal 4 ayat (3) huruf f, dasar penilaian harta bagi yang menerima pengalihan adalah sama dengan nilai dari harta yang dialihkan menurut pembukuan pihak yang mengalihkan;
+c. dalam hal penyerahan harta hibahan, pemberian bantuan yang bebas pajak, dan warisan, dasar penilaian yang dipergunakan oleh yang menerima penyerahan adalah sama dengan dasar penilaian bagi yang melakukan penyerahan.
+(2) Harta yang telah dipergunakan oleh Wajib Pajak untuk menerima atau memperoleh penghasilan, harga perolehan atau nilai perolehannya disesuaikan dengan penyusutan dan/atau amortisasi, tambahan, perbaikan atau tambahan yang dilakukan.
+(3) Penilaian persediaan hanya diperbolehkan menggunakan harga perolehan, yang didasarkan atas pemakaian persediaan untuk penghitungan harga pokok yang dilakukan secara rata-rata ataupun yang dilakukan dengan mendahulukan persediaan yang didapat pertama.
