@@ -1,0 +1,3 @@
+# Pasal 8
+(1) Dengan tidak mengurangi ketentuan tersebut dalam pasal 7, sebelum ada ketentuan baru mengenai pakaian seragam termaksud dalam pasal 1 ayat (1) huruf b dan huruf c dan tanda pengenal termaksud dalam pasal 1 ayat (2) yang telah ada, maka pakaian segagam dan tanda pengenal itu dapat terus digunakan.
+(2) Departemen dan Instansi Daerah Swatantra dan badan-badan diluar Departemen dan Instansi tersebut, yang telah mempunyai pakaian seragam dan tanda pengenal, diharuskan dengan segera mengirim peraturan dan gambar-gambarnya pakaian seragam dan tanda pengenal itu kepada Wakil Menteri Pertama bidang Pertahanan Keamanan untuk diteliti dan kemudian dijadikan dasar Keputusan Menteri Pertama.
