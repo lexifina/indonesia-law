@@ -1,0 +1,3 @@
+# Pasal 11
+(1) Modal Perusahaan merupakan kekayaan Negara yang dipisahkan dari Anggaran Pendapatan dan Belanja Negara dan tidak terbagi atas saham-saham.
+(2) Besarnya modal Perusahaan pada saat Peraturan Pemerintah ini diundangkan adalah sebesar nilai penyertaan modal Negara dalam Perusahaan sebagaimana dimaksud dalam Pasal 2, kecuali: waduk, bendung, tanggul, terowongan, dan pelurusan sungai. Pasal 12 …
