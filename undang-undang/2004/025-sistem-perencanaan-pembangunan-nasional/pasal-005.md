@@ -1,0 +1,4 @@
+# Pasal 5
+(1) RPJP Daerah memuat visi, misi, dan arah pembangunan Daerah yang mengacu pada RPJP Nasional.
+(2) RPJM Daerah merupakan penjabaran dari visi, misi, dan program Kepala Daerah yang penyusunannya berpedoman pada RPJP Daerah dan memperhatikan RPJM Nasional, memuat arah kebijakan keuangan Daerah, strategi pembangunan Daerah, kebijakan umum, dan program Satuan Kerja Perangkat Daerah, lintas Satuan Kerja Perangkat Daerah, dan program kewilayahan disertai dengan rencana-rencana kerja dalam kerangka regulasi dan kerangka pendanaan yang bersifat indikatif.
+(3) RKPD merupakan penjabaran dari RPJM Daerah dan mengacu pada RKP, memuat rancangan kerangka ekonomi Daerah, prioritas pembangunan Daerah, rencana kerja, dan pendanaannya, baik yang dilaksanakan langsung oleh pemerintah maupun yang ditempuh dengan mendorong partisipasi masyarakat.
