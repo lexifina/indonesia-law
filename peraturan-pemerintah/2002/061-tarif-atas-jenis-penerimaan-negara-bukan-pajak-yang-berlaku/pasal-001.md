@@ -1,0 +1,3 @@
+# Pasal 1
+(1) Tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Departemen Permukiman dan Prasarana Wilayah sebagaimana dimaksud dalam Lampiran IIA Angka (10) Peraturan Pemerintah Nomor 22 Tahun 1997 tentang Jenis dan Penyetoran Penerimaan Negara Bukan Pajak sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 52 Tahun 1998, adalah sebagaimana ditetapkan dalam Peraturan Pemerintah ini.
+(2) Tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Departemen Permukiman dan Prasarana Wilayah sebagaimana dimaksud dalam ayat (1) yang belum tercakup dalam Lampiran Peraturan Pemerintah ini, akan disusulkan sebagai bagian yang tidak terpisahkan dari Peraturan Pemerintah ini dan pencantumannya dilakukan dengan Peraturan Pemerintah tersendiri.
