@@ -1,0 +1,9 @@
+# Pasal 2
+(1) Militer wajib selama dalam pendidikan atau selama belum diangkat dalam suatu pangkat wajib militer mendapat "uang saku pendidikan" menurut ketentuan-ketentuan yang berlaku bagi Militer Sukarela yang mengikuti pendidikan pembentukan militer yang setingkat.
+(2) Militer Wajib yang telah diangkat dalam suatu pangkat wajib militer selama dalam dinas mendapat uang saku yang besarnya sama dengan gaji permulaan menurut Peraturan Gaji Militer untuk pangkat yang setingkat ditambah dengan tunjangan- tunjangan yang sah menurut peraturan yang berlaku bagi Militer Sukarela.
+(3) Bekas Militer Sukarela yang diangkat menjadi Militer Wajib mendapat uang saku yang besarnya sama dengan gajinya terakhir sebagai Militer Sukarela.
+(4) Pegawai Pemerintah yang menjadi militer wajib selama dalam dinas wajib militer menerima penghasilan sebagai berikut:
+a. ia menerima uang saku seperti termaksud dalam ayat (2); jika jumlah ini kurang dari gaji bersihnya (gaji pokok ditambah dengan tunjangan keluarga, kemahalan, sumbangan negara dan dikurangi dengan pajak dan iuran-iuran wajib) sebagai pegawai Pemerintah, maka kepadanya diberi uang saku tambahan sebesar selisih antara gaji bersihnya sebagai pegawai Pemerintah dan jumlah uang saku untuk pangkatnya, atau
+b. ia tetap menerima gajinya sebagai pegawai negeri; jika jumlah ini kurang dari jumlah uang saku seperti dimaksud dalam ayat (2), maka kepadanya diberi uang saku sebesar selisih antara kedua jumlah tersebut.
+(5) Untuk masa dinas wajib militer yang berlangsung dalam satu bulan takwim penuh dibayarkan uang saku bulanan sebesar tersebut ayat (2).
+(6) Untuk masa dinas wajib militer yang berlangsung dalam sebagian dari bulan takwim dibayarkan uang saku harian yang jumlahnya tiap hari adalah 1/30 (sepertigapuluh) dari jumlah uang saku bulanan menurut perhitungan tersebut pada ayat (2).
