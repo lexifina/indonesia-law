@@ -1,0 +1,3 @@
+# Pasal 13
+(1) Kekayaan intelektual sebagaimana dimaksud pada Pasal 12 ayat (5) terdiri atas hak paten, hak cipta, dan bentuk-bentuk kekayaan intelektual lainnya yang dimiliki sepenuhnya atau sebagian oleh Institut.
+(2) Tatacara perolehan, penggunaan, dan pengelolaan kekayaan intelektual diatur lebih lanjut dalam aturan tersendiri. Bagian Kedua …
