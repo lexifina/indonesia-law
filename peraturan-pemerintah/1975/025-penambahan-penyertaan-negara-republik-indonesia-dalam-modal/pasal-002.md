@@ -1,0 +1,2 @@
+# Pasal 2
+Dengan memperhatikan ketentuan tersebut dalam Pasal 5 Peraturan Pemerintah Nomor 12 Tahun 1969, pelaksanaan hal-hal yang berhubungan dengan perubahan Anggaran Dasar Perseroan Terbatas "Perusahaan Hotel dan Tourist Nasional" ("Natour Ltd.") sebagai akibat dari penambahan penyertaan Negara Republik Indonesia dimaksud dalam Pasal 1 ayat (1), dilakukan oleh Menteri Keuangan atau dilimpahkannya kepada Menteri Perhubungan dengan disertai hak substitusi, segala sesuatunya sesuai dengan peraturan perundang-undangan yang berlaku.
