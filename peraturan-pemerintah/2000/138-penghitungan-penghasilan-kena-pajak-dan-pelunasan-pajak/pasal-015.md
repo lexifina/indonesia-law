@@ -1,0 +1,2 @@
+# Pasal 15
+Pada saat Peraturan Pemerintah ini mulai berlaku, Peraturan Pemerintah Nomor 47 Tahun 1994 tentang Penghitungan Penghasilan Kena Pajak dan Pelunasan Pajak Penghasilan Dalam Tahun Berjalan (Lembaran Negara Republik Indonesia Tahun 1994 Nomor 76, Tambahan Lembaran Negara Nomor 3579) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 83 Tahun 1998 (Lembaran Negara Republik Indonesia Tahun 1998 Nomor 196, Tambahan Lembaran Negara Nomor 3798), dinyatakan tidak berlaku.
