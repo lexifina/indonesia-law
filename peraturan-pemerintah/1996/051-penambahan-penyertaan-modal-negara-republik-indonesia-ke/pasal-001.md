@@ -1,0 +1,3 @@
+# Pasal 1
+(1) Terhitung sejak tanggal 1 April 1996 sebagian kekayaan Negara yang tertanam pada Pelabuhan Tanjung Balai Karimun dan Pelabuhan Kuala Enok, dialihkan dan ditetapkan sebagai tambahan penyertaan modal Negara Republik Indonesia ke dalam modal saham Perusahaan Perseroan (PERSERO) PT Pelabuhan Indonesia I yang didirikan berdasarkan Peraturan Pemerintah Nomor 56 Tahun 1991.
+(2) Nilai penambahan penyertaan modal Negara Republik Indonesia sebagaimana dimaksud dalam ayat (1) sebesar Rp 6.900.088.380,00 (enam miliar sembilan ratus juta delapan puluh delapan ribu tiga ratus delapan puluh rupiah), dengan rincian sebagaimana terlampir.
