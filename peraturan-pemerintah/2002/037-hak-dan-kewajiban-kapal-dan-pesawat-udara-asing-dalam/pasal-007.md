@@ -1,0 +1,5 @@
+# Pasal 7
+(1) Kapal asing sewaktu melaksanakan Hak Lintas Alur Laut Kepulauan wajib menaati peraturan, prosedur, dan praktek internasional mengenai keselamatan pelayaran yang diterima secara umum, termasuk peraturan tentang pencegahan tubrukan kapal di laut.
+(2) Kapal asing sewaktu melaksanakan Hak Lintas Alur Laut Kepulauan dalam suatu alur laut di mana telah ditetapkan suatu Skema Pemisah Lintas untuk pengaturan keselamatan pelayaran, wajib menaati pengaturan Skema Pemisah Lintas tersebut.
+(3) Kapal asing sewaktu melaksanakan Hak Lintas Alur Laut Kepulauan tidak boleh menimbulkan gangguan atau kerusakan pada sarana atau fasilitas navigasi serta kabel-kabel dan pipa-pipa bawah air.
+(4) Kapal asing sewaktu melaksanakan Hak Lintas Alur Laut kepulauan dalam suatu alur laut kepulauan di mana terdapat instalasi-instalasi untuk eksplorasi atau eksploitasi sumber daya alam hayati atau non hayati, tidak boleh berlayar terlalu dekat dengan zona terlarang yang lebarnya 500 (lima ratus) meter yang ditetapkan di sekeliling instalasi tersebut.
