@@ -1,0 +1,4 @@
+# Pasal 3
+(1) Selama bekas Ketua, Wakil Ketua atau anggota Badan Pengawas Kegiatan Aparatur Negara dikenakan larangan termaksud pasal 2 ayat (2) kepadanya setiap bulan diberikan uang kehormatan dan tunjangan-tunjangan sepenuhnya seperti yang diterima pada bulan terakhir ia memegang jabatan dalam Badan Pengawas Kegiatan Aparatur Negara.
+Uang kehormatan dan tunjangan ini tidak diberikan kalau Presiden memberikan perkecualian termaksud dalam pasal 2 ayat (3).
+(2) Apabila bekas Ketua, Wakil Ketua atau anggota Badan Pengawas Kegiatan Aparatur Negara meninggal dunia selama waktu yang termaksud dalam pasal 2 ayat (2), maka Presiden atas usul Badan Pengawas Kegiatan Aparatur Negara dapat memutuskan memberikan uang kehormatan dan tunjangan termaksud dalam ayat (1) pasal ini seluruhnya atau sebagian kepada jandanya atau ahli waris lainnya yang sah.
