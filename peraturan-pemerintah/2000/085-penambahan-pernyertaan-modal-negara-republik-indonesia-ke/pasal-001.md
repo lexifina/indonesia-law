@@ -1,0 +1,2 @@
+# Pasal 1
+Negara Republik Indonesia melakukan penambahan penyertaan modal ke dalam modal saham Perusahaan Perseroan (PERSERO) PT Wijaya Karya, yang didirikan berdasarkan Peraturan pemerintah Nomor 40 Tahun 1971.
