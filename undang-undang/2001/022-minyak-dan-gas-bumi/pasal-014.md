@@ -1,0 +1,3 @@
+# Pasal 14
+(1) Jangka waktu Kontrak Kerja Sama sebagaimana dimaksud dalam Pasal 11 ayat (1) dilaksanakan paling lama 30 (tiga puluh) tahun.
+(2) Badan Usaha atau Bentuk Usaha Tetap dapat mengajukan perpanjangan jangka waktu Kontrak Kerja Sama sebagaimana dimaksud dalam ayat (1) paling lama 20 (dua puluh) tahun. Pasal 15 …
