@@ -1,0 +1,3 @@
+# Pasal 6
+(1) Besarnya Uang Pemasukan untuk memperoleh Hak Guna Bangunan termasuk perpanjangan dan pembaharuan haknya, ditetapkan oleh Menteri setelah mendapat persetujuan dari Menteri Keuangan.
+(2) Apabila pemegang hak tidak memanfaatkan tanahnya sesuai dengan tujuan peruntukan penggunaan tanahnya, sehingga Hak Guna Bangunan tidak dapat diperpanjang atau diperbaharui, maka Uang Pemasukan yang telah dibayar dimuka sebagaimana dimaksud dalam Pasal 4 ayat (4), menjadi milik Negara. BAB V…
