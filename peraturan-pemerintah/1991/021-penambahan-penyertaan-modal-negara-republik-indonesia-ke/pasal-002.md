@@ -1,0 +1,4 @@
+# Pasal 2
+Nilai penambahan penyertaan modal Negara Republik Indonesia sebagaimana dimaksud dalam Pasal 1 sebesar Rp. 104.023.631.515,35 (seratus empat milyar dua puluh tiga juta enam ratus tiga puluh satu ribu lima ratus lima belas rupiah tiga puluh lima sen) yang berasal dari :
+1. Penggantian modal kerja Perusahaan Perseroan (PERSERO) PT. Industri Pesawat Terbang Nusantara yang telah terpakai untuk investasi pembangunan dan pengembangan dalam periode Tahun 1976-1988 sebesar Rp.73.899.157.800,00 (tujuh puluh tiga milyar delapan ratus sembilan puluh sembilan juta seratus lima puluh tujuh ribu delapan ratus rupiah);
+2. Dana rupiah dari Pemerintah untuk investasi pembangunan dan pengembangan Perusahaan Perseroan (PERSERO) PT. Industri Pesawat Terbang Nusantara 1989-1990 sebesar Rp. 30.124.473.715,35 (tiga puluh milyar seratus dua puluh empat juta empat ratus tujuh puluh tiga ribu tujuh ratus lima belas rupiah tiga puluh lima sen).
