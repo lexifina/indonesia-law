@@ -1,0 +1,2 @@
+# Pasal 4
+Pelaksanaan pengurangan penyertaan modal Negara sebagaimana dimaksud dalam Pasal 1 dilakukan menurut ketentuan Undang-undang Nomor 1 Tahun 1995 tentang Perseroan Terbatas, dan peraturan pelaksanaannya, serta Peraturan Pemerintah Nomor 12 Tahun 1998 tentang Perusahaan Perseroan (PERSERO) dan Peraturan Pemerintah Nomor 50 Tahun 1998 tentang Pengalihan Kedudukan, Tugas dan Kewenangan Menteri Keuangan selaku Pemegang Saham atau Rapat Umum Pemegang Saham (RUPS) pada Perusahaan Perseroan kepada Menteri Negara Pendayagunaan Badan Usaha Milik Negara.
