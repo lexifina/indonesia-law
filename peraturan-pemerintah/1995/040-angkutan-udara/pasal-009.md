@@ -1,0 +1,3 @@
+# Pasal 9
+(1) Untuk menunjang kegiatan angkutan udara niaga sebagaimana dimaksud dalam Pasal 8 ayat (1) huruf a, dapat diselenggarakan kegiatan penunjang angkutan udara niaga.
+(2) Ketentuan lebih lanjut mengenai kegiatan penunjang angkutan udara niaga sebagaimana dimaksud dalam ayat (1) diatur oleh Menteri. Bagian…
