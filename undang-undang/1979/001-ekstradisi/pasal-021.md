@@ -1,0 +1,2 @@
+# Pasal 21
+Dalam hal terhadap orang yang bersangkutan dilakukan penahanan, maka orang tersebut dibebaskan oleh Jaksa Agung Republik Indonesia atau Kepala Kepolisian Republik Indonesia jika dalam waktu yang dianggap cukup sejak tanggal penahanan, Presiden melalui Menteri Kehakiman Republik Indonesia tidak menerima permintaan ekstradisi beserta dokumen sebagaimana tersebut dalam Pasal 22 dari negara peminta.
