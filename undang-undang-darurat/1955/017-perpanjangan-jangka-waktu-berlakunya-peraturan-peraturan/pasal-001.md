@@ -1,0 +1,3 @@
+# Pasal 1
+Peraturan-peraturan daerah yang dimaksud dalam pasal 6 Undang-undang No. 2 (jo.
+No. 18) tahun 1950, No. 3 tahun 1950 (jo. No. 19 tahun 1950 dan No. 9 tahun 1955), No. 10 tahun 1950, No. 11 tahun 1950, No. 12 tahun 1950, No. 13 tahun 1950, No. 14 tahun 1950 dan No. 15 tahun 1950 (jo. No. 18 tahun 1951), No. 16 dan 17 tahun 1950 (jo. No. 13 tahun 1954) yang belum diganti oleh daerah-daerah otonoom yang bersangkutan, terus berlaku sebagai peraturan-peraturan daerah otonoom tersebut dan peraturan- peraturan termaksud dapat diubah, diganti atau ditarik kembali oleh Dewan Perwakilan Rakyat Daerah dari daerah yang bersangkutan.
