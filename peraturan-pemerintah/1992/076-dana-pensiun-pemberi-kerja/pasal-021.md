@@ -1,0 +1,2 @@
+# Pasal 21
+Pengurus, masing-masing atau bersama-sama, bertanggung jawab secara pribadi atas segala kerugian yang timbul pada kekayaan Dana Pensiun akibat tindakan Pengurus yang melanggar atau melalaikan tugas dan/atau kewajibannya sebagaimana ditetapkan dalam Peraturan Dana Pensiun dan peraturan perundang-undangan tentang Dana Pensiun, serta wajib mengembalikan kepada Dana Pensiun segala kenikmatan yang diperoleh atas atau dari kekayaan Dana Pensiun secara melawan hukum.

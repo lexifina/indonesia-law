@@ -1,0 +1,2 @@
+# Pasal 56
+Dana Pensiun sebagaimana dimaksud dalam Pasal 54, yang sebelum tanggal 20 April 1992 telah menetapkan Manfaat Pensiun secara berkala melebihi Manfaat Pensiun maksimum sebagaimana ditetapkan Menteri berdasarkan ketentuan Pasal 18 ayat (2) Undang-undang Dana Pensiun, tetap dapat melanjutkan pembayaran dimaksud sampai diselesaikannya seluruh kewajiban bagi karyawan yang telah menjadi Peserta sebelum tanggal 20 April 1992.
