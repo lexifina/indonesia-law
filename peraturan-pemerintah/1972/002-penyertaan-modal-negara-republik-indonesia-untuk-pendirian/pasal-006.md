@@ -1,0 +1,2 @@
+# Pasal 6
+(1). Pelaksanaan pendirian PERSERO dikuasakan kepada Menteri Keuangan sesuai dengan ketentuan yang termaksud dalam Pasal 3 Peraturan Pemerintah Nomor, 12 Tahun 1969 (Lembaran Negara Republik Indonesia Tahun 1969 Nomor 21; Tambahan Lembaran Negara Republik Indonesia Nomor 2894). (2). Menteri Keuangan dapat menyerahkan kekuasaan tersebut pada ayat (1) Pasal ini, dengan disertai hak-substitusi, kepada Menteri Perindustrian dengan ketentuan-ketentuan bahwa Rancangan Anggaran Dasar PERSERO harus mendapat persetujuan terlebih dahulu dari Menteri Keuangan.
