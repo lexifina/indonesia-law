@@ -1,0 +1,4 @@
+# Pasal 19
+(1) Dalam hal perubahan Anggaran Dasar Bank hasil Merger tidak memerlukan persetujuan Menteri Kehakiman, maka dalam jangka waktu paling lama 14 (empat belas) hari terhitung sejak Rapat Umum Pemegang Saham, Direksi Bank hasil Merger wajib melaporkan Akta Merger dan Akta Perubahan Anggaran Dasar tersebut kepada Menteri Kehakiman.
+(2) Menteri Kehakiman hanya dapat mengeluarkan surat tanda penerimaan laporan sebagaimana dimaksud dalam ayat (1), setelah diperolehnya izin Merger dari Bank Indonesia.
+(3) Direksi Bank hasil Merger dalam jangka waktu paling lama 30 (tiga puluh) hari terhitung sejak penerimaan laporan oleh Menteri Kehakiman sebagaimana dimaksud dalam ayat (2), wajib mendaftarkan Akta Merger dan Akta Perubahan Anggaran Dasar dalam Daftar Perusahaan, serta mengumumkan dalam Tambahan Berita Negara.
