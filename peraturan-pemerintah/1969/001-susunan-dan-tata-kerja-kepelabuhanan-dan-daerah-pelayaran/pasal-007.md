@@ -1,0 +1,3 @@
+# Pasal 7
+(1) Menteri mengatur sepenuhnya segala sesuatu yang bertalian dengan penyelenggaraan pelabuhan dan menunjuk seorang pejabat yang memegang tanggung-jawab dan pimpinan umum yaitu Administrator Pelabuhan atau Kepala Pelabuhan.
+(2) Instansi-instansi pemerintahan di pelabuhan yang menyelenggarakan suatu tugas pemerintahan terhadap lalu-lintas pelayaran, barang dan penumpang, menjalankan tugasnya dengan mengindahkan tata-tertib umum dan pengusahaan pelabuhan yang ditetapkan oleh Administrator Pelabuhan atau Kepala Pelabuhan. Instansi-instansi tersebut secara hierarchies fungsionil tetap berada di bawah pimpinan masing-masing Departemen.

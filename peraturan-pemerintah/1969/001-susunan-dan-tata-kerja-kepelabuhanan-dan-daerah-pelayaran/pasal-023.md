@@ -1,0 +1,2 @@
+# Pasal 23
+Hal-hal yang belum cukup diatur dalam Peraturan Pemerintah ini, akan diatur kemudian oleh Menteri.
