@@ -1,0 +1,3 @@
+# Pasal 29
+(1) PPAT yang ditunjuk oleh Kepala Kantor Wilayah Badan Pertanahan Nasional Propinsi untuk menerima protokol yang berhenti menjabat sebagai PPAT wajib menerima protokol PPAT tersebut.
+(2) Serah terima protokol PPAT dituangkan dalam berita acara serah terima protokol PPAT yang diketahui/disaksikan oleh Kepala Kantor Pertanahan Kabupaten/Kotamadya setempat. Pasal 30 …

@@ -1,0 +1,2 @@
+# Pasal 9
+PPAT yang berhenti menjabat sebagai PPAT karena diangkat dan mengangkat sumpah jabatan Notaris di Kabupaten/Kotamadya Daerah Tingkat II yang lain daripada daerah kerjanya sebagaimana dimaksud dalam Pasal 8 ayat (1) huruf c dapat diangkat kembali menjadi PPAT dengan wilayah kerja Kabupaten/Kotamadya Daerah Tingkat II tempat kedudukannya sebagai Notaris, apabila formasi PPAT untuk daerah kerja tersebut belum penuh.

@@ -1,0 +1,3 @@
+# Pasal 20
+(1) PPAT harus berkantor di satu kantor dalam daerah kerjanya.
+(2) PPAT wajib memasang papan nama dan menggunakan stempel yang bentuk dan ukurannya ditetapkan oleh Menteri. Pasal 21 …

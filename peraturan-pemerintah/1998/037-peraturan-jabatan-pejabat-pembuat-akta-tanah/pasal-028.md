@@ -1,0 +1,4 @@
+# Pasal 28
+(1) Apabila PPAT meninggal dunia, salah seorang ahli waris/keluarganya atau pegawainya wajib melaporkannya kepada Kepala Kantor Pertanahan Kabupaten/Kotamadya setempat dalam jangka waktu 30 (tiga puluh) hari sejak PPAT meninggal dunia.
+(2) Kepala Kantor Pertanahan Kabupaten/Kotamadya melaporkan meninggalnya PPAT berdasarkan laporan sebagaimana dimaksud pada ayat (1) atau karena pengetahuan yang diperoleh dari sumber lain kepada Kepala Kantor Wilayah Badan Pertanahan Nasional Propinsi disertai usul penunjukan PPAT yang akan diserahi protokol PPAT yang meninggal dunia.
+(3) Ahli waris, keluarga terdekat atau pihak yang menguasai protokol PPAT yang meninggal dunia wajib menyerahterimakan protokol PPAT yang bersangkutan kepada PPAT yang ditunjuk Kepala Kantor Wilayah Badan Pertanahan Nasional Propinsi.
