@@ -1,0 +1,2 @@
+# Pasal I
+Pasal 3 ayat 2 Undang-undang No. 3 jo No. 19 tahun 1950 tentang pembentukan Daerah istimewa Yogyakarta diubah sehingga berbunyi sebagai berikut : "(2) Anggota-anggota Dewan Perwakilan Rakyat Daerah Istimewa Yogyakarta yang pertama terbentuk dengan Undang-undang pemilihan, meletakkan jabatannya bersama-sama paling lama sehabis masa-kerjanya seperti tersebut dalam pasal 3 ayat 2 Undang-undang No. 22 tahun 1948, terhitung mulai hari pelantikannya'.
