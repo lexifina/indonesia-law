@@ -1,0 +1,4 @@
+# Pasal 29
+(1) Jika terjadi perkawinan campuran antara warga negara Republik Indonesia dan warga negara asing, anak yang dilahirkan dari perkawinan tersebut berhak memperoleh kewarganegaraan dari ayah atau ibunya sesuai dengan ketentuan peraturan perundang-undangan yang berlaku.
+(2) Dalam hal terjadi perceraian dari perkawinan sebagaimana dimaksud dalam ayat (1), anak berhak untuk memilih atau berdasarkan putusan pengadilan, berada dalam pengasuhan salah satu dari kedua orang tuanya.
+(3) Dalam hal terjadi perceraian sebagaimana dimaksud dalam ayat (2), sedangkan anak belum mampu menentukan pilihan dan ibunya berkewarganegaraan Republik Indonesia, demi kepentingan terbaik anak atau atas permohonan ibunya, pemerintah berkewajiban mengurus status kewarganegaraan Republik Indonesia bagi anak tersebut.
