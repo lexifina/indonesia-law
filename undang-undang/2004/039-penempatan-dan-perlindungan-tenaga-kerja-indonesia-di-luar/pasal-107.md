@@ -1,0 +1,4 @@
+# Pasal 107
+(1) Pelaksana penempatan TKI swasta yang telah memiliki izin penempatan TKI di luar negeri sebelum berlakunya Undang-undang ini wajib menyesuaikan persyaratan yang diatur dalam Undang-undang ini paling lama 2 (dua) tahun sejak berlakunya Undang-undang ini.
+(2) Bagi pelaksana penempatan TKI swasta yang menempatkan TKI sebelum berlakunya Undang-undang ini, maka jangka waktu penyesuaian terhitung mulai sejak Undang-undang ini berlaku sampai dengan berakhirnya perjanjian kerja TKI terakhir yang ditempatkan sebelum berlakunya Undang-undang ini.
+(3) Apabila pelaksana penempatan TKI swasta dalam jangka waktu yang ditentukan sebagaimana dimaksud pada ayat (1) tidak menyesuaikan persyaratan-persyaratan yang diatur dalam Undang-undang ini, maka izin pelaksana penempatan TKI swasta yang bersangkutan dicabut oleh Menteri.
