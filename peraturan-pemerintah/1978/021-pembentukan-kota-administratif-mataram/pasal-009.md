@@ -1,0 +1,4 @@
+# Pasal 9
+(1) Struktur Organisasi Pemerintahan Wilayah Kecamatan yang berlaku sebelum berlakunya Peraturan Pemerintah ini tetap berlaku sampai dengan waktu berlakunya Peraturan Menteri Dalam Negeri yang mengatur tentang Pola Organisasi Pemerintahan Wilayah Kota Administratif Mataram.
+(2) Segala Peraturan Daerah dan Keputusan-keputusan Pemerintah Daerah yang berlaku bagi Pemerintahan Wilayah Kecamatan Mataram sebelum berlakunya Peraturan Pemerintah ini tetap beriaku bagi Pemerintahan Wilayah Kota Administratif Mataram.
+(3) Masalah-masalah yang menyangkut bidang kepegawaian, keuangan, materiil dan lain-lain yang timbul sebagai akibat perubahan status Wilayah dimaksud dalam Peraturan Pemerintah ini diselesaikan oleh Bupati Kepala Daerah Tingkat II Lombok Barat atas nama Gubernur Kepala Daerah Tingkat I Nusa Tenggara Barat.
