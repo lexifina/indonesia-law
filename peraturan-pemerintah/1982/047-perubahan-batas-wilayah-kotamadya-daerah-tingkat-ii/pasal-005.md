@@ -1,0 +1,4 @@
+# Pasal 5
+(1) Semua Peraturan Daerah dan Keputusan Kepala Daerah Tingkat II Mojokerto yang berlaku bagi desa-desa yang sebelum berlakunya Peraturan Pemerintah ini termasuk dalam Kabupaten Daerah Tingkat II Mojokerto tersebut, sesudah berlakunya Peraturan Pemerintah ini tetap berlaku bagi desa-desa dimaksud sepanjang tidak bertentangan dengan jiwa Peraturan Pemerintah ini.
+(2) Peraturan Daerah dan Keputusan Kepala Daerah sebagaimana dimaksud dalam ayat (1) pasal ini dapat diubah atau dicabut oleh Peraturan Daerah Kotamadya Daerah Tingkat II Mojokerto.
+(3) Masalah-masalah yang menyangkut bidang kepegawaian, keuangan, peralatan, kependudukan, penghasilan daerah dan lain-lainnya yang timbul sebagai akibat perubahan batas-batas wilayah sebagaimana dimaksud dalam Pasal 2 Peraturan Pemerintah ini diselesaikan oleh Gubernur Kepala Daerah Tingkat I Jawa Timur atas nama Menteri Dalam Negeri.
