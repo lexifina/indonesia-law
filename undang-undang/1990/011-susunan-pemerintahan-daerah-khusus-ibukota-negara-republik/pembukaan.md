@@ -1,0 +1,11 @@
+# Pembukaan
+Menimbang: a. bahwa Jakarta sebagai Ibukota Negara Republik Indonesia memiliki kedudukan dan peranan yang penting, baik dalam mendukung dan memperlancar penyelenggaraan pemerintahan Negara Republik Indonesia maupun dalam membangun masyarakatnya yang sejahtera, dan mencerminkan citra budaya bangsa Indonesia;
+b. bahwa dengan memperhatikan kedudukan dan peranan di atas. upaya pembangunan dan pengembangan Jakarta sebagai ibukota Negara Republik Indonesia perlu dilaksanakan secara selaras dan serasi dengan kedudukan dan peranan tersebut,
+c. bahwa untuk dapat lebih mewujudkan sasaran pembangunan dan pengembangan sebagaimana dimaksud dalam huruf b, diperlukan pengaturan tersendiri mengenai susunan pemerintahan Jakarta sebagai Ibukota Negara Republik Indonesia;
+d. bahwa sehubungan dengan hal-hal tersebut di atas dan sesuai dengan ketentuan Pasal 6 Undang-undang Nomor 5 Tahun 1974 tentang Pokok-pokok Pemerintahan Di Daerah, dipandang perlu menetapkan pengaturan mengenai susunan pemerintahan Daerah Khusus Ibukota Negara Republik Indonesia Jakarta dalam suatu Undang-undang;
+Mengingat: 1. Pasal 5 ayat (1), Pasal 18, dan Pasal 20 ayat (1) Undang-Undang Dasar 1945;
+2. Undang-undang Nomor 5 Tahun 1974 tentang Pokok-pokok Pemerintahan Di Daerah (Lembaran Negara Republik Indonesia Tahun 1974 Nomor 38. Tambahan Lembaran Negara Republik Indonesia Nomor 3037);
+3. Undang-undang Nomor 16 Tahun 1969 tentang Susunan dan Kedudukan Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat dan Dewan Perwakilan Rakyat Daerah (Lembaran Negara Republik Indonesia Tahun 1969 Nomor 59, Tambahan Lembaran Negara Republik Indonesia Nomor 2915) sebagaimana telah diubah dengan Undang-undang Nomor 5 Tahun 1975 tentang Perubahan Undang-undang Nomor 16 Tahun 1969 (Lembaran Republik Indonesia Nomor Tahun 1975 Nomor 39, Tambahan lembaran Negara Republik Indonesia Nomor 3064) dan Undang-undang Nomor 2 Tahun 1985 (Lembaran Negara Republik Indonesia Tahun 1985 Nomor 2. Tambahan Lembaran Negara Republik Indonesia Nomor 3282);
+Dengan persetujuan DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA
+MEMUTUSKAN:
+Menetapkan: UNDANG-UNDANG TENTANG SUSUNAN PEMERINTAHAN DAERAH KHUSUS IBUKOTA NEGARA REPUBLIK INDONESIA JAKARTA.
