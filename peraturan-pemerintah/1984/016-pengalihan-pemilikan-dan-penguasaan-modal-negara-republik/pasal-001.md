@@ -1,0 +1,3 @@
+# Pasal 1
+(1) Seluruh Modal Negara Republik Indonesia dalam bentuk saham pada Perseroan Terbatas Pelita Indonesia Djaya Corporation (PT. PIDC) dialihkan pemilikan dan penguasaannya kepada Perusahaan Perseroan (PERSERO) PT. Pelayaran Nasional Indonesia dan untuk selanjutnya PT. PIDC dijadikan anak perusahaan PERSERO PT. Pelayaran Nasional Indonesia.
+(2) Pengalihan pemilikan dan penguasaan modal sebagaimana dimaksud dalam ayat (1) dilakukan oleh Menteri Keuangan menurut ketentuan Kitab Undang-Undang Hukum Dagang (Staatsblad Tahun 1847 Nomor 23) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-Undang Nomor 4 Tahun 1971 (Lembaran Negara Tahun 1971 Nomor 20, Tambahan Lembaran Negara Nomor 2959).
