@@ -1,0 +1,4 @@
+# Pasal 10
+(1) Kantor Sensus dan Statistik Deerah Tingkat I dan Tingkat II secara taktis operasionil dibawah masing-masing Gubernur/Kepala Daerah, Bupati/Kepala Daerah dan Wali Kota/Kepala Daerah dengan tetap memperhatikan pembinaan dari Kepala Biro Pusat Statistik yang meliputi petunjuk-petunjuk dan bimbingan tehnis administratip.
+(2) Dalam rangka memenuhi kebutuhan Pemerintah Daerah akan dalam statistik regional yang berguna bagi perencanaan dan penentuan kebijaksanaan yang realistis dan operasionil, penyediaan fasilitas-fasilitas yang dibutuhkan, dibebankan kepada Pemerintah Daerah yang bersangkutan.
+(3) Hal-hal mengenai hubungan Kantor Sensus dan Statistik Daerah dengan Pemerintah Daerah yang belum diatur dalam Peraturan Pemerintah ini, diatur oleh Gubernur/Kepala Daerah masing-masing dengan memperhatikan petunjuk-petunjuk Menteri Dalam Negeri dan Kepala Biro Pusat Statistik.
