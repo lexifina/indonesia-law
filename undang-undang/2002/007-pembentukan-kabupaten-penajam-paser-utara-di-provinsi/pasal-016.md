@@ -1,0 +1,3 @@
+# Pasal 16
+(1) Sebelum Kabupaten Penajam Paser Utara menetapkan peraturan daerah dan keputusan kepala daerah sebagai pelaksanaan Undang-undang ini, semua peraturan daerah dan keputusan kepala daerah Kabupaten Pasir yang berlaku di wilayah Kabupaten Penajam Paser Utara tetap berlaku dan dilaksanakan oleh Pemerintah Kabupaten Penajam Paser Utara.
+(2) Dengan diberlakukannya Undang-undang ini, semua peraturan daerah dan keputusan kepala daerah Kabupaten Pasir harus disesuaikan dengan Undang-undang ini setelah ditetapkannya peraturan daerah dan keputusan kepala daerah Kabupaten Penajam Paser Utara.
