@@ -1,0 +1,3 @@
+# Pasal 54
+(1) Barangsiapa melakukan perdagangan tumbuhan atau satwa sebelum memenuhi kategori sebagaimana dimaksud dalam Pasal 10 ayat 91) atau Pasal 11 ayat (1) atau tidak memenuhi kewajiban sebagaimana dimaksud dalam Pasal 12 dihukum karena melakukan perbuatan yang dilarang menurut ketentuan Pasal 21 Undang-undang Nomor 5 Tahun 1990 tentang Konservasi Sumber Daya Alam Hayati dan Ekosistemnya.
+(2) Perbuatan sebagaimana dimaksud dalam ayat (1) dengan serta merta dapat dihukum denda administrasi sebanyak-banyaknya Rp 100.000.000,00 (seratus juta rupiah) dan atau pencabutan izin usaha yang bersangkutan.
