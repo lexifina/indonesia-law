@@ -1,0 +1,2 @@
+# Pasal 7
+Ketentuan lebih lanjut yang diperlukan bagi pelaksanaan Peraturan Pemerintah ini diatur oleh Menteri Keuangan dan Menteri Negara Badan Usaha Milik Negara baik secara bersama-sama atau sendiri-sendiri sesuai dengan bidang tugas dan kewenangan masing-masing.

@@ -1,0 +1,2 @@
+# Pasal 5
+Pelaksanaan penggabungan Perusahaan Perseroan (PERSERO) PT Pantja Niaga dan Perusahaan Perseroan (PERSERO) PT Dharma Niaga ke dalam Perusahaan Perseroan (PERSERO) PT Cipta Niaga sebagaimana dimaksud dalam Pasal 2 dilakukan menurut ketentuan Undang-undang Nomor 1 Tahun 1995 dan peraturan-peraturan pelaksanaannya dengan memperhatikan ketentuan Peraturan Pemerintah Nomor 12 Tahun 1998 sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 45 Tahun 2001 dan Peraturan Pemerintah Nomor 64 Tahun 2001 serta ketentuan peraturan perundang-undangan lainnya yang berlaku.

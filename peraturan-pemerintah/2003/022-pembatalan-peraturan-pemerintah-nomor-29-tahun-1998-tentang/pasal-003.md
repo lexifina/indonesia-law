@@ -1,0 +1,3 @@
+# Pasal 3
+(1) Dengan penggabungan sebagaimana dimaksud dalam Pasal 2, maka seluruh kekayaan, hak dan kewajiban serta karyawan Perusahan Perseroan (PERSERO) PT Pantja Niaga dan Perusahaan Perseroan (PERSERO) PT Dharma Niaga beralih hukum kepada Perusahaan Perseroan (PERSERO) PT Cipta Niaga.
+(2) Besarnya nilai kekayaan Negara yang dijadikan penambahan penyertaan modal ke dalam modal saham Perusahaan Perseroan (PERSERO) PT Cipta Niaga sebagaimana dimaksud dalam ayat (1) ditetapkan oleh Menteri Keuangan berdasarkan hasil perhitungan bersama yang dilakukan oleh Departemen Keuangan dan Kantor Menteri Negara Badan Usaha Milik Negara.
