@@ -1,0 +1,4 @@
+# Pasal 2
+(1) Menteri yang diserahi urusan perburuhan atau pegawai yang ditunjuk olehnya, menunjuk pegawai-pegawai yang diberi kewajiban menjalankan pengawasan perburuhan.
+(2) Pegawai-pegawai tersebut dalam ayat (1) pasal ini, beserta pegawai- pegawai pembantu yang mengikutinya, dalam melakukan kewajiban- kewajiban tersebut dalam pasal I ayat (1), berhak memasuki semua tempat-tempat, dimana dijalankan atau biasa dijalankan pekerjaan, atau dapat disangka bahwa disitu dijalankan pekerjaan dan juga segala rumah yang disewakan atau dipergunakan oleh majikan atau wakilnya untuk perumahan atau perawatan buruh.Yang dimaksudkan dengan pekerjaan ialah pekerjaan yang dijalankan oleh buruh untuk majikan dalam suatu hubungan kerja dengan menerima upah.
+(3) Jikalau pegawai-pegawai tersebut dalam ayat (1) ditolak untuk memasuki tempat-tempat termaksud dalam ayat (2) maka mereka memasukinya, jika perlu dengan bantuan Polisi Negara.
