@@ -1,0 +1,3 @@
+# Pasal 11
+(1) Apabila pembayaran atau Harga Jual atau Penggantian dilakukan dengan mempergunakan mata uang asing, maka penghitungan besarnya Pajak yang terutang harus dikonversi ke dalam mata uang rupiah dengan mempergunakan kurs yang berlaku menurut Keputusan Menteri Keuangan pada saat pembuatan Faktur Pajak.
+(2) Dalam hal pembayaran atau Harga Jual atau Penggantian yang dilakukan sehubungan dengan pelaksanaan Pasal 16A Undang-undang PPN mempergunakan mata uang asing, maka besarnya Pajak yang terutang harus dikonversi ke dalam mata uang rupiah dengan mempergunakan kurs yang berlaku menurut Keputusan Menteri Keuangan pada saat dilakukan pembayaran oleh Pemungut Pajak Pertambahan Nilai.
