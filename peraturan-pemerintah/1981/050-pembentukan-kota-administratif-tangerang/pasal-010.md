@@ -1,0 +1,4 @@
+# Pasal 10
+(1) Struktur Organisasi Pemerintahan Wilayah Kecamatan yang berlaku sebelum berlakunya Peraturan Pemerintah ini tetap berlaku sampai dengan waktu berlakunya Peraturan Menteri Dalam Negeri yang mengatur tentang Pola Organisasi, Pemerintahan Wilayah Kota Administratif Tangerang.
+(2) Segala Peraturan Daerah dan Keputusan-keputusan Pemerintah Daerah yang berlaku bagi Pemerintahan Wilayah Kecamatan Tangerang sebelum berlakunya Peraturan Pemerintah ini tetap berlaku bagi Pemerintahan Kota Administratif Tangerang.
+(3) Masalah-masalah yang menyangkut bidang kepegawaian, keuangan, material, dan lain-lain yang timbul sebagai akibat perubahan status wilayah sebagaimana dimaksud dalam Peraturan Pemerintah ini diselesaikan oleh Bupati Kepala Daerah Tingkat II Tangerang atas nama Gubernur Kepala Daerah Tingkat I Jawa Barat.
