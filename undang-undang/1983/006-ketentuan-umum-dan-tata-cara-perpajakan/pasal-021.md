@@ -1,0 +1,6 @@
+# Pasal 21
+(1) Negara mempunyai hak mendahului untuk tagihan pajak atas barang-barang Wajib Pajak begitu pula atas barang-barang milik wakilnya, serta orang atau Badan yang menurut Pasal 32 ayat (2)dan ketentuan undang-undang perpajakan lainnya, bertanggung jawab secara pribadi dan/ atau secara renteng.
+(2) Ketentuan tentang hak mendahulu sebagaimana dimaksud dalam ayat (1), meliputi pokok pajak, bunga, denda administrasi, kenaikan, dan biaya penagihan.
+(3) Hak mendahulu untuk tagihan pajak melebihi segala hak mendahulu lainnya, kecuali terhadap hak mendahulu dari pihak- pihak sebagaimana dimaksud dalam Pasal 1139 angka 1 dan angka 4, Pasal 1149 angka 1 Kitab Undang-undang Hukum Perdata dan dalam Pasal 80 dan Pasal 81 Kitab Undang-undang Hukum Dagang.
+(4) Hak mendahulu itu hilang setelah lampau waktu dua tahun sejak tanggal diterbitkan Surat Tagihan Pajak, Surat Ketetapan Pajak, atau Surat Ketetapan Pajak Tambahan, kecuali apabila dalam jangka waktu Surat Paksa untuk membayar itu diberitahukan secara resmi, atau diberikan penundaan pembayaran.
+(5) Dalam hal Surat Paksa untuk membayar diberitahukan secara resmi, jangka waktu dua tahun sebagaimana dimaksud dalam ayat (4), dihitung sejak tanggal pemberitahuan Surat Paksa, atau dalam hal diberikan penundaan pembayaran jangka waktu dua tahun tersebut ditambah dengan jangka waktu penundaan pembayaran.

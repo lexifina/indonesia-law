@@ -1,0 +1,2 @@
+# Pasal 47
+Terhadap penghasilan kena pajak yang diterima atau diperoleh dalam bidang penambangan minyak dan gas bumi serta dalam bidang penambangan lainnya sehubungan dengan Kontrak Karya dan Kontrak Bagi Hasil, yang masih berlaku pada saat berlakunya undang-undang ini, dikenakan pajak berdasarkan ketentuan-ketentuan Ordonansi Pajak Perseroan 1925 dan Undang-undang Pajak atas Bunga, Dividen dan Royalti 1970 beserta semua peraturan pelaksanaannya.
