@@ -1,0 +1,2 @@
+# Pasal 2
+Hak-hak pertambangan yang tercantum dalam daftar lampiran Undang-undang No. 10 tahun 1959, terhadap mana tidak dikeluarkan surat keputusan oleh Menteri Perindustrian seperti dimaksud dalam ayat (1) pasal 1 Peraturan Pemerintah ini, dinyatakan hingga mulai berlakunya Undang-undang tersebut belum juga dikerjakan atau diusahakan kembali atau pengerjaannya masih dalam taraf permulaan dan tidak menunjukkan pengusahaan yang sungguh-sungguh.
