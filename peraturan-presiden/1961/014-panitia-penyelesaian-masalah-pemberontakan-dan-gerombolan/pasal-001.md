@@ -1,0 +1,2 @@
+# Pasal 1
+Pelaksanaan umumnya mengenai garis kebijaksanaan terhadap Pemberontak dan gerombolan yang menyerah dan kembali kepangkuan Republik Indonesia, sebagaimana yang telah diatur dalam Peraturan Presiden Republik Indonesia Nomor 13 tahun 1961 (Lembaran. Negara tahun 1961 Nomor 265) dan Instruksi Presiden Republik Indonesia Nomor 3 tahun 1961 (rahasia), ditugaskan dan dipertanggung jawabkan kepada Menteri Keamanan Nasional.
