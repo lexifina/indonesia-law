@@ -1,0 +1,3 @@
+# Pasal 3
+(1). Satyalancana Saptamarga berbentuk seperti dilukiskan dalam daftar lampiran, ialah sebuah satyalancana bundar berliku-liku, dibuat dari logam berwarna perunggu, mempunyai garis tengah 25 milimeter, di sebelah muka dilukiskan tulisan "SAPTAMARGA" dengan dilingkari rangkaian padi dan kapas, di sebalah belakang satyalancana dilukiskan tulisan "REPUBLIK INDONESIA".
+(2). Pita Satyalancana Sapi marga berukuran lebar 25 milimeter dan panjang 35 milimeter, berwarna dasar merah dengan 7 (tujuh) strip-tegak-biru-tua masing-masing selebar 1 milimeter di tengahnya, seperti dilukiskan dalam daftar lampiran.

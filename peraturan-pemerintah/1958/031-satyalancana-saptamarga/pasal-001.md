@@ -1,0 +1,2 @@
+# Pasal 1
+Kepada anggota Angkatan Perang yang dalam jangka waktu sejak tanggal 10 Pebruari 1958 sampai tanggal yang akan ditentukan lebih lanjut oleh Menteri Pertahanan, secara aktip selama sedikit-dikitnya 60 hari melakukan tugas dalam gerakan pemberantasan pemberontakan apa yang dinamakan "Pemerintah Revolusioner Republik Indonesia" diberi tanda penghargaan berupa suatu satyalancana peristiwa bernama "SATYALANCANA SAPTAMARGA".
