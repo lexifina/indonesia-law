@@ -1,0 +1,3 @@
+# Pasal 3
+(1) Dengan adanya penyertaan modal Negara Republik Indonesia sebagaimana dimaksud dalam Pasal 1 maka Perseroan Terbatas Semen Batu raja anggaran dasarnya harus disesuaikan dengan Perusahaan Perseroan (PERSERO) sebagaimana dimaksud dalam Pasal 2 ayat (3) Undang-undang Nomor 9 Tahun 1969 (Lembaran Negara Tahun 1969 Nomor 40, Tambahan Lembaran Negara Nomor 2904).
+(2) Perseroan Terbatas Semen Baturaja yang harus disesuaikan anggaran dasarnya dengan Perusahaan Perseroan (PERSERO) pada ayat (1) adalah Perseroan Terbatas yang didirikan bersama oleh Perseroan Terbatas (PERSERO) Semen Gresik dan Perseroan Terbatas (PERSERO) Semen Padang.
