@@ -1,0 +1,3 @@
+# Pasal 68
+(1) Barangsiapa tanpa hak merusak atau menghilangkan bukti-bukti atau mengubah letak pesawat udara, atau mengambil bagian pesawat udara atau barang lainnya yang tersisa akibat dari kecelakaan pesawat udara, sebelum dilakukan penelitian terhadap penyebab kecelakaan tersebut sebagaimana dimaksud dalam Pasal 34 ayat (2), dipidana dengan pidana kurungan paling lama 6 (enam) bulan atau denda setinggi-tingginya Rp. 18.000.000,- (delapan belas juta rupiah).
+(2) Apabila perbuatan sebagaimana dimaksud dalam ayat (1) dilakukan dengan tujuan untuk menghilangkan bukti-bukti mengenai penyebab kecelakaan, dipidana dengan pidana penjara paling lama 5 (lima) tahun dan denda setinggi-tingginya Rp. 60.000.000,- (enam puluh juta rupiah).
