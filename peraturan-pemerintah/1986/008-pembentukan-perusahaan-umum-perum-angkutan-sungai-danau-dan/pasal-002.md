@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Proyek Angkutan Sungai, Danau, dan Penyeberangan yang dibentuk dengan Keputusan Menteri Perhubunpn Nomor : KM 50/R/Phb-73, dengan Peraturan Pemerintah ini ditetapkan status usahanya menjadi Perusahaan Umum sebagaimana dimaksud dalam Pasal 2 ayat (2) Undang-undang Nomor 9 Tahun 1969 dengan nama Perusahaan Umum Angkutan Sungai, Danau, dan Penyeberangan.
+(2) Seluruh harta kekayaan, personalia, hak dan tanggung jawab Proyek Angkutan Sungai, Danau, dan Penyeberangan sebagaimana dimaksud dalam ayat (1), demikian pula Pelabuhan Penyeberangan (Terminal) Merak - Bakauheni, Ketapang - Gilimanuk, dan Ujung - Kamal, dengan Peraturan Pemerintah ini dialihkan ke dalam Perusahaan Umum Angkutan Sungai, Danau, dan Penyeberangan.
