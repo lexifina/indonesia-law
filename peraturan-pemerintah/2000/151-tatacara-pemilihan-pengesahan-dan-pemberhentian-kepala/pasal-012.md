@@ -1,0 +1,3 @@
+# Pasal 12
+(1) Panitia Pemilihan mengumumkan jadwal pemilihan yang meliputi kegiatan pendaftaran sampai dengan perkiraan pelaksanaan pelantikan.
+(2) Pengumuman jadwal pemilihan dilaksanakan melalui media komunikasi massa yang ada di daerah setempat. Bagian Keempat …
