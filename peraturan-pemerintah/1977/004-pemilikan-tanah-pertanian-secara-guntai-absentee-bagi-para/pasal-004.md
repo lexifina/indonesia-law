@@ -1,0 +1,3 @@
+# Pasal 4
+(1) Jika pada saat mulai berlakunya Peraturan Pemerintah ini tanah yang tersebut pada Pasal 2 digarap oleh orang lain berdasarkan keputusan pejabat yang berwenang, maka orang tersebut tetap berhak untuk terus menggarapnya dalam hubungan perjanjian bagi hasil dengan pemiliknya menurut ketentuan Undang-undang Nomor 2 Tahun 1960 (Lembaran Negara Tahun 1960 Nomor 2), hubungan perjanjian tersebut berlangsung sampai tanaman yang sekarang ada selesai dipanen.
+(2) Jika timbul kesulitan dalam menentukan saat mulai berlakunya hubungan perjanjian bagi hasil sebagaimana dimaksudkan pada ayat (1), maka hal tersebut ditetapkan lebih lanjut oleh Kepala Kecamatan yang bersangkutan.
