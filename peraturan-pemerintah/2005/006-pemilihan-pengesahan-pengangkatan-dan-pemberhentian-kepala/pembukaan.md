@@ -1,0 +1,13 @@
+# Pembukaan
+Menimbang: bahwa untuk melaksanakan ketentuan dalam Pasal 27 ayat (5), Pasal 33 ayat (3), Pasal 34 ayat (4), Pasal 35 ayat (5), Pasal 65 ayat (4), Pasal 89 ayat (3), Pasal 111 ayat (4), Pasal 114 ayat (4) Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah, perlu menetapkan Peraturan Pemerintah tentang Pemilihan, Pengesahan Pengangkatan, dan Pemberhentian Kepala Daerah dan Wakil Kepala Daerah;
+Mengingat: 1. Pasal 1, Pasal 4, Pasal 5 ayat (2), Pasal 18 ayat (4) dan Pasal 18B ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 43 Tahun 1999 tentang Pokok-Pokok Kepegawaian (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 169, Tambahan Lembaran Negara Republik Indonesia Nomor 3890);
+3. Undang-Undang Nomor 2 Tahun 2002 tentang Kepolisian Negara Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 2002 Nomor 2, Tambahan Lembaran Negara Republik Indonesia Nomor 4168);
+4. Undang-Undang Nomor 31 Tahun 2002 tentang Partai Politik (Lembaran Negara Republik Indonesia Tahun 2002 Nomor 138, Tambahan Lembaran Negara Republik Indonesia Nomor 4251);
+5. Undang-Undang Nomor 12 Tahun 2003 tentang Pemilihan Umum Anggota Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Rakyat Daerah (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 37, Tambahan Lembaran Negara Republik Indonesia Nomor 4277);
+6. Undang-Undang Nomor 22 Tahun 2003 tentang Susunan dan Kedudukan Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Rakyat Daerah (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 92, Tambahan Lembaran Negara Republik Indonesia Nomor 4310);
+7. Undang-Undang Nomor 10 Tahun 2004 tentang Pembentukan Peraturan Perundang-undangan (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 53, Tambahan Lembaran Negara Republik Indonesia Nomor 4389);
+8. Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 125, Tambahan Lembaran Negara Republik Indonesia Nomor 4437);
+9. Undang-Undang Nomor 33 Tahun 2004 tentang Perimbangan Keuangan Antara Pemerintah Pusat dan Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 126, Tambahan Lembaran Negara Republik Indonesia Nomor 4438); 10.Undang-Undang Nomor 34 Tahun 2004 tentang Tentara Nasional Indonesia (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 127, Tambahan Lembaran Negara Republik Indonesia Nomor 4439);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PEMILIHAN, PENGESAHAN PENGANGKATAN, DAN PEMBERHENTIAN KEPALA DAERAH DAN WAKIL KEPALA DAERAH.
