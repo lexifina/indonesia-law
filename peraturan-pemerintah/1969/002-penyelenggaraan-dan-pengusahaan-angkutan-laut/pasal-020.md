@@ -1,0 +1,3 @@
+# Pasal 20
+(1)Izin penyelenggaraan pelayaran samudera dekat diberikan oleh Menteri atau pejabat yang ditunjuknya. (2)Untuk mendapatkan izin penyelenggaraan pelayaran samudera dekat harus dipenuhi syarat-syarat sebagai berikut: a.merupakan perusahaan pelayaran nusantara atau perusahaan pelayaran samudera yang memiliki izin usaha berdasarkan peraturan ini; b.memiliki kapal-kapal yang memenuhi syarat nautis teknis seperti termaksud padal 5 (b); c.adanya kebutuhan angkutan yang nyata; d.melaksanakan kebijaksanaan umum Pemerintah di bidang penyelenggaraan pelayaran samudera dekat. (3)Hal-hal lain mengenai persyaratan pelayaran samudera dekat ditetapkan oleh pejabat yang ditunjuk untuk itu.
+Pelayaran Samudera.

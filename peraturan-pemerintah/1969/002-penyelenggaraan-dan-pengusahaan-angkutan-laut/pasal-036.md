@@ -1,0 +1,3 @@
+# Pasal 36
+(1) Ketentuan-ketentuan pelaksanaan Peraturan Pemerintah No. 5 tahun 1964 yang berlaku pada waktu ditetapkan Peraturan Pemerintah ini, tetap berlaku sepanjang tidak bertentangan dengan peraturan ini sampai diadakan pencabutan, perubahan, penambahan atau penyesuaian menurut dan berdasarkan ketentuan Peraturan Pemerintah ini.
+(2) Perusahaan pelayaran dan perusahaan ekspedisi muatan kapal laut yang memiliki izin usaha berdasarkan Peraturan Pemerintah No. 5 tahun 1964 dapat melanjutkan usahanya sampai waktu yang ditentukan oleh Menteri atau pejabat yang ditunjuk olehnya untuk penyesuaian dengan ketentuan Peraturan Pemerintah ini.

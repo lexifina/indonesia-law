@@ -1,0 +1,4 @@
+# Pasal 32
+(1)Izin penyelenggaraan dan pengusahaan Ekspedisi Muatan Kapal Laut diberikan oleh Menteri atau pejabat yang ditunjuknya. (2)Izin Penyelenggaraan dan Pengusahaan Ekspedisi Muatan Kapal Laut dapat diberikan kepada: a.perusahaan pelayaran atau perusahaan per-veem-an yang memiliki izin usaha berdasarkan peraturan ini; b.perusahaan-perusahaan milik Warga Negara Indonesia yang memiliki izin impor/ekspor, perusahaan perdagangan antar pulau berdasarkan rekomendasi dari Menteri Perdagangan.
+(3) Untuk mendapatkan izin Penyelenggaraan dan Pengusahaan Ekspedisi Muatan Kapal Laut harus dipenuhi syarat-syarat sebagai berikut: a.memiliki cukup keahlian; b.tersedianya fasilitas dari alat-alat kerja; c.modal kerja yang dipandang cukup untuk kelancaran usaha atas norma-norma Ekonomi Perusahaan.
+(4) Hal-hal lain mengenai persyaratan penyelenggaraan dan pengusahaan ekspedisi muatan kapal laut ditetapkan oleh pejabat yang ditunjuk untuk itu.
