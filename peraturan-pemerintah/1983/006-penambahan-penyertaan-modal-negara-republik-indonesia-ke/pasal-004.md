@@ -1,0 +1,3 @@
+# Pasal 4
+Pelaksanaan penambahan penyertaan Modal Negara Republik Indonesia ke dalam Modal Saham Perusahaan Perseroan (PERSERO) PT. Perkebunan XII, Perusahaan Perseroan (PERSERO) PT.
+Perkebunan XIII, dan Perusahaan Perseroan (PERSERO) PT. Perkebunan XIV sebagaimana dimaksud dalam Pasal 1 Peraturan Pemerintah ini dan pembubaran Perusahaan Perseroan (PERSERO) PT. Perkebunan XXX dilakukan menurut ketentuan Kitab Undang-undang Hukum Dagang (Staatsblad Tahun 1847 Nomor 23) sebagaimana telah beberapa kali diubah dan ditambah, terakhir dengan Undangundang Nomor 4 Tahun 1971, dengan memperhatikan ketentuan-ketentuan yang tercantum dalam Peraturan Pemerintah Nomor 12 Tahun 1969 sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 24 Tahun 1972.
