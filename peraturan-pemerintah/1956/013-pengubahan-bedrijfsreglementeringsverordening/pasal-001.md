@@ -1,0 +1,2 @@
+# Pasal 1
+Bedrijfsreglementeringsverordening Textielbedrijven 1940 (Staatsblad 1940 NO. 518 sebagai sejak telah.dirubah dan ditambah terakhir dengan Lembaran-Negara 1951 No. 73) diubah sebagai berikut : pasal 1 ayat d harus dibaca : breierij : "Tiap perusahaan atau bagian dari perusahaan dimana dibuat barang rajutan dengan mempergunakan mesin rajut yang digerakkan dengan tenaga manusia atau mesin".
