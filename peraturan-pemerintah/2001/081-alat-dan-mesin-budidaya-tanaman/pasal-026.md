@@ -1,0 +1,3 @@
+# Pasal 26
+(1) Perorangan atau badan hukum yang yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 6 ayat (1), Pasal 7 ayat (1) atau ayat (2), Pasal 8 dan atau Pasal 9 ayat (1) dikenakan sanksi pencabutan sertifikat, hak penggunaan tanda SNI, dan atau pencabutan izin usaha sesuai peraturan perundang-undangan yang berlaku.
+(2) Perorangan atau badan hukum yang melanggar ketentuan sebagai-mana dimaksud dalam Pasal 14, Pasal 15 dan atau Pasal 16 dikenakan sanksi berupa penarikan alat dan atau mesin yang telah diedarkan dan atau pencabutan izin usaha sesuai dengan peraturan perundang-undangan yang berlaku.
