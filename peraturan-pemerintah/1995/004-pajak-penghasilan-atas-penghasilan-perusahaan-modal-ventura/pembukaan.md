@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang: a. bahwa berdasarkan Pasal 4 ayat (1) Undang-undang Nomor 7 Tahun 1983 tentang Pajak Penghasilan sebagaimana telah diubah terakhir dengan Undang-undang Nomor 10 Tahun 1994, penghasilan berupa keuntungan karena penjualan saham atau pengalihan penyertaan modal merupakan Objek Pajak Penghasilan;
+b. bahwa perusahaan modal ventura merupakan wahana pembiayaan yang dapat dimanfaatkan sebagai sarana pemerataan kesempatan berusaha bagi para pemodal kecil dan menengah termasuk koperasi, yang pada akhirnya akan membantu perkembangan perekonomian nasional;
+c. bahwa untuk mendorong pertumbuhan perusahaan modal ventura dan berdasarkan Pasal 4 ayat (2) Undang-undang Nomor 7 Tahun 1983 sebagaimana telah diubah terakhir dengan Undang-undang Nomor 10 Tahun 1994, dipandang perlu untuk mengatur pengenaan Pajak Penghasilan atas penghasilan perusahaan modal ventura berupa keuntungan karena penjualan saham atau pengalihan penyertaan modal pada perusahaan pasangan usahanya dengan Peraturan Pemerintah;
+Mengingat: 1. Pasal 5 ayat (2) Undang Undang Dasar 1945;
+2. Undang-undang Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan (Lembaran Negara Tahun 1983 Nomor 49, Tambahan Lembaran Negara Nomor 3262), sebagaimana telah diubah dengan Undang-undang Nomor 9 Tahun 1994 (Lembaran Negara Tahun 1994 Nomor 59, Tambahan Lembaran Negara Nomor 3566);
+3. Undang-undang Nomor 7 Tahun 1983 tentang Pajak Penghasilan (Lembaran Negara Tahun 1983 Nomor 50, Tambahan Lembaran Negara Nomor 3263), sebagaimana telah beberapa kali diubah terakhir dengan Undang-undang Nomor 10 Tahun 1994 (Lembaran Negara Tahun 1994 Nomor 60, Tambahan Lembaran Negara Nomor 3567);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH REPUBLIK INDONESIA TENTANG PAJAK PENGHASILAN ATAS PENGHASILAN PERUSAHAAN MODAL VENTURA DARI TRANSAKSI PENJUALAN SAHAM ATAU PENGALIHAN PENYERTAAN MODAL PADA PERUSAHAAN PASANGAN USAHANYA.
