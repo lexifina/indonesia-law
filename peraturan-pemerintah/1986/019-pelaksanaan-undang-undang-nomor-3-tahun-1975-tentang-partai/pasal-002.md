@@ -1,0 +1,2 @@
+# Pasal 2
+Partai Politik dan Golongan Karya berasaskan Pancasila sebagai satu-satunya asas yang wajib dicantumkan dalam Anggaran Dasar organisasi masing-masing, dan tidak dibolehkan mencantumkan istilah atau pengertian lain yang dapat mengurangi atau mengaburkan maksud ditetapkannya Pancasila sebagai satu-satunya asas bagi Partai Politik dan Golongan Karya dalam kehidupan bermasyarakat, berbangsa dan bernegara.

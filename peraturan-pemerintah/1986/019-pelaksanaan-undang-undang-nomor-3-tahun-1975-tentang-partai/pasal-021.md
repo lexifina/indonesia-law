@@ -1,0 +1,2 @@
+# Pasal 21
+Apabila Presiden/Mandataris Majelis Permusyawaratan Rakyat memandang telah terdapat cukup alasan untuk mencairkan kembali Pengurus Tingkat Pusat Partai Politik atau Golongan Karya yang dibekukan, Presiden/Mandataris Majelis Permusyawaratan Rakyat mengambil keputusan pencairan dan disampaikan kepada Pengurus Tingkat Pusat Partai Politik atau Golongan Karya yang bersangkutan serta diumumkan dalam Berita Negara.
