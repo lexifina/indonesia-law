@@ -1,0 +1,2 @@
+# Pasal 1
+Menteri Keuangan diberi kuasa mengadakan pinjaman dari Pemerintah Uni Republik-republik Soviet Sosialis sampai jumlah seharga U.S. $ 100 juta (seratus juga dollar Amerika) untuk membiayai pembelian barang-barang konsumsi, bahan pakaian, alat-alat pertanian, alat-alat perhubungan, termasuk kapal-kapal dan guna pendirian industri-industri atau bangunan-bangunan lain yang akan ditentukan dan diselenggarakan oleh Pemerintah Republik Indonesia.

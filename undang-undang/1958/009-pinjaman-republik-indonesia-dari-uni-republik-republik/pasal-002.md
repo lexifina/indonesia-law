@@ -1,0 +1,2 @@
+# Pasal 2
+Untuk menyelenggarakan yang ditentukan dalam pasal 1 Menteri Keuangan diberi kuasa untuk mengambil segala tindakan dalam hal menyiapkan dan mengadakan pinjaman-pinjaman yang jumlah semuanya tidak boleh melebihi jumlah yang disebut dalam pasal 1, membuat perjanjian-perjanjian berhubungan dengan hal itu atas tanggungan Pemerintah Republik Indonesia dan memberikan kuasa kepada pejabat Pemerintah untuk membuat perjanjian-perjanjian ini; mengatur syarat-syarat mengenai bunga dan pelunasan dan mengambil segala tindakan yang perlu untuk pelaksanaan pinjaman itu.
