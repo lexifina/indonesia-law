@@ -1,0 +1,9 @@
+# Penutup
+Disahkan di Jakarta pada tanggal 8 Maret 1976
+PRESIDEN REPUBLIK INDONESIA.
+SOEHARTO
+JENDERAL TNI.
+Diundangkan di Jakarta pada tanggal 8 Maret 1976
+MENTERI/SEKRETARIS NEGARA
+REPUBLIK INDONESIA,
+SUDHARMONO, SH.
