@@ -1,0 +1,3 @@
+# Pasal 12
+(1) Anggota Komisi terdiri dari para ahli yang berkompeten, independen, non partisan yang kredibilitasnya diakui oleh masyarakat, dan berdomisili di wilayah Indonesia bagi Propinsi atau berdomisili di Propinsi setempat bagi Kabupaten/Kota.
+(2) Jumlah anggota Komisi paling banyak 7 (tujuh) orang. Pasal 13 …
