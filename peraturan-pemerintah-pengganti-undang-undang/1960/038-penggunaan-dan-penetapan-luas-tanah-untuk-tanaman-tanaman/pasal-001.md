@@ -1,0 +1,4 @@
+# Pasal 1
+(1) Oleh Menteri Agraria, setelah mendengar Menteri Pertanian serta Menteri Dalam Negeri dan Otonomi Daerah dapat ditetapkan maksimum luas tanah yang boleh ditanami dengan dan/atau minimum luas tanah yang harus disediakan untuk suatu jenis tanaman tertentu.
+(2) Penetapan maksimum dan/atau minimum luas tanah tersebut pada ayat (1) pasal ini didasarkan atas wilayah kerja sesuatu perusahaan dan/atau daerah tertentu.
+(3) Berhubung dengan ketentuan tersebut pada ayat (1) pasal ini, maka dengan tidak mengurangi kemungkinan diselenggarakannya bentuk-bentuk pengusahaan tanah lainnya, mengenai tanah-tanah yang diusahakan atas dasar perjanjian sewa-menyewa oleh Menteri Agraria setelah mendengar Menteri Pertanian, akan ditetapkan jumlah sewa tanah yang layak bagi tanaman-tanaman, untuk mana harus disediakan luas minimum tanah yang tertentu.

@@ -1,0 +1,3 @@
+# Pasal 4
+(1) Jika perbuatan pidana tersebut pada pasal 3 dilakukan oleh atau atas nama suatu badan hukum, perseroan atau perserikatan lain-lainnya maka tuntutan pidana ditujukan terhadap mereka yang memberikan perintah untuk melakukan perbuatan itu atau yang bertindak sebagai pimpinan dalam perbuatan tersebut ataupun terhadap kedua-duanya.
+(2) Suatu perbuatan pidana antara lain dilakukan juga oleh atau atas nama suatu badan hukum, perseroan atau perserikatan lainnya jika perbuatan itu dilakukan oleh seorang yang, baik berdasarkan hubungan kerja maupun berdasarkan hubungan lain bertindak dalam lingkungan badan hukum, perseroan atau perserikatan itu.
