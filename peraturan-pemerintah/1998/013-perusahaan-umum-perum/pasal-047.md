@@ -1,0 +1,3 @@
+# Pasal 47
+(1) Satuan Pengawasan Intern bertugas membantu Direktur Utama dalam melaksanakan pemeriksaan intern keuangan dan operasional PERUM serta menilai pengendalian, pengelolaan dan pelaksanaannya pada PERUM serta memberikan saran-saran perbaikannya.
+(2) Atas permintaan tertulis Dewan Pengawas, Direksi memberikan keterangan hasil pemeriksaan atau hasil pelaksanaan tugas Satuan Pengawasan Intern sebagaimana dimaksud dalam ayat (1). Pasal 48 …
