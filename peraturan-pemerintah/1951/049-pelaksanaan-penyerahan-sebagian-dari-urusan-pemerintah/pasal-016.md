@@ -1,0 +1,2 @@
+# Pasal 16
+Dewan Perwakilan Rakyat Daerah Propinsi, setelah mendengar pertimbangan Dewan-dewan Perwakilan Rakyat daerah otonoom bawahan yang bersangkutan dan setelah disetujui oleh Menteri Pertanian dan Menteri Dalam. Negeri, dapat menyerahkan berangsur-berangsur kepada daerah-daerah otonoom bawahan tersebut, sebagian dari hal-hal mengenai urusan perikanan darat yang termasuk data urusan rumah tangga Propinsi.
