@@ -1,0 +1,4 @@
+# Pasal 12
+(1) Dalam hal menurut penilaian Kepala Kantor Wilayah hasil temuan serta kesimpulan identifikasi sebagaimana dimaksud dalam Pasal 11 ayat (2) benar, Kepala Kantor Wilayah memberitahukannya kepada pemegang hak atas tanah dan Bupati Kepala Daerah Tingkat II serta instansi yang berwenang di bidang pendayagunaan tanah yang bersangkutan menurut peruntukan tanah yang bersangkutan.
+(2) Pendayagunaan tanah yang dapat dinyatakan sebagai tanah terlantar sebagaimana dimaksud pada ayat (1) dilaksanakan oleh pemegang hak dengan bimbingan instansi teknis yang berwenang di bidang penggunaan tanah tersebut menurut peruntukannya dengan koordinasi Pemerintah Daerah Tingkat II.
+(3) Pendayagunaan tanah sebagaimana dimaksud pada ayat (2) dilaksanakan melalui program kegiatan instansi/dinas yang bertujuan untuk meningkatkan daya guna dan hasil guna tanah tersebut.

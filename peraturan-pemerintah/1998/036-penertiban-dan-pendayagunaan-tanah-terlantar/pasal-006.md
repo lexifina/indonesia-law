@@ -1,0 +1,3 @@
+# Pasal 6
+(1) Tanah Hak Guna Bangunan atau Hak Pakai yang dimaksudkan untuk dipecah menjadi beberapa bidang tanah dalam rangka penggunaannya tidak dipergunakan sesuai dengan keadaannya atau sifat dan tujuan haknya sebagaimana dimaksud dalam Pasal 3, apabila tanah tersebut tidak dipecah dalam rangka pengembangannya sesuai dengan rencana kerja yang telah disetujui oleh instansi yang berwenang.
+(2) Jika hanya sebagian dari bidang tanah Hak Guna Bangunan atau Hak Pakai sebagaimana dimaksud pada ayat (1) memenuhi kriteria terlantar, maka hanya bagian bidang tanah tersebut yang dapat dinyatakan terlantar.
