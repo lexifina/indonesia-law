@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Untuk melaksanakan penguasaan termaksud dalam pasal 1 dan mengadakan penyelesaian selanjutnya dari pada benda-benda yang dikuasai itu, didaerah-daerah yang dipandang perlu, oleh Menteri (Muda) Agraria dibentuk suatu Panitia, yang terdiri atas seorang pejabat dari Jawatan Agraria, sebagai Ketua merangkap anggota dan seorang Pamongpraja yang ditunjuk oleh Gubernur/Kepala Daerah Swatantra tingkat I serta Kepala Kantor Pendaftaran Tanah yang bersangkutan masing-masing sebagai anggota.
+(2) Panitia tersebut pada ayat (1) pasal ini (selanjutnya dalam Peraturan Pemerintah ini disebut: Panitia) bekerja atas dasar pedoman-pedoman yang diberikan oleh Menteri (Muda) Agraria.

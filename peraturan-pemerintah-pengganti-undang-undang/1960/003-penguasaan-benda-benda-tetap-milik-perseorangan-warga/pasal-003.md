@@ -1,0 +1,3 @@
+# Pasal 3
+(1) Barangsiapa, dalam hubungan yang bagaimanapun dengan pemiliknya menguasai benda-benda tetap sebagai yang dimaksud dalam pasal 1, didalam waktu 2 bulan sejak mulai berlakunya Peraturan Pemerintah Pengganti Undang-undang ini wajib menyerahkan penguasaan tersebut kepada Panitia setempat dan melaporkan segala sesuatu mengenai benda yang dikuasainya itu serta hubungannya dengan pemiliknya.
+(2) Mereka yang tidak memenuhi kewajiban termaksud dalam ayat (1) pasal ini dianggap tidak mempunyai hubungan yang syah dengan benda yang bersangkutan sejak mulai berlakunya Peraturan Pemerintah Pengganti Undang-undang ini.

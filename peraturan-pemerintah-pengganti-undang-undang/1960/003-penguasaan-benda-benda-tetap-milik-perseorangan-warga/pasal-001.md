@@ -1,0 +1,2 @@
+# Pasal 1
+Semua benda tetap milik perseorangan warga-negara Belanda, yang tidak terkena oleh Undang-undang No. 86 tahun 1958 tentang "Nasionalisasi Perusahaan-perusahaan Belanda" (Lembaran-Negara tahun 1958 No. 162). yang pemiliknya telah meninggalkan wilayah Republik Indonesia, sejak mulai berlakunya Peraturan Pemerintah Pengganti Undang-undang ini dikuasai oleh Pemerintah, dalam hal ini Menteri (Muda) Agraria.
