@@ -1,0 +1,4 @@
+# Pasal 5
+(1) Semua Peraturan Daerah dan Keputusan Kepala Daerah Tingkat II Aceh Besar yang berlaku bagi desa-desa yang sebelum berlakunya Peraturan Pemerintah ini termasuk dalam Kabupaten Daerah Tingkat II Aceh Besar tersebut, sesudah berlakunya Peraturan Pemerintah ini tetap berlaku bagi desa-desa dimaksud sepanjang tidak bertentangan dengan jiwa Peraturan Pemerintah ini.
+(2) Peraturan Daerah dan Keputusan Kepala Daerah sebagaimana dimaksud dalam ayat (1) Pasal ini dapat diubah atau dicabut oleh Peraturan Daerah Kotamadya Daerah Tingkat II Banda Aceh.
+(3) Masalah-masalah yang menyangkut bidang kepegawaian, keuangan, peralatan, kependudukan, penghasilan daerah, dan lain-lainnya yang timbul sebagai akibat perubahan batas-batas wilayah sebagaimana dimaksud dalam Pasal 2 Peraturan Pemerintah ini diselesaikan oleh Gubernur Kepala Daerah Istimewa Aceh atas nama Menteri Dalam Negeri.
