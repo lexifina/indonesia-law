@@ -1,0 +1,7 @@
+# Pasal 3
+(1) Pemegang hak erfpacht yang pada atau setelah mulai berlakunya Undang-undang ini telah menduduki perusahaan kebunnya wajib untuk melakukan segala sesuatu yang perlu untuk memulai atau meneruskan pengusahaan perusahaan kebunnya secara yang layak, menurut ketentuan-ketentuan yang diadakan oleh Menteri Pertanian.
+(2) Oleh Menteri Pertanian ditetapkan batas waktu dalam mana pemegang hak yang belum memenuhi kewajibannya termaksud dalam ayat 1 pasal ini diberi kesempatan untuk memulai pengusahaan perusahaan kebunnya sebagaimana mestinya.
+(3) Di dalam hal pemegang hak-sesudah waktu tersebut dalam ayat 2 pasal ini belum memenuhi kewajibannya termaksud dalam ayat di atas, maka atas pertimbangan Menteri Pertanian hak erfpacht atas tanah perusahaan kebun itu dapat.dibatalkan oleh Menteri Agraria.
+(4) Hak erfpacht yang dimaksud dalam ayat 3 di atas dapat dibatalkan juga di dalam hal, menurut pertimbangan Menteri Pertanian dan Menteri Agraria, sikap dari perbuatan pemegang hak selama waktu tersebut dalam ayat 2 pasal ini menunjukkan, bahwa ia tidak berniat untuk mengusahakan perusahaan kebunnya sebagaimana mestinya.
+(5) Tiap serah pakai hak erfpacht atas tanah perkebunan dapat dibatalkan oleh Menteri Agraria, jika pemegang hak pakai itu menurut pertimbangan Menteri Pertanian tidak melakukan suatu pengusahaan tanah yang layak.
+(6) Yang dimaksud dengan "serah-pakai" di dalam ayat 5 di atas ialah semua perbuatan yang berwujud pemindahan risiko untung rugi pemakaian tanah perkebunan kepada orang lain, kecuali yang berwujud pemindahan hak.

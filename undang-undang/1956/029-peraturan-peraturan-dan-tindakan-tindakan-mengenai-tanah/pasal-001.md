@@ -1,0 +1,2 @@
+# Pasal 1
+Hak-hak erfpacht guna perusahaan kebun (selanjutnya di dalam Undang-undang ini akan disebut: hak-hak erfpacht), yang pada mulai berlakunya Undang-undang ini sudah habis waktunya atau di dalam satu tahun akan habis waktunya, sedang keadaan perusahaannya adalah sedemikian rupa hingga, menurut pertimbangan Menteri Pertanian tidak mungkin diusahakan kembali secara yang layak, tidak akan diperpanjang atau diperbaharui.
