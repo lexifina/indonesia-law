@@ -1,0 +1,3 @@
+# Pasal 25
+(1) Dalam hal ada tahanan yang meninggal dunia karena sakit, maka Kepala RUTAN/Cabang RUTAN atau LAPAS/Cabang LAPAS segera memberitahukan kepada pejabat instansi yang menahan dan keluarga tahanan yang meninggal, kemudian dimintakan surat keterangan kematian dari dokter serta dibuatkan berita acara.
+(2) Apabila penyebab meninggalnya tidak wajar, maka Kepala RUTAN/Cabang RUTAN atau LAPAS/Cabang LAPAS segera melapor kepada kepolisian setempat guna penyelidikan dan penyelesaian visum et repertum dari dokter yang berwenang dan memberitahukan kepada pejabat instansi yang menahan serta keluarga dari tahanan yang meninggal.
