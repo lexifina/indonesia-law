@@ -1,0 +1,13 @@
+# Pembukaan
+Menimbang : bahwa dalam rangka usaha meningkatkan kesejahteraan Anggota Angkatan Bersenjata Republik Indonesia, dipandang perlu mengubah daftar gaji pokok anggota Angkatan Bersenjata Republik Indonesia sebagaimana dimaksud dalam Lampiran Peraturan Pemerintah Nomor 18 Tahun 1977 tentang Peraturan Gaji Anggota Angkatan Bersenjata Republik Indonesia sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 13 Tahun 1983;
+Mengingat : 1. Pasal 5 ayat (2) Undang-Undang Dasar 1945;
+2. Undang-undang Nomor 19 Tabun 1958 tentang Penetapan Undang- undang Darurat Nomor 26 Tahun 1957 tentang Anggota Angkatan Perang berdasarkan Ikatan Dinas Sukarela (Militer Sukarela) (Lembaran Negara Tahun 1957 Nomor 83) sebagai Undang-undang (Lembaran Negara Tahun 1958 Nomor 60, Tambaban Lembaran Negara Nomor 1616);
+3. Undang-undang Nomor 8 Tahun 1974 tentang Pokok-pokok Kepegawaian (Lembaran Negara Tahun 1974 Nomor 55, Tambahan Lembaran Negara Nomor 3041);
+4. Peraturan Pemerintah Nomor 24 Tahun 1973 tentang Kepangkatan Militer/Polisi Dalam Angkatan Bersenjata Republik Indonesia (Lembaran Negara Tahun 1973 Nomor 30, Tambahan Lembaran Negara Nomor 3006);
+MEMUTUSKAN :
+Menetapkan : PERATURAN PEMERINTAH REPUBLIK INDONESIA
+TENTANG PERUBAHAN PERATURAN PEMERINTAH NOMOR
+18 TAHUN 1977 TENTANG PERATURAN GAJI ANGGOTA
+ANGKATAN BERSENJATA REPUBLIK INDONESIA
+SEBAGAIMANA TELAH DIUBAH DENGAN PERATURAN
+PEMERINTAH NOMOR 13 TAHUN 1983.
