@@ -1,0 +1,3 @@
+# Pasal 85
+(1) Setiap orang yang melakukan jual beli organ tubuh dan/atau jaringan tubuh anak dipidana dengan pidana penjara paling lama 15 (lima belas) tahun dan/atau denda paling banyak Rp 300.000.000,00 (tiga ratus juta rupiah).
+(2) Setiap orang yang secara melawan hukum melakukan pengambilan organ tubuh dan/atau jaringan tubuh anak tanpa memperhatikan kesehatan anak, atau penelitian kesehatan yang menggunakan anak sebagai objek penelitian tanpa seizin orang tua atau tidak mengutamakan kepentingan yang terbaik bagi anak, dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun dan/atau denda paling banyak Rp 200.000.000,00 (dua ratus juta rupiah).

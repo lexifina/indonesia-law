@@ -1,0 +1,2 @@
+# Pasal 87
+Setiap orang yang secara melawan hukum merekrut atau memperalat anak untuk kepentingan militer sebagaimana dimaksud dalam Pasal 63 atau penyalahgunaan dalam kegiatan politik atau pelibatan dalam sengketa bersenjata atau pelibatan dalam kerusuhan sosial atau pelibatan dalam peristiwa yang mengandung unsur kekerasan atau pelibatan dalam peperangan sebagaimana dimaksud dalam Pasal 15 dipidana dengan pidana penjara paling lama 5 (lima) tahun dan/atau denda paling banyak Rp 100.000.000,00 (seratus juta rupiah).
