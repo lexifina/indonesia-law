@@ -1,0 +1,2 @@
+# Pasal 46
+Ketentuan-ketentuan sebagaimana dimaksud dalam Bab III Undang-undang ini berlaku pula bagi Dana Pensiun Lembaga Keuangan, kecuali Pasal 5, Pasal 6 ayat (1), Pasal 8 ayat (1), Pasal 10 ayat (1), Pasal 12 ayat (1), Pasal 15, Pasal 16, Pasal 17, Pasal 18 ayat (1) dan ayat (3), Pasal 19, Pasal 22, Pasal 24, Pasal 27 ayat (2), Pasal 29, Pasal 30 ayat (1) huruf a, ayat (2), ayat (3), ayat (4) dan ayat (5), Pasal 32 ayat (3) dan ayat (4), serta Pasal 36 ayat (1) dan ayat (2).
