@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Konvensi mengenai Penghapusan Segala Bentuk Diskriminasi terhadap Wanita (Convention on the Elimination of All Forms of Discrimination Against Women) yang telah disetujui oleh Majelis Umum Perserikatan Bangsa-Bangsa pada tanggal 18 Desember 1979, dengan pensyaratan (reservation) terhadap Pasal 29 ayat (1) tentang penyelesaian perselisihan mengenai penafsiran atau penerapan Konvensi ini, yang salinannya dilampirkan pada Undang-undang ini.
