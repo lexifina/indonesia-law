@@ -1,0 +1,3 @@
+# Pasal 1
+Tergantung pada kebutuhan, segala sesuatu berhubung dengan keadaan hutang Negara pada De Javasche Bank, dapat dikeluarkan, di atas jumlah tersebut dalam Pasal 4, bilyet-bilyet perbendaharaan sebagai jaminan untuk persekot-persekot yang diberikan kepada Negara berdasarkan Pasal 13 Undang-undang De Javasche Bank 1922.
+Dengan cara yang sama seperti dalam ayat 1 termaksud, bilyet-bilyet perbendaharaan dan promes-promes perbendaharaan dapat dikeluarkan sebagai jaminan untuk persekot-persekot yang diberikan kepada Negara qq. kepada Dana Alat-alat Pembayaran Luar Negeri atas dasar Pasal 18 dari ordonansi Alat-alat Pembayaran Luar Negeri 1940 (Lembaran Negara 1940 No. 205).

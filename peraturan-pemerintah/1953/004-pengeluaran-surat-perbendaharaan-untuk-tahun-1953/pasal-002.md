@@ -1,0 +1,3 @@
+# Pasal 2
+1. Menteri Keuangan diberi kuasa untuk, tiap-tiap kali dengan syarat-syarat yang ditetapkannya tersendiri, mengeluarkan bilyet-bilyet perbendaharaan dan promes-promes perbendaharaan, surat-surat perbendaharaan mana dapat dipakai sebagai jaminan oleh Negara terhadap kredit-kredit yang akan dibuka di De Javasche Bank untuk kepentingan pihak ketiga.
+2. Pengeluaran surat-perbendaharaan seperti termaksud dalam ayat yang lalu hanya dapat dilakukan dalam hal-hal dimana jaminan oleh Negara untuk kepentingan pihak ketiga yang bersangkutan telah disetujui dalam anggaran-belanja umum atau anggaran tambahan.
