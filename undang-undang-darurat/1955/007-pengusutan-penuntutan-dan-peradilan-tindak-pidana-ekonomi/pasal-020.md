@@ -1,0 +1,4 @@
+# Pasal 20
+(1) Pegawai-pegawai pengusut pada setiap waktu berhak memasuki setiap tempat yang menurut pendapatnya perlu dimasuki untuk menjalankan tugasnya. Jika perlu pegawai-pegawai itu masuk ke dalam tempat itu dengan bantuan kekuasaan umum.
+(2) Bertentangan dengan kemauan penghuni mereka tidak akan masuk ke dalam sebuah rumah selain untuk mengusut suatu tindak-pidana ekonomi dan disertai oleh seorang komisaris polisi atau oleh walikota, atau atas perintah tertulis dari jaksa.
+(3) Dalam waktu dua kali 24 jam tentang pemasukan rumah itu harus dibuat berita-acara, yang selanjutnya disampaikan kepada jaksa. Dalam berita-acara itu dimuat keterangan mengenai waktu dan maksud pemasukan itu. Pegawai-pegawai termaksud di atas berwenang meminta disertai oleh orang-orang yang akan ditunjuk olehnya; dalam hal itu, maka hal itu disebut dalam berita-acara tersebut.

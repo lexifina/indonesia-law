@@ -1,0 +1,2 @@
+# Pasal 12
+Dalam putusannya hakim menentukan, bahwa uang-jaminan seluruhnya atau sebagian akan menjadi milik Pemerintah, apabila tidak dipenuhi syarat umum bahwa si-tersangka tidak akan melakukan suatu tindak-pidana ekonomi, atau apabila tidak dipenuhi syarat-syarat khusus yang ditentukan oleh hakim. Dalam hal itu pasal-pasal 14b, ayat 2 dan 3, 14c ayat 3, 14d, 14c dan 14f Kitab Undang-undang Hukum Pidana dan pasal-pasal 3, 4 dan 5 "Staatsblad" 1926 No. 251 juncto 486 berlaku sepadan.

@@ -1,0 +1,8 @@
+# Pasal 6
+(1) Barang-siapa melakukan suatu tindak-pidana ekonomi:
+a. dalam hal kejahatan sekadar yang mengenai tindak-pidana ekonomi termasuk dalam pasal 1 sub 1 e dihukum dengan hukuman penjara selama-lamanya enam tahun dan hukuman denda setinggi-tingginya lima ratus ribu rupiah, atau dengan salah satu dari hukuman-pidana itu;
+b. dalam hal kejahatan sekadar yang mengenai tindak-pidana ekonomi termasuk dalam pasal 1 sub 2e dan berdasar sub 3e dihukum dengan hukuman penjara selama-lamanya dua tahun dan hukuman denda setinggi-tingginya seratus ribu rupiah atau dengan salah satu dari hukuman-pidana itu;
+c. dalam hal pelanggaran sekadar yang mengenai tindak-pidana ekonomi tersebut dalam pasal 1 sub 1e dihukum dengan hukuman kurungan selama-lamanya satu tahun dan hukuman denda setinggi-tingginya seratus ribu rupiah, atau dengan salah satu dari hukuman-pidana itu;
+d. dalam hal pelanggaran yang berdasarkan pasal 1 sub 3e dihukum dengan hukuman kurungan selama-lamanya enam bulan dan hukuman denda setinggi-tingginya lima puluh ribu rupiah, atau dengan salah satu dari hukuman-pidana itu.
+(2) Jika harga barang, dengan mana atau mengenai mana tindak-pidana ekonomi itu dilakukan, atau yang diperoleh-baik seluruhnya, maupun sebagian-karena tindak-pidana ekonomi itu, lebih tinggi daripada seperempat bagian hukuman denda tertinggi yang disebut dalam ayat 1 sub a sampai dengan d, hukuman denda itu dapat ditentukan setinggi-tingginya empat kali harga barang itu.
+(3) Lain daripada itu dapat dijatuhkan juga hukuman-hukuman tersebut dalam pasal 7 ayat 1 atau tindakan tata-tertib tersebut dalam pasal 8, dengan tidak mengurangi dalam hal-hal yang memungkinkannya dijatuhkannya tindakan tata-tertib yang ditentukan dalam peraturan lain.

@@ -1,0 +1,2 @@
+# Pasal 32
+Barangsiapa sengaja berbuat atau tidak berbuat sesuatu yang bertentangan dengan suatu hukuman-tambahan sebagai tercantum dalam pasal 7 ayat 1 sub a, b atau e, dengan suatu tindakan tata-tertib seperti tercantum dalam pasal 8, dengan suatu peraturan seperti termaksud dalam pasal 10, atau dengan suatu tindakan tata-tertib sementara, atau menghindari hukuman tambahan, tindakan tata-tertib, peraturan, tindakan tata-tertib sementara seperti tersebut di atas, maka ia melakukan suatu tindak-pidana ekonomi.
