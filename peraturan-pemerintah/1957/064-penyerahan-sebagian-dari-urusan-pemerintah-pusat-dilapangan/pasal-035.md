@@ -1,0 +1,6 @@
+# Pasal 35
+(1) Dengan tidak mengurangi hak untuk mengangkat pegawai Daerah termaksud dalam Pasal 53 Undang-undang No. 1 tahun 1957, maka untuk menyelenggarakan hal-hal yang termasuk urusan rumah tangga Daerah, dengan keputusan Menteri Pertanian kepada Daerah diperbantukan pegawai-pegawai Negara, yang kini dalam wilayah Daerah yang bersangkutan diserahi urusan perikanan laut, kehutanan atau karet rakyat.
+(2) Dengan peraturan Menteri Pertanian ditetapkan lebih lanjut kedudukan pegawai Negara yang diperbantukan kepada Daerah termaksud dalam ayat (1) dengan tidak mengurangi peraturan yang berlaku tentang kedudukan pegawai-pegawai Negara.
+(3) Penempatan dan pemindahan pegawai yang diperbantukan kepada Daerah yang dilakukan di dalam lingkungan masing-masing Daerah termaksud dalam ayat (1), diselenggarakan oleh Dewan Pemerintah Daerah yang bersangkutan dengan memberitahukan hal itu kepada Menteri Pertanian.
+(4) Pemindahan pegawai yang diperbantukan kepada Daerah dari sesuatu Daerah kepada daerah lain, diselenggarakan oleh Menteri Pertanian, setelah mendengar pertimbangan Dewan-dewan Pemerintah Daerah yang bersangkutan.
+(5) Penetapan dan kenaikan pangkat dan gaji dari pegawai yang diperbantukan itu, diselenggarakan oleh atau atas nama Menteri Pertanian, dengan memperhatikan pertimbangan Dewan Pemerintah Daerah yang berkepentingan.

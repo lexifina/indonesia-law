@@ -1,0 +1,2 @@
+# Pasal 21
+Pemerintah Daerah diserahi urusan melaksanakan percobaan-percobaan berdasarkan hasil-hasil penyelidikan ilmiah tersebut dan penyelidikan-penyelidikan perusahaan dan cultuur (bedrijfs dan cultuuranalyses) dalam lapangan karet rakyat menurut petunjuk-petunjuk yang ditetapkan oleh Menteri Pertanian, termasuk juga pelaksanaan, penyelenggaraan dan eksploitasi dari perusahaan-perusahaan percobaan dalam lapangan karet rakyat.
