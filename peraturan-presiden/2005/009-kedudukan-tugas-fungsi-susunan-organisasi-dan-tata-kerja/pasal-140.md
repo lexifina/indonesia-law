@@ -1,0 +1,2 @@
+# Pasal 140
+Kementerian Negara Riset dan Teknologi di samping menyelenggarakan fungsi sebagaimana dimaksud dalam Pasal 93, juga menyelenggarakan fungsi pengelolaan dan pengembangan ilmu pengetahuan dan teknologi (Puspitek), biologi molekul nasional (Eijkman), peragaan ilmu pengetahuan dan teknologi nasional (Ppiptek), agroteknologi terpadu (Agrotechno-park), bioteknologi terpadu (Bio island), dan pertumbuhan usaha dan industri berbasis teknologi (Business techno centre), yang dalam pengelolaannya dapat berbentuk Unit Pelaksana Teknis.
