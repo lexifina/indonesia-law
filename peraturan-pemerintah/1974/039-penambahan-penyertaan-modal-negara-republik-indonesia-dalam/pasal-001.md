@@ -1,0 +1,3 @@
+# Pasal 1
+(1) Memisahkan kekayaan Negara yang ada pada dan yang tertanam dalam Perkebunan Kelapa Beji yang terletak di Jepara (Jawa Tengah) yang pada saat ini berada dibawah penguasaan, pengurusan, dan pengelolaan Departemen Pertanian, untuk dipergunakan sebagai penambahan penyertaan Negara dalam modal saham Perusahaan Perseroan (PERSERO) PT. Perkebunan XVIII, yang didirikan di Semarang dengan Akte Notaris Gustaaf Hoemala Soangkoepon Loemban Tobing SH. Nomor 98 tertanggal 31 Juli 1973.
+(2) Nilai kekayaan Negara yang dipisahkan termaksud dalam ayat (1) pasal ini ditetapkan oleh Menteri Keuangan.
