@@ -1,0 +1,3 @@
+# Pasal 3
+(1) Apabila setelah dinyatakan keadaan darurat atau keadaan perang di suatu bagian wilayah Indonesia kenyataan sedemikian rupa, sehingga tidak ada lagi perlunya untuk melanjutkan salah satu daripada keadaan itu, akan tetapi tidak ada perhubungan tilpon, tilgram, radio atau dengan cara apapun juga antara bagian itu dengan Pemerintah Pusat, maka penghapusan keadaan itu dilakukan atas nama Presiden menurut prosedur serupa yang ditetapkan pada ayat (1) dan ayat (2) Pasal 2.
+(2) Kepala Daerah atau Komandan Militer yang menghapuskan suatu keadaan bahaya menurut ayat (1) pasal ini, pada kesempatan pertama ada perhubungan dengan Pusat memberitahukan hal ini kepada Dewan Menteri, dengan menyampaikan laporan serta turunan keputusan yang bersangkutan.

@@ -1,0 +1,4 @@
+# Pasal 30
+(1) Selama keadaan perang berlangsung, pasal-pasal dalam bab ini berlaku untuk seluruh wilayah atau bagian wilayah Indonesia yang dinyatakan dalam keadaan perang.
+(2) Apabila keadaan perang dihapuskan dan disusul dengan pernyataan keadaan darurat, maka pada saat penghapusan ini, peraturan-peraturan yang telah dikeluarkan dan tindakan-tindakan yang telah diambil berdasarkan peraturan-peraturan dalam bab ini oleh penguasa-penguasa dalam rangka tingkatan keadaan perang yang tersebut dalam pasal 7 ayat 2, tidak lagi berlaku dengan sendirinya menurut hukum, kecuali yang tersebut dalam ayat 3 pasal ini.
+(3) Dimana perlu, penguasa termasuk dalam ayat 2 pasal ini dapat mempertahankan sebagian atau seluruh dari peraturan-peraturan serta tindakan-tindakan yang diadakan menurut bab ini, dengan ketentuan, bahwa peraturan-peraturan dan tindakan-tindakan itu hanya berlaku selama-lamanya tiga bulan sesudah saat penghapusan keadaan perang.

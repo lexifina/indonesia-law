@@ -1,0 +1,2 @@
+# Pasal 49
+Barangsiapa tidak menuruti perintah Penguasa Darurat atau penguasa keadaan perang berdasarkan Undang-undang ini atau peraturan-peraturan penguasa-penguasa tersebut, dapat dihukum dengan hukuman kurungan selama-lamanya satu tahun atau denda setinggi-tingginya sepuluh ribu rupiah, apabila tindak-pidana itu tidak diancam dengan hukuman yang lebih berat lagi dalam atau berdasarkan Undang-undang ini.

@@ -1,0 +1,2 @@
+# Pasal 48
+Barangsiapa melanggar peraturan-peraturan yang dikeluarkan dan diumumkan oleh Penguasa Darurat atau penguasa keadaan perang berdasarkan pasal 19, pasal 21 ayat 1, pasal 27, pasal 28 angka 1, 2, 5 dan 6, pasal 32, pasal 33, pasal 35 ayat 1, pasal 36 ayat 1, pasal 37 ayat 1 dan pasal 40 angka 2 dan 3 Undang-undang ini, dihukum dengan hukuman kurungan selama-lamanya satu tahun atau denda setinggi-tingginya sepuluh ribu rupiah.

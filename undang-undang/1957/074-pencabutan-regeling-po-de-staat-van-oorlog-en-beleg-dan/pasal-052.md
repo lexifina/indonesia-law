@@ -1,0 +1,2 @@
+# Pasal 52
+Barangsiapa tidak menaati suatu syarat yang ditentukan oleh Penguasa darurat atau penguasa keadaan perang berhubung dengan pembebasan terhadap suatu peraturan yang diberikan oleh penguasa itu, dihukum dengan hukuman kurungan selama-lamanya tiga bulan atau denda setinggi-tingginya seribu rupiah, apabila tindak-pidana itu tidak tidak diancam dengan hukuman yang lebih berat lagi dalam atau berdasarkan Undang-undang ini.

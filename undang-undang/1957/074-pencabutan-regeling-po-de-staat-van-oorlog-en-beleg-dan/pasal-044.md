@@ -1,0 +1,2 @@
+# Pasal 44
+Pemberian kekuasaan yang dimaksudkan dalam pasal 43 ayat 2 dan 3 tidak perlu apabila keadaan sungguh-sungguh memaksa, akan tetapi dalam waktu enam kali duapuluh empat jam setelah pengumuman peraturan penguasa keadaan perang atau setelah pemberian pembebasan pada Undang- undang oleh penguasa keadaan perang atau setelah perhubungan dengan Pemerintah Pusat dapat diadakan lagi, pengesahan harus diminta dari Dewan Menteri.

@@ -1,0 +1,5 @@
+# Pasal 45
+(1) Dengan memperluas ketentuan seperti yang tersebut dalam Kitab Undang-undang Hukum Perdata (Burgerlijk Wetboek) pasal 948 ayat 2, maka pada tempat-tempat dimana dalam lingkungan enam kilo-meter tidak terdapat seseorang yang berhak untuk melakukan pekerjaan notaris, atau tidak dapat diminta pertolongan dari kementerian dari orang-orang yang berhak melakukan pekerjaan notaris itu karena terputusnya lalu-lintas, atau karena orang-orang itu tidak ada, tidak sempat atau berhalangan, maka kehendak terakhir dapat dinyatakan dan dibuat di hadapan tiap-tiap penjabat umum dan tiap-tiap perwira Angkatan Perang, dengan disaksiksan oleh dua orang.
+(2) Terhadap kehendak terakhir ini berlaku pasal-pasal 949, 950 ayat 2 dan pasal 953 Kitab Undang-undang Hukum Perdata.
+(3) Di tempat-tempat yang dimaksudkan dalam ayat pertama pasal ini, dapat juga dibuat kehendak terakhir dengan surat akte di bawah tangan, asal saja surat ini seluruhnya ditulis, diberi tanggal dan ditanda tangani oleh yang meninggalkan waris.
+(4) Terhadap kehendak terakhir ini berlaku pasal 952 dan 953 Kitab Undang-undang Hukum Perdata.

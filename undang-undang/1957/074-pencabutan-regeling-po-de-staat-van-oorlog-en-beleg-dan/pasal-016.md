@@ -1,0 +1,2 @@
+# Pasal 16
+Apabila Penguasa Darurat berhak menurut undang-undang ini menyimpang dari sesuatu peraturan perundang-undangan pusat, maka ia juga berhak menjimpang dari peraturan pelaksanaannya dan ia berhak pula untuk menyatakan sebagian atau seluruh peraturan itu dan peraturan pelaksanaannya tidak berlaku buat sementara waktu, pun berhak untuk memberi kebebasan terhadap peraturan-peraturan perundang-undangan pusat itu dan peraturan-peratutran pelaksanaannya.

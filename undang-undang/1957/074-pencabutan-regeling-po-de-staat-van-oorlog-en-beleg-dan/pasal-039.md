@@ -1,0 +1,14 @@
+# Pasal 39
+(1) Penguasa keadaan perang berhak dengan surat keputusan menunjuk bagi orang terhadap siapa terdapat petunjuk-petunjuk bahwa ia akan mengganggu keamanan, suatu tempat tertentu sebagai tempat berdiam untuk sementara dan membawanya ke situ.
+(2) Salinan surat keputusan dan berita-acara pemeriksaan yang bersangkutan dalam waktu tiga kali dua puluh empat jam harus dikirimkan kepada Dewan Menteri, Jaksa Agung, Ketua Pengadilan Tinggi, Jaksa pada Pengadilan dari tempat tinggal orang yang diperlakukan menurut ayat 1 pasal ini dan kepada orang itu sendiri.
+(3) Apabila pemberitahuan tentang alasan-alasan perlakuan tersebut dianggap bertentangan dengan kepentingan Negara, maka alasan-alasan itu tidak disebutkan dalam salinan-salinan surat keputusan dan berita-acara pemeriksaan yang dikirimkan kepadanya.
+(4) Terhadap perlakuan tersebut dapat diajukan keberatan oleh yang bersangkutan kepada Ketua Pengadilan Tinggi yang dimaksudkan dalam ayat 2.
+Ketua Pengadilan Tinggi diwajibkan melakukan pemeriksaan terhadap keberatan itu, selambat-lambatnya dalam waktu satu bulan setelah diterimanya keberatan tersebut.
+Ketua Pengadilan Tinggi berhak juga, walaupun tidak diajukan surat keberatan, mengajukan permohonan kepada Dewan Menteri, supaya diberi kesempatan untuk melakukan pemeriksaan terhadap perlakuan seseorang sebagai yang dimaksud dalam ayat 1 pasal ini.
+Apabila dilakukan pemeriksaan oleh Ketua Pengadilan Tinggi, maka Dewan Menteri berhak menetapkan, bahwa pemeriksaan itu dilakukan dalam sidang tertutup.
+(5) Apabila terhadap sesuatu perlakuan termaksud di atas diajukan surat keberatan, maka Ketua Pengadilan Tinggi selekas-lekasnya memberitahukan pendapatnya tentang hal itu kepada yang diperlakukan itu dan kepada Dewan Menteri. Setelah menerima pendapat Ketua Pengadilan Tinggi maka Dewan Mentri selekas-lekasnya mengambil putusan atas surat keberatan itu.
+(6) Ketua Pengadilan Tinggi senantiasa berhak memberitahukan pendapatnya kepada Dewan Menteri tentang sesuatu perlakuan yang diberitahukan kepadanya menurut ayat 2.
+(7) Jika suatu tempat ditetapkan sebagai tempat berdiam, maka orang-orang yang bersangkutan dapat ditempatkan dalam pengawasan istimewa serta mereka harus tunduk pada peraturan-peraturan dari penjabat yang ditetapkan oleh penguasa keadaan perang berdasarkan petunjuk penguasa keadaan perang.
+(8) Tempat-tempat yang ditunjuk sebagai tempat berdiam berdasarkan ayat 1 pasal ini ada di bawah pengasawan Kementerian Kehakiman.
+(9) Peraturan Pemerintah mengatur hal-hal mengenai pemeliharaan barang-barang kepunyaan orang yang diperlakukan menurut pasal ini dan juga mengenai kepentingan-kepentingan lainnya.
+(10) Tiap-tiap bulan harus disampaikan oleh penguasa keadaan perang laporan kepada Dewan Menteri apa sebab perlakuan yang dimaksud dalam pasal ini dilanjutkan.

@@ -1,0 +1,2 @@
+# Pasal 42
+Penguasa keadaan perang berhak menyimpang dari peraturan-peraturan tentang hal-hal yang kini diatur dalam "De Hinderor-donnantie", "Het Stoomroglement", "Het Veiligheidsreglement", "Het Reedenrcglement 1925", "De., Petroleumoplagordonnantie", "De Loodsdienstordonnantie", "De Reisrkgeling 1918-1924" seperti diubah dan ditambah oleh "Herziene Reisregeling 1933" dan "Het Toelatingsbesluit".
