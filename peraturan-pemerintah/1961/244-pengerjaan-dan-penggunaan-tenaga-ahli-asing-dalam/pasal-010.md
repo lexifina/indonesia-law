@@ -1,0 +1,2 @@
+# Pasal 10
+Jika pelanggaran termaksud dalam pasal 9 dilakukan oleh suatu badan hukum, suatu perseroan, suatu perserikatan orang yang yang lainnya atau suatu yayasan, maka tuntutan pidana dilakukan dan pidana serta tindakan tata tertib dijatuhkan, baik terhadap badan hukum, perseroan, perserikatan atau yayasan itu, baik terhadap mereka yang memberi perintah melakukan tindakan itu atau yang bertindak sebagai pimpinan dalam perbuatan atau kelalaian itu, maupun terhadap kedua-duanya.
