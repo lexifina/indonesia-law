@@ -1,0 +1,3 @@
+# Pasal 11
+(1) Kontraktor wajib mengajukan permohonan penggunaan dan penempatan tenaga kerja kepada PERTAMINA untuk mendapatkan persetujuannya.
+(2) Dalam hal tenaga kerja sebagaimana dimaksud dalam ayat (1) merupakan tenaga kerja asing, Kontraktor lebih dahulu wajib memperoleh persetujuan dari Menteri. Pasal 12…
