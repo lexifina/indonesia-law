@@ -1,0 +1,5 @@
+# Pembukaan
+Menimbang: a. bahwa dalam rangka lebih mempercepat peningkatan dan perluasan kegiatan ekonomi dan pembangunan nasional pada umumnya, diperlukan langkah-langkah untuk lebih mengembangkan iklim usaha yang semakin mantap dan lebih manjamin kelangsungan penanaman modal asing; b.bahwa untuk maksud tersebut, dipandang perlu menyempurnakan kembali ketentuan pemilikan saham dalam perusahaan yang didirikan dalam rangka penanaman modal asing sebagaimana diatur dalam Peraturan Pemerintah Nomor 50 Tahun 1993;
+Mengingat: 1. Pasal 5 ayat (2) Undang Undang Dasar 1945; 2.Undang-undang Nomor 1 Tahun 1967 tentang Penanaman Modal Asing (Lembaran Negara Tahun 1967 Nomor 1, Tambahan Lembaran Negara Nomor 2818) sebagaimana telah diubah dengan Undang-undang Nomor 11 Tahun 1970 (Lembaran Negara Tahun 1970 Nomor 46, Tambahan Lembaran Negara Nomor 2943);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH REPUBLIK INDONESIA TENTANG PEMILIKAN SAHAM DALAM PERUSAHAAN YANG DIDIRIKAN DALAM RANGKA PENANAMAN MODAL ASING.
