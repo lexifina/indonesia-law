@@ -1,0 +1,4 @@
+# Pasal 124
+(1) Kepala Daerah dan/atau Wakil Kepala Daerah diberhentikan sementara oleh Presiden tanpa melalui usulan DPRD, apabila dinyatakan melakukan tindak pidana kejahatan yang diancam dengan pidana penjara paling singkat 5 (lima) tahun atau lebih berdasarkan putusan pengadilan.
+(2) Presiden memproses pemberhentian sementara sebagaimana dimaksud pada ayat (1), berdasarkan putusan Pengadilan Negeri yang menyatakan Gubernur dan/atau Wakil Gubernur terbukti melakukan tindak pidana kejahatan melalui usulan dari Menteri Dalam Negeri.
+(3) Menteri Dalam Negeri memproses pemberhentian sementara sebagaimana dimaksud pada ayat (1), berdasarkan putusan Pengadilan Negeri yang menyatakan Bupati dan/atau Wakil Bupati atau Walikota dan/atau Wakil Walikota terbukti melakukan tindak pidana kejahatan, melalui usulan dari Gubernur.
