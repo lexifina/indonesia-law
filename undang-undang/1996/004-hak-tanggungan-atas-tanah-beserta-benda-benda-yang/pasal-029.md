@@ -1,0 +1,2 @@
+# Pasal 29
+Dengan berlakunya Undang-undang ini, ketentuan mengenai Credietverband sebagaimana tersebut dalam Staatsblad 1908-542 jo. Staatsblad 1909-586 dan Staatsblad 1909-584 sebagai yang telah diubah dengan Staatsblad 1937-190 jo. Staatsblad 1937-191 dan ketentuan mengenai Hypotheek sebagaimana tersebut dalam Buku II Kitab Undang-undang Hukum Perdata Indonesia sepanjang mengenai pembebanan Hak Tanggungan pada hak atas tanah beserta benda-benda yang berkaitan dengan tanah dinyatakan tidak berlaku lagi.
