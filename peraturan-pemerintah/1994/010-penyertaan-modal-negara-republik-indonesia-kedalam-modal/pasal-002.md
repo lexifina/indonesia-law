@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penambahan penyertaan modal Negara sebagaimana dimaksud dalam Pasal 1 berupa uang tunai yang telah disetorkan kepada Perusahaan Perseroan (PERSERO) PT. Rajawali Nusantara Indonesia dan telah diinvestasikan untuk membeli saham-saham PT. Pabrik Gula Tjandi Sidoardjo, pembiayaan Proyek Pengembangan Lingkungan Kuningan (PPLK) di Jakarta dan pembayaran ganti rugi tanah di Jalan Pondok Gede, Kelurahan Pinang Ranti, Kecamatan Makasar - Jakarta Timur.
+(2) Nilai penambahan penyertaan modal Negara Republik Indonesia ke dalam modal saham Perusahaan Perseroan (PERSERO) PT. Rajawali Nusantara Indonesia sebagaimana dimaksud dalam ayat (1) adalah sebesar Rp. 46.280.000.000,- (empat puluh enam milyar dua ratus delapan puluh juta rupiah).
