@@ -1,0 +1,2 @@
+# Pasal 3
+Pelaksanaan penyertaan modal Negara ke dalam modal saham Perusahaan Perseroan (PERSERO) PT Merpati Nusantara Airlines sebagaimana dimaksud dalam Pasal 1 dilakukan menurut ketentuan Undang-undang Nomor 1 Tahun 1995, dengan memperhatikan ketentuan-ketentuan yang tercantum dalam Peraturan Pemerintah Nomor 12 Tahun 1998 dan Peraturan Pemerintah Nomor 50 Tahun 1998, serta ketentuan peraturan perundang-undang lainnya yang berlaku.
