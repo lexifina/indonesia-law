@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Convention on Psychotropic Substances 1971 (Konvensi Psikotropika 1971) dengan Reservation (Pensyaratan) terhadap Pasal 31 ayat (2), yang bunyi lengkap Persyaratan itu dalam bahasa Inggeris dan terjemahannya dalam bahasa Indonesia, serta salinan naskah asli Convention on Psychotropic Substances 1971 (Konvensi Psikotropika 1971) dalam bahasa Inggeris serta terjemahannya dalam bahasa Indonesia sebagaimana terlampir, merupakan bagian yang tidak terpisahkan dari Undang-undang ini.
