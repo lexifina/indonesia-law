@@ -1,0 +1,2 @@
+# Pasal 72
+Prajurit siswa Angkatan Bersenjata Republik Indonesia yang diberhentikan dengan hormat dari pendidikan pertama, menerima pesangon yang diterimakan sekaligus sebesar gaji dengan dasar perhitungan dari gaji pokok permulaan Prajurit Karier untuk suatu pangkat yang akan ditetapkan bagi seseorang prajurit siswa yang lulus pendidikan pertama dikalikan dengan jumlah tahun masa pendidikan pertama.
