@@ -1,0 +1,5 @@
+# Pasal I
+Beberapa ketentuan dalam Peraturan Pemerintah Nomor 58 Tahun 1998 tentang Tarif atas Jenis Penerimaan Negara Bukan Pajak yang berlaku pada Departemen Pertambangan dan Energi di Bidang Pertambangan Umum (Lembaran Negara Republik Indonesia Tahun 1998 Nomor 93, Tambahan Lembaran Negara Nomor 3766) diubah, yaitu sebagai berikut:
+1. Mengubah …
+1. Mengubah tarif atas Penerimaan Negara Bukan Pajak yang berlaku pada Departemen Pertambangan dan Energi di Bidang Pertambangan Umum yang tercantum dalam Lampiran Peraturan Pemerintah Nomor 58 Tahun 1998 tentang Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Departemen Pertambangan dan Energi di Bidang Pertambangan Umum menjadi sebagaimana ditetapkan dalam Lampiran Peraturan Pemerintah ini.
+2. Ketentuan Pasal 2 diubah, sehingga seluruhnya menjadi berbunyi sebagai berikut: “Pasal 2 Jumlah Penerimaan Negara Bukan Pajak yang terutang atas jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam angka 1 dihitung dengan cara tarif dikalikan jumlah satuan dikalikan harga jual".
