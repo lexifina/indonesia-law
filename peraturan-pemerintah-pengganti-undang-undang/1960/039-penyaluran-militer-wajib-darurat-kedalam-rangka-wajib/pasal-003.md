@@ -1,0 +1,3 @@
+# Pasal 3
+Militer Wajib Darurat yang telah menyelesaikan pendidikan pertama dengan atau tidak dengan disertai dinas wajib dan telah dikembalikan kemasyarakat dengan disertai pengangkatan sebagai Prajurit Wajib
+Militer Darurat/Bintara Wajib Militer Darurat/ Perwira Cadangan Darurat, dianggap sebagai Militer Wajib menurut ketentuan dalam Undang-undang Wajib Militer yang telah menyelesaikan pendidikan dan dinas pertama seperti dimaksud dalam pasal 28 ayat (1) huruf a Undang-undang Wajib Militer: mereka itu dianggap sebagai Prajurit Wajib Militer/Bintara Wajib Militer/Perwira Cadangan sejak pengangkatannya dan yang selanjutnya berada dalam keadaan diluar dinas
