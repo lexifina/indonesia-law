@@ -1,0 +1,2 @@
+# Pasal 68
+Pada saat Undang-undang ini berlaku, terhadap Pemegang Kuasa Usaha Ketenagalistrikan (PKUK) sebagaimana dimaksud dalam Undang-undang Nomor 15 Tahun 1985 tentang Ketenagalistrikan dianggap telah memiliki izin yang terintegrasi secara vertikal yang meliputi pembangkitan, transmisi, distribusi, dan penjualan tenaga listrik dengan tetap melaksanakan tugas dan kewajiban penyediaan tenaga listrik untuk kepentingan umum sampai dengan dikeluar-kannya Izin Usaha Penyediaan Tenaga Listrik berdasarkan Undang-undang ini.
