@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penambahan penyertaan modal Negara Republik Indonesia sebagai-mana dimaksud dalam Pasal 1 berupa tanah, gedung, kendaraan bermotor dan inventaris sesuai tercantum dalam Lampiran Peraturan Pemerintah ini yang dananya berasal dari Anggaran Belanja Departemen Pariwisata, Pos dan Telekomunikasi untuk tahun anggaran 1993/1994 dan tahun anggaran 1994/1995 yang pada saat ini digunakan oleh Perusahaan Perseroan (PERSERO) PT Pos Indonesia.
+(2) Nilai penambahan penyertaan modal Negara Republik Indonesia ke dalam modal saham Perusahaan Perseroan (PERSERO) PT Pos Indonesia sebagaimana dimaksud dalam ayat (1) sebesar Rp 61.781.805.884,00 (enam puluh satu miliar tujuh ratus delapan puluh puluh satu juta delapan ratus lima ribu delapan ratus delapan puluh empat rupiah).
