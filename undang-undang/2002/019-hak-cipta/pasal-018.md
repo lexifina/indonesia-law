@@ -1,0 +1,3 @@
+# Pasal 18
+(1) Pengumuman suatu Ciptaan yang diselenggarakan oleh Pemerintah untuk kepentingan nasional melalui radio, televisi dan/atau sarana lain dapat dilakukan dengan tidak meminta izin kepada Pemegang Hak Cipta dengan ketentuan tidak merugikan kepentingan yang wajar dari Pemegang Hak Cipta, dan kepada Pemegang Hak Cipta diberikan imbalan yang layak.
+(2) Lembaga Penyiaran yang mengumumkan Ciptaan sebagaimana dimaksud pada ayat (1) berwenang mengabadikan Ciptaan itu semata-mata untuk Lembaga Penyiaran itu sendiri dengan ketentuan bahwa untuk penyiaran selanjutnya, Lembaga Penyiaran tersebut harus memberikan imbalan yang layak kepada Pemegang Hak Cipta yang bersangkutan.
