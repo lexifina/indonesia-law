@@ -1,0 +1,15 @@
+# Pembukaan
+Menimbang: a. bahwa sistem pemerintahan Negara Kesatuan Republik Indonesia menurut Undang-Undang Dasar 1945 memberikan keleluasaan kepada Daerah untuk menyelenggarakan Otonomi Daerah;
+b. bahwa dalam penyelenggaraan Otonomi Daerah, dipandang perlu untuk lebih menekankan pada prinsip-prinsip demokrasi, peran serta masyarakat, pemerataan dan keadilan, serta memperhatikan potensi dan keanekaragaman Daerah;
+c. bahwa dalam menghadapi perkembangan keadaan, baik di dalam maupun di luar negeri, serta tantangan persaingan global, dipandang perlu menyelenggarakan Otonomi Daerah dengan memberikan kewenangan yang luas, nyata, dan bertanggungjawab kepada daerah secara proporsional, yang diwujudkan dengan pengaturan, pembagian, dan pemanfaatan sumber daya nasional, serta perimbangan keuangan Pusat dan Daerah, sesuai dengan prinsip-prinsip demokrasi, peran serta masyarakat, pemerataan, dan keadilan, serta potensi dan keanekaragaman Daerah, yang dilaksanakan dalam kerangka Negara Kesatuan Republik Indonesia;
+d. bahwa Undang-undang Nomor 5 Tahun 1974 tentang Pokok-pokok Pemerintahan di Daerah (Lembaran Negara Tahun 1974 Nomor 38, Tambahan Lembaran Negara Nomor 3037) tidak sesuai lagi dengan prinsip penyelenggaraan Otonomi Daerah dan perkembangan keadaan, sehingga perlu diganti;
+e. bahwa Undang-undang Nomor 5 Tahun 1979 tentang Pemerintahan Desa (Lembaran Negara Tahun 1979 Nomor 56, Tambahan Lembaran Negara Nomor 3153) yang menyeragamkan nama, bentuk, susunan, dan kedudukan pemerintahan Desa, tidak sesuai dengan jiwa Undang-Undang Dasar 1945 dan perlunya mengakui serta menghormati hak asal-usul Daerah yang bersifat istimewa sehingga perlu diganti;
+f. bahwa berhubung dengan itu, perlu ditetapkan Undang-undang mengenai Pemerintahan Daerah untuk mengganti Undang-undang Nomor 5 Tahun 1974 tentang Pokok-pokok Pemerintahan Di Daerah dan Undang-undang Nomor 5 Tahun 1979 tentang Pemerintahan Desa.
+Mengingat: 1. Pasal 1 ayat (1), Pasal 5 ayat (1), Pasal 18 dan Pasal 20 ayat (1) Undang-Undang Dasar 1945;
+2. Ketetapan Majelis Permusyawaratan Rakyat Republik Indonesia Nomor X/MPR/1998 tentang Pokok-pokok Reformasi Pembangunan Dalam Rangka Penyelamatan dan Normalisasi Kehidupan Nasional sebagai Haluan Negara;
+3. Ketetapan Majelis Permusyawaratan Rakyat Republik Indonesia Nomor XI/MPR/1998 tentang Penyelenggara Negara Yang Bersih dan Bebas Korupsi, Kolusi, dan Nepotisme;
+4. Ketetapan Majelis Permusyawaratan Rakyat Republik Indonesia Nomor XV/MPR/1998 tentang Penyelenggaraan Otonomi Daerah, Pengaturan, Pembagian dan Pemanfaatan Sumber Daya Nasional yang Berkeadilan, serta Perimbangan Keuangan Pusat dan Daerah dalam Kerangka Negara Kesatuan Republik Indonesia;
+5. Undang-undang Nomor 4 Tahun 1999 tentang Susunan dan Kedudukan Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, dan Dewan Perwakilan Rakyat Daerah (Lembaran Negara Tahun 1999 Nomor 24, Tambahan Lembaran Negara Nomor 3811).
+Dengan persetujuan DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA
+MEMUTUSKAN:
+Menetapkan: UNDANG-UNDANG TENTANG PEMERINTAHAN DAERAH.

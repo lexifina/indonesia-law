@@ -1,0 +1,4 @@
+# Pasal 52
+(1) Kepala Daerah yang diduga melakukan makar dan/atau perbuatan lain yang dapat memecah belah Negara Kesatuan Republik Indonesia diberhentikan untuk sementara dari jabatannya oleh Presiden tanpa melalui Keputusan DPRD.
+(2) Kepala Daerah yang terbukti melakukan makar dan perbuatan yang dapat memecah belah Negara Kesatuan Republik Indonesia yang dinyatakan dengan keputusan pengadilan yang telah memperoleh kekuatan hukum yang tetap diberhentikan dari jabatannya oleh Presiden, tanpa persetujuan DPRD.
+(3) Kepala Daerah yang setelah melalui proses peradilan ternyata tidak terbukti melakukan makar dan perbuatan yang dapat memecah belah Negara Kesatuan Republik Indonesia, sebagaimana dimaksud pada ayat (1), diaktifkan kembali dan direhabilitasi selaku Kepala Daerah sampai akhir masa jabatannya.

@@ -1,0 +1,2 @@
+# Pasal 128
+Gubernur Kepala Daerah Tingkat I, Wakil Gubernur Kepala Daerah Tingkat I, Bupati Kepala Daerah Tingkat II, Walikotamadya Kepala Daerah Tingkat II, Wakil Bupati Kepala Daerah Tingkat II, Wakil Walikotamadya Kepala Daerah Tingkat II, Bupati, Walikotamadya, Walikota, Camat, Lurah, dan Kepala Desa beserta perangkatnya yang ada, sebagaimana dimaksud dalam Undang-undang Nomor 5 Tahun 1974 dan Undang-undang Nomor 5 Tahun 1979, pada saat mulai berlakunya undang-undang ini tetap menjalankan tugasnya, kecuali ditentukan lain berdasarkan undang-undang ini.
