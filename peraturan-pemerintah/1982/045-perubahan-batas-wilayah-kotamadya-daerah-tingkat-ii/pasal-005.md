@@ -1,0 +1,4 @@
+# Pasal 5
+(1) Semua Peraturan Daerah dan Keputusan Kepala Daerah Tingkat II Probolinggo yang berlaku bagi desa-desa yang sebelum berlakunya Peraturan Pemerintah ini termasuk dalam Kabupaten Daerah Tingkat II Probolinggo tersebut, sesudah berlakunya Peraturan Pemerintah ini tetap berlaku bagi desa-desa dimaksud, sepanjang tidak bertentangan dengan jiwa Peraturan Pemerintah ini.
+(2) Peraturan Daerah dan Keputusan Kepala Daerah sebagaimana dimaksud dalam ayat (1) pasal ini dapat diubah atau dicabut oleh Peraturan Daerah Kotamadya Daerah Tingkat II Probolinggo.
+(3) Masalah yang menyangkut bidang kepegawaian, keuangan, peralatan, kependudukan, penghasilan daerah, dan lain-lain yang timbul sebagai akibat perubahan batas-batas wilayah sebagaimana dimaksud dalam Pasal 2 Peraturan Pemerintah ini diselesaikan oleh Gubernur-Kepala Daerah Tingkat I Jawa Timur atas nama Menteri Dalam Negeri.
