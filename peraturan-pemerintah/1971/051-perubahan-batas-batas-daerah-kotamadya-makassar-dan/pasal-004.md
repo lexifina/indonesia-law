@@ -1,0 +1,3 @@
+# Pasal 4
+(1) Semua Peraturan Daerah dan Keputusan-keputusan Pemerintah Daerah Kabupaten-kabupaten Gowa, Maros dan Pangkajene dan Kepulauan yang berlaku bagi Desa-desa yang sebelum berlakunya Peraturan Pemerintah ini termasuk dalam daerah Kabupaten-kabupaten tersebut, sesudah berlakunya Peraturan Pemerintah ini terus berlaku bagi Desa-desa dimaksud, dan dapat diubah atau dicabut oleh Pemerintah Daerah Kotamadya Ujung Pandang.
+(2) Masalah-masalah yang menyangkut bidang kepegawaian, keuangan, materiil dan lain-lain yang timbul sebagai akibat perubahan batas Daerah-daerah dimaksud dalam Pasal 2 Peraturan Pemerintah ini diselesaikan oleh Gubernur Kepala Daerah Propinsi Sulawesi Selatan atas nama Menteri Dalam Negeri.
