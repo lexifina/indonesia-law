@@ -1,0 +1,3 @@
+# Pasal 20
+Peran serta masyarakat dalam pengendalian pemanfaatan ruang di wilayah Kabupaten/Kotamadya Daerah Tingkat II dapat berbentuk:
+a. pengawasan terhadap pemanfaatan ruang kawasan diwilayah Kabupaten/Kotamadya Daerah Tingkat II, termasuk pemberian informasi atau laporan pelaksanaan pemanfaatan ruang kawasan; dan atau b. bantuan pemikiran atau petimbangan untuk penertiban dalam kegiatan pemanfaatan ruang kawasan dan peningkatan kualitas pemanfaatan ruang kawasan. BAB IV…
