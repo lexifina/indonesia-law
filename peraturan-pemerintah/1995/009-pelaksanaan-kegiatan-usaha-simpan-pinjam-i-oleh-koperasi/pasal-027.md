@@ -1,0 +1,3 @@
+# Pasal 27
+(1) Menteri dapat melakukan pemeriksaan terhadap Koperasi Simpan Pinjam dan Unit Simpan Pinjam, baik secara berkala maupun setiap waktu apabila diperlukan.
+(2) Dalam hal terjadi pemeriksaan sebagaimana dimaksud dalam ayat (1), Koperasi Simpan Pinjam dan Unit Simpan Pinjam wajib memberikan kesempatan bagi pemeriksaan buku-buku dan berkas-berkas yang ada padanya, serta wajib memberikan bantuan yang diperlukan dalam rangka memperoleh kebenaran dari segala keterangan, dokumen dan penjelasan yang dilaporkan oleh Koperasi Simpan Pinjam dan Unit Simpan Pinjam yang bersangkutan. Pasal 28…
