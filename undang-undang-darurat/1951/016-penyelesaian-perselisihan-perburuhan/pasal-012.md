@@ -1,0 +1,3 @@
+# Pasal 12
+(1) Perselisihan perburuhan yang tidak dapat diselesaikan di daerah, sebagaimana termaksud pada pasal 16, oleh Menteri Perburuhan setelah menerima laporan segera diserahkan kepada Panitya Pusat.
+(2) Jika berdasarkan laporan-laporan yang diterima oleh Menteri Perburuhan sebagaimana termaksud pada pasal 4 ayat (3), Panitya Pusat berpendapat, bahwa perselisihan perburuhan yang dimaksud itu mengenai suatu perusahaan yang amat penting sehingga perselisihan itu dapat membahayakan kepentingan negara atau kepentingan umum, maka Panitya Pusat segera menentukan, bahwa perselisihan tersebut akan diurus sendiri, hal mana diberitahukan kepada Panitya Daerah dan pihak-pihak yang bersangkutan.

@@ -1,0 +1,4 @@
+# Pasal 5
+(1) Panitya Daerah harus memberikan perantaraan untuk menyelesaikan perselisihan itu segera setelah menerima penyerahan perkara perselisihan termaksud pada pasal 2 ayat (4) dan dalam hal akan diadakan tindakan oleh salah satu pihak, dalam waktu dua kali dua puluh empat jam setelah menerima pemberitahuan termaksud pada pasal 4 ayat (1).
+(2) Panitya Daerah segera mengadakan perundingan dengan pihak-pihak yang berselisih dan mengusahakan serta memimpin perundingan-perundingan antara pihak-pihak yang berselisih kearah mencapai penyelesaian secara damai, untuk mana Panitya Daerah dapat memberikan anjuran-anjuran, segala sesuatunya, dengan mengingat hukum, perjanjian-perjanjian yang ada, kebiasaan dan keadilan.
+(3) Persetujuan yang tercapai karena perundingan-perundingan sebagai termaksud: pada ayat (2) di atas dan karena perundingan-perundingan termaksud pada pasal 2 ayat (3) mempunyai kekuatan hukum sebagai perjanjian perburuhan.

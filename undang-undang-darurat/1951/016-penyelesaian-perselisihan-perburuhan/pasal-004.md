@@ -1,0 +1,5 @@
+# Pasal 4
+(1) Jika dalam suatu perselisihan satu pihak hendak melakukan tindakan terhadap pihak lainnya, maka maksud mengadakan tindakan itu harus diberitahukan dengan surat kepada pihak lainnya dan kepada Panitya Daerah, dan tindakan yang dimaksud baru boleh dilakukan secepat-cepatnya tiga minggu sesudah pemberitahuan tersebut di atas diterima oleh Panitya Daerah.
+(2) Penerimaan pemberitahuan tersebut pada ayat di atas serta tanggal hari penerimaan itu dicatat oleh Ketua Panitya Daerah dan diberitahukan dengan surat kepada pihak-pihak yang berselisih.
+(3) Pemberitahuan tentang akan dilakukannya suatu tindakan dan tanggal hari penerimaan pemberitahuan termaksud pada ayat (2) oleh ketua Panitya Daerah disampaikan dengan segera kepada Menteri Perburuhan dengan disertai laporan mengenai perantaraan termaksud pada pasal 5.
+(4) Waktu tiga minggu termaksud pada ayat (1) dapat diperpanjang oleh Panitya Pusat, jika ternyata bahwa hal demikian perlu berhubung dengan jauhnya atau sukarnya perhubungan atau untuk keperluan mengadakan enquete sebagai termaksud pada pasal 10.
