@@ -1,0 +1,2 @@
+# Pasal 30
+Anggota Dewan Komisaris atau pengawas, anggota direksi dan pejabat lainnya, pegawai serta pihak-pihak lain termasuk pemegang saham, yang turut serta mempengaruhi pengelolaan bank, yang telah melakukan tindakan-tindakan yang menyebabkan keadaan bank yang bersangkutan memburuk sehingga dicabut izin usahanya, atau yang telah melanggar ketentuan dalam Peraturan Pemerintah ini, diancam dengan sanksi pidana dan/atau sanksi administratif sebagaimana diatur dalam Pasal 49, Pasal 50, Pasal 52 dan Pasal 53 Undang-undang Nomor 7 Tahun 1992 tentang Perbankan.
