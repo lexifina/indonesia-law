@@ -1,0 +1,2 @@
+# Pasal 2
+(1)Penambahan penyertaan modal sebagaimana dimaksud dalam Pasal 1 berasal dari kompensasi tagihan Pemerintah kepada Perusahaan Perseroan (Persero) PT. PAL Indonesia sebagai akibat pembayaran hutang Perusahaan Perseroan (Persero) PT. PAL Indonesia kepada Bank Bumi Daya oleh Pemerintah, dengan dana Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1996/1997. (2)Nilai penambahan penyertaan modal Negara sebagaimana dimaksud dalam ayat (1), sebesar Rp 163.404.700.000,00,- (seratus enam puluh tiga miliar empat ratus empat juta tujuh ratus ribu rupiah).
