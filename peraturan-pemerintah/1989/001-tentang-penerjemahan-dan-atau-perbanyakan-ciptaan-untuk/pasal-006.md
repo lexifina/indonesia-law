@@ -1,0 +1,2 @@
+# Pasal 6
+Apabila dalam waktu sebagaimana dimaksud dalam Pasal 4 ayat (1) Pemegang Hak Cipta secara tertulis menyatakan tidak bersedia memenuhi permintaan untuk melaksanakan penerjemahan dan/atau perbanyakan sebagaimana dimaksud dalam Pasal 2, atau tidak memberi tanggapan sama sekali, maka kepada Pemegang Hak Cipta yang bersangkutan diberitahukan adanya kewajiban untuk memberikan lisensi kepada badan hukum Indonesia yang berusaha di bidang antara lain penerbitan untuk melaksanakan penerjemahan dan/atau perbanyakan ciptaannya di wilayah Negara Republik Indonesia.
