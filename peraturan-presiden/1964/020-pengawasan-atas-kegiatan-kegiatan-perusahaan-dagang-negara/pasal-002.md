@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Kepala Perwakilan Republik Indonesia dan pejabat-pejabat yang dimaksudkan dalam pasal 1 ayat (2) dan ayat (3) berhak meminta segala keterangan tanpa pengecualian dari Perwakilan P.D.N. dan Perwakilan P.N. yang berkedudukan diwilayah mereka dan memeriksa buku-buku mereka dan semua surat serta tanda bukti yang bersangkutan apabila pejabat-pejabat tersebut menganggap perlu.
+(2) Pimpinan Perwakilan P.D.N. dan Pimpinan Perwakilan P.N. wajib memberikan segala keterangan dan bantuan yang diminta oleh pejabat-pejabat tersebut di atas dalam melakukan tugasnya sebagai termaksud pada ayat (1) pasal ini.

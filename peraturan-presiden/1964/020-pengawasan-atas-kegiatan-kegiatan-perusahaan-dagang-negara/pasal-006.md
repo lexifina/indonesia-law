@@ -1,0 +1,3 @@
+# Pasal 6
+(1) Instruksi-instruksi kepada pimpinan Perwakilan P.D.N. dan Perwakilan P.N. di luar permintaan keterangan dan pemeriksaan tersebut di atas harus disalurkan melalui Menteri Perdagangan, kecuali dalam keadaan darurat dalam mana semua warga-negara dan organisasi Indonesia di luar negeri ditempatkan dibawah instruksi pimpinan Perwakilan Republik Indonesia setempat.
+(2) Wakil Perdana Menteri I, Menteri Luar Negeri dan Hubungan Ekonomi Luar Negeri, Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan dan Menteri Urusan Bank Sentral diberitahu tentang instruksi-instruksi termaksud pada ayat (1) pasal ini.

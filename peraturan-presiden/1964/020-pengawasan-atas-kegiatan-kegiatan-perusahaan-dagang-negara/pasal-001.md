@@ -1,0 +1,4 @@
+# Pasal 1
+(1) Oleh Menteri Luar Negeri dan Hubungan Ekonomi Luar Negeri ditunjuk sebagai pengawas terhadap Perwakilan-perwakilan (Cabang-cabang Sub Cabang-cabang, Wakil-wakil dan lain-lain sebagainya) Perusahaan-perusahaan Dagang Negara di luar negeri (selanjutnya disebut Perwakilan-perwakilan P.D.N) dan terhadap Perwakilan Perusahaan-perusahaan Negara lainnya (selanjutnya disebut Perwakilan P.N) yang menjalankan aktivitas perdagangan di luar negeri Kepala Perwakilan Republik Indonesia di luar negeri.
+(2) Oleh Menteri Urusan Bank Sentral ditunjuk untuk maksud tersebut pada ayat (1) pasal ini penjabat-penjabat yang ditempatkan/diberi tugas di luar negeri.
+(3) Direktorat Akuntan Negara dari Departemen Urusan Pendapatan, Pembiayaan dan Pengawasan diikut sertakan dalam pengawasan dan dalam koordinasi pengawasan termaksud pada ayat (1) pasal ini.
