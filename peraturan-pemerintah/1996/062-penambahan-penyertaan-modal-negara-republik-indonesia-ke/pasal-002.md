@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penambahan penyertaan modal Negara Republik Indonesia sebagaimana dimaksud dalam Pasal 1 berasal dari Dana Pembangunan Semesta eks Perusahaan Umum (PERUM) Indonesia Farma tahun buku 1993, 1994 dan 1995, yang pada saat ini berada di Perusahaan Perseroan (PERSERO) PT Indonesia Farma.
+(2) Nilai penambahan penyertaan modal Negara Republik Indonesia ke dalam modal saham Perusahaan Perseroan (PERSERO) PT Indonesia Farma sebagaimana dimaksud dalam ayat (1) sebesar Rp 13.256.662.167,00 (tiga belas miliar dua ratus lima puluh enam juta enam ratus enam puluh dua ribu seratus enam puluh tujuh rupiah).
