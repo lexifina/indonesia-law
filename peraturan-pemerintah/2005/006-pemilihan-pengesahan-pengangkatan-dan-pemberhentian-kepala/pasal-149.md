@@ -1,0 +1,3 @@
+# Pasal 149
+(1) Dalam hal disuatu daerah pemilihan terjadi kerusuhan, gangguan keamanan, bencana alam atau gangguan lainnya yang mengakibatkan seluruh tahapan pemilihan tidak dapat dilaksanakan sesuai dengan jadwal, pemilihan ditunda dan pelaksanaannya lebih lanjut ditetapkan dengan Keputusan Presiden.
+(2) Dalam hal disuatu daerah pemilihan terjadi kerusuhan, gangguan keamanan, bencana alam atau gangguan lainnya yang mengakibatkan sebagian tahapan pemilihan tidak dapat dilaksanakan sesuai dengan jadwal, pemilihan ditunda dan pelaksanaannya lebih lanjut ditetapkan dengan Keputusan KPUD setelah mendapat persetujuan DPRD.
