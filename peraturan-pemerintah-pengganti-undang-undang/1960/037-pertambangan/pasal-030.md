@@ -1,0 +1,6 @@
+# Pasal 30
+(1) Semua hak pertambangan perusahaan dan/atau perseorangan yang bukan Perusahaan Negara, yang diperoleh berdasarkan peraturan yang ada sebelum saat berlakunya Peraturan Pemerintah Pengganti Undang-undang ini, tetap dapat dijalankan untuk jangka waktu yang sesingkat-singkatnya;
+Tenggang waktu itu akan ditentukan dengan Peraturan Pemerintah.
+(2) Dalam waktu yang dimaksud dalam ayat (1) diatas, pemegang-pemegang hak-hak tersebut harus menyesuaikan diri dengan ketentuan yang ada dalam Peraturan Pemerintah Pengganti Undang-undang ini.
+(3) Hak-hak pertambangan perusahaan Negara yang masih ada pada saat berlakunya, Peraturan Pemerintah Pengganti Undang-undang ini menjadi kuasa-kuasa pertambangan untuk wilayah-wilayah kuasa pertambangan yang bersangkutan pada saat-saat Keputusan Menteri dikeluarkan untuk itu masing-masing seperti yang dimaksud dalam pasal 11.
+(4) Semua peraturan yang mengatur hal-hal yang berhubungan dengan penguasahaan pertambangan oleh persahaan-perusahaan yang tersebut dalam ayat (1) diatas serta peraturan-peraturan pertambangan lainnya, yang masih berlaku sebelum Peraturan Pemerintah Pengganti Undang-undang ini mulai berlaku, dicabut pada saat berakhirnya waktu yang tersebut dalam ayat (1) diatas.

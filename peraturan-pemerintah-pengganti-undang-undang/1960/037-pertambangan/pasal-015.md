@@ -1,0 +1,2 @@
+# Pasal 15
+Dengan mengajukan permintaan kuasa pertambangan, maka peminta memilih domisili pada Pengadilan Negeri yang berkedudukan diibu-kota Daerah tingkat I yang bersangkutan, kecuali, apabila permintaan kuasa pertambangan mengenai bahan-bahan galian yang dimaksud dalam pasal 3 ayat (1) huruf a dan pula di-jikalau diadakan perjanjian tentang mendirikan perusahaan-perusahaan campuran, maka pihak-pihak yang bersangkutan memilih domisili pada Pengadilan Negeri di Jakarta.
