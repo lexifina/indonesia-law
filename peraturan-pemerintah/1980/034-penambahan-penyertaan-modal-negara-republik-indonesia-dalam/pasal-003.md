@@ -1,0 +1,2 @@
+# Pasal 3
+Hal-hal yang berhubungan dengan perubahan Anggaran Dasar Perusahaan Perseroan (PERSERO) PT. PELAYARAN NASIONAL INDONESIA sebagai akibat dari penambahan penyertaan modal Negara Republik Indonesia sebagaimana dimaksud dalam Pasal 1, dilakukan oleh Menteri Keuangan dan dapat dilimpahkan kepada Menteri Perhubungan dengan disertai hak substitusi, sesuai dengan peraturan perundang-undangan yang berlaku.
