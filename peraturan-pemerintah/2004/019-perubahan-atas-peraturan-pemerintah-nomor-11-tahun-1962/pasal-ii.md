@@ -1,0 +1,2 @@
+# Pasal II
+Dengan berlakunya Peraturan Pemerintah ini, penetapan barang-barang sebagai barang dalam pengawasan oleh Menteri yang bertanggung jawab di bidang perdagangan dan ijin yang diperoleh pihak yang ditunjuk untuk melakukan perdagangan barang dalam pengawasan tersebut sebelum berlakunya Peraturan Pemerintah ini, dinyatakan tetap berlaku sepanjang belum diganti dengan yang baru berdasarkan Peraturan Pemerintah ini.
