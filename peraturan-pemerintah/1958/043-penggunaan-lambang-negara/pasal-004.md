@@ -1,0 +1,3 @@
+# Pasal 4
+(1) Dengan mengindahkan perimbangan ukuran sebagai dimaksud dalam Peraturan Pemerintah No.66 tahun 1951, maka Lambang Negara yang dipasang pada gedung-gedung atau kapal-kapal tersebut dalam pasal 1 sampai dengan pasal 3 harus mempunyai ukuran yang pantas mengingat besar-kecilnya gedung, ruangan atau kapal-kapal itu dan sedapat-dapatnya dibuat dari bahan yang tahan lama.
+(2) Jika Lambang Negara diselenggarakan dalam lebih daripada satu warna maka harus diindahkan warna-warna dimaksud dalam Peraturan Pemerintah No.66 tahun 1951. Jika hanya dipergunakan satu warna maka warna itu harus layak dan pantas.
