@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Kepada guru, petugas paramedis, peneliti, hakim dan panitera yang dimaksud dalam Pasal 1 Peraturan Pemerintah ini diberikan tunjangan kerja khusus sebesar 200% (dua ratus perseratus) dari gaji pokok sebulan diatas pendapatan yang berhak diterimanya berdasarkan peraturan perundang-undangan tentang gaji yang berlaku umum bagi Pegawai Negeri.
+(2) Ketentuan yang dimaksud dalam ayat (1) pasal ini berlaku bagi rektor dan dekan pada perguruan tinggi, direktur akademi, kepala sekolah, kepala kantor pembinaan wilayah, penilik guru Agama, dan guru swasta bersubsidi dalam lingkungan Departemen Pendidikan dan Kebudayaan.
