@@ -1,0 +1,3 @@
+# Pasal 3
+Pelaksanaan penggabungan Perusahaan Perseroan (PERSERO) PT Penerbit dan Toko Buku Pradnya Paramita ke dalam Perusahaan Perseroan (Persero) PT Penerbitan dan Percetakan Balai Pustaka sebagaimana dimaksud dalam Bab I dilakukan menurut ketentuan Undang-undang Nomor 1 Tahun 1995,
+Undang-undang Nomor 19 Tahun 2003 dan peraturan pelaksanaannya dengan memperhatikan ketentuan Peraturan Pemerintah Nomor 12 Tahun 1998 sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 45 Tahun 2001, dan Peraturan Pemerintah Nomor 41 Tahun 2003 serta ketentuan peraturan perundang-undangan lainnya yang berlaku.
