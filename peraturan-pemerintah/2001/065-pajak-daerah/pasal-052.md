@@ -1,0 +1,3 @@
+# Pasal 52
+(1) Besarnya pokok Pajak Hiburan yang terutang dihitung dengan cara mengalikan tarif sebagaimana dimaksud dalam Pasal 51 ayat (2) dengan dasar pengenaan pajak sebagaimana dimaksud dalam Pasal 50
+(2) Pajak Hiburan yang terutang dipungut di wilayah Daerah tempat hiburan diselenggarakan. BAB IX …

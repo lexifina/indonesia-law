@@ -1,0 +1,3 @@
+# Pasal 66
+(1) Tarif Pajak Pengambilan Bahan Galian Golongan C paling tinggi sebesar 20% (dua puluh persen).
+(2) Tarif Pajak Pengambilan Bahan Galian Golongan C sebagaimana dimaksud dalam ayat (1) ditetapkan dengan Peraturan Daerah. Pasal 67 …

@@ -1,0 +1,3 @@
+# Pasal 28
+(1) Objek Pajak Bahan Bakar Kendaraan Bermotor adalah bahan bakar kendaraan bermotor yang disediakan atau dianggap digunakan untuk kendaraan bermotor, termasuk bahan bakar yang digunakan untuk kendaraan di atas air.
+(2) Bahan bakar kendaraan bermotor sebagaimana dimaksud dalam ayat (1) adalah bensin, solar, dan bahan bakar gas. Pasal 29 …
