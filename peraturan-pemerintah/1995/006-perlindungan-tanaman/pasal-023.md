@@ -1,0 +1,3 @@
+# Pasal 23
+(1) Eradikasi dilakukan apabila serangan organisme pengganggu tumbuhan dianggap sangat berbahaya dan mengancam keselamatan tanaman secara meluas.
+(2) Organisme pengganggu tumbuhan dianggap sangat berbahaya dan mengancam keselamatan tanaman secara meluas, apabila organisme pengganggu tumbuhan tersebut telah atau belum pernah ditemukan di wilayah yang bersangkutan dan sifat penyebarannya sangat cepat serta belum ada teknologi pengendaliannya yang efektif. Pasal 24…
