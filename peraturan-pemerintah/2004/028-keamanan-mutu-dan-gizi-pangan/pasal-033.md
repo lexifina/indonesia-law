@@ -1,0 +1,4 @@
+# Pasal 33
+(1) Menteri yang bertanggung jawab di bidang kesehatan menetapkan standar status gizi masyarakat dan melakukan pemantauan dan evaluasi status gizi masyarakat.
+(2) Menteri yang bertanggung jawab di bidang kesehatan, pertanian, perikanan, perindustrian atau Kepala Badan sesuai bidang tugas dan kewenangan masing-masing mengupayakan terpenuhinya kecukupan gizi, melindungi masyarakat dari gangguan gizi dan membina masyarakat dalam upaya perbaikan status gizi.
+(3) Menteri yang bertanggung jawab di bidang kesehatan, pertanian, perikanan, perindustrian atau Kepala Badan bersama-sama Pemerintah Daerah Propinsi, Kabupaten/Kota serta masyarakat melakukan penanganan terhadap terjadinya gangguan gizi masyarakat yang tidak sesuai dengan standar status gizi masyarakat sebagaimana dimaksud pada ayat (1).

@@ -1,0 +1,5 @@
+# Pasal 30
+(1) Standar Nasional Indonesia sebagaimana dimaksud dalam Pasal 29 dapat diberlakukan secara wajib dengan mempertimbangkan keselamatan, keamanan, kesehatan masyarakat atau pelestarian lingkungan hidup dan/atau pertimbangan ekonomis harus memenuhi standar mutu tertentu.
+(2) Pemberlakuan Standar Nasional Indonesia secara wajib sebagaimana dimaksud pada ayat (1) dilakukan oleh Menteri yang bertanggung jawab di bidang perindustrian, pertanian, perikanan, atau Kepala Badan sesuai dengan bidang tugas dan kewenangan masing-masing berkoordinasi dengan Kepala badan yang bertanggung jawab di bidang standardisasi nasional.
+(3) Hal-hal yang berkaitan dengan penerapan dan penilaian kesesuaian terhadap Standar Nasional Indonesia yang diberlakukan secara wajib sebagaimana dimaksud pada ayat (2) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan yang berlaku.
+(4) Setiap orang yang memproduksi atau mengedarkan jenis pangan sebagaimana dimaksud pada ayat (1) wajib memenuhi Standar Nasional Indonesia sesuai dengan peraturan perundang-undangan yang berlaku.
