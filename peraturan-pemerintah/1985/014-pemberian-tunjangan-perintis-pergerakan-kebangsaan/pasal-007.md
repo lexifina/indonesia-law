@@ -1,0 +1,10 @@
+# Pasal 7
+Dengan berlakunya Peraturan Pemerintah ini, dinyatakan tidak berlaku lagi :
+a. Peraturan Pemerintah Nomor 13 Tahun 1970 tentang Pemberian Tunjangan Kepada Perintis Pergerakan Kebangsaan/Kemerdekaan (Lembaran Negara Tahun 1970 Nomor 19);
+b. Peraturan Pemerintah Nomor 8 Tahun 1975 tentang Perubahan atas Peraturan Pemerintah Nomor 13 Tahun 1970 Tentang Pemberian Tunjangan Kepada Perintis Pergerakan Kebangsaan/Kemerdekaan (Lembaran Negara Tahun 1975 Nomor 8, Tambahan Lembaran Negara Nomor 3048);
+c. Peraturan Pemerintah Nomor 10 Tahun 1976 tentang Perubahan Peraturan Pemerintah Nomor 13 Tahun 1970 Tentang Pemberian Tunjangan Kepada Perintis Pergerakan Kebangsaan/Kemerdekaan (Lembaran Negara Tahun 1976 Nomor 16);
+d. Peraturan, Pemerintah Nomor 13 Tahun 1977 tentang Perubahan Peraturan Pemerintah Nomor 13 Tahun 1970 tentang Pemberian Tunjangan Kepada Perintis Pergerakan Kebangsaan/Kemerdekaan (Lembaran Negara Tahun 1977 Nomor 17);
+e. Peraturan Pemerintah Nomor 28 Tahun 1978 tentang Perubahan Peraturan Pemerintah Nomor 13 Tahun 1970 tentang Pemberian Tunjangan Kepada Perintis Pergerakan Kebangsaan/Kemerdekaan (Lembaran Negara Tahun 1978 Nomor 42);
+f. Peraturan Pemerintah Nomor 16 Tahun 1980 tentang Pemberian Tunjangan Perbaikan Penghasilan Bagi Perintis Pergerakan Kebangsaan/ Kemerdekaan Dan Bekas Anggota Komite Nasional Indonesia Pusat (Lembaran Negara Tahun 1980 Nomor 23);
+g. Peraturan Pemerintah Nomor 46 Tahun 1980 tentang Perubahan Atas Peraturan Pemerintah Nomor 16 Tahun 1980 tentang Pemberian Tunjangan Perbaikan Penghasilan Bagi Perintis Pergerakan Kebangsaan/ Kemerdekaan Dan Bekas Anggota Komite Nasional Indonesia Pusat (Lembaran Negara Tahun 1980 Nomor 74);
+h. Peraturan Pemerintah Nomor 10 Tahun 1984 tentang Perubahan Atas Peraturan Pemerintah Nomor 16 Tahun 1980 tentang Pemberian Tunjangan Perbaikan Penghasilan Bagi Perintis Pergerakan Kebangsaan/ Kemerdekaan Dan Bekas Anggota Koniite Nasional Indonesia Pusat Sebagaimana Telah Diubah Dengan Peraturan Pemerintah Nomor 46 Tahun 1980 (Lembaran Negara Tahun 1984 Nomor 11).
