@@ -1,0 +1,2 @@
+# Pasal 15
+Dengan berlakunya Peraturan Pemerintah ini, maka ketentuan mengenai kegiatan penyelenggaraan pemeliharaan kesehatan Pegawai Negeri Sipil dan Penerima Pensiun beserta anggota keluarganya sebagaimana diatur dalam Keputusan Presiden Nomor 230 Tahun 1968 sebagaimana telah diubah dengan Keputusan Presiden Nomor 13 Tahun 1981 tetap berlaku, sepanjang belum terselesaikannya pembentukan badan usaha yang bertugas menyelenggarakan pemeliharaan kesehatan Pegawai Negeri Sipil dan Penerima Pensiun beserta anggota keluarganya sebagaimana dimaksud dalam Pasal 10.
