@@ -1,0 +1,2 @@
+# Pasal 2
+Barangsiapa memberi atau menjanjikan sesuatu kepada seseorang dengan maksud untuk membujuk supaya orang itu berbuat sesuatu atau tidak berbuat sesuatu dalam tugasnya, yang berlawanan dengan kewenangan atau kewajibannya yang menyangkut kepentingan umum, dipidana karena memberi suap dengan pidana penjara selama-lamanya 5 (lima) tahun dan denda sebanyak-banyaknya Rp.15.000.000,- (lima belasjuta rupiah).

@@ -1,0 +1,2 @@
+# Pasal 3
+Barangsiapa menerima sesuatu atau janji, sedangkan ia mengetahui atau patut dapat menduga bahwa pemberian sesuatu atau janji itu dimaksudkan supaya ia berbuat sesuatu atau tidak berbuat sesuatu dalam tugasnya, yang berlawanan dengan kewenangan atau kewajibannya yang menyangkut kepentingan umum, dipidana karena menerima suap dengan pidana penjara selama-lamanya 3 (tiga) tahun atau denda sebanyak-banyaknya Rp.15.000.000.- (lima belas juta rupiah).
