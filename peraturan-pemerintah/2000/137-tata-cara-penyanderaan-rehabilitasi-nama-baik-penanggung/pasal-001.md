@@ -1,0 +1,10 @@
+# Pasal 1
+Dalam Peraturan Pemerintah ini yang dimaksud dengan:
+1. Penagihan Pajak adalah serangkaian tindakan agar Penanggung Pajak melunasi utang pajak dan biaya penagihan pajak dengan menegur atau memperingatkan, melaksanakan penagihan seketika dan sekaligus, memberitahukan Surat Paksa, mengusulkan pencegahan, melaksanakan penyitaan, melaksanakan penyanderaan, menjual barang yang telah disita.
+2. Penanggung Pajak adalah orang pribadi atau badan yang bertanggung jawab atas pembayaran pajak, termasuk wakil yang menjalankan hak dan memenuhi kewajiban Wajib Pajak menurut ketentuan peraturan perundang-undangan perpajakan.
+3. Pencegahan adalah larangan yang bersifat sementara terhadap Penanggung Pajak tertentu untuk keluar dari wilayah Negara Republik Indonesia berdasarkan alasan tertentu sesuai dengan peraturan perundang-undangan yang berlaku.
+4. Penyanderaan adalah pengekangan sementara waktu kebebasan Penanggung Pajak dengan menempatkannya di tempat tertentu.
+5. Jurusita Pajak adalah pelaksana tindakan penagihan pajak yang meliputi penagihan seketika dan sekaligus, pemberitahuan Surat Paksa, penyitaan dan penyanderaan.
+6. Pejabat adalah pejabat yang berwenang mengangkat dan memberhentikan Jurusita Pajak, menerbitkan Surat Perintah Penagihan Seketika dan Sekaligus, Surat Paksa, Surat Perintah Melaksanakan Penyitaan, Surat Pencabutan Sita, Pengumuman Lelang, Surat Penentuan Harga Limit, Pembatalan Lelang, Surat Perintah Penyanderaan dan surat lain yang diperlukan untuk penagihan pajak sehubungan dengan Penanggung Pajak tidak melunasi sebagian atau seluruh utang pajak menurut undang-undang dan peraturan daerah.
+7. Utang Pajak adalah pajak yang masih harus dibayar termasuk sanksi administrasi berupa bunga, denda atau kenaikan yang tercantum dalam surat ketetapan pajak atau surat sejenisnya berdasarkan ketentuan peraturan perundang-undangan perpajakan.
+8. Pengadilan Negeri adalah Pengadilan Negeri yang daerah hukumnya meliputi tempat tindakan penagihan pajak dilaksanakan. BAB II …
