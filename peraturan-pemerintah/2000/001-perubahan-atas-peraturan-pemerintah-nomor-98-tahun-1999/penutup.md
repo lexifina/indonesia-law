@@ -1,0 +1,12 @@
+# Penutup
+Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.
+Ditetapkan di Jakarta pada tanggal 26 Januari 2000
+PRESIDEN REPUBLIK INDONESIA,
+ttd.
+ABDURRAHMAN WAHID
+Diundangkan di Jakarta pada tanggal 26 Januari 2000
+SEKRETARIS NEGARA
+REPUBLIK INDONESIA
+ttd.
+ALIRAHMAN
+LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2000 NOMOR 5
