@@ -1,0 +1,5 @@
+# Pasal 67
+(1) Perseorangan, organisasi, atau penyelenggara pendidikan yang memberikan ijazah, sertifikat kompetensi, gelar akademik, profesi, dan/ atau vokasi tanpa hak dipidana dengan pidana penjara paling lama sepuluh tahun dan/atau pidana denda paling banyak Rp 1.000.000.000,00 (satu miliar rupiah).
+(2) Penyelenggara perguruan tinggi yang dinyatakan ditutup berdasarkan Pasal 21 ayat (5) dan masih beroperasi dipidana dengan pidana penjara paling lama sepuluh tahun dan/atau pidana denda paling banyak Rp1.000.000.000,00 (satu miliar rupiah).
+(3) Penyelenggara pendidikan yang memberikan sebutan guru besar atau profesor dengan melanggar Pasal 23 ayat (1) dipidana dengan pidana penjara paling lama sepuluh tahun dan/atau pidana denda paling banyak Rp 1.000.000.000,00 (satu miliar rupiah).
+(4) Penyelenggara pendidikan jarak jauh yang tidak memenuhi persyaratan sebagaimana dimaksud dalam Pasal 31 ayat (3) dipidana dengan pidana penjara paling lama sepuluh tahun dan/atau pidana denda paling banyak Rp 1.000.000.000,00 (satu miliar rupiah).
