@@ -1,0 +1,6 @@
+# Pasal 12
+(1) Garis sumbu alur-alur laut kepulauan dan titik-titik penghubung garis sumbu sebagaimana dimaksud dalam Pasal 11 di atas dicantumkan dalam peta-peta navigasi untuk dipublikasikan sebagaimana mestinya.
+(2) Koordinat geografis titik-titik penghubung garis-garis sumbu alur laut kepulauan yang dimaksud dalam Pasal 11 adalah sebagaimana tercantum dalam Daftar Koordinat, dalam Lampiran I, Lampiran II, Lampiran IIIA, dan Lampiran IIIB.
+(3) Posisi titik-titik penghubung I-1, I-15, IA-1, II-1, II-8, IIIA-1, IIIA-13, IIIB-2, IIIC-2, IIID-1, dan IIIE-2 sebagai titik penghubung terluar garis sumbu alur laut kepulauan sebagaimana tercantum dalam Daftar Koordinat Geografis yang dimaksud dalam Pasal 12 ayat (2) terletak pada perpotongan garis sumbu alur laut kepulauan dengan batas terluar laut teritorial.
+(4) Apabila karena perubahan alamiah titik penghubung terluar garis sumbu tersebut tidak berada pada posisi geografis seperti yang tercantum dalam Daftar Koordinat Geografis yang dimaksud dalam Pasal 12 ayat (2), maka posisi geografis titik-titik penghubung terluar tersebut ditetapkan sesuai dengan kenyataan di lapangan.
+(5) Peta ilustratif yang menggambarkan garis-garis sumbu dan titik-titik penghubung garis sumbu sebagaimana dimaksud dalam Pasal 11 dilampirkan sebagai Lampiran IV, Lampiran V, Lampiran VI dan Lampiran VII.

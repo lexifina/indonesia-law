@@ -1,0 +1,3 @@
+# Pasal 3
+(1) Pelaksanaan Hak Lintas Alur Laut Kepulauan sebagaimana dimaksud dalam Pasal 2 dilakukan melalui alur laut atau melalui udara di atas alur laut yang ditetapkan sebagai alur laut kepulauan yang dapat digunakan untuk pelaksanaan Hak Lintas Alur Laut Kepulauan tersebut sebagaimana ditetapkan dalam Pasal 11.
+(2) Pelaksanaan Hak Lintas Alur Laut Kepulauan sesuai dengan ketentuan dalam Peraturan Pemerintah ini di bagian-bagian lain Perairan Indonesia dapat dilaksanakan setelah di bagian-bagian lain tersebut ditetapkan alur laut kepulauan yang dapat digunakan untuk pelaksanaan Hak Lintas Alur Laut Kepulauan tersebut.
