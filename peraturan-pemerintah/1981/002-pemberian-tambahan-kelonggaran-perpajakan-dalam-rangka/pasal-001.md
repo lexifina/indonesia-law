@@ -1,0 +1,7 @@
+# Pasal 1
+Yang dimaksud dalam Peraturan Pemerintah ini dengan :
+a. Perusahaan penanaman modal dalam negeri adalah perusahaan yang dibentuk dan bergerak dalam rangka Undang-undang Nomor 6 Tahun 1968, sebagaimana telah diubah dan ditambah dengan Undang-undang Nomor 12 Tahun 1970;
+b. Perusahaan penanaman modal asing adalah perusahaan yang dibentuk dan bergerak dalam rangka Undang-undang Nomor 1 Tahun 1967, sebagaimana telah diubah dan ditambah dengan Undang-undang Nomor 11 Tahun 1970;
+c. Masa bebas pajak adalah masa pembebasan pajak perseroan, sebagaimana dimaksud dalam Pasal 13 ayat (1) dan ayat (2) Undang-undang Nomor 12 Tahun 1970 tentang Penanaman Modal Dalam Negeri atau Pasal 16 ayat (1) dan ayat (2) Undang-undang Nomor 1 Tahun 1967 jo Undang-undang Nomor 11 Tahun 1970 tentang Penanaman Modal Asing;
+d. Perangsang penanaman modal adalah potongan yang diberikan atas pengeluaran untuk penanaman, sebagaimana dimaksud dalam Pasal 12 ke 4 huruf d Undang-undang Nomor 6 Tahun 1968 jo Undang-undang Nomor 12 Tahun 1970 tentang Penanaman Modal Dalam Negeri atau Pasal 15 ke 4 huruf d Undang-undang Nomor 1 Tahun 1967 jo Undang-undang Nomor 11 Tahun 1970 tentang Penanaman Modal Asing jo Pasal 4b Ordonansi Pajak Perseroan 1925 jo Undang-undang Nomor 8 Tahun 1970;
+e. Produksi komersil adalah produksi dalam jumlah wajar yang dapat disalurkan di pasaran dan besarnya ditetapkan oleh Direktur Jenderal Pajak dengan memperhatikan pendapat Departemen Teknis yang bersangkutan.
