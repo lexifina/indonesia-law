@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penyertaan modal Negara sebagaimana dimaksud dalam Pasal 1 berasal dari pengalihan seluruh saham Perusahaan Perseroan (PERSERO) PT Bahana Pakarya Industri Strategis pada PT Dirgantara Indonesia, PT PAL Indonesia, PT Pindad, PT Dahana, PT Krakatau Steel, PT Barata Indonesia, PT Boma Bisma Indra, PT Industri Kereta Api, PT Industri Telekomunikasi Indonesia dan PT LEN Industri kepada Negara.
+(2) Besarnya nilai penyertaan modal Negara pada perseroan-perseroan sebagaimana dimaksud dalam ayat (1) ditetapkan oleh Menteri Keuangan, berdasarkan hasil perhitungan bersama antara Departemen Keuangan dan Kantor Menteri Negara Badan Usaha Milik Negara.
