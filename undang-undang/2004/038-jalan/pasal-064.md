@@ -1,0 +1,5 @@
+# Pasal 64
+(1) Setiap orang yang karena kelalaiannya mengakibatkan terganggunya fungsi jalan di dalam ruang manfaat jalan, sebagaimana dimaksud dalam Pasal 12 ayat (1), dipidana dengan pidana kurungan paling lama 3 (tiga) bulan atau denda paling banyak Rp300.000.000,00 (tiga ratus juta rupiah).
+(2) Setiap orang yang karena kelalaiannya mengakibatkan terganggunya fungsi jalan di dalam ruang milik jalan, sebagaimana dimaksud dalam Pasal 12 ayat (2), dipidana dengan pidana kurungan paling lama 2 (dua) bulan atau denda paling banyak Rp200.000.000,00 (dua ratus juta rupiah).
+(3) Setiap orang yang karena kelalaiannya mengakibatkan terganggunya fungsi jalan di dalam ruang pengawasan jalan, sebagaimana dimaksud dalam Pasal 12 ayat (3), dipidana dengan pidana kurungan paling lama 12 (dua belas) hari atau denda paling banyak Rp120.000.000,00 (seratus dua puluh juta rupiah).
+(4) Setiap orang selain pengguna jalan tol dan petugas jalan tol yang karena kelalaiannya memasuki jalan tol, sebagaimana dimaksud dalam Pasal 56, dipidana dengan pidana kurungan paling lama 7 (tujuh) hari atau denda paling banyak Rp1.500.000,00 (satu juta lima ratus ribu rupiah).
