@@ -1,0 +1,2 @@
+# Pasal 5
+Untuk kepentingan daerah-daerah otonom bawahan yang berada dalam lingkungan daerahnya, yang tidak atau belum mempunyai pegawai-pegawai ahli, Daerah Istimewa mengatur cara pegawai-pegawai ahli Daerah Istimewa memberikan bantuan kepada daerah-daerah otonom bawahan yang bersangkutan dalam melaksanakan urusan kesehatan ternak dalam daerah masing-masing serta mengatur pembayaran yang diberikan kepada masing-masing tenaga ahli yang melakukan pekerjaan yang diserahkan itu.
