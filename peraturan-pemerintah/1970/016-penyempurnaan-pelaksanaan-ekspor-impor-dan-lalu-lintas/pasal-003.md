@@ -1,0 +1,3 @@
+# Pasal 3
+(1) Kecuali yang ditentukan dalam ayat (2) pasal ini, dari hasil penjualan devisa seperti tersebut dalam. pasal 2 Peraturan Pemerintah ini, eksportir menerima 90% dalam rupiah atas dasar kurs yang terjadi dalam Bursa Valuta Asing, sedangkan yang 10 % diserahkan kepada Pemerintah Pusat.
+(2) Hasil penjualan devisa yang berasal dari ekspor barang-barang jadi dan kerajinan rakyat diserahkan 100% kepada eksportir dalam rupiah atas dasar kurs yang terjadi dalam Bursa Valuta Asing. Menteri Perdagangan menentukan barang-barang, yang termasuk barang-barang jadi dan barang-barang kerajinan rakyat.
