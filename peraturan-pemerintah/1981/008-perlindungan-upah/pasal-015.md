@@ -1,0 +1,3 @@
+# Pasal 15
+(1) Bila diadakan perjanjian antara buruh dan pengusaha mengenai suatu ketentuan yang merugikan buruh dan yang bertentangan dengan ketentuan-ketentuan data Peraturan Pemerintah ini.dan atau peraturan perundang-undangan lainnya dan karenanya menjadi batal menurut hukum, maka buruh berhak menerima pembayaran kembali dari bagian upah yang ditahan sebagai perhitungan terhadap upahnya, dan dia tidak diwajibkan mengembalikan apa yang telah diberikan kepadanya untuk memenuhi perjanjian.
+(2) Dengan tidak mengurangi ketentuan ayat (1), apabila ada permintaan dari pengusaha atau buruh, badan yang diserahi urusan perselisihan perburuhan dapat membatasi pengembalian itu sekurang-kurangnya sama dengan jumlah kerugian yang diderita oleh buruh.
