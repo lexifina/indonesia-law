@@ -1,0 +1,4 @@
+# Pasal 76
+(1) Ketentuan tentang Bank Indonesia dilarang membeli untuk diri sendiri surat-surat utang negara sebagaimana dimaksud dalam Pasal 55 ayat (4) dinyatakan mulai berlaku selambat-lambatnya 1 Januari 2000 kecuali untuk keperluan pembiayaan restrukturisasi perbankan.
+(2) Terhadap tagihan atas surat-surat utang negara yang telah dibeli secara langsung oleh Bank Indonesia dan belum jatuh tempo, Bank Indonesia dapat memperpanjang jangka waktu tagihan tersebut selama-lamanya 10 (sepuluh) tahun sejak jatuh tempo apabila diperlukan oleh Pemerintah dengan persetujuan Dewan Perwakilan Rakyat.
+(3) Dalam hal diperlukan perpanjangan jangka waktu tagihan sebagaimana dimaksud pada ayat (2), Pemerintah harus mengajukan permohonan perpanjangan jangka waktu tagihan tersebut selambat-lambatnya 30 (tiga puluh) hari sebelum tagihan jatuh tempo.

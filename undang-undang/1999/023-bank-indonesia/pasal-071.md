@@ -1,0 +1,4 @@
+# Pasal 71
+(1) Gubernur, Deputi Gubernur Senior, Deputi Gubernur, pegawai Bank Indonesia, atau pihak lain yang ditunjuk atau disetujui oleh Bank Indonesia untuk melakukan tugas tertentu yang memberikan keterangan dan data lainnya yang bersifat rahasia yang diperoleh karena jabatannya secara melawan hukum, diancam dengan pidana penjara sekurang-kurangnya 1 (satu) tahun dan paling lama 3 (tiga) tahun, serta denda sekurang-kurangnya Rp1.000.000.000,00 (satu miliar rupiah) dan paling banyak Rp3.000.000.000,- (tiga belas miliar rupiah).
+(2) Apabila pelanggaran sebagaimana dimaksud pada ayat (1) dilakukan oleh badan, badan tersebut diancam dengan pidana denda sekurang-kurangnya Rp3.000.000.000,00 (tiga miliar rupiah) dan paling banyak Rp6.000.000.000,- (enam miliar rupiah).
+(3) Keterangan dan data lainnya yang bersifat rahasia sebagaimana dimaksud pada ayat (1) ditetapkan dengan Peraturan Dewan Gubernur.
