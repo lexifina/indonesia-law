@@ -1,0 +1,12 @@
+# Pembukaan
+Menimbang: a. bahwa negara Republik Indonesia yang berdasarkan Pancasila dan Undang-Undang Dasar 1945 adalah negara hukum yang menjunjung tinggi harkat dan martabat manusia serta menjamin semua warga negara bersamaan kedudukannya di dalam hukum, sehingga segala bentuk diskriminasi rasial harus dicegah, dan dilarang;
+b. bahwa bangsa Indonesia sebagai bagian masyarakat internasional menghormati, menghargai, dan menjunjung tinggi prinsip dan tujuan Piagam Perserikatan Bangsa-Bangsa serta Deklarasi Universal Hak-hak Asasi Manusia;
+c. bahwa Majelis Umum Perserikatan Bangsa-Bangsa dalam sidangnya pada tanggal 21 Desember 1965 telah menerima secara baik International Convention on the Elimination of All Forms of Racial discrimanation (Konvensi Internasional tentang Penghapusan Segala Bentuk diskriminasi Rasial) dengan Resolusi 2106A (XX);
+d. bahwa Konvensi tersebut pada huruf c mengatur penghapusan segala bentuk pembedaan, pengucilan, pembatasan atau preferensi yang didasarkan pada ras, warna kulit, keturunan, asal-usul kebangsaan atau etnis yang mempunyai tujuan atau akibat meniadakan atau menghalangi pengakuan, perolehan atau pelaksanaan pada suatu dasar yang sama tentang hak asasi manusia dan kebebasan mendasar di bidang politik, ekonomi, sosial, budaya, atau bidang kehidupan umum lainnya;
+e. bahwa Konvensi tersebut pada dasarnya tidak bertentangan dengan Pancasila, Undang-Undang Dasar 1945 dan peraturan perundang-undangan Republik Indonesia serta selaras dengan keinginan bangsa Indonesia untuk secara terus menerus menegakkan dan memajukan pelaksanaan hak asasi manusia dalam kehidupan berbangsa dan bernegara;
+f. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, b, c, d dan e perlu membentuk Undang-undang tentang Pengesahan Internasional Convention of the Elimination of All Forms of Racial Discrimination 1965 (Konvensi Internasional tentang Penghapusan Segala Bentuk Diskriminasi Rasial 1965);
+Mengingat: 1. Pasal 5 ayat (1), Pasal 11, Pasal 20 ayat (1), dan Pasal 27 ayat (1) Undang-Undang Dasar 1945;
+2. Ketetapan Majelis Permusyawaratan Rakyat Republik Indonesia Nomor XVII/MPR/1998 tentang Hak Asasi Manusia;
+Dengan persetujuan DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA
+MEMUTUSKAN:
+Menetapkan: UNDANG-UNDANG TENTANG PENGESAHAN INTERNATIONAL CONVENTION ON THE ELIMINATION OF ALL FORMS OF RACIAL DISCRIMINATION 1965 (KONVENSI INTERNASIONAL TENTANG PENGHAPUSAN SEGALA BENTUK DISKRIMINASI RASIAL 1965).
