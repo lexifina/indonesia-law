@@ -1,0 +1,2 @@
+# Pasal 8
+Wajib Pajak orang pribadi dalam negeri yang menerima penghasilan sehubungan dengan pekerjaan dari badan-badan sebagaimana dimaksud dalam Pasal 21 ayat (2) Undang-undang Nomor 7 Tahun 1983 sebagaimana telah diubah terakhir dengan Undang-undang Nomor 10 Tahun 1994 diwajibkan menghitung dan membayar sendiri jumlah Pajak Penghasilan yang terutang dalam tahun berjalan dan atas penghasilan tersebut dilaporkan dalam Surat Pemberitahuan Tahunan.
