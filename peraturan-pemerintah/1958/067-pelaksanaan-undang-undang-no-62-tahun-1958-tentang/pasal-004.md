@@ -1,0 +1,2 @@
+# Pasal 4
+Dalam hal yang tersebut dalam pasal 2 Peraturan Pemerintah ini, maka ongkos administrasi bagi Pengadilan Negeri, Perwakilan Republik Indonesia serta Pengadilan Negeri Istimewa Jakarta adalah Rp. 1.000,-, dengan ketentuan bahwa ongkos bagi Pengadilan Negeri Istimewa Jakarta diterimakan kepada Perwakilan Republik Indonesia yang bersangkutan untuk selanjutnya diteruskan kepada Pengadilan Negeri Istimewa Jakarta itu.
