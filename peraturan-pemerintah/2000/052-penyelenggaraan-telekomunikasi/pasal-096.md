@@ -1,0 +1,2 @@
+# Pasal 96
+Pada saat Peraturan Pemerintah ini berlaku semua paraturan pelaksanaan dari Peraturan Pemerintah Nomor 37 Tahun 1991 tentang Perlindungan dan Pengamanan Penyelenggaraan Telekomunikasi, dan Peraturan Pemerintah Nomor 8 Tahun 1993 tentang Penyelenggaraan Telekomunikasi, masih tetap berlaku sepanjang tidak bertentangan dan atau belum diganti dengan peraturan baru berdasarkan Peraturan Pemerintah ini.
