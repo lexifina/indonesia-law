@@ -1,0 +1,2 @@
+# Pasal 18
+Untuk memimpin penyelenggaraan pemerintahan di Kabupaten Katingan, Kabupaten Seruyan, Kabupaten Sukamara, Kabupaten Lamandau, Kabupaten Gunung Mas, Kabupaten Pulang Pisau, Kabupaten Murung Raya, dan Kabupaten Barito Timur dipilih dan disahkan seorang bupati dan wakil bupati, sesuai dengan peraturan perundang-undangan, paling lama 1 (satu) tahun sejak terbentuknya Kabupaten Katingan, Kabupaten Seruyan, Kabupaten Sukamara, Kabupaten Lamandau, Kabupaten Gunung Mas, Kabupaten Pulang Pisau, Kabupaten Murung Raya, dan Kabupaten Barito Timur.
