@@ -1,0 +1,3 @@
+# Pasal 3
+(1) Kepada kesatuan-kesatuan Angkatan Bersenjata Republik Indonesia yang telah menerima Samkaryanugraha, dapat diberi Samkaryanugraha secara ulagan apabila persyaratan sebagai ditentukan dalam Pasal 1 Peraturan Pemerintah ini dapat dipenuhi, dengan ketentuan bahwa operasi untuk mana diberikan Samkaryanugraha tersebut tidak ada hubungan sangkut-pautnya atau sebagai kelanjutan dari pada operasi untuk mana telah diberikan suatu anugerah.
+(2) Pemberian ulangan tersebut dilakukan dengan menambah sebuah ular-ular berjumbai berwarna kuning emas yang berbentuk dan ukuran seperti dilukiskan dalam Lampiran Peraturan Pemerintah ini dan panjangnya 1/2 dari panjang ular-ular Samkaryanugraha.
