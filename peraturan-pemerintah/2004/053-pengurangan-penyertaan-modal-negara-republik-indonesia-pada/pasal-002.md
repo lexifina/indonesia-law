@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Pengurangan penyertaan modal Negara sebagaimana dimaksud dalam Pasal 1 berasal dari seluruh penambahan penyertaan modal negara ke dalam modal saham Perusahaan Perseroan (Persero) PT Eksploitasi dan Industri Hutan II (PT Inhutani II) sebagaimana dimaksud dalam Pasal 2 ayat (1) angka 2 Peraturan Pemerintah Nomor 49 Tahun 2004.
+(2) Nilai pengurangan penyertaan modal Negara sebagaimana dimaksud dalam ayat (1) sebesar Rp58.240.753.064,51 (lima puluh delapan miliar dua ratus empat puluh juta tujuh ratus lima puluh tiga ribu enam puluh empat rupiah lima puluh satu sen), dengan rincian sebagaimana tercantum dalam Lampiran II Peraturan Pemerintah Nomor 49 Tahun 2004.
