@@ -1,0 +1,4 @@
+# Pasal 3
+(1) Satyalancana Kemerdekaan diberikan kepada pegawai negeri sipil atau bekas pegawai Negeri sipil yang memenuhi syarat-syarat umum termaktub dalam pasal 7 "Undang-undang Ketentuan-ketentuan Umum Tanda-tanda Kehormatan" dan yang: - selama waktu antara 17 Agustus 1945 dan 27 Desember 1949 melakukan tugasnya dengan aktif sekali, setia dan taat kepada Pemerintah Republik Indonesia sehingga dapat menjadi teladan, atau - selama perang kemerdekaan pertama dan/atau perang kemerdekaan kedua dalam daerah pendudukan secara aktif sekali mempertahankan kedudukannya sebagai pegawai Negeri Republik Indonesia sehingga bermanfaat bagi perjuangan kemerdekaan.
+(2) Kecuali dalam hal-hal yang luar biasa, Satyalancana Kemerdekaan diberikan pada tanggal 20 Mei.
+(3) Satyalancana Kemerdekaan dapat pula diberikan kepada pegawai Negeri warga-negara asing.
