@@ -1,0 +1,3 @@
+# Pasal 9
+(1) Apabila lokasi sebagaimana tercantum dalam penyajian informasi lingkungan dinilai tidak tepat, maka instansi yang bertanggungjawab menolak lokasi tersebut dan memberikan petunjuk tentang kemungkinan lokasi lain dengan kewajiban bagi pemrakarsa untuk membuat penyajian informasi lingkungan yang baru.
+(2) Apabila lokasi sebagaimana tercantum dalam penyajian informasi lingkungan dinilai dapat menimbulkan pembenturan kepentingan antar sektor di bidang pengelolaan lingkungan hidup, maka instansi yang bertanggung jawab mengadakan konsultasi dengan Menteri yang ditugasi mengelola lingkungan hidup dan Menteri atau Pimpinan lembaga pemerintah nondepartemen yang bersangkutan.
