@@ -1,0 +1,2 @@
+# Pasal 4
+Dengan tidak mengurangi ketentuan dalam Undang-undang No. 18 tahun 1961 tentang Ketentuan-ketentuan Pokok Kepegawaian (Lembaran-Negara tahun 1961 No. 263), terhadap pelanggaran pasal 2 Undang-undang ini Menteri Kesehatan dapat mengambil tindakan-tindakan administratif yang dimaksudkan dalam pasal 11 Undang-undang No. 6 tahun 1963 tentang Tenaga Kesehatan (Lembaran-Negara tahun 1963 No. 79).
