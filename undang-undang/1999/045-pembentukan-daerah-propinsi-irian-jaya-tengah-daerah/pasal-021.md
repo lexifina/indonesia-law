@@ -1,0 +1,3 @@
+# Pasal 21
+(1) Pada saat terbentuknya Propinsi Irian Jaya Tengah dan Propinsi Irian Jaya Barat, Penjabat Gubernur Irian Jaya Tengah dan Penjabat Gubernur Irian Jaya Barat, untuk pertama kali diangkat oleh Presiden atas usul Menteri Dalam Negeri.
+(2) Pada saat terbentuknya Kabupaten Paniai, Kabupaten Mimika, Kabupaten Puncak Jaya, dan Kota Sorong, Penjabat Bupati Kabupaten Paniai, Penjabat Bupati Kabupaten Mimika, Penjabat Bupati Kabupaten Puncak Jaya, dan Penjabat Walikota Sorong untuk pertama kali diangkat oleh Menteri Dalam Negeri atas nama Presiden berdasarkan usul Gubernur Irian Jaya Timur.
