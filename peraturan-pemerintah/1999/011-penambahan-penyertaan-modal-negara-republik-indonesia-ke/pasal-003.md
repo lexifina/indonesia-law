@@ -1,0 +1,2 @@
+# Pasal 3
+Pelaksanaan penambahan penyertaan modal Negara sebagaimana dimaksud dalam Pasal 1 dilakukan menurut ketentuan Peraturan Pemerintah Nomor 27 Tahun 1985 tentang Perusahaan Umum (PERUM) Pengembangan Keuangan Koperasi dan ketentuan-ketentuan yang tercantum dalam Peraturann Pemerintah Nomor 13 Tahun 1998 tentang Perusahaan Umum (PERUM) serta dengan memperhatikan peraturan perundang-undangan lainnya yang berlaku.
