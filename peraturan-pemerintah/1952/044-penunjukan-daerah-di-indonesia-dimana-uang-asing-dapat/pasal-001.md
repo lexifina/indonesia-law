@@ -1,0 +1,2 @@
+# Pasal 1
+Dengan melarang untuk lain-lain daerah di Indonesia, daerah yang termasuk daerah pembayaran Jurubayar di Tanjung Pinang yang meliputi Kewedanaan Tanjungpinang, Lingga, Karimun dan Puluh Tujuh, ditunjuk sebagai bagian dari Indonesia, dimana menurut pasal 11 Undang-undang mata-uang 1951 dapat dilakukan atau diterima pembayaran dengan uang asing, sebagaimana dijelaskan lebih lanjut dalam pasal yang berikut.
