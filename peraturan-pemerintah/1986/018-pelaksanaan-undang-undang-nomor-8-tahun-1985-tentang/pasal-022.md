@@ -1,0 +1,8 @@
+# Pasal 22
+(1) Pemerintah sebelum melakukan tindakan pembekuan terlebih dahulu melakukan tegoran secara tertulis sekurang-kurangnya 2 (dua) kali dengan jarak waktu 10 (sepuluh) hari kepada Pengurus, Pengurus Daerah atau Pengurus Pusat organic kemasyarakatan yang bersangkutan.
+(2) Apabila tegoran sebagaimana dimaksud dalam ayat (1) tidak diindahkan dalam jangka waktu 1 (satu) bulan setelah diterima surat tegoran, Pemerintah memanggil Pengurus, Pengurus Daerah atau Pengurus Pusat sesuai dengan ruang lingkup keberadaannya untuk didengar keterangannya.
+(3) Apabila panggilan sebagaimana dimaksud dalam ayat (2) tidak dipenuhi atau setelah didengar keterangannya ternyata organisasi kemasyarakatan yang bersangkutan masih tetap melakukan tindakan sebagaimana dimaksud dalam Pasal 18, Pasal 19, Pasal, 20, dan Pasal 21, maka Pemerintah membekukan Pengurus, Pengurus Daerah atau Pengurus Pusat organisasi kemasyarakatan yang bersangkutan.
+(4) Sebelum melakukan tindakan pembekuan sebagaimana dimaksud dalam ayat (3) :
+a. Bagi organisasi kemasyarakatan yang mempunyai ruang lingkup Nasional, Pemerintah Pusat meminta pertimbangan dan saran dalam segi hukum dari Mahkamah Agung.
+b. Bagi organisasi kemasyarakatari yang mempunyai ruang lingkup Propinsi atau Kabupaten/Kotamadya, Gubernur atau Bupati/Walikotamadya meminta pertimbangan dari instansi yang berwenang di daerah dan petunjuk Menteri Dalam Negeri dengan mengindahkan peraturan perundang-undangan yang berlaku.
+(5) Pembekuan yang dilakukan oleh Pemerintah Pusat, Gubemur, Bupati/Walikotamadya sebagaimana dimaksud dalam ayat (4) diberitahukan kepada Pengurus, Pengurus Daerah atau Pengurus Pusat organisasi yang bersangkutan serta diumumkan kepada masyarakat.
