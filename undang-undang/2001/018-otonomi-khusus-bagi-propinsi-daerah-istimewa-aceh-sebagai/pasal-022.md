@@ -1,0 +1,5 @@
+# Pasal 22
+(1) Seleksi untuk menjadi perwira, bintara, dan tamtama Kepolisian Negara Republik Indonesia di Provinsi Nanggroe Aceh Darussalam dilaksanakan oleh Kepolisian Daerah Nanggroe Aceh Darussalam dengan memperhatikan sistem hukum, budaya, adat istiadat, dan kebijakan Gubernur Provinsi Nanggroe Aceh Darussalam.
+(2) Pendidikan dasar dan pelatihan umum bagi bintara dan tamtama Kepolisian Negara Republik Indonesia di Provinsi Nanggroe Aceh Darussalam diberi kurikulum muatan lokal, dan lulusannya diutamakan untuk penugasan di Provinsi Nanggroe Aceh Darussalam.
+(3) Pendidikan dan pembinaan perwira Kepolisian Negara Republik Indonesia yang berasal dari Provinsi Nanggroe Aceh Darussalam dilaksanakan secara nasional oleh Kepolisian Negara
+(4) Penempatan perwira, bintara dan tamtama Kepolisian Negara Republik Indonesia dari luar Aceh ke Kepolisian Daerah Provinsi Nanggroe Aceh Darussalam dilaksanakan atas keputusan Kepala Kepolisian Negara Republik Indonesia dengan memperhatikan sistem hukum, budaya, dan adat istiadat di daerah penugasan.
