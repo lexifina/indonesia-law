@@ -1,0 +1,2 @@
+# Pasal 2
+Ketentuan-ketentuan berdasarkan peraturan-peraturan dan keputusan-keputusan Pemerintah Daerah Tingkat II Surabaya, pada saat Undang-undang ini berlaku tetap terus berlaku bagi wilayah yang termasuk dalam batas wilayah Kotapraja Surabaya dimaksud pada pasal 1 ayat (1), sebagai peraturan perundangan dan keputusan-keputusan Pemerintah Daerah Kotapraja Surabaya, sampai saat ketentuan-ketentuan itu diubah, diganti atau dicabut.
