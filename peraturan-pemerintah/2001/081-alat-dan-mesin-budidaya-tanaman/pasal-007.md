@@ -1,0 +1,2 @@
+# Pasal 7
+(1). Alat dan atau mesin produksi dalam negeri harus berasal dari prototipe hasil rekayasa yang memenuhi standar sebagaimana dimaksud dalam Pasal 4 ayat (2) atau persyaratan teknis minimal sebagaimana dimaksud dalam Pasal 4 ayat (4). (2). Alat dan atau mesin impor harus memenuhi standar sebagaimana dimaksud dalam Pasal 4 ayat (2) atau persyaratan teknis minimal sebagaimana dimaksud dalam Pasal 4 ayat (4) dan mencantumkan spesifikasi teknis, komposisi dan kekuatan bahan atau material.
