@@ -1,0 +1,3 @@
+# Pasal 9
+(1) Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 3, LPKSM dapat bekerjasama dengan organisasi atau lembaga lainnya, baik yang bersifat nasional maupun internasional.
+(2) LPKSM melaporkan pelaksanaan tugasnya kepada Pemerintah Kabupaten/Kota setiap tahun. BAB IV …
