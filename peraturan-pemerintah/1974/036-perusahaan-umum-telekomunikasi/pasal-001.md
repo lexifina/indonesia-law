@@ -1,0 +1,2 @@
+# Pasal 1
+Perusahaan Negara Telekomunikasi yang didirikan dengan Peraturan Pemerintah Nomor 30 Tahun 1965 berdasarkan Undang-undang Nomor 19 Prp Tahun 1960 dengan Peraturan Pemerintah ini dilanjutkan berdirinya dan ditetapkan statusnya menjadi Perusahaan Umum (PERUM) sebagaimana yang dimaksudkan dalam Pasal 2 ayat (2) Undang-undang Nomor 9 Tahun 1969, dengan nama Perusahaan Umum Telekomunikasi, disingkat PERUMTEL.

@@ -1,0 +1,9 @@
+# Pasal 20
+(1) Semua pegawai Perusahaan termasuk anggota Direksi dalam kedudukan selaku demikian, yang tidak dibebani tugas penyimpanan uang, surat-surat berharga dan barang-barang persediaan, yang karena tindakan-tindakan melawan hukum atau karena melalaikan kewajiban dan tugas yang dibebani kepada mereka dengan langsung atau tidak langsung telah menimbulkan kerugian bagi Perusahaan, diwajibkan mengganti kerugian tersebut.
+(2) Ketentuan-katentuan tentang ganti rugi terhadap pegawai negeri berlaku sepenuhnya terhadap pegawai Perusahaan.
+(3) Semua pegawai Perusahaan yang dibebani tugas penyimpanan, pembayaran atau penyerahan uang dan surat-surat berharga milik Perusahaan dan barang- barang persediaan milik Perusahaan yang disimpan didalam gudang atau tempat penyimpanan yang khusus dan semata-mata digunakan untuk keperluan itu, bertanggungjawab tentang pelaksanaan tugasnya kepada Badan Pemeriksa Keuangan.
+(4) Pegawai termaksud pada ayat (3) pasal ini tidak perlu mengirimkan psertanggungan jawab mengenai cara mangurusnya kepada Badan Pemeriksa Keuangan.
+Tuntutan tehadap pagawai tersebut dilakukan menurut ketentuan yang ditetapkan bagi Bendaharawan yang oleh Badan Pemeriksa Keuangan dibebaskan dari kewajiban pertanggungan jawab mengenai cara pengurusannya.
+(5) Semua surat bukti dan surat lainnya bagaimanapun sifatnya, yang termasuk bilangan tata buku dan administrasi Perusahaan, disimpan ditempat Perusahaan atau tempat lain yang ditunjuk oleh Menteri, kecuali jika untuk sementara dipindahkan ke Badan Pemeriksa Keuangan dalam hal dianggapnya perlu untuk kepentingan sesuatu pemeriksaan.
+(6) Untuk keperluan pemeriksaan bertalian dengan penetapan pajak dan pemeriksaan akuntan pada umumnya surat bukti dan surat lainnya termaksud pada ayat (5) pasal ini untuk sementara dapat dipindahkan ke Departemen Keuangan.
+TATA PEMBUKUAN
