@@ -1,0 +1,3 @@
+# Pasal 17
+(1) Dewan Pemerintah Daerah Propinsi mengusahakan, supaya Kepala Jawatan kehewanan Propinsi memenuhi panggilan-panggilan dari Menteri Pertanian untuk mengadakan pembicaraan-pembicaraan bersama tentang urusan-urusan tehnis dalam lapangan kehewanan.
+(2) Biaya untuk memenuhi panggilan-panggilan itu ditanggung oleh Menteri Pertanian.

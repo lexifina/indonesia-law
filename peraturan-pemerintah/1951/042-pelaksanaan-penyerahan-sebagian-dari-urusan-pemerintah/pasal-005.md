@@ -1,0 +1,2 @@
+# Pasal 5
+Untuk kepentingan daerah-daerah otonoom bawahan yang berada dalam lingkungan daerahnya, yang tidak atau belum mempunyai pegawai-pegawai ahli, Propinsi-propinsi mengatur cara pegawai-pegawai ahli Propinsi memberikan bantuan kepada daerah-daerah otonoom bawahan yang bersangkutan dalam melaksanakan urusan kesehatan ternak dalam daerah masing-masing serta mengatur pembayaran yang diberikan kepada masing-masing tenaga ahli yang melakukan pekerjaan yang diserahkan itu.
