@@ -1,0 +1,9 @@
+# Pasal 13
+(1) Semua pegawai perusahaan, termasuk Kuasa Direksi, dan anggota Direksi, dalam kedudukan selaku demikian, yang dibebani tugas menyimpan uang, surat-surat berharga dan barang-barang persediaan yang karena tindakan-tindakan melawan hukum atau karena melalaikan kewajiban dan tugas yang dibebankan kepada mereka dengan langsung atau tidak langsung telah menimbulkan kerugian bagi perusahaan, diwajibkan mengganti kerugian tersebut.
+(2) Ketentuan-ketentuan tentang ganti rugi yang berlaku terhadap pegawai Negeri berlaku sepenuhnya terhadap pegawai perusahaan.
+(3) Semua pegawai perusahaan, yang dibebani tugas penyimpanan, pembayaran atau penyerahan uang dan surat-surat berharga milik perusahaan dan barang-barang persediaan milik perusahaan yang disimpan didalam gudang atau tempat penyimpanan yang khusus atau semata-mata digunakan untuk keperluan itu diwajibkan memberikan pertanggungan jawab tentang pelaksanaan tugas kepada Badan Pemeriksa Keuangan melalui Direktur Utama.
+(4) Pegawai termaksud ayat (3) pasal ini tidak perlu mengirimkan pertanggungan jawab mengenai cara pengurusannya kepada Badan Pemeriksa Keuangan. Tuntutan terhadap pegawai tersebut dilakukan menurut ketentuan yang ditetapkan bagi Bendaharawan yang oleh Badan Pemeriksa Keuangan dibebaskan dari kewajiban mengirimkan pertanggungan jawab mengenai cara mengurusnya.
+(5) Semua surat bukti dan surat lainnya bagaimanapun juga sifatnya yang termaksud bilangan tata-buku dan administrasi perusahaan, disimpan ditempat perusahaan atau ditempat lain yang ditunjuk oleh Menteri, kecuali jika untuk sementara dipindahkan ke Badan Pemeriksa Keuangan dalam hal dianggapnya perlu untuk kepentingan suatu pemeriksaan.
+(6) Untuk keperluan pemeriksaan bertalian penetapan pajak dan kontrol akuntan pada umumnya surat bukti dan surat lainnya termaksud pada ayat (5) pasal ini untuk sementara dapat dipindahkan ke Direktorat Akuntan Negara.
+BAGIAN KELIMA.
+Keuangan dan kegiatan perusahaan.
