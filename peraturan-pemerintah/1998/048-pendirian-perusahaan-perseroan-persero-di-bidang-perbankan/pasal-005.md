@@ -1,0 +1,2 @@
+# Pasal 5
+Terhitung sejak tanggal pengesahan Akta Pendirian Perusahaan Perseroan (PERSERO) di bidang perbankan sebagaimana dimaksud dalam Pasal 1, maka Peraturan Pemerintah Nomor 23 Tahun 1992 tentang Penyesuaian Bentuk Hukum Bank Bumi Daya menjadi Perusahaan Perseroan (PERSERO) (Lembaran Negara Tahun 1992 Nomor 43) dan Peraturan Pemerintah Nomor 25 Tahun 1992 tentang Penyesuaian Bentuk Hukum Bank Pembangunan Indonesia menjadi Perusahaan Perseroan (PERSERO) (Lembaran Negara Tahun 1992 Nomor 45), dinyatakan dicabut dan tidak berlaku lagi.
