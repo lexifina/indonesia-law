@@ -1,0 +1,2 @@
+# Pasal 14
+(1). Bupati/Walikota melakukan pengawasan atas pengendalian kerusakan tanah di daerahnya. (2). Gubernur melakukan pengawasan atas pengendalian kerusakan tanah yang berdampak atau yang diperkirakan dapat berdampak lintas kabupaten dan kota. (3). Menteri dan/atau Kepala Instansi yang bertanggung jawab, melakukan pengawasan atas pelaksanaan pengendalian kerusakan tanah yang berdampak atau yang diperkirakan dapat berdampak lintas propinsi.

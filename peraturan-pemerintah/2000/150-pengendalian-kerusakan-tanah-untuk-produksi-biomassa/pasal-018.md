@@ -1,0 +1,3 @@
+# Pasal 18
+(1) Apabila hasil pengawasan dan verifikasi sebagaimana dimaksud dalam Pasal 14, Pasal 15, Pasal 16, dan Pasal 17, membuktikan telah terjadi kerusakan tanah maka Gubernur/Bupati/Walikota wajib memerintahkan penanggung jawab usaha dan/atau kegiatan untuk menghentikan pelanggaran yang dilakukan dan melakukan tindakan penanggulangan kerusakan tanah serta pemulihan kondisi tanah.
+(2) Dalam hal penanggung jawab usaha dan/atau kegiatan tidak melakukan tindakan sebagaimana dimaksud dalam ayat (1), Gubernur/Bupati/Walikota dapat melaksanakan atau menugaskan pihak ketiga untuk melaksanakan penanggulangan kerusakan tanah dan pemulihan kondisi tanah atas beban biaya penanggung jawab usaha dan/atau kegiatan yang bersangkutan.
