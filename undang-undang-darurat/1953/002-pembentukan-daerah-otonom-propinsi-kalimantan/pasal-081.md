@@ -1,0 +1,3 @@
+# Pasal 81
+(1) Semua peraturan termasuk pula peraturan-peraturan "Keuren en reglementen van politie" sebagai dimaksud dalam Staatsblad 1938 No. 61 8 jo. Staatsblad 1 938 No. 652, yang berlaku sebelum berlakunya Undang-undang ini, sepanjang peraturan-peraturan tersebut mengatur hal-hal yang menurut ketentuan dalam Undang-undang ini termasuk urusan rumah-tangga dan kewajiban Propinsi, sesudah berlakunya undang-undang ini berlaku terus sebagai peraturan daerah Propinsi dan dapat diubah, ditambah, diganti atau ditarik kembali oleh Propinsi.
+(2) Peraturan-peraturan termaksud dalam ayat (1) pasal ini yang berlaku sebagai peraturan daerah Propinsi, tidak berlaku lagi lima tahun sesudah tanggal mulai berlakunya Undang-undang Pembentukan ini.

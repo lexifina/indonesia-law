@@ -1,0 +1,2 @@
+# Pasal 39
+Usaha mencegah penyakit hewan menular, penjagaan menjalarnya penyakit hewan tersebut sewaktu mengadakan pengangkutan hewan melalui laut ke Dalam Negeri ,atau bahan-bahan yang berasal dari hewan,demikian pula segala macam rumput dan rumput kering untuk hewan,usaha mencegah penyakit ternak jenis unggas yang menular dan penyakit anjing-gila pada anjing,kucing dan kera ,adalah semata-mata urusan Pemerintah Pusat.

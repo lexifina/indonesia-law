@@ -1,0 +1,3 @@
+# Pasal 1
+(1) Daerah Propinsi Kalimantan yang bersifat administratif seperti dimaksud dalam Peraturan Pemerintah RIS No. 21 tahun 1950, dan yang meliputi karesidenan-karesidenan Kalimantan Selatan, Kalimantan Timur dan Kalimantan Barat, dibentuk sebagai daerah otonom "Propinsi Kalimantan", yang berhak mengatur dan mengurus rumah-tangganya sendiri berdasarkan Undang-undang No. 22 tahun 1948, yang dalam Undang-undang Darurat ini selanjutnya disebut "Propinsi".
+(2) Daerah otonom bawahan dimaksud dalam Undang-undang Darurat ini ialah daerah otonom Kabupaten, Daerah Istimewa tingkat kabupaten dan Kota-Besar yang dibentuk berdasar Undang-undang No.22 tahun 1948.
