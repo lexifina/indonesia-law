@@ -1,0 +1,3 @@
+# Pasal 43
+(1) Pemerintah, Pemerintah Daerah, dan masyarakat sesuai dengan kewenangannya mempertahankan sistem irigasi secara berkelanjutan dengan mewujudkan kelestarian sumberdaya air, melakukan pemberdayaan perkumpulan petani pemakai air, mencegah alih fungsi lahan beririgasi untuk kepentingan lain, dan mendukung peningkatan pendapatan petani.
+(2) Untuk menjamin keberlanjutan sistem irigasi sebagaimana dimaksud dalam ayat (1), Pemerintah dan Pemerintah Daerah melakukan pengaturan dan bersama masyarakat melakukan penegakan peraturan perundang-undangan yang berkaitan dengan irigasi. Pasal 44 …
