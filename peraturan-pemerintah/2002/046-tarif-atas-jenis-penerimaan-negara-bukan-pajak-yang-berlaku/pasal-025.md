@@ -1,0 +1,3 @@
+# Pasal 25
+(1) Tarif dan Jenis Penerimaan Negara Bukan Pajak yang berlaku pada Badan Pertanahan Nasional yang belum tercakup dalam Peraturan Pemerintah ini akan disusulkan sebagai bagian yang tidak terpisahkan dari Peraturan Pemerintah ini, dan pencantumannya dilakukan dengan Peraturan Pemerintah tersendiri.
+(2) Dengan berlakunya Peraturan Pemerintah ini, tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Badan Pertanahan Nasional sebagaimana dimaksud dalam Lampiran II B Angka (10) Peraturan Pemerintah Nomor 22 Tahun 1997 tentang Jenis dan Penyetoran Penerimaan Negara Bukan Pajak sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 52 Tahun 1998, dinyatakan tidak berlaku.
