@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penambahan penyertaan Modal Negara Republik Indonesia sebagaimana dimaksud dalam Pasal 1 teriri dari 6 (enam) hotel beserta perlengkapannya yaitu Hotel Merdeka Bandung, Hotel Merdeka Surakarta, Hotel Merdeka Madiun, Hotel Merdeka Kediri, Hotel Merdeka Wonosobo, dan Hotel Merdeka Lumajang yang perinciannya dicantumkan dalam Lampiran Peraturan Pemerintah ini.
+(2) Besarnya nilai penambahan penyertaan Modal Negara Republik Indonesia sebagaimana dimaksud dalam ayat (1) ditetapkan oleh Menteri Keuangan berdasarkan perhitungan yang dilakukan bersama oleh Departemen Keuangan dan Departemen Pariwisata, Pos, dan Telekomunikasi.
