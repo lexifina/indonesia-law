@@ -1,0 +1,8 @@
+# Pasal 28
+(1) Setiap orang yang memberikan sumbangan kepada partai politik melebihi ketentuan sebagaimana diatur dalam Pasal 18 diancam dengan pidana kurungan paling lama 2 (dua) bulan dan/atau pidana denda paling banyak Rp200.000.000,00 (dua ratus juta rupiah).
+(2) Pengurus partai politik yang menerima sumbangan dari perseorangan dan/atau perusahaan/badan usaha yang melebihi ketentuan sebagaimana diatur dalam Pasal 18, diancam dengan pidana kurungan paling lama 6 (enam) bulan dan/atau pidana denda paling banyak Rp500.000.000,00 (lima ratus juta rupiah).
+(3) Setiap orang yang mempengaruhi atau memaksa sehingga seseorang dan/atau perusahaan/badan usaha memberikan sumbangan kepada partai politik melebihi ketentuan sebagaimana diatur dalam Pasal
+18, diancam dengan pidana kurungan paling lama 6 (enam) bulan dan/atau pidana denda paling banyak Rp500.000.000,00 (lima ratus juta rupiah).
+(4) Sumbangan yang diterima partai politik dari perseorangan dan/atau perusahaan/badan usaha yang melebihi batas ketentuan sebagaimana dimaksud dalam Pasal 18, disita untuk negara.
+(5) Pengurus partai politik yang melakukan pelanggaran sebagaimana dimaksud pada Pasal 19 ayat (3) diancam dengan pidana kurungan paling lama 6 (enam) bulan dan/atau pidana denda paling banyak Rp1.000.000.000,00 (satu miliar rupiah).
+(6) Pengurus partai politik yang menggunakan partainya untuk melakukan kegiatan sebagaimana dimaksud dalam Pasal 19 ayat (5) dituntut berdasarkan Undang-Undang Nomor 27 Tahun 1999 tentang Perubahan Kitab Undang-Undang Hukum Pidana yang berkaitan dengan Kejahatan terhadap Keamanan Negara dalam Pasal 107 huruf c, huruf d, dan huruf e, dan partainya dapat dibubarkan.
