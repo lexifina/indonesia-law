@@ -1,0 +1,3 @@
+# Pasal 8
+(1) Perusahaan melaksanakan kegiatan-kegiatan usaha sebagaimana dimaksud dalam Pasal 7, di sungai Kali Brantas, Kali Amprong, Kali Lesti, Kali Metro, Kali.Lahor, Kali Putih, Kali Semut, Kali Badak, Kali Bambang, Kali Lekso, Kali Ngrowo, Kali Song, Kali Ngasinan, Kali Tawing, Kali Parit Raya, Kali Dawir, Kali Parit Agung, Kali Boding, Kali Tugu, Kali Kedak, Kali Srinjing, Kali Konto, Kali Beng, Kali Widas, Kali Bening, Kali Kuncir, Kali Kedung Soko, Kali Ulo, Kali Brangkal, Kali Marmoyo, Kali Watudakon, Kali Sadar, Kali Kambing, Kali Porong, Kali Surabaya, Kali Mas, Kali Wonokromo, Kali kedurus, Kali Ewoh, dan Kali Jari.
+(2) Pengusahaan air dan sumber-sumber air di sungai lainnya oleh Perusahaan ditetapkan oleh Presiden atas usul Menteri.
