@@ -1,0 +1,2 @@
+# Pasal 30
+Penghasilan kena pajak yang diterima atau diperoleh dalam bidang penambangan minyak dan gas bumi sehubungan dengan Kontrak Bantuan Teknik, Kontrak Risiko Pinjaman, Kontrak Usaha Bersama dan Kontrak-kontrak lainnya yang serupa, yang masih berlaku yang sudah ditandatangani atau yang masih dalam proses perundingan pada saat mulai berlakunya Undang-undang Pajak Penghasilan 1984, dipersamakan dengan penghasilan kena pajak sebagaimana dimaksud dalam Pasal 33 ayat (3) Undang-undang Pajak Penghasilan 1984.

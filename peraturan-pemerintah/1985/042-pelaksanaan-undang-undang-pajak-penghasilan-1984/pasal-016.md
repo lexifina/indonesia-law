@@ -1,0 +1,2 @@
+# Pasal 16
+Dalam hal Wajib Pajak luar negeri perseorangan yang menerima atau memperoleh penghasilan sehubungan dengan pekerjaan berubah statusnya menjadi Wajib Pajak dalam negeri sejak pertama kali datang ke Indonesia, maka pemotongan pajak atas penghasilan sebagaimana dimaksud dalam Pasal 26 Undang-undang Pajak Penghasilan 1984 diperhitungkan sebagai kredit pajak dari tahun pajak yang bersangkutan sebagaimana dimaksud dalam Pasal 28 Undang-undang Pajak Penghasilan 1984.
