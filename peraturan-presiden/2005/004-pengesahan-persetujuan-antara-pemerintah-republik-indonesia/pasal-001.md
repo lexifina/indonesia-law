@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Republik Bolivar Venezuela mengenai Kerjasama Kebudayaan, Ilmu Pengetahuan dan Pendidikan, yang telah ditandatangani Pemerintah Republik Indonesia di Caracas, Venezuela, pada tanggal 19 September 2000, sebagai hasil perundingan antara Delegasi-delegasi Pemerintah Republik Indonesia dan Pemerintah Republik Bolivar Venezuela yang salinan naskah aslinya dalam bahasa Indonesia, Spanyol dan Inggris sebagaimana terlampir pada Peraturan Presiden ini.
