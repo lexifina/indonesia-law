@@ -1,0 +1,2 @@
+# Pasal 1
+Barangsiapa menarik suatu cek, sedangkan ia mengetahui atau patut harus menduga, bahwa sejak saat ditariknya untuk cek tersebut tidak tersedia dana yang cukup pada bank atas nama cek tersebut ditarik (cek kosong) dipidana dengan mati, pidana seumur hidup atau pidana penjara sementara selama-lamanya dua puluh tahun dan pidana denda sebanyak-banyaknya empat kali jumlah yang ditulis dalam cek kosong yang bersangkutan.
