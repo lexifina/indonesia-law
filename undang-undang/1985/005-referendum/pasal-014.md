@@ -1,0 +1,7 @@
+# Pasal 14
+(1) Tiap wilayah Kecamatan yang menjadi wilayah kerja Panitia Pelaksana Referendum di tingkat Kecamatan, merupakan daerah pemungutan pendapat rakyat.
+(2) Pemungutan pendapat rakyat dalam daerah pemungutan pendapat rakyat dilakukan di tempat pemungutan pendapat rakyat yang jumlah dan letaknya ditentukan oleh Panitia Pelaksana Referendum di tingkat Kecamatan dengan memperhatikan tempat tinggal Pemberi Pendapat Rakyat yang telah terdaftar dalam Daftar Pemberi Pendapat Rakyat sehingga pemungutan pendapat rakyat dapat dilaksanakan secara mudah dan lancar.
+(3) Pemungutan pendapat rakyat di luar negeri diadakan di tempat/gedung Perwakilan Republik Indonesia dan dilakukan pada tanggal yang sama sesuai dengan pemungutan pendapat rakyat di dalam negeri.
+(4) Tempat pemungutan pendapat rakyat diatur sedemikian rupa sehingga bagi Pemberi Pendapat Rakyat ada jaminan untuk dapat menggunakan hak memberikan pendapat rakyat secara bebas dan rahasia.
+(5) Untuk pemungutan pendapat rakyat digunakan surat pendapat rakyat sebagaimana dimaksud dalam Pasal 3 ayat (2), yang bentuk, isi, dan hal-hal lain mengenai surat pendapat rakyat diatur dengan Peraturan Pemerintah.
+(6) Dalam pemungutan pendapat rakyat, Pemberi Pendapat Rakyat membubuhkan tanda pada surat pendapat rakyat untuk menyatakan setuju atau tidak setuju terhadap kehendak Majelis Pennusyawaratan Rakyat untuk mengubah Undang-Undang Dasar 1945.
