@@ -1,0 +1,4 @@
+# Pasal 37
+(1) Untuk setiap pengajuan Permohonan, permintaan petikan Daftar Umum Desain Tata Letak Sirkuit Terpadu, permintaan salinan Sertifikat Desain Tata Letak Sirkuit Terpadu, pencatatan pengalihan Hak Desain Tata Letak Sirkuit Terpadu, pencatatan perjanjian Lisensi Desain Tata Letak Sirkuit Terpadu, serta permintaan lain yang ditentukan dalam Undang-undang ini dikenai biaya yang jumlahnya ditetapkan dengan Peraturan Pemerintah.
+(2) Ketentuan lebih lanjut mengenai persyaratan, jangka waktu, dan tata cara pembayaran biaya sebagaimana dimaksud dalam ayat (1) diatur dengan Keputusan Presiden.
+(3) Direktorat Jenderal dengan persetujuan Menteri Keuangan dapat mengelola sendiri biaya sebagaimana dimaksud dalam ayat (1) dan ayat (2) berdasarkan peraturan perundang-undangan yang berlaku. BAB VII …
