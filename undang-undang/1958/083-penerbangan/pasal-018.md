@@ -1,0 +1,6 @@
+# Pasal 18
+(1) Pegawai pengusut tersebut di atas berhak:
+a. memasuki lapangan terbang beserta bangunan-bangunan pabrik-pabrik, tempat-tempat bekerja dan lain-lainnya yang ada di lapangan terbang itu dengan maksud mengawasi dan menjaga pelaksanaan ketentuan-ketentuan undang-undang penerbangan;
+b. atas kuasa suatu perintah khusus tertulis dari Menteri dan atas beaya si pelanggar, mengambil atau menyuruh mengambil, menghilangkan atau menyuruh menghilangkan, menghalang-halangi atau menyuruh menghalang-halangi, mengembalikan atau menyuruh mengembalikan dalam keadaan semula, sesuatu yang bertentangan dengan undang-undang ini atau peraturan-peraturan yang ditetapkan atas kuasa undang-undang ini;
+c. melarang dan menghalang-halangi pemberangkatan pesawat udara, memeriksa pesawat udara beserta semua penumpang-penumpangnya dan barang-barangnya yang ada di dalam pesawat udara itu, satu dan lain untuk menunaikan tugasnya.
+(2) Pegawai pengusut yang melakukan tugas sebagai dimaksudkan dalam ayat 1 sub a diwajibkan merahasiakan segala sesuatu yang mereka ketahui karena penunaian tugas, selama pengrahasiaan tidak bertentangan dengan ketentuan-ketentuan dari peraturan-peraturan yang ditetapkan atas kuasa undang-undang ini atau ketentuan-ketentuan dari undang-undang lain.
