@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penambahan penyertaan modal Negara Republik Indonesia sebagaimana dimaksud dalam Pasal 1 berupa bantuan dana yang berasal dari royalti dalam rangka memperbaiki likuiditas perusahaan.
+(2) Nilai penambahan penyertaan modal Negara Republik Indonesia ke dalam modal saham Perusahaan Perseroan (PERSERO) PT. Tambang Timah sebagaimana dimaksud dalam ayat (1) sebesar Rp. 6.559.806.317,70 (enam miliar lima ratus lima puluh sembilan juta delapan ratus enam ribu tiga ratus tujuh belas rupiah tujuh puluh sen). BAB II…
