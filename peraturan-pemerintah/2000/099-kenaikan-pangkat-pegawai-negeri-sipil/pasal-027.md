@@ -1,0 +1,7 @@
+# Pasal 27
+(1) Pegawai Negeri Sipil yang akan diberhentikan dengan hormat dengan hak pensiun karena mencapai batas usia pensiun, dapat diberikan kenaikan pangkat pengabdian setingkat lebih tinggi, apabila:
+a. memiliki masa bekerja sebagai Pegawai Negeri Sipil selama: 1) 30 (tiga puluh) tahun atau lebih secara terus menerus dan sekurang-kurangnya telah 1 (satu) bulan dalam pangkat terakhir; 2) 25 (dua puluh lima) tahun atau lebih tetapi kurang dari 30 (tiga puluh) tahun secara terus menerus dan sekurang-kurangnya telah 1 (satu) tahun dalam pangkat terakhir. 3) 20 (dua puluh) tahun atau lebih tetapi kurang dari 25 (dua puluh lima) tahun secara terus menerus dan sekurang-kurangnya telah 2 (dua) tahun dalam pangkat terakhir. 4) 10 (sepuluh) tahun atau lebih tetapi kurang dari 20 (dua puluh) tahun secara terus menerus dan sekurang-kurangnya telah 4 (empat) tahun dalam pangkat terakhir.
+b. setiap unsur penilaian prestasi kerja sekurang-kurangnya bernilai baik dalam 1 (satu) tahun terakhir; dan
+c. tidak pernah dijatuhi hukuman disiplin tingkat berat.
+(2) Kenaikan pangkat sebagaimana dimaksud dalam ayat (1), diberikan 1 (satu) bulan sebelum Pegawai Negeri Sipil yang bersangkutan diberhentikan dengan hormat dengan hak pensiun.
+(3) Penetapan kenaikan pangkat pengabdian sebagaimana dimaksud dalam ayat (1), ditetapkan sekaligus dalam keputusan pemberhentian dengan hak pensiun Pegawai Negeri Sipil tersebut.
