@@ -1,0 +1,2 @@
+# Pasal 12
+Setiap perubahan Desa-desa sebagaimana dimaksud dalam Pasal 1, Pasal 2, Pasal 3, Pasal 4, Pasal 5, Pasal 6, Pasal 7, Pasal 8, Pasal 9, dan Pasal 10 Peraturan Pemerintah ini, baik karena pemekaran, penggabungan, penghapusan, perubahan nama dan batas-batas desa sepanjang tidak mengakibatkan perubahan-perubahan batas-batas wilayah kecamatan, pengaturannya ditetapkan oleh Menteri Dalam Negeri.
