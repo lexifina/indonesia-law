@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Satyalencana Jasadarma Angkatan Laut berbentuk, berwarna dan berukuran, sebagaimana dilukiskan dalam daftar lampiran Peraturan Pemerintah ini, ialah sebuah Satyalencana bundar, dibuat dari bahan logam berwarna perunggu, bergaris tengah 35 milimeter, disebelah muka terdapat lukisan jangkar dengan dilingkari tulisan Jasadarma, sedang disebelah belakang dilukiskan tulisan "Angkatan Laut Republik Indonesia".
+(2) Pita Satyalencana Jasadarma Angkatan Laut berukuran lebar 35 milimeter, panjang 45 milimeter, berwarna dasar biru laut dan ditengah-tengah terdapat lukisan mata angin terbuat dari bahan logam berwarna kuning keemas-emasan.
