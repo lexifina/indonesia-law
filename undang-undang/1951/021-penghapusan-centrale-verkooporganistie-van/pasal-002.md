@@ -1,0 +1,2 @@
+# Pasal 2
+Ordonantie Staatsblad 1947 No. 140 tanggal 4 Agustus 1947, setelah diubah dan ditambah kemudian dengan ordonantie Staatsblad 1949 No. 78, dan peraturan pelaksanaannya yang berdasarkan peraturan tersebut terakhir (dalam Staatsblad 1949 No. 79) dicabut, dengan ketentuan, bahwa semua peraturan-peraturan ordonansi ordonansi tersebut di atas tetap berlaku selama dan seberapa jauh diperlukan , untuk penghapusan "Centrale Verkooporganisatie van Ondernemingslandbouwproducten (C.V.0)".
