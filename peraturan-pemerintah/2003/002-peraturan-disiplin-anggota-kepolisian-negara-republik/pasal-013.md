@@ -1,0 +1,2 @@
+# Pasal 13
+Anggota Kepolisian Negara Republik Indonesia yang dijatuhi hukuman disiplin lebih dari 3 (tiga) kali dan dianggap tidak patut lagi dipertahankan statusnya sebagai anggota Kepolisian Negara Republik Indonesia, dapat diberhentikan dengan hormat atau tidak dengan hormat dari dinas Kepolisian Negara Republik Indonesia melalui Sidang Komisi Kode Etik Profesi Kepolisian Negara Republik Indonesia.
