@@ -1,0 +1,3 @@
+# Pasal 18
+(1) Sebelum Kabupaten Ogan Komering Ulu Timur, Kabupaten Ogan Komering Ulu Selatan, dan Kabupaten Ogan Ilir dapat menetapkan Peraturan Daerah dan membuat Keputusan Bupati sebagai pelaksanaan Undang-undang ini, semua Peraturan Daerah dan Keputusan Bupati Ogan Komering Ulu dan Bupati Ogan Komering Ilir tetap berlaku dan dilaksanakan di Kabupaten Ogan Komering Ulu Timur, Kabupaten Ogan Komering Ulu Selatan, dan Kabupaten Ogan Ilir.
+(2) Semua Peraturan Daerah dan Keputusan Bupati Ogan Komering Ulu yang berlaku di Kabupaten Ogan Komering Ulu Timur dan Kabupaten Ogan Komering Ulu Selatan; dan semua Peraturan Daerah dan Keputusan Bupati Ogan Komering Ilir yang berlaku di Kabupaten Ogan Ilir harus disesuaikan dengan Undang-undang ini.
