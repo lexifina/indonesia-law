@@ -1,0 +1,4 @@
+# Pasal 9
+(1) Struktur Organisasi Pemerintahan Wilayah Kecamatan yang berlaku sebelum berlakunya Peraturan Pemerintah ini tetap berlaku sampai dengan waktu berlakunya Peraturan Menteri Dalam Negeri yang mengatur tentang Pola Organisasi Pemerintahan Wilayah Kota Administratif Kendari.
+(2) Segala Peraturan Daerah dan Keputusan-keputusan Pemerintah Daerah yang berlaku bagi Pemerintahan Wilayah Kecamatan Kendari sebelum berlakunya Peraturan Pemerintah ini tetap berlaku bagi Pemerintahan Wilayah Kota Administratif Kendari.
+(3) Masalah-masalah yang menyangkut bidang kepegawaian, keuangan, material dan lain-lain yang timbul sebagai akibat perubahan status wilayah dimaksud dalam Peraturan Pemerintah ini diselesaikan oleh Bupati Kepala Daerah Tingkat II Kendari atas nama Gubernur Kepala Daerah Tingkat I Sulawesi Tenggara.
