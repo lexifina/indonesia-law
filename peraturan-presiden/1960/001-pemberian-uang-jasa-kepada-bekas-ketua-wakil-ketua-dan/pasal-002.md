@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Besarnya "uang jasa" tersebut pada pasal 1 ditetapkan berdasarkan gaji/uang kehormatan yang telah diterima oleh yang bersangkutan selama memegang kedudukannya masing-masing sebagai Ketua, Wakil Ketua atau anggota Konstituante menurut Undang-undang (terakhir menurut Undang-undang No. 1 tahun 1959).
+(2) "Uang jasa" tersebut pada ayat (1) pasal ini berjumlah 3 X gaji/uang kehormatan penuh sebulan bagi Ketua, Wakil Ketua dan anggota Konstituante yang tidak menerima penghasilan dari Kas Negara atau separoh (½) dari 3 bulan gaji/uang kehormatan bagi Ketua, Wakil Ketua dan anggota Konstituante yang menerima penghasilan dari Kas Negara.
