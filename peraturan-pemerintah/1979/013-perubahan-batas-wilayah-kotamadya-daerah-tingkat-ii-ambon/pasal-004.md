@@ -1,0 +1,3 @@
+# Pasal 4
+(1) Semua Peraturan Daerah dan Keputusan-keputusan Pemerintah Kabupaten Daerah Tingkat II Maluku Tengah yang berlaku bagi Negeri-negeri yang sebelum berlakunya Peraturan Pemerintah ini termasuk dalam Kabupaten Daerah Tingkat II Maluku Tengah tersebut sesudah berlakunya Peraturan Pemerintah ini tetap berlaku bagi Negeri-negeri termaksud, denan dapat diubah atau dicabut oleh Pemerintah Kotamadya Daerah Tingkat II Ambon.
+(2) Masalah-masalah yang menyangkut bidang kepegawaian, keuangan, peralatan dan lain-lainnya, yang timbul sebagai akibat perubahan batas wilayah-wilayah dimaksud dalam Pasal 2 diselesaikan oleh Gubernur Kepala Daerah Tingkat I Maluku atas nama Menteri Dalam Negeri.
