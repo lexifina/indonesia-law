@@ -1,0 +1,3 @@
+# Pasal 33
+(1) Apabila pengusaha instalasi nuklir setelah melaksanakan tanggung jawabnya sebagaimana dimaksud dalam Pasal 28 dapat membuktikan bahwa pihak ketiga yang menderita kerugian nuklir disebabkan oleh kesengajaan penderita sendiri, pengusaha tersebut dapat dibebaskan dari tanggung jawabnya untuk membayar seluruh atau sebagian kerugian yang diderita.
+(2) Pengusaha instalasi nuklir sebagaimana dimaksud pada ayat (1) berhak untuk menuntut kembali ganti rugi yang telah dibayarkan kepada pihak ketiga yang melakukan kesengajaan. Pasal 34…
