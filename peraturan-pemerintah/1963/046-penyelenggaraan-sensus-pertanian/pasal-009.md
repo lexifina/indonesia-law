@@ -1,0 +1,6 @@
+# Pasal 9
+(1) Kepala Biro Pusat Statistik menugaskan pelaksanaan sensus kepada Kantor Cabang Statistik di Daerah-daerah tingkat I dan tingkat II yang telah melaksanakan Sensus penduduk tahun 1961.
+(2) Gubernur Kepala Daerah tingkat I mengatur segala sesuatu yang perlu agar supaya sensus didaerahnya terlaksana sebaik-baiknya. Untuk keperluan itu Gubernur Kepala Daerah tingkat I menunjuk pegawai-pegawai bawahannya untuk memimpin pekerjaan sensus yang ditugaskan kepada Kantor Cabang Statistik di Daerah-daerah tingkat I dan tingkat II. Guna melengkapi tenaga penyelenggara sensus Gubernur Kepala Daerah tingkat I berwenang atas nama Menteri Pertama mengangkat pegawai baru dan tenaga lepas.
+(3) Pekerjaan pencacahan dilakukan oleh Pencacah dan Pemeriksa, dibantu oleh Kepala atau pegawai Desa (daerah yang setingkat dengan itu) dibawah pengawasan Kepala Kecamatan (daerah yang setingkat dengan itu) atau wakilnya.
+(4) Pegawai-pegawai sensus didaerah melakukan pekerjaannya sesuai dengan instruksi yang dikeluarkan oleh Kepala Biro Pusat Statistik. Dalam hal keadaan setempat menghendaki Gubernur Kepala Daerah tingkat I dapat menyimpang dari instruksi itu dengan persetujuan Kepala Biro Pusat Statistik.
+Aparatur

@@ -1,0 +1,2 @@
+# Pasal 17
+Menteri Pertama mengeluarkan surat keputusan otorisasi dari anggaran belanja Biro Pusat Statistik untuk keperluan sensus kepada Gubbernur Kepala Daerah tingkat I yang bertanggung-jawab penuh mengenai segenap pengeluaran biaya bertalian dengan sensus didaerahnya; dalam hal ini Gubernur Kepala Daerah tingkat I menunjuk/menugaskan di Daerah-daerah dari kalangan sensus atau bila tidak mungkin, dari kalangan pamongpraja.
