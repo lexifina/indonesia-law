@@ -1,0 +1,2 @@
+# Pasal 2
+Disamping kelonggaran yang termaksud dalam Pasal 1 Peraturan Pemerintah ini, kepada N.V. Billiton Maatschappij diberikan kelonggaran-kelonggaran lain yang diperlukan sesuai dengan syarat-syarat yang ditetapkan di dalam Kontrak-Karya antara Pemerintah Republik Indonesia dengan N.V. Billiton Maatschappij, mengenai pengembangan pertambangan timah di daerah lepas pantai pulau Tujuh dan pulau Karimata, sebagaimana yang telah ditanda-tangani di Jakarta pada tanggal 6 Juli 1968.
