@@ -1,0 +1,3 @@
+# Pasal 24
+(1) Setiap awak kapal berhak mendapatkan cuti tahunan yang lamanya paling sedikit 20 (dua puluh) hari kalender untuk setiap jangka waktu 1 (satu) tahun bekerja.
+(2) Atas permintaan pengusaha angkutan di perairan, awak kapal yang mendapatkan hak cuti tahunan dapat mengganti hak cutinya dengan imbalan upah sejumlah hari cuti yang tidak dinikmatinya. Pasal 25 …
