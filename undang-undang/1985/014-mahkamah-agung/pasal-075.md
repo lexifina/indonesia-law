@@ -1,0 +1,2 @@
+# Pasal 75
+Mahkamah Agung mengirimkan salinan putusan atas permohonan peninjauan kembali kepada Pengadilan Negeri yang memutus perkara dalam Tingkat Pertama dan. selanjutnya Panitera Pengadilan Nigeri yang bersangkutan menyampaikan salinan putusan itu kepada pemohon serta memberitahukan putusan itu kepada pihak lawan dengan memberikan salinannya, selambat-lambatnya dalam waktu 30 (tiga puluh) hari.
