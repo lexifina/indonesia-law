@@ -1,0 +1,3 @@
+# Pasal 45
+(1) Kepala Teknik wajib menjaga ditaatinya ketentuan-ketentuan Peraturan Pemerintah ini dengan cara membina, memberikan instruksi, menyediakan peralatan dan perlengkapan serta melakukan pengawasan yang diperlukan, sepanjang hal itu tidak ditetapkan secara nyata-nyata menjadi kewajiban Pengusaha.
+(2) Setiap pekerja yang menjadi bawahan dari Pengusaha atau Kepala Teknik yang ditunjuk menjadi pimpinan atau ditunjuk untuk melakukan pengawasan pada suatu bagian daripada suatu pekerjaan, di dalam batas-batas lingkungan pekerjaan yang menjadi wewenangnya, wajib menjaga ditaatinya ketentuan-ketentuan Peraturan Pemerintah ini seperti halnya seorang Kepala Teknik.

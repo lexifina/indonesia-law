@@ -1,0 +1,7 @@
+# Pasal 24
+(1) Membongkar dan memuat minyak dan gas bumi beserta hasil permurnian dan pengolahannya, termasuk gas bumi yang dicairkan, harus memenuhi syarat-syarat sebagaimana tercantum dalam standar yang diakui oleh Menteri, keculai apabila ditentukan lain dalam Peraturan Pemerintah ini atau oleh Kepala Inspeksi.
+(2) Peralatan untuk membongkar dan memuat termaksud pada ayat (1) harus dilengkapi dengan alat-alat pengaman dan dibuat atau dibangun sedemikian rupa sehingga tidak akan menimbulkan bahaya kebakaran atau ledakan atau bahaya lainnya, serta apabila terjadi kebakaran atau ledakan atau kecelakaan lainnya harus dapat dibatasi atau dilokalisir setempat.
+(3) Kepala Teknik wajib mencegah terjadinya pencemaran oleh minyak dan gas bumi beserta hasil pemurnian dan pengolahannya di tempat membongkar dan memuat.
+(4) Dalam hal terjadi kebocoran pada waktu membongkar atau memuat minyak dan gas bumi serta hasil pemurnian dan pengolahannya, maka aliran bahan-bahan tersebut arus dapat dihentikan dengan segera dari tempat yang aman, disusul dengan tindakan-tindakan pengamanan yang diperlukan.
+(5) Untuk bahan cair dan gas lainnya yang berbahaya, diperlakukan ketentuan termaksud pada ayat-ayat (1), (2), (3), dan (4).
+(6) Pelaksanaan membongkar dan memuat minyak dan gas bumi serta hasil pemurnian dan pengolahannya harus diawasi oleh ahli dalam bidang tersebut. Ahli termaksud harus dicatat oleh Kepala Teknik dalam Buku Pemurnian dan Pengolahan.

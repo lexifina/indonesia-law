@@ -1,0 +1,3 @@
+# Pasal 28
+(1) Pesawat pembangkit tenaga listrik, pesawat yang menyalurkan tenaga listrik atau menggunakan tenaga listrik peralatan listrik, pemasangan dan penggunaan tenaga listrik, harus memenuhi syarat-syarat sebagaimana tercantum dalam standar yang diakui oleh Menteri, kecuali apabila ditentukan lain dalam Peraturan Pemerintah ini atau oleh Kepala Inspeksi.
+(2) Untuk mencegah terjadinya kecelakaan yang disebabkan oleh terputusnya aliran listrik, Kepala Teknik wajib menjamin kelangsungan aliran listrik tersebut di lokasi-lokasi tertentu atau instalasi-instalasi tertentu di tempat pemurnian dan pengolahan.

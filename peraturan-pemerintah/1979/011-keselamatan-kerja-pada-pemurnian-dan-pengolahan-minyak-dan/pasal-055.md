@@ -1,0 +1,3 @@
+# Pasal 55
+(1) Tindak pidana sebagaimana dimaksud dalam Peraturan Pemerintah ini adalah pelanggaran.
+(2) Jika tindak pidana sebagaimana dimaksud dalam Pasal 53 dan Pasal 54 dilakukan oleh atau atas nama suatu badan hukum, perseroan, suatu perserikatan orang yang lainnya atau suatu yayasan, maka tuntutan pidana dilakukan dan hukuman pidana serta tindakan tata-tertib dijatuhkan, baik terhadap badan hukum, perseroan, perserikatan atau yayasan itu maupun terhadap mereka yang memberi perintah melakukan tindak pidana yang dimaksud atau yang bertindak sebagai pemimpin atau penanggungjawab dalam perbuatan atau kelalaian itu ataupun terhadap kedua-duanya.
