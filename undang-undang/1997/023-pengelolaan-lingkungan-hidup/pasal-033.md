@@ -1,0 +1,3 @@
+# Pasal 33
+(1) Pemerintah dan/atau masyarakat dapat membentuk lembaga penyedia jasa pelayanan penyelesaian sengketa lingkungan hidup yang bersifat bebas dan tidak berpihak.
+(2) Ketentuan mengenai penyedia jasa pelayanan penyelesaian sengketa lingkungan hidup diatur lebih lanjut dengan Peraturan Pemerintah. Bagian…
