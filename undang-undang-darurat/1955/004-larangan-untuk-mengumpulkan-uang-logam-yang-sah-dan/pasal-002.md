@@ -1,0 +1,2 @@
+# Pasal 2
+Terhadap larangan yang termaktub dalam pasal 1 sub a dapat diadakan pengecualian oleh para Gubernur. Kepala Daerah Istimewa Yogyakarta dan Walikota Jakarta Raya yang dapat memberi izin pada mereka yang memerlukan uang logam lebih banyak dari pada yang telah ditetapkan, sehingga jumlah Rp. 10,-, Rp. 50,-, Rp. 100,-, Rp. 250,-, Rp. 500,-, nominal untuk 1 sen, 5 sen, 10 sen, 25 sen dan 50 sen, sedangkan untuk jumlah yang lebih besar lagi haruslah diminta izin kepada Menteri Keuangan.
