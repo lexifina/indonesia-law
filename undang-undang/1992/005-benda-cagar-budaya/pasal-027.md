@@ -1,0 +1,2 @@
+# Pasal 27
+Barangsiapa dengan sengaja melakukan pencarian benda cagar budaya atau benda berharga yang tidak diketahui pemiliknya dengan cara penggalian, penyelaman, pengangkatan, atau dengan cara pencarian lainnya tanpa izin dari Pemerintah sebagaimana dimaksud dalam Pasal 12 ayat (1) dipidana dengan pidana penjara selama-lamanya 5 (lima) tahun dan/atau denda setinggi-tingginya Rp 50.000.000,00 (lima puluh juta rupiah).

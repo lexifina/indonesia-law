@@ -1,0 +1,2 @@
+# Pasal 26
+Barangsiapa dengan sengaja merusak benda cagar budaya dan situs serta lingkungannya atau membawa,memindahkan,mengambil,mengubah bentuk dan/atau warna, memugar, atau memisahkan benda cagar budaya tanpa izin dari Pemerintah sebagaimana dimaksud dalam Pasal 15 ayat (1) dan ayat (2) dipidana dengan pidana penjara selama-lamanya 10 (sepuluh) tahun dan/atau denda setinggi-tingginya Rp 100.000.000,00 (seratus juta rupiah).
