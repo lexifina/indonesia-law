@@ -1,0 +1,4 @@
+# Pasal I
+Mengubah beberapa ketentuan dalam Peraturan Nomor 42 Tahun 1995 tentang Bea Masuk, Bea Masuk Tambahan, Pajak Pertambahan Nilai dan Pajak Penjualan Atas Barang Mewah dan Pajak Penghasilan dalam rangka Pelaksanaan Proyek Pemerintah yang Dibiayai dengan Hibah atau Dana Pinjaman Luar Negeri sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 63 Tahun 1998, sebagai berikut:
+1. Ketentuan Pasal 3 diubah, sehingga Pasal 3 seluruhnya berbunyi sebagai berikut: "Pasal 3 … "Pasal 3 Pajak Penghasilan yang terutang atas penghasilan yang diterima atau diperoleh kontraktor, konsultan, dan pemasok (supplier) dari pekerjaan yang dilakukan dalam rangka pelaksanaan proyek-proyek Pemerintah yang dibiayai dengan dana pinjaman luar negeri dipungut, dipotong atau dibayar sesuai dengan Undang-undang Nomor 7 Tahun 1983 tentang Pajak Penghasilan sebagaimana telah beberapa kali diubah, terakhir dengan Undang-undang Nomor 10 Tahun 1994."
+2. Ketentuan Pasal 3A dihapus.
