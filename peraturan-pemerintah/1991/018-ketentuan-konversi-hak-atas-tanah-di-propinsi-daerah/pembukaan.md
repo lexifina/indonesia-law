@@ -1,0 +1,18 @@
+# Pembukaan
+Menimbang : a. bahwa dengan bergabungnya Timor Timur ke dalam wilayah Negara Kesatuan Republik Indonesia serta pengesahan penyatuan Timor Timur dan pembentukan Propinsi Timor Timur dengan Undang-undang Nomor 7 Tahun 1976, maka semua peraturan perundang-undangan Republik Indonesia termasuk Undang-undang Nomor 5 Tahun 1960 tentang Peraturan Dasar Pokok-pokok Agraria (Undang-undang Pokok Agraria) telah berlaku di wilayah Propinsi Daerah Tingkat I Timor Timur;
+b. bahwa mengingat hak-hak atas tanah menurut hukum yang berlaku sebelum berlakunya Undang-undang Nomor 7 Tahun 1976 berbeda dari hak-hak atas tanah menurut Undang-undang Pokok Agraria, maka dalam rangka pelaksanaan Undang-undang Pokok Agraria di Propinsi Daerah Tingkat I Timor Timur perlu menetapkan ketentuan-ketentuan mengenai konversi hak-hak atas tanah menurut hukum yang berlaku sebelum berlakunya Undang-undang Nomor 7 Tahun 1976 menjadi hak-hak atas tanah menurut Undang-undang Pokok Agraria dengan memperhatikan hak-hak perorangan atas tanah yang bersangkutan.
+c. bahwa ketentuan tersebut perlu ditetapkan dengan Peraturan Pemerintah;
+Mengingat : 1. Pasal 5 ayat (2) Undang-Undang Dasar 1945;
+2. Undang-undang Nomor 9 Drt Tahun 1955 tentang Kependudukan Orang Asing (Lembaran Negara Tahun 1955 Nomor 33, Tambahan Lembaran Negara Nomor 812);
+3. Undang-undang Nomor 62 Tahun 1958 tentang Kewarganegaraan Republik Indonesia (Lembaran Negara Tahun 1958 Nomor 113, Tambahan Lembaran Negara Nomor 1647),
+4. Undang-undang Nomor 5 Tahun 1960 tentang Peraturan Dasar Pokok-pokok Agraria (Lembaran Negara Tahun 1960 Nomor 104, Tambahan Lembaran Negara Nomor 2043);
+5. Undang-undang Nomor 56 Prp. Tahun 1960 tentang Penetapan Luas Tanah Pertanian (Lembaran Negara Tahun 1960 Nomor 174, Tambahan Lembaran Negara Nomor 2117),
+6. Undang-undang Nomor 5 Tahun 1974 tentang Pokok-pokok Pemerintahan di Daerah (Lembaran Negara Tahun 1974 Nomor 38, Tambahan Lembaran Negara Nomor 3037);
+7. Undang-undang Nomor 7 Tahun 1976 tentang Pengesahan Penyatuan Timor Timur ke dalam Negara Kesatuan Republik Indonesia dan Pembentukan Propinsi Daerah Tingkat I Timor Timur (Lembaran Negara Tahun 1976 Nomor 35, Tambahan Lembaran Negara Nomor 3084);
+8. Peraturan Pemerintah Nomor 10 Tahun 1961 tentang Pendaftaran Tanah (Lembaran Negara Tahun 1961 Nomor 28, Tambahan Lembaran Negara Nomor 2171);
+9. Peraturan Pemerintah Nomor 224 Tahun 1961 tentang Pelaksanaan Pembagian Tanah dan Pemberian Ganti Kerugian (Lembaran Negara Tahun 1961 Nomor 280, Tambahan Lembaran Negara Nomor 2322) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 41 Tahun 1964 tentang Perubahan dan Tambahan Peraturan Pemerintah Nomor 224 Tahun 1961 tentang Pelaksanaan Pembagian Tanah dan Pemberian Ganti Kerugian (Lembaran Negara Tahun 1964 Nomor 112, Tambahan Lembaran Negara Nomor 2702); 10.Peraturan Pemerintah Nomor 38 Tahun 1963 tentang Penunjukan Badan-badan Hukum Yang Dapat Mempunyai Hak Milik Atas Tanah (Lembaran Negara Tahun 1963 Nomor 61, Tambahan Lembaran
+Negara Nomor 2555); 11.Peraturan Pemerintah Nomor 19 Tahun 1976 tentang Pemerintahan Propinsi Daerah Tingkat I Timor Timur dan Kabupaten-kabupaten Daerah Tingkat II di Timor Timur (Lembaran Negara Tahun 1976 Nomor 39, Tambahan Lembaran Negara Nomor 3088); 12.Peraturan Pemerintah Nomor 6 Tahun 1988 tentang Koordinasi Kegiatan Instansi Vertikal di Daerah (Lembaran Negara Tahun 1988 Nomor 10 Tambahan Lembaran Negara Nomor 3373);
+MEMUTUSKAN :
+Menetapkan : PERATURAN PEMERINTAH REPUBLIK INDONESIA TENTANG KETENTUAN
+KONVERSI HAK ATAS TANAH DI PROPINSI DAERAH TINGKAT I TIMOR
+TIMUR MENURUT UNDANG-UNDANG POKOK AGRARIA.
