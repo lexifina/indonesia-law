@@ -1,0 +1,3 @@
+# Pasal 24
+(1) Barang siapa dengan sengaja melakukan perbuatan yang bertentangan dengan ketentuan sebagaimana dimaksud dalam Pasal 13 ayat (1) dan Pasal 14 ayat (1) dipidana penjara selama-lamanya 5 (lima) tahun atau denda sebanyak-banyaknya Rp 25.000.000,- (dua puluh lima juta rupiah) dengan hukuman tambahan pencabutan Izin Usaha Industrinya.
+(2) Barang siapa karena kelalaiannya melakukan perbuatan yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 13 ayat (1) dan Pasal 14 ayat (1) dipidana kurungan selama-lamanya 1 (satu) tahun atau denda sebanyak-banyaknya Rp 1.000.000,- (satu juta rupiah) dengan hukuman tambahan pencabutan Izin Usaha Industrinya.
