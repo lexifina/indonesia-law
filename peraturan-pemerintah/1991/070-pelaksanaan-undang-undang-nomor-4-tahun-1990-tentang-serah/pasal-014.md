@@ -1,0 +1,5 @@
+# Pasal 14
+(1) Setiap pengusaha rekaman di wilayah Negara Republik Indonesia dan orang yang bertanggung jawab memasukkan karya rekam mengenai Indonesia ke dalam wilayah Negara Republik Indonesia wajib menyerahkan daftar judul karya rekamnya kepada Perpustakaan Nasional dan Perpustakaan Daerah.
+(2) Daftar judul karya rekam sebagaimana dimaksud dalam ayat (l) memuat sekurang-kurangnya nama pencipta/komposer/pengarang/sutradara, judul karya rekam, tempat perekaman, nama perusahaan rekaman, dan tahun perekaman.
+(3) Daftar judul karya rekam sebagaimana dimaksud dalam ayat (1) disampaikan kepada Perpustakaan Nasional dan Perpustakaan Daerah secara berkala dan sekurang-kurangnya 6 (enam) bulan tahun takwim sekali.
+(4) Daftar judul karya rekam sebagaimana dimaksud dalam ayat (1) ditandatangani oleh penanggung jawab rekaman, atau warga negara Indonesia yang karyanya direkam di luar negeri atau orang yang bertanggung jawab memasukkan karya rekam mengenai Indonesia ke dalam wilayah Negara Republik Indonesia.
