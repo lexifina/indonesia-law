@@ -1,0 +1,13 @@
+# Pasal 1
+Undang-undang, Undang-undang Darurat, Peraturan-peraturan Pemerintah dan Ordonansi-ordonansi disebutkan dibawah ini, mulai dengan tanggal 1 Januari 1951 berlaku untuk seluruh Indonesia, termasuk daerah-daerah yang berhak mengurus rumah-tangganya sendiri dan daerah-daerah Swapraja :
+1. Undang-undang "Pajak Radio" ditetapkan oleh Republik Indonesia dulu dengan Undang-undang nomor 12 tahun 1947, setelah diubah dan ditambah dengan Undang-undang nomor 21 tahun 1948.
+2. Undang-undang Pajak Pembangunan I, ditetapkan oleh Republik Indonesia dulu dengan Undang-undang nomor 14 tahun 1947, setelah diubah dan ditambah dengan Undang- undang nomor 20 tahun 1948.
+3. Undang-undang Darurat tentang "Pajak Peredaran" ditetapkan oleh Pemerintah Republik Indonesia Serikat dulu dengan Undang-undang Darurat nomor 12 tahun 1950 dimuat dalam Lembaran-Negara 1950 nomor 19.
+4. Ordonansi "Pajak Peralihan tahun 1944", ditetapkan oleh Pemerintah Hindia Belanda dulu dimuat dalam Staatsblad 1944 No. 17 setelah diubah dan ditambah terakhir dalam Staatsblad 1949 nomor 261.
+5. Ordonansi "Pajak Upah", ditetapkan oleh Pemerintah Hindia Belanda dulu dimuat dalam Staatsblad 1934 nomor 611 setelah diubah dan ditambah terakhir dalam Staatsblad 1949 nomor 342.
+6. Ordonansi "Pajak Rumah-Tangga 1908", ditetapkan oleh Pemerintah Hindia Belanda dulu dimuat dalam Staatsblad 1908 nomor 13 setelah diubah. dan ditambah terakhir dalam Staatsblad 1949 nomor 316.
+7. Ordonansi "Pajak Kendaraan Bermotor 1934", ditetapkan oleh Pemerintah Hindia Belanda dulu dimuat dalam Staatsblad 1934 nomor 718 setelah diubah dan ditambah terakhir dalam Staatsblad 1949 nomor 376.
+8. Ordonansi "Bea Balik Nama", ditetapkan oleh Pemerintah Hindia Belanda dulu dimuat dalam Staatsblad 1924 nomor 291 setelah diubah dan ditambah terakhir dalam Staatsblad 1949 nomor 48.
+9. Ordonansi "Pajak Potong 1936", ditetapkan oleh Pemerintah Hindia Belanda dulu dimuat dalam Staatsblad 1936 nomor 671 setelah diubah dan ditambah terakhir dalam Staatsblad 1949 nomor 317.
+10. Aturan "Bea Meterai 1921" (Zegelverordening 1921), ditetapkan oleh Pemerintah Hindia Belanda dulu, dimuat dalam Staatsblad 1921 nomor 498, setelah diubah dan ditambah terakhir dalam Staatsblad 1949 nomor 251.
+11. Ordonansi "Successie 1901 (Surressie-ordonnantie 1901)", ditetapkan oleh Pemerintah Hindia Belanda dulu dimuat dalam Staatsblad 1901 nomor 471 setelah diubah dan ditambah terakhir dalam Staatsblad 1949 nomor 48. 12. Ordonansi "Pajak Kekayaan 1932" (Ordonnantie op de vermogensbelasting 1932), ditetapkan oleh Pemerintah Hindia Belanda dulu dimuat dalam Staatsblad 1932 nomor 405, setelah diubah dan ditambah terakhir dalam Staatsblad 1947 nomor 24.
