@@ -1,0 +1,2 @@
+# Pasal 18
+Presiden menetapkan pemberhentian sementara dari jabatan negeri bagi Pegawai Negeri Sipil yang menduduki jabatan struktural eselon I, jabatan fungsional Jenjang Utama atau jabatan lain yang pengangkatan dan pemberhentiannya menjadi wewenang Presiden, kecuali pemberhentian sementara dari jabatan negeri bagi Pegawai Negeri Sipil yang menduduki jabatan struktural eselon I di lingkungan Pemerintah Daerah Propinsi.

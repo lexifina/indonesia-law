@@ -1,0 +1,13 @@
+# Pasal 1
+Dalam Peraturan Pemerintah ini yang dimaksud dengan :
+1. Pegawai Negeri Sipil Pusat adalah Pegawai Negeri Sipil yang gajinya dibebankan pada Anggaran Pendapatan dan Belanja Negara dan bekerja pada Departemen, Kejaksaan Agung, Kesekretariatan Lembaga Kepresidenan, Kantor Menteri Negara Koordinator, Kantor Menteri Negara, Kepolisian Negara Republik Indonesia, Lembaga Pemerintah Non Departemen, Kesekretariatan Lembaga Tertinggi/Tinggi Negara, Badan Narkotika Nasional, Kesekretariatan Lembaga lain yang dipimpin oleh Pejabat struktural eselon I dan bukan merupakan bagian dari Departemen/Lembaga Pemerintah Non Departemen, Instansi Vertikal di Daerah Propinsi/ Kabupaten/Kota, Kepaniteraan Pengadilan, atau dipekerjakan untuk menyelenggarakan tugas negara lainnya.
+2. Pegawai Negeri Sipil Daerah adalah Pegawai Negeri Sipil yang gajinya dibebankan pada Anggaran Pendapatan dan Belanja Daerah dan bekerja pada Pemerintah Daerah Propinsi/Kabupaten/Kota atau dipekerjakan di luar instansi induknya.
+3. Pejabat Pembina Kepegawaian Pusat adalah Menteri, Jaksa Agung, Pimpinan Kesekretariatan Lembaga Kepresidenan, Kepala Kepolisian Negara, Pimpinan Lembaga Pemerintah Non Departemen, Pimpinan Kesekretariatan Lembaga Tertinggi/ Tinggi Negara, Kepala Pelaksana Harian Badan Narkotika Nasional serta Pimpinan Kesekretariatan Lembaga lain yang dipimpin oleh pejabat struktural eselon I dan bukan merupakan bagian dari Departemen/Lembaga Pemerintah Non Departemen.
+4. Pejabat Pembina Kepegawaian Daerah Propinsi adalah Gubernur.
+5. Pejabat Pembina Kepegawaian Daerah Kabupaten/Kota adalah Bupati/Walikota.
+6. Pejabat yang berwenang adalah pejabat yang mempunyai kewenangan mengangkat, memindahkan, dan memberhentikan Pegawai Negeri Sipil sesuai dengan ketentuan peraturan perundang-undangan yang berlaku.
+7. Pegawai Negeri Sipil yang diperbantukan adalah Pegawai Negeri Sipil yang melaksanakan tugas di luar instansi induknya yang gajinya dibebankan pada instansi yang menerima perbantuan.
+8. Pangkat adalah kedudukan yang menunjukkan tingkat seseorang Pegawai Negeri Sipil berdasarkan jabatannya dalam rangkaian susunan kepegawaian dan digunakan sebagai dasar penggajian.
+9. Golongan ruang adalah golongan ruang gaji pokok sebagaimana diatur dalam ketentuan peraturan perundang-undangan yang berlaku tentang gaji Pegawai Negeri Sipil.
+10. Jabatan struktural adalah suatu kedudukan yang menunjukkan tugas, tanggung jawab, wewenang, dan hak seseorang Pegawai Negeri Sipil dalam rangka memimpin suatu satuan organisasi negara.
+11. Jabatan fungsional adalah kedudukan yang menunjukkan tugas, tanggung jawab, wewenang, dan hak seseorang Pegawai Negeri Sipil dalam rangka menjalankan tugas pokok dan fungsi keahlian dan/atau keterampilan untuk mencapai tujuan organisasi.

@@ -1,0 +1,3 @@
+# Pasal 12
+(1) Pejabat Pembina Kepegawaian Pusat menetapkan pengangkatan, pemindahan, dan pemberhentian Pegawai Negeri Sipil Pusat di lingkungannya dalam dan dari jabatan struktural eselon II ke bawah atau jabatan fungsional yang jenjangnya setingkat dengan itu.
+(2) Pejabat sebagaimana dimaksud dalam ayat (1) dapat mendelegasikan sebagian wewenangnya atau memberikan kuasa kepada pejabat lain dilingkungannya untuk menetapkan pengangkatan, pemindahan, dan pemberhentian Pegawai Negeri Sipil dalam dan dari jabatan struktural eselon III ke bawah dan jabatan fungsional yang jenjangnya setingkat dengan itu.
