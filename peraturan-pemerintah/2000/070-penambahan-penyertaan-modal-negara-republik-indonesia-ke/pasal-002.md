@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penambahan penyertaan modal Negara sebagaimana dimaksud dalam Pasal 1 berupa kompensasi tagihan Negara kepada Perusahaan Perseroan (PERSERO) PT Perusahaan Penerbangan Garuda Indonesia berdasarkan Sub Loan Agreement Nomor SLA-757/DP 3/1994, dalam rangka pengadaan 2 (dua) buah pesawat B-747/400 dan 7 (tujuh) buah pesawat B-737/400.
+(2) Nilai penambahan penyertaan modal Negara sebagaimana dimaksud dalam ayat (1) sebesar US$ 909,168,402,79 (sembilan ratus sembilan juta seratus enam puluh delapan ribu empat ratus dua dollar Amerika tujuh puluh sembilan sen) ekuivalen Rp.2.149.274.104.195,56 (dua triliun seratus empat puluh sembilan miliar dua ratus tujuh puluh empat juta seratus empat puluh ribu seratus sembilan puluh lima rupiah lima puluh enam sen).
