@@ -1,0 +1,3 @@
+# Pasal 4
+(1) Apabila penyidik atau jaksa pada waktu melakukan pemeriksaan pendahuluan suatu perkara pidana berpendapat bahwa dalam perkara itu tersangkut perkara-perkara lain yang termasuk wewenang pengadilan lain, maka ia menyerahkan perkara yang menyangkut itu kepada Kejaksaan yang berwenang atau kepada pengadilan lain tersebut.
+(2) Apabila Pengadilan Landreform Daerah berpendapat bahwa dalam perkara pidana yang diperiksanya tersangkut perkara lain yang termasuk wewenang pengadilan lain, maka Pengadilan Landreform Daerah menyerahkan kembali perkara yang menyangkut itu kepada jaksa dengan penetapan supaya jaksa menyerahkan perkara tersebut kepada kejaksaan lain yang berwenang atau kepada pengadilan lain tersebut.

@@ -1,0 +1,3 @@
+# Pasal 3
+(1) Apabila Pengadilan Landreform Daerah pada waktu menerima atau membuatkan surat gugat berpendapat bahwa ada sesuatu hal yang perlu diputus terlebih dahulu oleh Pengadilan lain, maka ia menasehatkan kepada penggugat untuk terlebih dahulu berusaha memperoleh putusan pengadilan yang bersangkutan itu.
+(2) Apabila Pengadilan Landreform Daerah ataupun Pengadilan Landreform Pusat pada waktu pemeriksaan suatu perkara perdata menemukan sesuatu hal yang perlu diputus terlebih dahulu oleh atau masuk wewenang pengadilan lain, maka Pengadilan Landreform itu menetapkan menunda pemeriksaan perkara yang sedang dilakukan dan menyerahkan hal tersebut kepada pengadilan atau kejaksaan yang berwenang.

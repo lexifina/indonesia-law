@@ -1,0 +1,2 @@
+# Pasal 27
+Pengadilan berusaha supaya tercapai kebenaran materiil, dan wajib menyelesaikan seluruh segi sengketa dalam waktu sesingkat- singkatnya, bukan saja antara menggugat dan tergugat, akan tetapi juga antara semua pihak yang bersangkutan, dengan pengertian, bahwa acara pemeriksaan dibatasi hingga pada penerimaan gugat, penerimaan jawaban dan tangkisan, pemeriksaan alat-alat pembuktian Kesimpulan-kesimpulan pihak yang berperkara, musyawarah dan putusan.
