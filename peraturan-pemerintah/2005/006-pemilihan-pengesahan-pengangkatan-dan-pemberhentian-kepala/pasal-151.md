@@ -1,0 +1,2 @@
+# Pasal 151
+Dengan berlakunya Peraturan Pemerintah ini, Peraturan Pemerintah Nomor 47 Tahun 2000 tentang Pelaksanaan Konsultasi calon Gubernur dan Wakil Gubernur, Pengesahan dan Pelantikan Kepala Daerah dan Wakil Kepala Daerah dan Peraturan Pemerintah Nomor 151 Tahun 2000 tentang Tatacara Pemilihan, Pengesahan Pengangkatan dan Pemberhentian Kepala Daerah dan Wakil Kepala Daerah dinyatakan tidak berlaku.

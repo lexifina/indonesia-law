@@ -1,0 +1,4 @@
+# Pasal 125
+(1) Kepala Daerah dan/atau Wakil Kepala Daerah diberhentikan oleh Presiden tanpa melalui usulan DPRD, apabila terbukti melakukan tindak pidana kejahatan yang diancam dengan hukuman penjara paling singkat 5 (lima) tahun atau lebih berdasarkan putusan pengadilan yang telah mempunyai kekuatan hukum tetap.
+(2) Presiden memproses pemberhentian sebagaimana dimaksud pada ayat (1), berdasarkan putusan pengadilan yang menyatakan Gubernur dan/atau Wakil Gubernur terbukti melakukan tindak pidana kejahatan melalui usulan dari Menteri Dalam Negeri.
+(3) Menteri Dalam Negeri memproses pemberhentian sebagaimana dimaksud pada ayat (1), berdasarkan putusan pengadilan yang menyatakan Bupati dan/atau Wakil Bupati atau Walikota dan/atau Wakil Walikota terbukti melakukan tindak pidana kejahatan, melalui usulan dari Gubernur.
