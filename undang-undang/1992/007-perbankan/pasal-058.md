@@ -1,0 +1,2 @@
+# Pasal 58
+Bank Desa, Lumbung Desa, Bank Pasar, Bank Pegawai, Lumbung Pitih Nagari (LPN), Lembaga Perkreditan Desa (LPD), Badan Kredit Desa (BKD), Badan Kredit Kecamatan (BKK), Kredit Usaha Rakyat Kecil (KURK), Lembaga Perkreditan Kecamatan (LPK), Bank Karya Produksi Desa (BKPD) dan/atau lembaga-lembaga lainnya yang dipersamakan dengan itu diberikan status sebagai Bank Perkreditan Rakyat berdasarkan Undang-undang ini dengan memenuhi persyaratan tata cara yang ditetapkan dengan Peraturan Pemerintah.
