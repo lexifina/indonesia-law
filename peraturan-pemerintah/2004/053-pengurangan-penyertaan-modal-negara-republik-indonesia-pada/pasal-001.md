@@ -1,0 +1,2 @@
+# Pasal 1
+Negara Republik Indonesia melakukan pengurangan penyertaan modal Negara pada modal saham Perusahaan Perseroan (Persero) PT Eksploitasi dan Industri Hutan II (PT Inhutani II) yang didirikan berdasarkan Peraturan Pemerintah Nomor 32 Tahun 1974 dan melakukan penambahan penyertaan modal Negara ke dalam modal saham Perusahaan Perseroan (Persero) PT Eksploitasi dan Industri Hutan V (PT Inhutani V) yang didirikan berdasarkan Peraturan Pemerintah Nomor 23 Tahun 1991.
