@@ -1,0 +1,10 @@
+# Penutup
+Agar setiap orang dapat mengetahui memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran-Negara Republik Indonesia.
+Ditetapkan di Jakarta pada tanggal 6 Pebruari 1965. Presiden Republik Indonesia,
+SUKARNO.
+Diundangkan di Jakarta pada tanggal 6 Pebruari 1965.
+Sekretaris Negara,
+MOHD. ICHSAN S.H
+--------------------------------
+CATATAN
+Kutipan:LEMBARAN NEGARA TAHUN 1965 YANG TELAH DICETAK ULANG Sumber:LN 1965/15
