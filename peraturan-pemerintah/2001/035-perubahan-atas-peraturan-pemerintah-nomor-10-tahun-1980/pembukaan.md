@@ -1,0 +1,6 @@
+# Pembukaan
+Menimbang: bahwa tunjangan kehormatan yang diberikan kepada Bekas Anggota Komite Nasional Indonesia Pusat dan janda/dudanya sebagaimana diatur dalam Peraturan Pemerintah Nomor 10 tahun 1980 tentang Pemberian Tunjangan Kehormatan kepada Bekas Anggota Komite Nasional Indonesia Pusat dan Janda/Dudanya sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Pemerintah Nomor 17 Tahun 1993, dipandang tidak sesuai lagi dengan perkembangan keadaan, sehingga perlu disempurnakan;
+Mengingat: 1. Pasal 5 ayat (2) Undang-Undang Dasar 1945;
+2. Peraturan Pemerintah Nomor 10 Tahun 1980 tentang Pemberian Tunjangan Kehormatan Kepada Bekas Anggota Komite Nasional Indonesia Pusat dan Janda/Dudanya (Lembaran Negara Tahun 1980 Nomor 17) sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Pemerintah Nomor 17 Tahun 1993 (Lembaran Negara Tahun 1993 Nomor 23);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 10 TAHUN 1980 TENTANG PEMBERIAN TUNJANGAN KEHORMATAN KEPADA BEKAS ANGGOTA KOMITE NASIONAL INDONESIA PUSAT DAN JANDA/DUDANYA SEBAGAIMANA TELAH BEBERAPA KALI DIUBAH TERAKHIR DENGAN PERATURAN PEMERINTAH NOMOR 17 TAHUN 1993. Pasal I …
