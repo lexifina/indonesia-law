@@ -1,0 +1,12 @@
+# Pembukaan
+Menimbang: a. bahwa upaya untuk mewujudkan kesejahteraan umum dan kemakmuran rakyat yang bersendikan keadilan sosial bagi seluruh rakyat Indonesia, merupakan bagian integral cita-cita kemerdekaan dalam wadah Negara Kesatuan Republik Indonesia yang berdasarkan Pancasila dan Undang-Undang Dasar 19945;
+b. bahwa usaha untuk menjamin penyelenggaraan perusahaan secara efektif dan efisien merupakan salah satu dasar kebijaksanaan Pembangunan Nasional di bidang ekonomi, yang sangat berpengaruh terhadap kemampuan dunia usaha untuk mempergunakan peluang dan berkiprah secara sehat dalam dunia internasional yang penuh persaingan sehingga dapat memberikan manfaat yang sebesar-besarnya bagi kesejahteraan rakyat;
+c. bahwa salah satu faktor yang mengurangi efektifitas dan efisiensi perusahaan adalah ketentuan yang mewajibkan penyimpanan buku, catatan dan neraca selama 30 (tiga puluh) tahun dan penyimpanan surat, surat kawat beserta tembusannya selama 10 (sepuluh) tahun sebagaimana diatur antara lain dalam Pasal 6 Kitab Undang-undang Hukum Dagang (Wetboek van Koophandel voor Indonesie, Staatsblad 1847: 23), sudah tidak sesuai lagi dengan perkembangan dan kebutuhan hukum masyarakat khususnya di bidang ekonomi dan perdagangan;
+d. bahwa ketentuan yang mewajibkan penyimpanan dokumen sebagaimana tersebut dalam huruf c dan ketentuan-ketentuan dalam peraturan perundang-undangan yang berkaitan dengan tata cara penyimpanan, pemindahan, pemusnahan dan penyerahan arsip yang selama ini berlaku, menimbulkan beban ekonomis dan administratif yang memberatkan perusahaan;
+e. bahwa pembuatan dan penyimpanan dokumen, tetap diperlukan untuk menjamin kepastian hukum dan melindungi kepentingan para pihak dalam suatu hubungan hukum, karena itu kewajiban membuat dan menyimpan dokumen harus tetap dijalankan dengan mengupayakan tidak menimbulkan beban ekonomis dan administratif yang memberatkan, untuk itu perlu diadakan pembaharuan mengenai media yang membuat dokumen dan pengurangan jangka waktu penyimpanannya;
+f. bahwa kemajuan teknologi telah memungkinkan catatan dan dokumen yang dibuat di atas kertas dialihkan ke dalam media elektronik atau dibuat secara langsung dalam media elektronik;
+g. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, b, c, d, e, dan f dipandang perlu membentuk Undang-undang tentang Dokumen Perusahaan.
+Mengingat: Pasal 5 ayat (1) dan Pasal 20 ayat (1) Undang-Undang Dasar 1945;
+Dengan persetujuan DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA
+MEMUTUSKAN:
+Menetapkan: UNDANG-UNDANG TENTANG DOKUMEN PERUSAHAAN.
