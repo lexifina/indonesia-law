@@ -1,0 +1,2 @@
+# Pasal 20
+Dengan berlakunya Peraturan Pemerintah ini, maka Peraturan Pemerintah Nomor 64 Tahun 1957 tentang Penyerahan Sebagian Urusan Pemerintah Pusat di Lapangan Perikanan Laut, Kehutanan dan Karet Rakyat kepada Daerah-daerah Swatantra Tingkat I dan Peraturan Pemerintah Nomor 28 Tahun 1985 tentang Perlindungan Hutan, sepanjang menyangkut ketentuan-ketentuan yang telah diatur dalam Peraturan Pemerintah ini, dinyatakan tidak berlaku.
