@@ -1,0 +1,4 @@
+# Pasal 26
+(1) Barangsiapa dengan sengaja memberikan keterangan yang tidak benar mengenai diri sendiri atau diri orang lain tentang sesuatu hal yang diperlukan untuk pengisian daftar pemilihan, dipidana dengan pidana penjara selama-lamanya satu tahun.
+(2) Barangsiapa meniru atau memalsu sesuatu surat, yang menurut suatu aturan dalam Undang-undang ini diperlukan untuk menjalankan sesuatu perbuatan dalam pemilihan, dengan maksud untuk dipergunakan sendiri atau oleh orang lain sebagai surat sah dan tidak dipalsukan, dipidana dengan pidana penjara selama-lamanya lima tahun.
+(3) Barangsiapa dengan sengaja dengan mengetahui bahwa sesuatu surat dimaksud dalam ayat (2) adalah tidak sah atau dipalsukan, mempergunakannya atau menyuruh orang lain mempergunakannya, sebagai surat yang sah dan tidak dipalsukan dipidana dengan pidana penjara selama-lamanya lima tahun.

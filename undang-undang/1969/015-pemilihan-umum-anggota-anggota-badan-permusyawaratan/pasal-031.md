@@ -1,0 +1,2 @@
+# Pasal 31
+Apabila disesuatu tempat didalam suatu Daerah Pemilihan pada waktu yang telah ditetapkan tidak dapat diselenggarakan pemilihan umum atau penyelenggaraannya terhenti disebabkan oleh keadaan yang memaksa, maka sesudah keadaan memungkinkan, segera diadakan pemilihan susulan atau pemilihan ulangan ditempat yang bersangkutan dengan mengingat ketentuan batas waktu yang dimaksud dalam pasal 7 ayat (2)

@@ -1,0 +1,2 @@
+# Pasal 30
+Apabila disesuatu tempat didalam sesuatu daerah pemilihan sesudah diadakan penelitian dan pemeriksaan ternyata terdapat kekeliruan, kesalahan atau hal-hal lain yang mengakibatkan tidak dapat dilakukan penghitungan suara, maka Panitia Pemilihan Daerah Tingkat I/Panitia Pemilihan Daerah Tingkat II yang bersangkutan dengan mengingat ketentuan batas waktu yang dimaksud dalam pasal 7 ayat (2) dengan dikuatkan oleh instansi Pemerintah Daerah setempat dapat mengadakan pemilihan ulangan ditempat yang bersangkutan.
