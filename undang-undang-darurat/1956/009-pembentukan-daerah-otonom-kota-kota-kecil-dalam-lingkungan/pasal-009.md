@@ -1,0 +1,2 @@
+# Pasal 9
+Peraturan-peraturan daerah Kota Kecil yang mengandung penetapan pemungutan pajak dan retribusi daerah, tidak dapat berlaku sebelum disahkan oleh Dewan Pemerintah Daerah Kabupaten yang wilayahnya meliputi Kota Kecil yang bersangkutan, terkecuali apabila Undang-undang tentang peraturan-umum pajak dan retribusi daerah seperti dimaksud dalam pasal 32 Undang-undang No. 22 tahun 1948 menunjuk penguasa lain untuk mengesahkannya.

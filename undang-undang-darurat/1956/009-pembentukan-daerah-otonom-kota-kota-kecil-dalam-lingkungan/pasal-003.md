@@ -1,0 +1,4 @@
+# Pasal 3
+(1) Dewan Perwakilan Rakyat Daerah Kota-Kota Kecil Tanjung Balai, Binjai dan Tebing Tinggi masing-masing terdiri dari 10 orang anggota, dengan ketentuan bahwa apabila pada waktu diadakan pemilihan anggota-anggota Dewan Perwakilan Rakyat Daerah Kota Kecil yang bersangkutan yang akan menggantikan Dewan lama, jumlah banyaknya anggota-anggota seperti yang ditentukan di atas tidak seimbang lagi dengan banyaknya cacah jiwa dalam Kota Kecil; maka jumlah banyaknya anggota Dewan Perwakilan Rakyat Daerah Kota Kecil untuk pemilihan tersebut ditetapkan oleh Dewan Pemerintah Daerah Propinsi Sumatera-Utara dengan pengesahan Menteri Dalam Negeri.
+(2) Jumlah anggota Dewan Pemerintah Daerah Kota Kecil yang dimaksud dalam pasal 1, adalah 3 orang, dengan ketentuan bahwa dalam jumlah tersebut tidak termasuk anggota-Ketua Wali Kota Kepala Daerah.
+Tentang Urusan Rumah-Tangga dan Kewajiban Kota Kecil.

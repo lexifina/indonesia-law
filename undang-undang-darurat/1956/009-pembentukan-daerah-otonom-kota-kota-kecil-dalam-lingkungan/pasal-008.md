@@ -1,0 +1,2 @@
+# Pasal 8
+Dengan tidak mengurangi ketentuan-ketentuan tersebut dalam pasal 5 dan 6 di atas, maka Pemerintah Daerah Kota Kecil berhak pula mengatur dan mengurus hal-hal yang tidak diatur dan diurus oleh Pemerintah Pusat, Pemerintah Daerah Propinsi Sumatera-Utara atau Pemerintah Daerah Kabupaten yang wilayahnya meliputi Kota-Kota Kecil yang bersangkutan, kecuali apabila kemudian oleh peraturan-perundangan yang lebih tinggi tingkatannya diadakan ketentuan lain.

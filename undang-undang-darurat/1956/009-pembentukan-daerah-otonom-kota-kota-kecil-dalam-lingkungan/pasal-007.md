@@ -1,0 +1,2 @@
+# Pasal 7
+Peraturan-peraturan yang dahulu telah ditetapkan oleh gemeente-gemeente Tanjung Balai, Binjai dan Tebing Tinggi baik yang kemudian sudah ditambah dan diubah atau yang belum beserta peraturan-peraturan dan keputusan Kota B. Tanjung Balai, Binjai dan Tebing Tinggi sepanjang tidak bertentangan dengan ketentuan-ketentuan dalam Undang-undang Darurat ini, berlaku terus sebagai peraturan dan keputusan Kota-Kota Kecil Tanjung Balai, Binjai atau Tebing Tinggi dan dapat diubah, ditambah atau dicabut oleh Kota-Kota Kecil itu.
