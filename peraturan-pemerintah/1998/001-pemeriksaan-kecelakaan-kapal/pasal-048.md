@@ -1,0 +1,3 @@
+# Pasal 48
+(1) Sanksi administratif yang ditetapkan dalam Keputusan Mahkamah Pelayaran mulai berlaku sejak ditandatanganinya Berita Acara Pelaksanaan Putusan Mahkamah Pelayaran oleh hukum, dan Syahbandar atau Pejabat Perwakilan Republik Indonesia di luar Negeri.
+(2) Syahbandar atau pejabat Perwakilan Republik Indonesia di luar negeri menyampaikan salinan Berita Acara Pelaksanaan Putusan Mahkamah Pelayaran sebagaimana dimaksud dalam ayat (1) kepada Menteri dan Ketua Mahkamah Pelayaran. Bagian …
