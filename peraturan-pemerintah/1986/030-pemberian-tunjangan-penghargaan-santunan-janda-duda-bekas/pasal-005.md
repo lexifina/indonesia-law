@@ -1,0 +1,4 @@
+# Pasal 5
+(1) Kepada bekas pegawai Pemerintah Koloni Timor Timur Portugis yang telah diberhentikan dan menerima pensiun sebelum diundangkannya Undang-undang Nomor 7 Tahun 1976 tentang Pengesahan Penyatuan Timor Timur Ke Dalam Negara Kesatuan Republik Indonesia Dan Pembentukan Propinsi Daerah Tingkat I Timor Timur (Lembaran Negara Tahun 1976 Nomor 35, Tambahan Lembaran Negara Nomor 3084), diberikan pensiun.
+(2) Sebagai dasar untuk menetapkan pensiun, maka pangkat LETRA terakhir yang dimiliki oleh bekas pegawai Pemerintah Koloni Timor Portugis, disesuaikan ke dalam pangkat dan golongan ruang Pegawai Negeri Sipil sebagaimana ditetapkan dalam Peraturan Pemerintah Nomor 5 Tahun 1979.
+(3) Pensiun pokok bagi pensiun sebagaimana dimaksud dalam ayat (1) adalah pensiun pokok maksimum menurut pangkat dan golongan ruangan setelah disesuaikan berdasarkan ketentuan sebagaimana dimaksud dalam ayat (2).
