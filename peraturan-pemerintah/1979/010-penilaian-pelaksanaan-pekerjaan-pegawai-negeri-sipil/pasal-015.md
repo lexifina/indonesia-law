@@ -1,0 +1,3 @@
+# Pasal 15
+(1) Daftar Penilaian Pelaksanaan Pekerjaan bagi Pegawai Negeri Sipil yang diperbantukan atau dipekerjakan pada perusahaan milik Negara, organisasi profesi, badan swasta yang ditentukan, negara sahabat, atau badan internasional, dibuat oleh Pejabat Penilai dengan menggunakan bahan-bahan dari pimpinan perusahaan, organisasi, atau badan yang bersangkutan.
+(2) Khusus bagi Pegawai Negeri Sipil yang diperbantukan atau dipekerjakan pada negara sahabat atau badan internasional bahan-bahan penilaian pelaksanaan pekerjaan tersebut diberikan oleh Kepala Perwakilan Republik Indonesia di Negara yang bersangkutan.
