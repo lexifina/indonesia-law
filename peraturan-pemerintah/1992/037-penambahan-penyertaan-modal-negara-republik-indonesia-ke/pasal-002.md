@@ -1,0 +1,5 @@
+# Pasal 2
+(1) Penambahan penyertaan modal Negara sebagaimana dimaksud dalam Pasal 1 terdiri dari 6 pesawat terbang Cassa 212 beserta peralatannya dan bangunan pusat perawatan pesawat terbang PT. Merpati Nusantara di Bandar Udara Juanda Surabaya.
+(2) Nilai kekayaan Negara sebagaimana dimaksud dalam ayat (1) sebesar Rp. 63.113.252.472,97 (enam puluh tiga milyar seratus tiga belas juta dua ratus lima puluh dua ribu empat ratus tujuh puluh dua rupiah sembilan puluh tujuh sen) dengan perincian sebagai berikut:
+a. pengadaan pesawat terbang (6 Cassa 212) beserta peralatannya sebesar Rp. 24.713.578.200,00 (dua puluh empat milyar tujuh ratus tiga belas juta lima ratus tujuh puluh delapan ribu dua ratus rupiah);
+b. bangunan pusat perawatan pesawat terbang PT. Merpati Nusantara di Bandar Udara Juanda Surabaya sebesar Rp. 38.399.674.272,97 (tiga puluh delapan milyar tiga ratus sembilan puluh sembilan juta enam ratus tujuh puluh empat ribu dua ratus tujuh puluh dua rupiah sembilan puluh tujuh sen).
