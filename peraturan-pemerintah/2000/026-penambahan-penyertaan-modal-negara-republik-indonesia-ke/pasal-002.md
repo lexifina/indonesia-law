@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penambahan penyertaan modal Negara sebagaimana dimaksud dalam Pasal 1 berasal dari kapitalisasi sebagian agio saham PT Telekomunikasi Tbk. yang diperoleh dari Penawaran Umum Perdana.
+(2) Nilai penambahan penyertaan modal Negara sebagaimana dimaksud dalam ayat (1) sebesar Rp. 373.333.320.000,00 (tiga ratus tujuh puluh tiga miliar tiga ratus tiga puluh tiga juta tiga ratus dua puluh ribu rupiah). BAB II …
