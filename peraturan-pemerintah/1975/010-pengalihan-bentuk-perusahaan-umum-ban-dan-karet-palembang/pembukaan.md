@@ -1,0 +1,15 @@
+# Pembukaan
+Menimbang : a. bahwa Perusahaan Umum Ban dan Karet Palembang yang didirikan dengan Peraturan Pemerintah Nomor 56 Tahun 1971 setelah melalui penelitian dan penilaian, dapat memenuhi ketentuan-ketentuan untuk dialihkan bentuknya menjadi Perusahaan Perseroan (PERSERO) sebagaimana termaktub dalam Peraturan Pemerintah Nomor 12 Tahun 1969;
+b. bahwa berdasarkan pertimbangan effisiensi dan effektivitas usaha, dipandang perlu untuk menggabungkan Perusahaan Perseroan (PERSERO) tersebut dengan Perusahaan. Perseroan (PERSERO) P.T. Intirub sebagaimana yang didirikan di Jakarta dengan Akte Notaris Soetrono Prawiroatmodjo Nomor 46 tanggal 18 Mei 1972 dan diperbaiki dengan naskah Nomor 29 tanggal 22 Nopember 1972 yang dibuat dihadapan Notaris Raden Siti Kamariah Soerjowinoto, S.H. dan yang telah mendapatkan pengesahan dari Menteri Kehakiman dengan Penetapan Nomor Y.A.5/288/8 tanggal 1 Desember 1972;
+Mengingat : 1. Pasal 5 ayat (2) Undang-Undang Dasar 1945;
+2. Kitab Undang-Undang Hukum Dagang Stbl. 1847 :23 sebagaimana yang telah beberapa kali diubah dan ditambah; terakhir dengan Undang-undang Nomor 4 Tahun, 1971 tentang Perubahan dan Penambahan Atas Ketentuan Pasal 54 Kitab Undang-undang Hukum Dagang Stbl. 1847 : 23 (Lembaran
+Negara Republik Indonesia Tahun 1971 Nomor 20; Tambahan Lembaran Negara Republik Indonesia Nomor 2959);
+3. Undang-undang Nomor 19 Prp. Tahun 1960 tentang Perusahaan Negara (Lembaran Negara Republik Indonesia Tahun 1960 Nomor 59; Tambahan Lembaran Negara Republik Indonesia Nomor 1989);
+4. Undang-undang Nomor 9 Tahun 1969 tentang Penetapan Peraturan Pemerintah Pengganti Undang-undang Nomor 1 Tahun 1969 (Lembaran Negara Republik Indonesia Tahun 1969 Nomor 16; Tambahan Lembaran Negara Republik Indonesia Nomor 2890) tentang Bentuk-bentuk Usaha Negara menjadi Undang-undang (Lembaran Negara Republik Indonesia Tahun 1969 Nomor 40; Tambahan Lembaran Negara Republik Indonesia Nomor 2904):
+5. Peraturan Pemerintah Nomor 12 Tahun 1969 tentang Perusahaan Perseroan (PERSERO) (Lembaran Negara Republik Indonesia Tahun 1969 Nomor 21; Tambahan Lembaran Negara Republik Indonesia Nomor 2894) jo. Peraturan Pemerintah Nomor 24 Tahun 1972 tentang Perubahan Atas Ketentuan Pasal 7 Peraturan Pemerintah Nomor 12 Tahun 1969 (Lembaran Negara Republik Indonesia Tahun 1969 Nomor 21; Tambahan Lembaran Negara Republik Indonesia Nomor 2894), tentang Perusahaan Perseroan (PERSERO) (Lembaran Negara Republik Indonesia Tahun 1972 Nomor 32; Tambahan Lembaran Negara Republik Indonesia Nomor 2987):
+6. Peraturan Pemerintah Nomor 6 Tahun 1971 tentang Pemberian Kelonggaran Perpajakan Terhadap Perusahaan-perusahaan Negara yang dialihkan Bentuk. Usahanya menjadi Perusahaan Jawatan dan Perusahaan Perseroan (Lembaran Negara Republik Indonesia Tahun 1971 Nomor 6; Tambahan Lembaran Negara Republik Indonesia Nomor 2953);
+MEMUTUSKAN :
+Menetapkan : PERATURAN PEMERINTAH REPUBLIK INDONESIA
+TENTANG PENGALIHAN BENTUK PERUSAHAAN UMUM
+BAN DAN KARET PALEMBANG MENJADI PERUSAHAAN
+PERSEROAN (PERSERO).
