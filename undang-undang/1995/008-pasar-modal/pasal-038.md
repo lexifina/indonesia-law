@@ -1,0 +1,2 @@
+# Pasal 38
+Perusahaan Efek yang bertindak sebagai Perantara Pedagang Efek dilarang melakukan transaksi atas Efek yang tercatat pada Bursa Efek untuk Pihak terafiliasi atau kepentingan sendiri apabila nasabah yang tidak terafiliasi dari Perusahaan Efek tersebut telah memberikan instruksi untuk membeli dan atau menjual Efek yang bersangkutan dan Perusahaan Efek tersebut belum melaksanakan instruksi tersebut.
