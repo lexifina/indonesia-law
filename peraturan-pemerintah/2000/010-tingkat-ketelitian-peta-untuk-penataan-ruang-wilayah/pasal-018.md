@@ -1,0 +1,3 @@
+# Pasal 18
+(1) Peta rencana tata ruang wilayah daerah propinsi digambarkan dalam peta wilayah daerah propinsi.
+(2) Unsur-unsur peta rencana tata ruang wilayah daerah propinsi, meliputi kawasan lindung, kawasan budidaya, kawasan tertentu, sistem permukiman, jaringan transportasi, jaringan kelistrikan dan energi, jaringan telekomunikasi, sarana dan prasarana air baku dan sistem jaringan utilitas. Pasal 19 …
