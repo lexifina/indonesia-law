@@ -1,0 +1,3 @@
+# Pasal 19
+(1) Untuk menunjang penyiapan Wilayah Kerja sebagaimana dimaksud dalam Pasal 12 ayat (1), dilakukan Survei Umum yang dilaksanakan oleh atau dengan izin Pemerintah.
+(2) Tata cara dan persyaratan pelaksanaan Survei Umum sebagaimana dimaksud dalam ayat (1) diatur lebih lanjut dengan Peraturan Pemerintah. Pasal 20 …
