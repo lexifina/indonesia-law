@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Untuk kepentingan pengawasan Barang Kena Cukai dan penerimaan negara, Pengusaha Barang Kena Cukai yang telah mendapat izin dari Menteri Perindustrian dan Perdagangan, wajib memiliki Nomor Pokok Pengusaha Barang Kena Cukai yang dikeluarkan oleh Menteri.
+(2) Kewajiban sebagaimana dimaksud pada ayat (1) tidak berlaku terhadap pembuat Barang Kena Cukai sebagaimana dimaksud dalam Pasal 8 ayat (1) Undang-undang dan Pengusaha Tempat Penjualan Eceran Etil Alkohol yang besar penjualannya rata-rata tidak lebih dari 1.000 (seribu) liter setiap bulan serta Pengusaha Tempat Penjualan Minuman Mengandung Etil Alkohol sampai dengan kadar 7% (tujuh perseratus).
