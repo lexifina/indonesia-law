@@ -1,0 +1,4 @@
+# Pasal 13
+(1) Lembaga-lembaga Negara atau Badan-badan Pemerintahan yang mengetahui adanya dan atau mengetahui akan dimusnahkannya arsip Badan-badan Swasta dan atau perorangan sebagaimana dimaksud dalam Pasal 1 huruf b Undang-undang Nomor 7 Tahun 1971 serta arsip tersebut dianggap bernilai guna bagi bidang tugasnya masing-masing atau bagi kehidupan kebangsaan pada umumnya wajib ikut menyelematkannya dan atau melaporkan kepada Arsip Nasional.
+(2) Berdasarkan adanya laporan dan atau karena mengetahui sendiri, Arsip Nasional mengambil tindakan pengamanan atau penyelamatan arsip-arsip sebgaimana dimaksud dalam ayat (1) sesuai dengan ketentuan Pasal 4 ayat (2) Undang-undang Nomor 7 Tahun 1971.
+(3) Ketentuan-ketentuan dalam Pasal 11 dan Pasal 12 berlaku bagi arsip sebagaimana dimaksud dalam ayat (1).
