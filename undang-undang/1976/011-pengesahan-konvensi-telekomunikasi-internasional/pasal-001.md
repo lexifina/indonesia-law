@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Konvensi Telekomunikasi Internasional (International Telecommunication Convention) Malaga-Torremolinos, 1973, beserta 3 (tiga) Lampiran, 1 (satu) Protokol Akhir, 6 (enam) Protokol Tambahan, 48 (empat puluh delapan) Resolusi, 3 (tiga) Anjuran dan 3 (tiga) Pendapat, dengan disertai persyaratan (reservation) terhadap Pasal 50 ayat (2) tentang penyelesaian perselisihan mengenai penafsiran atau penerapan Konvensi tersebut, yang semua salinannya dilampirkan pada Undang-undang ini.
