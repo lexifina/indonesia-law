@@ -1,0 +1,6 @@
+# Pasal 38
+(1) Pengadilan sebagaimana dimaksud dalam Pasal 37 huruf c dapat membubarkan serikat pekerja/serikat buruh, federasi dan konfederasi serikat pekerja/serikat buruh dalam hal:
+a. serikat pekerja/serikat buruh, federasi dan konfederasi serikat pekerja/serikat buruh mempunyai asas yang bertentangan dengan Pancasila dan UUD 1945;
+b. pengurus dan/atau anggota atas nama serikat pekerja/serikat buruh, federasi dan konfederasi serikat pekerja/serikat buruh terbukti melakukan kejahatan terhadap keamanan negara dan dijatuhi pidana penjara sekurang-kurangnya 5 (lima) tahun yang telah mempunyai kekuatan hukum tetap.
+(2) Dalam hal putusan yang dijatuhkan kepada para pelaku tindak pidana sebagaimana dimaksud dalam ayat (1) huruf b, lama hukumannya tidak sama, maka sebagai dasar gugatan pembubaran serikat pekerja/serikat buruh, federasi dan konfederasi serikat pekerja/serikat buruh, digunakan putusan yang memenuhi syarat.
+(3) Gugatan pembubaran serikat pekerja/serikat buruh, federasi dan konfederasi serikat pekerja/serikat buruh sebagaimana dimaksud dalam ayat (1) dan ayat (2) diajukan oleh instansi pemerintah kepada pengadilan tempat serikat pekerja/serikat buruh, federasi dan konfederasi serikat pekerja/serikat burh yang bersangkutan berkedudukan. Pasal 39 …
