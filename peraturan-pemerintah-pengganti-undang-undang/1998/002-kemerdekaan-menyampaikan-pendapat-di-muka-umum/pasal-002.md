@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Setiap warga negara secara perorangan atau kelompok, bebas menyampaikan pendapat sebagai wujud dan rasa tanggung jawab dalam kehidupan bermasyarakat, berbangsa dan bernegara dalam Demokrasi Pancasila.
+(2) Penyampaian pendapat di muka umum secara lisan dan atau tulisan dilaksanakan sesuai dengan ketentuan Peraturan Pemerintah Pengganti Undang-undang ini. BAB II …
