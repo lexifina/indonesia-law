@@ -1,0 +1,5 @@
+# Pasal 9
+(1) Semua Peraturan Daerah Kabupaten Daerah Tingkat II Sukabumi dan Keputusan Bupati Kepala Daerah Tingkat II Sukabumi yang berlaku bagi desa-desa yang sebelum berlakunya Peraturan Pemerintah ini termasuk dalam lingkungan wilayah Kabupaten Daerah Tingkat II Sukabumi, sesudah berlakunya Peraturan Pemerintah ini tetap berlaku bagi desa-desa dimaksud, sepanjang tidak bertentangan dengan atau diganti berdasarkan Peraturan Pemerintah ini.
+(2) Peraturan...
+(2) Peraturan Daerah dan Keputusan Bupati Kepala Daerah seba-gaimana dimaksud dalam ayat (1) dapat diubah atau dicabut oleh Peraturan Daerah Kotamadya Daerah Tingkat II Sukabumi dan Keputusan Walikotamadya Kepala Daerah Tingkat II Sukabumi.
+(3) Masalah yang menyangkut bidang kepegawaian, kependudukan, penghasilan daerah, keuangan, materiil, dan lain-lain yang timbul sebagai akibat perubahan batas wilayah sebagaimana dimaksud dalam Peraturan Pemerintah ini, diselesaikan oleh Gubernur Kepala Daerah Tingkat I Jawa Barat sesuai dengan peraturan perundang-undangan yang berlaku.
