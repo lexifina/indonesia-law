@@ -14,6 +14,8 @@
    and MPR decrees of 1960-2002), named by Aturan Tambahan Pasal I. Not regenerated here: tools/constitution/tap.py
    splits the text layer of the MPR Secretariat General edition (2011, peraturan.bpk.go.id/Download/86368/...)
    into pembukaan.md, pasal-001..007.md and penutup.md and checks every word against it.
+4. uud-1945/versions/1999-10-19, 2000-08-18, 2001-11-09/: the text as amended by the First, Second and Third
+   Amendments, one dated commit each. Not regenerated here: tools/constitution/stages.py builds and checks them.
 Standard library only.
 """
 import argparse, hashlib, html, json, os, re, subprocess, urllib.request
