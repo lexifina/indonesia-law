@@ -1,0 +1,6 @@
+# Pasal 18
+Selain dari apa yang ditentukan dalam pasal-pasal tersebut diatas, maka untuk memajukan peternakan dilakukan usaha-usaha yang berikut:
+a. Mengusahakan diadakannya penelitian-penelitian dan percobaan-percobaan ilmiah baik oleh Pemerintah maupun oleh swasta, yang hasil-hasilnya kemudian, disalurkan dan disebarluaskan kepada peternak-peternak dan perusahaan peternakan yang bersangkutan.
+b. Mengadakan penyuluhan dan pameran-pameran ternak dan hasil-hasil industri peternakan untuk memberikan pengertian dan kesadaran kepada masyarakat pada umumnya dan para peternak pada khususnya mengenai soal-soal, yang bersangkutan dengan usaha-usaha peternakan dan pengolahan bahan-bahan yang berasal dari ternak, hingga dapat digerakkan swadaya rakyat di dalam penyelenggaraan usaha-usaha itu, baik oleh Pemerintah maupun swasta.
+c. Pemerintah mengadakan sensus ternak dan menyelenggarakan statistik tentang usaha-usaha peternakan dan pengolahan bahan-bahan yang berasal dari ternak dan perdagangannya.
+d. Dengan Peraturan Pemerintah yang bertujuan untuk mendorong, membantu, mempercepat dan menjamin kelangsungan pembangunan di bidang peternakan diadakan usaha-usaha, yang dimungkinkan oleh Undang-undang dalam kebutuhan materiil dan fasilitas-fasilitas lainnya.
