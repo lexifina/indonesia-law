@@ -1,0 +1,2 @@
+# Pasal 5
+Dengan berlakunya Peraturan Pemerintan ini, sepanjang mengenai ketentuan tentang Pajak Pertambahan Nilai dan Pajak Penjualan Atas Barang Mewah yang diatur dalam Keputusan Presiden Nomor 57 Tahun 1992 tentang Penangguhan Pajak Pertambahan Nilai dan Pajak Penjualan Atas Barang Mewah Serta Tidak Dipungut Pajak Penghasilan Pasal 22 atau Impor Barang Dalam Rangka Kegiatan Konstruksi dan Kegiatan Operasi Pembangunan Proyek Pengembangan Propinsi Riau, dinyatakan tidak berlaku.
