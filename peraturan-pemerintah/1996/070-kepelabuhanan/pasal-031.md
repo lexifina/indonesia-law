@@ -1,0 +1,3 @@
+# Pasal 31
+(1) Pelayanan jasa kepelabuhanan di pelabuhan perikanan sebagai prasarana perikanan diatur dan ditetapkan oleh Menteri yang bertanggungjawab di bidang perikanan.
+(2) Pelayanan jasa kepelabuhanan sebagaimana dimaksud dalam ayat (1), dalam aspek keselamatan pelayaran diberlakukan ketentuan dalam Peraturan Pemerintah ini. BAB VII…

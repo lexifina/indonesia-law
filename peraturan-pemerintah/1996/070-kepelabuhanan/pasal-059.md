@@ -1,0 +1,3 @@
+# Pasal 59
+(1) Dengan berlakunya Peraturan Pemerintah ini, semua pelabuhan khusus yang telah ada dan beroperasi, tetap dapat beroperasi, dengan ketentuan selambat-lambatnya dalam jangka waktu 1 (satu) tahun sejak Peraturan Pemerintah ini berlaku, wajib menyesuaikan dengan ketentuan yang diatur dalam Peraturan Pemerintah ini.
+(2) Dalam hal ditetapkan daerah lingkungan kerja dan daerah lingkungan kepentingan pelabuhan umum yang menyebabkan perlunya dilakukan penyesuaian status pelabuhan khusus atau fasilitas dermaga yang dibangun dan dioperasikan oleh pihak ketiga, maka penyesuaian status akan dilaksanakan selambat-lambatnya 2 (dua) tahun sejak ditetapkannya daerah lingkungan kerja dan daerah lingkungan kepentingan pelabuhan umum yang bersangkutan. BAB XVI…
