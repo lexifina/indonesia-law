@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Anggota-anggota Dewan Perwakilan Rakyat Daerah Kota Tegal dan anggota-anggota Dewan Pemerintah Daerahnya, yang ada sebelum berlakunya undang-undang ini menjadi anggota Dewan Perwakilan Rakyat Daerah dan anggota Dewan Pemerintah Daerah Kota Besar Tegal.
+(2) Jumlah anggota dan susunan Dewan Perwakilan Rakyat Daerah Kota Besar yang dimaksud dalam ayat 1 tidak boleh diubah atau ditambah sampai diadakan pemilihan anggota-anggota Dewan Perwakilan Rakyat Daerah Kota-kota besar menurut peraturan Undang-undang Pemilihan yang dimaksud dalam pasal 3 ayat 4 Undang-undang Nr 22 tahun 1948 atau peraturan lainnya.
