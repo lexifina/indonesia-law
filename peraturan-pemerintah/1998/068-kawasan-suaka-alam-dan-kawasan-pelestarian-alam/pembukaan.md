@@ -1,0 +1,14 @@
+# Pembukaan
+Menimbang: a. bahwa kawasan suaka alam dan kawasan pelestarian alam merupakan kekayaan alam yang sangat tinggi nilainya, karena itu perlu dijaga keutuhan dan kelestarian fungsinya untuk dapat dimanfaatkan bagi sebesar-besarnya kemakmuran rakyat;
+b. bahwa berdasarkan pertimbangan tersebut di atas, dan sebagai pelaksanaan dari Undang-undang Nomor 5 Tahun 1990 tentang Konservasi Sumber Daya Alam Hayati dan Ekosistemnya; dipandang perlu mengatur kawasan suaka alam dan kawasan pelestarian alam dengan Peraturan Pemerintah;
+Mengingat: 1. Pasal 5 ayat (2) dan Pasal 33 ayat (3) Undang-Undang Dasar 1945;
+2. Undang-undang Nomor 5 Tahun 1967 tentang Ketentuan-ketentuan Pokok Kehutanan (Lembaran Negara Tahun 1967 Nomor 8, Tambahan Lembaran Negara Nomor 2823);
+3. Undang-undang Nomor 6 Tahun 1967 tentang Ketentuan-ketentuan Pokok Peternakan dan Kesehatan Hewan (Lembaran Negara Tahun 1967 Nomor 10, Tambahan Lembaran Negara Nomor 2824);
+4. Undang-undang Nomor 5 Tahun 1974 tentang Pokok-pokok Pemerintahan Di Daerah (Lembaran Negara Tahun 1974 Nomor 38, Tambahan Lembaran Negara Nomor 3037);
+5. Undang-undang Nomor 5 Tahun 1983 tentang Zona Ekonomi Eksklusif (Lembaran Negara Tahun 1983 Nomor 44, Tambahan Lembaran Negara Nomor 3260);
+6. Undang-undang Nomor 9 Tahun 1985 tentang Perikanan (Lembaran Negara Tahun 1985 Nomor 46, Tambahan Lembaran Negara Nomor 3299);
+7. Undang-undang Nomor 5 Tahun 1990 tentang Konservasi Sumber Daya Alam Hayati dan Ekosistemnya (Lembaran Negara Tahun 1990 Nomor 49, Tambahan Lembaran Negara Nomor 3419);
+8. Undang-undang Nomor 24 Tahun 1992 tentang Penataan Ruang (Lembaran Negara Tahun 1992 Nomor 115, Tambahan Lembaran Negara Nomor 3501);
+9. Undang-undang Nomor 23 Tahun 1997 tentang Pengelolaan Lingkungan Hidup (Lembaran Negara Tahun 1997 Nomor 68, Tambahan Lembaran Negara Nomor 3699); 10.Peraturan Pemerintah Nomor 33 Tahun 1970 tentang Perencanaan Hutan (Lembaran Negara Tahun 1970 Nomor 50, Tambahan Lembaran Negara Nomor 2945); 11.Peraturan Pemerintah Nomor 22 Tahun 1982 tentang Tata Pengaturan Air (Lembaran Negara Tahun 1982 Nomor 37, Tambahan Lembaran Negara Nomor 3225); 12.Peraturan Pemerintah Nomor 28 Tahun 1985 tentang Perlindungan Hutan (Lembaran Negara Tahun 1985 Nomor 39, Tambahan Lembaran Negara Nomor 3294); 13.Peraturan Pemerintah Nomor 27 Tahun 1991 tentang Rawa (Lembaran Negara Tahun 1991 Nomor 35, Tambahan Lembaran Negara Nomor 3441); 14.Peraturan Pemerintah Nomor 13 Tahun 1994 tentang Perburuan Satwa Buru (Lembaran Negara Tahun 1994 Nomor 19, Tambahan Lembaran Negara Nomor 3544); 15.Peraturan Pemerintah Nomor 18 Tahun 1994 tentang Pengusahaan Pariwisata Alam di Zona Pemanfaatan Taman Nasional, Taman Hutan Raya, dan Taman Wisata Alam (Lembaran Negara Tahun 1994 Nomor 25, Tambahan Lembaran Negara Nomor 3550);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG KAWASAN SUAKA ALAM DAN KAWASAN PELESTARIAN ALAM.
