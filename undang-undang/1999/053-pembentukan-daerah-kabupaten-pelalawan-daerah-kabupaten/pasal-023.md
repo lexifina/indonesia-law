@@ -1,0 +1,2 @@
+# Pasal 23
+Pada saat terbentuknya Kabupaten Pelalawan, Kabupaten Rokan Hulu, Kabupaten Rokan Hilir, Kabupaten Siak, Kabupaten Karimun, Kabupaten Natuna, Kabupaten Kuantan Singingi, dan Kota Batam, Penjabat Bupati Pelalawan, Penjabat Bupati Rokan Hulu, Penjabat Bupati Rokan Hilir, Penjabat Bupati Siak, Penjabat Bupati Karimun, Penjabat Bupati Natuna, Penjabat Bupati Kuantan Singingi, dan Penjabat Walikota Batam untuk pertama kali diangkat oleh Menteri Dalam Negeri atas nama Presiden berdasarkan usul Gubernur Riau.
