@@ -1,0 +1,2 @@
+# Pasal 3
+Bunga yang harus dibayar untuk modal seperti termaksud dalam pasal 4 bawah ie a dari "Indische Bedrijvenwet" dan yang disebut dalam neraca pembukaan tersebut dalam pasal sebelumnya dan neraca-neraca yang pada tahun-tahun berikutnya akan ditetapkan berdasar atas neraca pembukaan itu, ditetapkan untuk jangka-jangka waktu sebagai berikut : 1908 - 1954 ............................. 3,5 persen setahun.
