@@ -1,0 +1,5 @@
+# Pasal 3
+(1) ketua dan Wakil-wakil Ketua bertugas penuh digedung Dewan Perwakilan Rakyat, dengan ketentuan bahwa pada permulaan tahun sidang diumumkan kepada Dewan Perwakilan Rakyat, bagaimana tugas dan pembagian kerja Ketua dan Wakil-wakil Ketua.
+(2) Apabila Ketua berhalangan, maka kewajibannya dilakukan oleh Wakil Ketua I; apabila yang akhir ini berhalangan, ia diganti oleh Wakil Ketua II Apabila Wakil Ketua II juga berhalangan, maka ia diganti oleh Wakil Ketua III. Apabila Wakil Ketua III juga berhalangan, maka ia diganti oleh Wakil Ketua IV. Apabila Ketua dan para Wakil Ketua berhalangan, maka untuk memimpin rapat mereka diwakili oleh anggota yang tertua umurnya.
+(3) Ketentuan-ketentuan pada ayat (2) berlaku juga, apabila Ketua, Wakil Ketua I, Wakil Ketua II, Wakil Ketua III atau Wakil Ketua IV meletakkan jabatannya atau meninggal dunia.
+(4) Apabila jabatan Ketua dan Wakil-wakil Ketua menjadi lowong, maka Dewan Perwakilan Rakyat secepat-cepatnya memberitahukan hal ini kepada Pemerintah untuk segera diadakan pengisiannya, sesuai dengan ketentuan dalam pasal 2.
