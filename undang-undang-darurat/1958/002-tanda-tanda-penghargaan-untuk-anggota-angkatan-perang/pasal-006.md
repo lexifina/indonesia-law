@@ -1,0 +1,2 @@
+# Pasal 6
+Kepada anggota Angkatan Perang yang termasuk golongan Prajurit yang dalam waktu perang atau dalam operasi selama 1 tahun berturut-turut atau dalam waktu diluar keadaan-keadaan seperti tersebut di atas sedikit-dikitnya 3 tahun berturut-turut menjalankan tugasnya dengan berkelakuan baik, setia, sungguh-sungguh, sehingga dapat menjadi teladan dalam memelihara sifat-sifat keprajuritan bagi yang lain, dapat diberikan suatu tanda penghargaan berupa suatu satyalancana dengan nama "Satyalancana Teladan"

@@ -1,0 +1,3 @@
+# Pasal 7
+(1) Satyalancana Teladan berbentuk seperti dilukiskan dalam daftar lampiran, ialah sebuah satyalancana segi lima, dibuat dari logam berwarna perunggu mempunyai garis tengah 25 milimeter, disebelah muka satyalancana dilukiskan gambar bintang, jangkar dan burung garuda dengan dilingkari tulisan "Prajurit Utama", disebelah belakang satyalancana dilukiskan tulisan "Republik Indonesia".
+(2) Pita dari Satyalancana Teladan bercorak seperti dilukiskan dalam daftar lampiran, berukuran lebar 25 milimeter, panjang 35 milimeter dan berwarna putih, kuning, biru, kuning, putih panjang sama lebarnya.
