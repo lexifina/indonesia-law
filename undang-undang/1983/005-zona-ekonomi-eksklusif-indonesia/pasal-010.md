@@ -1,0 +1,2 @@
+# Pasal 10
+Dengan tidak mengurangi ketentuan Pasal 7, barangsiapa di Zona Ekonomi Eksklusif Indonesia melakukan tindakan-tindakan yang bertentangan dengan ketentuan-ketentuan peraturan perundang-undangan Republik Indonesia dan hukum internasional yang berlaku di bidang penelitian ilmiah mengenai kelautan dan mengakibatkan kerugian, wajib memikul tanggung jawab dan membayar ganti rugi kepada Republik Indonesia.
