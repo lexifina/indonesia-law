@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penambahan penyertaan modal Negara sebagaimana dimaksud dalam Pasal 1 berupa seluruh bangunan fasilitas pelabuhan, alat-alat fasilitas pelabuhan, tanah, jalan dan bangunan dan serta emplasemen yang pembangunannya berasal Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1990/1991 sampai dengan Tahun Anggaran 1995/1996.
+(2) Nilai penambahan penyertaan modal Negara sebagaimana dimaksud dalam ayat (1) sebesar Rp. 72.145.945.536,00 (tujuh puluh dua miliar seratus empat puluh lima juta sembilan ratus empat puluh lima ribu lima ratus tiga puluh enam rupiah) dengan rincian sebagaimana terlampir.
