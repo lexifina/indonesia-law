@@ -1,0 +1,2 @@
+# Pasal 69
+Jika seseorang melakukan lagi pelanggaran yang sama dengan pelanggaran pertama sebelum lewat jangka waktu satu tahun sejak tanggal putusan pengadilan atas pelanggaran pertama yang telah mempunyai kekuatan hukum tetap, maka pidana yang dijatuhkan terhadap pelanggaran yang kedua ditambah dengan sepertiga dari pidana kurungan pokoknya atau bila dikenakan denda dapat ditambah dengan setengah dari pidana denda yang diancamkan untuk pelanggaran yang bersangkutan.

@@ -1,0 +1,2 @@
+# Pasal 63
+Barangsiapa terlibat peristiwa kecelakaan lalu lintas pada waktu mengemudikan kendaraan bermotor di jalan dan tidak menghentikan kendaraannya, tidak menolong orang yang menjadi korban kecelakaan, dan tidak melaporkan kecelakaan tersebut kepada pejabat polisi negara Republik Indonesia terdekat, sebagaimana dimaksud dalam Pasal 27 ayat (1) dipidana dengan pidana kurungan paling lama 6 (enam) bulan atau denda setinggi-tingginya Rp. 6.000.000,- (enam juta rupiah).

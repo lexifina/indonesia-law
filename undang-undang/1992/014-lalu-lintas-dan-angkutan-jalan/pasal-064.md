@@ -1,0 +1,2 @@
+# Pasal 64
+Barangsiapa tidak mengasuransikan kendaraan bermotor yang digunakan sebagai kendaraan umum, baik terhadap kendaraan itu sendiri maupun terhadap kemungkinan kerugian yang akan diderita oleh pihak ketiga sebagai akibat pengoperasian kendaraannya sebagaimana dimaksud dalam Pasal 32 ayat (1) dipidana dengan pidana kurungan paling lama 3 (tiga) bulan atau denda setinggi-tingginya Rp. 3.000.000,- (tiga juta rupiah).
