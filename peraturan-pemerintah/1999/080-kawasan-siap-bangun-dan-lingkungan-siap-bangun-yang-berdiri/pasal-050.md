@@ -1,0 +1,3 @@
+# Pasal 50
+(1) Pengendalian pembangunan Lisiba yang berdiri sendiri dilakukan oleh Kepala Daerah.
+(2) Masyarakat dapat berperan serta dalam pengendalian pembangunan di lokasi lingkungan huniannya dengan menyampaikan saran-saran kepada Kepala Daerah. Pasal 51 …
