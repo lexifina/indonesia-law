@@ -1,0 +1,3 @@
+# Pasal 1
+(1) Perusahaan Umum (PERUM) Asuransi Sosial Tenaga Kerja yang didirikan dengan Peraturan Pemerintah Nomor 34 Tahun 1977 dialihkan bentuknya menjadi Perusahaan Perseroan (PERSERO) sebagaimana dimaksud dalam Undang-undang Nomor 9 Tahun 1969.
+(2) Dengan dialihkannya bentuk Perusahaan Umum (PERUM) Asuransi Sosial Tenaga Kerja menjadi Perusahaan Perseroan (PERSERO) sebagaimana dimaksud dalam ayat (1), Perusahaan Umum (PERUM) Asuransi Sosial Tenaga Kerja dinyatakan bubar pada saat pendirian Perusahaan Perseroan (PERSERO) tersebut dengan ketentuan bahwa segala hak dan kewajiban, kekayaan serta pegawai dari Perusahaan Umum (PERUM) Asuransi Sosial Tenaga Kerja yang ada pada saat pembubarannya beralih kepada PERSERO yang bersangkutan.
