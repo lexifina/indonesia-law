@@ -1,0 +1,2 @@
+# Pasal 29
+Dalam rangka pembuktian kebenaran pemakaian fasilitas telekomunikasi, badan penyelenggara dan badan lain sebagaimana dimaksud dalam Pasal 12 ayat (1) dan ayat (2) atas permintaan pemakai jasa telekomunikasi yang bersangkutan wajib melakukan perekaman pemakaian fasilitas telekomunikasi yang digunakan oleh pemakai jasa telekomunikasi, dan dapat melakukan perekaman berita sesuai dengan peraturan perundang-undangan yang berlaku.
