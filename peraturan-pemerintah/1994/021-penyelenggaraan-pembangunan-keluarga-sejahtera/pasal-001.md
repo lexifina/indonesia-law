@@ -1,0 +1,10 @@
+# Pasal 1
+Dalam Peraturan Pemerintah ini yang dimaksud dengan:
+1. Keluarga adalah unit terkecil dalam masyarakat yang terdiri dari suami-istri, atau suami, isteri dan anaknya, atau ayah dan anaknya, atau ibu dan anaknya.
+2. Keluarga sejahtera adalah keluarga yang dibentuk berdasarkan atas perkawinan yang sah, mampu memenuhi kebutuhan hidup spiritual dan material yang layak, bertaqwa kepada Tuhan Yang Maha Esa, memiliki hubungan yang serasi, selaras, dan seimbang antar anggota dan antara keluarga dengan masyarakat dan lingkungan.
+3. Keluarga berencana adalah upaya peningkatan kepedulian dan peran serta masyarakat melalui pendewasaan usia perkawinan, pengaturan kelahiran, pembinaan ketahanan keluarga, peningkatan kesejahteraan keluarga untuk mewujudkan keluarga kecil, bahagia, dan sejahtera.
+4. Kualitas keluarga adalah kondisi keluarga yang mencakup aspek pendidikan, kesehatan, ekonomi, sosial budaya, kemandirian keluarga, dan mental spiritual serta nilai-nilai agama yang merupakan dasar untuk mencapai keluarga sejahtera.
+5. Kemandirian keluarga adalah sikap mental dalam hal berupaya meningkatkan kepedulian masyarakat dalam pembangunan, mendewasakan usia perkawinan, membina dan meningkatkan ketahanan keluarga, mengatur kelahiran dan mengembangkan kualitas dan kesejahteraan keluarga, berdasarkan kesadaran dan tanggung jawab.
+6. Ketahanan keluarga adalah kondisi dinamik suatu keluarga yang memiliki keuletan dan ketangguhan serta mengandung kemampuan fisik-materiil dan psikis mental spiritual guna hidup mandiri dan mengembangkan diri dan keluarganya untuk hidup harmonis dalam meningkatkan kesejahteraan lahir dan kebahagiaan batin.
+7. Norma keluarga kecil, bahagia, dan sejahtera adalah suatu nilai yang sesuai dengan nilai-nilai agama dan sosial budaya yang membudaya dalam diri pribadi, keluarga, dan masyarakat, yang berorientasi kepada kehidupan sejahtera dengan jumlah anak ideal untuk mewujudkan kesejahteraan lahir dan kebahagiaan batin.
+8. Menteri adalah Menteri yang bertanggungjawab dalam mengkoordinasikan kebijaksanaan di bidang kependudukan dan di bidang Keluarga Berencana Nasional.
