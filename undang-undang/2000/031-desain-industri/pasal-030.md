@@ -1,0 +1,3 @@
+# Pasal 30
+(1) Pihak yang memerlukan salinan salinan Sertifikat Desain Industri dapat memintanya kepada Direktorat Jenderal dengan membayar biaya sebagaimana diatur dalam Undang-undang ini.
+(2) Ketentuan mengenai syarat dan tata cara pemberian salinan Desain Industri diatur lebih lanjut dengan Keputusan Presiden. BAB V …
