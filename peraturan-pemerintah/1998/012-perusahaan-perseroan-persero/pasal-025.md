@@ -1,0 +1,3 @@
+# Pasal 25
+(1) Komisaris mengadakan rapat 1 (satu) bulan sekali dan sewaktu-waktu apabila dianggap perlu.
+(2) Dalam hal dianggap perlu, Komisaris dapat meminta Direksi untuk menghadiri rapat Komisaris. Pasal 26...
