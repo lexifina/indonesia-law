@@ -1,0 +1,2 @@
+# Pasal 6
+Guna pelaksanaan penjualan kendaraan berdasarkan ketentuan Peraturan Pemerintah ini serta untuk menentukan harga jual atas kendaraan-kendaraan tersebut sesuai ketentuan Pasal 5 Peraturan Pemerintah ini pada tiap-tiap Departemen atau Badan-badan/Lembaga Pemerintah dan Negara diadakan Panitia Penaksir harga yang ketentuan-ketentuan pembentukannya akan diatur lebih lanjut dengan Keputusan Presiden.
