@@ -1,0 +1,4 @@
+# Pasal 3
+(1) Semua kekayaan Perusahaan Perseroan (PERSERO) PT Industri Mesin Perkakas Indonesia sebagaimana dimaksud dalam Pasal 1 setelah dilakukan likuidasi menjadi kekayaan negara.
+(2) Semua kekayaan negara hasil likuidasi atas Perusahaan Perseroan (PERSERO) PT Industri Mesin Perkakas Indonesia sebagaimana dimaksud dalam Pasal 3 ayat (1), dijadikan sebagai penambahan penyertaan modal Negara Republik Indonesia ke dalam modal saham perusahaan Perseroan (PERSERO) PT Krakatau Steel.
+(3) Penentuan besarnya nilai kekayaan negara yang akan dijadikan sebagai penambahan penyertaan modal Negara Republik Indonesia ke dalam modal saham Perusahaan Perseroan (PERSERO) PT Krakatau Steel sebagaimana dimaksud dalam ayat (2), ditetapkan oleh Menteri Keuangan berdasarkan hasil perhitungan yang dilakukan bersama oleh Departemen Keuangan dan Departemen Perindustrian dan Perdagangan.
