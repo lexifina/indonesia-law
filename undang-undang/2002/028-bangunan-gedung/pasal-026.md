@@ -1,0 +1,8 @@
+# Pasal 26
+(1) Persyaratan kenyamanan bangunan gedung sebagaimana dimaksud dalam Pasal 16 ayat (1) meliputi kenyamanan ruang gerak dan hubungan antarruang, kondisi udara dalam ruang, pandangan, serta tingkat getaran dan tingkat kebisingan.
+(2) Kenyamanan ruang gerak sebagaimana dimaksud dalam ayat (1) merupakan tingkat kenyamanan yang diperoleh dari dimensi ruang dan tata letak ruang yang memberikan kenyamanan bergerak dalam ruangan.
+(3) Kenyamanan hubungan antarruang sebagaimana dimaksud dalam ayat (1) merupakan tingkat kenyamanan yang diperoleh dari tata letak ruang dan sirkulasi antarruang dalam bangunan gedung untuk terselenggaranya fungsi bangunan gedung.
+(4) Kenyamanan kondisi udara dalam ruang sebagaimana dimaksud dalam ayat (1) merupakan tingkat kenyamanan yang diperoleh dari temperatur dan kelembaban di dalam ruang untuk terselenggaranya fungsi bangunan gedung.
+(5) Kenyamanan pandangan sebagaimana dimaksud dalam ayat (1) merupakan kondisi dimana hak pribadi orang dalam melaksanakan kegiatan di dalam bangunan gedungnya tidak terganggu dari bangunan gedung lain di sekitarnya.
+(6) Kenyamanan tingkat getaran dan kebisingan sebagaimana dimaksud dalam ayat (1) merupakan tingkat kenyamanan yang ditentukan oleh suatu keadaan yang tidak mengakibatkan pengguna dan fungsi bangunan gedung terganggu oleh getaran dan/atau kebisingan yang timbul baik dari dalam bangunan gedung maupun lingkungannya.
+(7) Ketentuan mengenai kenyamanan ruang gerak, tata hubungan antarruang, tingkat kondisi udara dalam ruangan, pandangan, serta tingkat getaran dan kebisingan sebagaimana dimaksud dalam ayat (2), ayat (3), ayat (4), ayat (5), dan ayat (6) diatur lebih lanjut dengan Peraturan Pemerintah.

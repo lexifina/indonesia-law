@@ -1,0 +1,4 @@
+# Pasal 18
+(1) Persyaratan kemampuan struktur bangunan gedung yang stabil dan kukuh dalam mendukung beban muatan sebagaimana dimaksud dalam Pasal 17 ayat (2) merupakan kemampuan struktur bangunan gedung yang stabil dan kukuh sampai dengan kondisi pembebanan maksimum dalam mendukung beban muatan hidup dan beban muatan mati, serta untuk daerah/zona tertentu kemampuan untuk mendukung beban muatan yang timbul akibat perilaku alam.
+(2) Besarnya beban muatan dihitung berdasarkan fungsi bangunan gedung pada kondisi pembebanan maksimum dan variasi pembebanan agar bila terjadi keruntuhan pengguna bangunan gedung masih dapat menyelamatkan diri.
+(3) Ketentuan mengenai pembebanan, ketahanan terhadap gempa bumi dan/atau angin sebagaimana dimaksud dalam ayat (1) dan ayat (2) diatur lebih lanjut dengan Peraturan Pemerintah.
