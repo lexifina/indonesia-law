@@ -1,0 +1,2 @@
+# Pasal 7
+Terhitung mulai saat berdirinya PERSERO GABUNGAN serta dibubarkannya Perusahaan Negara Perkebunan XXV sebagaimana yang dimaksudkan dalam Pasal 2 ayat (1) jo Pasal 1 ayat (2), dan pembubaran Perusahaan Negara Perkebunan XXIV berdasarkan ketentuan Pasal 1 ayat (2) Peraturan Pemerintah Nomor 44 Tahun 1974, Peraturan Pemerintah Nomor 14 Tahun 1968 dan semua peraturan pelaksanaannya dinyatakan tidak berlaku lagi bagi PERSERO GABUNGAN tersebut.

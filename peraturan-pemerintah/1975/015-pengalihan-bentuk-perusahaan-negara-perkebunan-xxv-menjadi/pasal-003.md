@@ -1,0 +1,3 @@
+# Pasal 3
+(1) Nilai dari kekayaan Negara baik yang tertanam sebagai modal dalam Perusahaan Negara Perkebunan XXV sampai saat pembubarannya dimaksud pada Pasal 1 ayat (2) maupun yang tertanam dalam Perusahaan Negara Perkebunan XXIV sebagaimana tersebut pada Pasal 2 ayat (1) Peraturan Pemerintah Nomor 44 Tahun 1974, ditetapkan sebagai jumlah modal dari PERSERO GABUNGAN pada saat pendiriannya; keseluruhannya merupakan kekayaan Negara yang dipisahkan
+(2) Nilai dari kekayaan Negara dimaksud pada ayat (1) ditetapkan oleh Menteri Keuangan berdasarkan hasil perhitungan yang dilakukan bersama oleh Departemen Keuangan dan Departemen Pertanian.
