@@ -1,0 +1,2 @@
+# Pasal 1
+Antara Pasal 3 dan Pasal 4 diadakan pasal baru yaitu pasal 3a yang berbunyi sebagai berikut: "Pengadilan Tentara mengadili pula perkara-perkara kejahatan yang dilakukan oleh siapapun juga jikalau kejahatan-kejahatan tersebut termasuk titel 1 atau titel 2 buku II dari Kitab Undang-Undang Hukum Pidana atau termasuk Kitab Undang-Undang Hukum Pidana Tentara dan dilakukan dalam lingkungan yang dinyatakan dalam keadaan bahaya berdasarkan pasal 12 Undang-Undang Dasar".
