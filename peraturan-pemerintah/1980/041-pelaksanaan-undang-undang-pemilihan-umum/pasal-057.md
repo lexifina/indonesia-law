@@ -1,0 +1,4 @@
+# Pasal 57
+(1)Penetapan jumlah Anggota DPR yang dipilih untuk tiap Daerah Pemilihan diatur menurut ketentuan sebagai dimaksud dalam Pasal 7 Peraturan Pemerintah Nomor 2 Tahun 1976 tentang Pelaksanaan Undang-undang Nomor 16 Tahun 1969 tentang Susunan dan Kedudukan MPR, DPR, dan DPRD sebagaimana telah diubah dengan Undang-undang Nomor 5 Tahun 1975, berdasarkan hasil pendaftaran jumlah penduduk Warga negara Republik Indonesia sebagai dimaksud dalam Pasal 50.
+(2)Penetapan jumlah Anggota DPRD I dan DPRD 11 yang dipilih untuk masing-masing Daerah Pemilihan diatur menurut ketentuan sebagai dimaksud dalam Pasal 9 Peraturan Pemerintah Nomor 2 Tahun 1976 sebagai dimaksud dalam ayat (1), berdasarkan hasil pendaftaran jumlah penduduk Warganegara Republik Indonesia sebagai dimaksud dalam Pasal 50.
+Pemilihan Umum
