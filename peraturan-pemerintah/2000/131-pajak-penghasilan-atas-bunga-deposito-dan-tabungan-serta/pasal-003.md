@@ -1,0 +1,7 @@
+# Pasal 3
+(1) Pemotongan pajak sebagaimana dimaksud dalam Pasal 1 tidak dilakukan terhadap:
+a. bunga dari deposito dan tabungan serta diskonto Sertifikat Bank Indonesia sepanjang jumlah deposito dan tabungan serta Sertikat Bank Indonesia tersebut tidak melebih Rp 7.500.000,00 (tujuh juta lima ratus ribu rupiah) dan bukan merupakan jumlah yang dipecah-pecah;
+b. bunga dan diskonto yang diterima atau diperoleh bank yang didirikan di Indonesia atau cabang bank luar negeri di Indonesia;
+c. bunga deposito dan tabungan serta diskonto Sertifikat Bank Indonesia yang diterima atau diperoleh Dana Pensiun yang pendiriannya telah disahkan oleh Menteri Keuangan sepanjang dananya diperoleh dari sumber pendapatan sebagaimana dimaksud dalam Pasal 29 undang-undang Nomor 11 Tahun 1992 tentang Dana Pensiun;
+d. bunga tabungan pada bank yang ditunjuk Pemerintah dalam rangka pemilikan rumah sederhana dan sangat sederhana, kaveling siap bangun untuk rumah sederhana dan sangat sederhana, kaveling siap bangun untuk rumah sederhana dan sangat sederhana, atau rumah susun sederhana sesuai dengan ketentuan yang berlaku, untuk dihuni sendiri.
+(2) Ketentuan sebagaimana dimaksud dalam ayat (1) huruf c dan d ditetapkan lebih lanjut oleh Menteri Keuangan, Menteri Permukiman dan Prasarana Wilayah dan atau Gubernur Bank Indonesia, baik secara bersama-sama maupun sendiri-sendiri sesuai dengan bidang tugasnya masing-masing.
