@@ -1,0 +1,2 @@
+# Pasal 1
+Jumlah cukai atas : gasolin, bensin dan segala sulingan minyak bumi yang mempunyai sifat sama dengan yang tersebut dahuluan, yakni bahwa barang-barang itu menguap lebih cepat dari pada minyak lampu, ditetapkan pada pasal 1 ayat 2 sub b dari Ordonansi 27 Desember 1886 (Staatsblad No. 249), Undang-undang No. 27 tahun 1954, untuk suatu waktu yang tidak tertentu dinaikkan dengan tambahan opsenten sejumlah 140 (seratus empatpuluh).
