@@ -1,0 +1,2 @@
+# Pasal 6
+Bank Tani dan Nelayan termaksud dalam Pasal 1 diberikan hak istimewa untuk melakukan perbuatan-perbuatan hukum berdasarkan hukum adat dan memegang atau memperoleh barang-barang yang menurut hukum yang berlaku hanya dapat diperoleh orang-orang yang bertakluk kepada hukum adat dan dapat mengadakan "ikatan kredit" termaksud dalam peraturan yang tercantum dalam Staatsblad 1908 Nomor 542 Staatsblad 1909 Nomor 584.
