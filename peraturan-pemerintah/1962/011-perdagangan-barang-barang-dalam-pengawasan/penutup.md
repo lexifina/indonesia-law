@@ -1,0 +1,6 @@
+# Penutup
+Ditetapkan di Jakarta pada tanggal 3 Agustus 1962. Presiden Republik Indonesia,
+SUKARNO.
+Diundangkan di Jakarta, pada tanggal 3 Agustus 1962.
+Sekretaris Negara,
+MOHD. ICHSAN.
