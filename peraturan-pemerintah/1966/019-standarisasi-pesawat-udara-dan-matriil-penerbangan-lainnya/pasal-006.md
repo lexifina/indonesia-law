@@ -1,0 +1,2 @@
+# Pasal 6
+Hal-hal yang belum diatur dalam Peraturan Pemerintah ini akan diatur oleh DEPANRI.
