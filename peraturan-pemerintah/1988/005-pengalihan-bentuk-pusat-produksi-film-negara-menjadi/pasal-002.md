@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Pusat Produksi Film Negara yang didirikan berdasarkan Keputusan Menteri Penerangan Nomor 55B/KEP/MENPEN/1975 tanggal 16 Agustus 1975 dan Keputusan Menteri Penerangan Nomor 23OA/KEP/MENPEN/ 1984 tanggal 31 Desember 1984, berdasarkan Peraturan pemerintah ini dialihkan bentuknya menjadi Perusahaan Umum (PERUM) sebagaimana dimaksud dalam Pasal 2 ayat (2) Undang-undang Nomor 9 Tahun 1969 dengan nama Perusahaan Umum (PERUM) Produksi Film Negara disingkat PERUM PFN.
+(2) Perusahaan dalam menyelenggarakan usaha produksi film dan usaha pelayanan jasa teknik pembuatan film, wajib melaksanakan peraturan perundang-undangan mengenai perfilman yang ditetapkan oleh Pemerintah.
