@@ -1,0 +1,3 @@
+# Pasal 21
+(1) Sebelum Kabupaten Dharmasraya, Kabupaten Solok Selatan, dan Kabupaten Pasaman Barat dapat menetapkan Peraturan Daerah dan membuat Keputusan Bupati sebagai pelaksanaan Undang-undang ini, semua Peraturan Daerah dan Keputusan Bupati Sawahlunto/Sijunjung, Bupati Solok, dan Bupati Pasaman tetap berlaku dan dilaksanakan di Kabupaten Dharmasraya, Kabupaten Solok Selatan, dan Kabupaten Pasaman Barat.
+(2) Semua Peraturan Daerah dan Keputusan Bupati Sawahlunto/Sijunjung, Bupati Solok, dan Bupati Pasaman yang berlaku di Kabupaten Dharmasraya, Kabupaten Solok Selatan, dan Kabupaten Pasaman Barat, harus disesuaikan dengan Undang-undang ini.
