@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang: bahwa gaji pokok Kepala Daerah/Wakil Kepala Daerah sebagaimana ditetapkan dalam Peraturan Pemerintah Nomor 9 Tahun 1980 tentang Hak Keuangan/Administratif Kepala Daerah/Wakil Kepala Daerah dan Bekas Kepala Daerah/Bekas Wakil Kepala Daerah serta Janda/Dudanya sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Pemerintah Nomor 16 Tahun 1993 dipandang sudah tidak sesuai lagi dengan perkembangan keadaan, sehingga perlu dilakukan perubahan dengan Peraturan Pemerintah;
+Mengingat: 1. Pasal 5 ayat (2) Undang-Undang Dasar 1945;
+2. Undang-undang Nomor 8 Tahun 1974 tentang Pokok-pokok Kepegawaian (Lembaran Negara Tahun 1974 Nomor 55, Tambahan Lembaran Negara Nomor 3041) sebagaimana telah diubah dengan Undang-undang Nomor 43 Tahun 1999;
+3. Undang-undang Nomor 22 Tahun 1999 tentang Pemerintahan Daerah (Lembaran Negara Tahun 1999 Nomor 60, Tambahan Lembaran Negara Nomor 3839);
+4. Undang-undang Nomor 25 Tahun 1999 tentang Perimbangan Keuangan Antar Pemerintah Pusat dan Daerah (Lembaran Negara Tahun 1999 Nomor 72, Tambahan Lembaran Negara Nomor 3848);
+5. Peraturan Pemerintah Nomor 9 Tahun 1980 tentang Hak Keuangan/Administratif Kepala Daerah/Wakil Kepala Daerah dan Bekas Kepala Daerah/Bekas Wakil Kepala Daerah serta Janda/ Dudanya (Lembaran Negara Tahun 1980 Nomor 16, Tambahan Lembaran Negara Nomor 3160) sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Pemerintah Nomor 16 Tahun 1993 (Lembaran Negara Tahun 1993 Nomor 22).
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 9 TAHUN 1980 TENTANG HAK KEUANGAN/ADMINISTRATIF KEPALA DAERAH/WAKIL KEPALA DAERAH DAN BEKAS KEPALA DAERAH/BEKAS WAKIL KEPALA DAERAH SERTA JANDA/DUDANYA SEBAGAIMANA TELAH BEBERAPA KALI DIUBAH TERAKHIR DENGAN PERATURAN PEMERINTAH NOMOR 16 TAHUN 1993.
