@@ -1,0 +1,3 @@
+# Pasal 12
+(1) Pembinaan Umum terhadap Polisi Pamong Praja dilakukan oleh Menteri Dalam Negeri;
+(2) Pembinaan Teknis Operasional terhadap Polisi Pamong Praja dilakukan oleh Gubernur berdasarkan pedoman yang ditetapkan oleh Menteri Dalam Negeri. BAB VIII...
