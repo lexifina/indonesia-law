@@ -1,0 +1,3 @@
+# Pasal 20
+(1) Pendidikan dan Pelatihan Prajabatan bagi Calon Pegawai Negeri Sipil golongan I, II dan III diselenggarakan oleh masing-masing instansi di bawah pembinaan Instansi Pembina.
+(2) Pendidikan dan Pelatihan Prajabatan bagi Calon Pegawai Negeri Sipil Golongan III dapat pula diselenggarakan secara gabungan dan dilaksanakan oleh Instansi Pembina. Pasal 21…
