@@ -1,0 +1,2 @@
+# Pasal 19
+Dengan menyimpang dari ketentuan dalam pasal 9 sub b dan c peraturan ini, kepada mereka yang pada saat berlakunya peraturan ini berhak melakukan perjalanan ke luar negeri dengan biaya Negara berdasarkan peraturan yang lama, diberikan kesempatan mempergunakan hak itu dalam waktu 3 (tiga) tahun sesudah tanggal pengundangan peraturan ini. Kesempatan ini diberikan pula kepada mereka yang tidak disebut dalam peraturan ini, yang berdasarkan peraturan lama berhak melakukan perjalanan ke luar negeri dengan biaya Negara.
