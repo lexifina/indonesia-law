@@ -1,0 +1,2 @@
+# Pasal 3
+Jika dalam perkara pidana surat catatan pemeriksaan perkara dalam sidang yang lengkap pun tidak ada, sedang keputusan Pengadilan itu masih harus dijalankan, maka perkaranya harus diperiksa kembali atas permintaan Jaksa dari Kejaksaan yang bersangkutan, kecuali apabila terdakwa dapat mengajukan alasan-alasan yang dapat menimbulkan persangkaan bahwa dengan hilangnya alat pembuktian, ia akan sangat dirugikan.

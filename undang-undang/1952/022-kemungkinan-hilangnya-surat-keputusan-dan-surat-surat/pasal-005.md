@@ -1,0 +1,6 @@
+# Pasal 5
+1. Jika dan sesuatu perkara dimintakan pemeriksaan-banding dan surat-surat pemeriksaan perkaranya yang bersangkutan telah dikirimkan kepada Pengadilan, yang harus melakukan pemeriksaan-banding ini, akan tetapi pada Pengadilan ini dari sebab apapun juga tidak terdapat surat-surat itu, maka Pengadilan ini harus selekas mungkin menetapkan, bahwa surat-surat pemeriksaan itu telah hilang atau sedikit sekali kemungkinannya masih akan diterimanya oleh Pengadilan itu.
+2. Jika penetapan Pengadilan sebagai yang dimaksudkan dalam ayat (1) telah ada, maka Pengadilan ini meminta dari Pengadilan yang memutuskan perkaranya dalam tingkatan pertama, suatu turunan keputusan asli atau turunan dari yang menurut pasal I ayat (1) dianggap sebagai keputusan asli itu.
+3. Pengadilan yang melakukan pemeriksaan-banding dapat memerintahkan kepada Pengadilan tingkat pertama untuk mengadakan pemeriksaan perlengkapan (aanvuflend onderzoek) terhadap terdakwa serta saksi-saksinya, semuanya dengan petunjuk-petunjuk Pengadilan-banding itu.
+4. Sesudah menerima surat-surat pemeriksaan perlengkapan (aanvuuend onderzoek) Pengadilan-banding mengambil keputusan-banding.
+Di dalam perkara perdata apabila keputusan-banding tidak dapat diambil, maka keputusan Pengadilan dalam tingkat pertama itu harus dimintakan keputusan Mahkamah Agung oleh Pengadilan-banding di dalam suatu penetapan.
