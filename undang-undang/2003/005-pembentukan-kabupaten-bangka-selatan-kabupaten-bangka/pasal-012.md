@@ -1,0 +1,3 @@
+# Pasal 12
+(1) Dewan Perwakilan Rakyat Daerah Kabupaten Bangka Selatan, Dewan Perwakilan Rakyat Daerah Kabupa- ten Bangka Tengah, Dewan Perwakilan Rakyat Daerah Kabupaten Bangka Barat, dan Dewan Perwakilan Rakyat Daerah Kabupaten Belitung Timur, dibentuk melalui hasil Pemilihan Umum Tahun 2004.
+(2) Jumlah dan tata cara pengisian keanggotaan Dewan Perwakilan Rakyat Daerah Kabupaten Bangka Selatan, Dewan Perwakilan Rakyat Daerah Kabupaten Bangka Tengah, Dewan Perwakilan Rakyat Daerah Kabupaten Bangka Barat, dan Dewan Perwakilan Rakyat Daerah Kabupaten Belitung Timur, sebagaimana dimaksud pada ayat (1), sesuai dengan peraturan perundang-undangan.
