@@ -1,0 +1,14 @@
+# Pembukaan
+Menimbang: a. bahwa salah satu tugas Badan Penyehatan Perbankan Nasional (BPPN) adalah untuk mengupayakan pengembalian uang Negara melalui pengalihan modal (divestasi) atas Penyertaan Modal Sementara yang telah dilakukan Negara melalui BPPN dalam Bank Dalam Penyehatan;
+b. bahwa guna memperoleh hasil semaksimal mungkin dalam rangka upaya pengembalian uang Negara yang telah tersalur ke dalam Bank Dalam Penyehatan, dipandang perlu untuk mengatur secara khusus persyaratan dan tata cara mengenai pengalihan modal (divestasi) atas Penyertaan Modal Sementara melalui BPPN dalam Bank Dalam Penyehatan dan atas saham yang berasal dari Penyertaan Modal Sementara;
+c. bahwa sehubungan dengan hal tersebut, perlu ditetapkan ketentuan pelaksanaan pengalihan modal (divestasi) atas Penyertaan Modal Sementara melalui BPPN dalam Bank Dalam Penyehatan terhadap Bank yang telah diserahkan kembali oleh BPPN kepada Bank Indonesia;
+d. bahwa berdasarkan pertimbangan tersebut pada huruf a, huruf b, dan huruf c di atas, dipandang perlu mengubah dan menambah ketentuan dalam Peraturan Pemerintah Nomor 17 Tahun 1999 sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Pemerintah Nomor 18 Tahun 2000;
+Mengingat: 1. Pasal 5 ayat (2) Undang-Undang Dasar 1945 sebagaimana telah diubah dengan Perubahan Kedua Undang-Undang Dasar 1945;
+2. Undang-undang Nomor 7 Tahun 1992 tentang Perbankan (Lembaran Negara Republik Indonesia Tahun 1992 Nomor 31, Tambahan Lembaran Negara Nomor 3472) sebagaimana telah diubah dengan Undang-undang Nomor 10 Tahun 1998 (Lembaran Negara Republik Indonesia Tahun 1998 Nomor 182, Tambahan Lembaran Negara Nomor 3790);
+3. Undang-undang Nomor 1 Tahun 1995 tentang Perseroan Terbatas (Lembaran Negara Republik Indonesia Tahun 1995 Nomor 13, Tambahan Lembaran Negara Nomor 3587);
+4. Undang-undang Nomor 8 Tahun 1995 tentang Pasar Modal (Lembaran Negara Republik Indonesia Tahun 1995 Nomor 64, Tambahan Lembaran Negara Nomor 3608);
+5. Undang-undang Nomor 23 Tahun 1999 tentang Bank Indonesia (Lembaran Negara Tahun 1999 Nomor 66, Tambahan Lembaran Negara Nomor 3843);
+6. Peraturan Pemerintah Nomor 84 Tahun 1998 tentang Program Rekapitalisasi Bank Umum (Lembaran Negara Republik Indonesia Tahun 1998 Nomor 197, Tambahan Lembaran Negara Nomor 3799);
+7. Peraturan Pemerintah Nomor 17 Tahun 1999 tentang Badan Penyehatan Perbankan Nasional (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 30, Tambahan Lembaran Negara Nomor 3814) sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Pemerintah Nomor 18 Tahun 2000 (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 40, Tambahan Lembaran Negara Nomor 3946);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PERUBAHAN KEEMPAT ATAS PERATURAN PEMERINTAH NOMOR 17 TAHUN 1999 TENTANG BADAN PENYEHATAN PERBANKAN NASIONAL.
