@@ -1,0 +1,3 @@
+# Pasal 7
+(1) Permintaan perpanjangan jangka waktu perlindungan merek terdaftar diajukan secara tertulis dalam bahasa Indonesia kepada Kantor Merek dengan mengisi formulir dalam rangkap empat.
+(2) Bentuk dan isi formulir permintaan perpanjangan sebagaimana dimaksud dalam ayat (1) adalah seperti contoh yang dilampirkan pada Peraturan Pemerintah ini. Pasal 8…
