@@ -1,0 +1,3 @@
+# Pasal 7
+(1) Pembayaran Pajak Penghasilan sebagaimana dimaksud dalam Pasal 3 ayat (1) digolongkan sebagai pembayaran Pajak Penghasilan Pasal 25 yang dapat diperhitungkan dengan Pajak Penghasilan yang terutang untuk tahun pajak yang bersangkutan.
+(2) Penghasilan dari pengalihan hak atas tanah atau tanah dan bangunan sebagaimana dimaksud dalam Pasal 1 dihitung sesuai dengan ketentuan dalam Undang-undang Nomor 7 Tahun 1983 tentang Pajak Penghasilan sebagaimana telah diubah dengan Undang-undang Nomor 7 Tahun 1991 dan peraturan pelaksanaannya, yaitu digabungkan dengan penghasilan lainnya dan dilaporkan dalam Surat Pemberitahuan (SPT) Tahunan Pajak Penghasilan untuk tahun pajak yang bersangkutan.
