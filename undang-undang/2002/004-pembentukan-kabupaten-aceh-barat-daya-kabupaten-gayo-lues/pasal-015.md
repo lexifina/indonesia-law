@@ -1,0 +1,2 @@
+# Pasal 15
+Untuk memimpin penyelenggaraan pemerintahan di Kabupaten Aceh Barat Daya, Kabupaten Gayo Lues, Kabupaten Aceh Jaya, Kabupaten Nagan Raya, dan Kabupaten Aceh Tamiang dipilih dan disahkan seorang bupati dan wakil bupati, sesuai dengan peraturan perundang-undangan, paling lama 1 (satu) tahun sejak terbentuknya Kabupaten Aceh Barat Daya, Kabupaten Gayo Lues, Kabupaten Aceh Jaya, Kabupaten Nagan Raya, dan Kabupaten Aceh Tamiang.
