@@ -1,0 +1,2 @@
+# Pasal 106
+Usul-usul perubahan mengenai acara rapat-rapat yang sudah ditetapkan oleh Pimpinan Dewan Perwakilan Rakyat baik berupa perubahan waktu dan atau pokok pembicaraan maupun yang menghendaki supaya pokok-pokok pembicaraan baru dimasukkan kedalam acara, disampaikan dengan tertulis kepada Ketua Dewan Perwakilan Rakyat. Dalam hal yang belakangan ini harus disebutkan pokok pembicaraan yang diusulkan untuk dimasukkan kedalam acara dan waktu yang diminta disediakan dalam acara untuk membicarakan pokok tersebut.

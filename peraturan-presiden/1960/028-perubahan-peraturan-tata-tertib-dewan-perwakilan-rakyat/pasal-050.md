@@ -1,0 +1,2 @@
+# Pasal 50
+Atas usul Ketua Dewan Perwakilan Rakyat, Ketua Komisi, Ketua Panitia Anggaran atau sekurang-kurangnya lima orang anggota. Dewan Perwakilan Rakyat dapat menunda perundingan tentang setiap perubahan yang diusulkan atau menyerahkan usul perubahan-perubahan itu kepada Komisi atau Panitia Khusus yang bersangkutan untuk diminta pertimbangannya, yang dikemukakan dengan lisan atau dengan tertulis.

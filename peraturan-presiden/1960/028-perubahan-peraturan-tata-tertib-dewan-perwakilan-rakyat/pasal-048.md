@@ -1,0 +1,3 @@
+# Pasal 48
+Mengenai pembicaraan rancangan Undang-undang dalam rapat pleno berlaku ketentuan-ketentuan dalam ' 6 tentang mengajukan amandemen dan Bab IV ' 3 tentang perundingan dan ' 7 tentang cara mengambil keputusan, dengan ketentuan bahwa : a.jawaban atas pemandangan-pemandangan para anggota terhadap suatu rancangan Undang-undang dari Pemerintah diberikan oleh Pemerintah; b.jawaban atas pemandangan-pemandangan para anggota dan Pemerintah terhadap suatu rancangan Undang-undang usul inisiatif diberikan oleh para pengusul inisiatif, sedang Pemerintah berhak mengajukan usul-usul perubahan atas rancangan usul inisiatif itu.
+' 6. Mengajukan amandemen.

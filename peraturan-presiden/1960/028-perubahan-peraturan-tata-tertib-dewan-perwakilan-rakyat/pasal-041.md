@@ -1,0 +1,2 @@
+# Pasal 41
+(1)Jika Pemerintah berdasarkan pembicaraan didalam Komisi menganggap perlu untuk mengadakan perubahan pada naskah rancangan Undang-undang maka Pemerintah menyampaikan Nota Perubahan atas rancangan Undang-undang tersebut atau naskah rancangan Undang-undang baru seluruhnya, apabila perubahan itu meliputi banyak bagian-bagian/pasal-pasal. (2)Nota Perubahan atau naskah baru termaksud dalam ayat (1) itu, setelah diberi nomor pokok dan nomor surat oleh Sekretariat, segera diperbanyak dan disampaikan kepada para anggota Dewan Perwakilan Rakyat.
