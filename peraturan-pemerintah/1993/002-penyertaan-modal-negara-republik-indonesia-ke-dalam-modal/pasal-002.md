@@ -1,0 +1,5 @@
+# Pasal 2
+(1) Penyertaan modal Negara sebagaimana dimaksud dalam Pasal 1 dilakukan dengan cara mengalihkan pemilikan saham-saham Perusahaan Perseroan (PERSERO) PT. Pupuk Sriwijaya, PT. Petrokimia Gresik, PT. Pupuk Kalimantan Timur, PT. Pupuk Iskandar Muda dan PT. Pupuk Kujang kepada PT. Koneba serta pengalihan pinjaman dari Bank Dunia beserta biaya bunga dan commitment charge pada PT. Koneba.
+(2) Nilai...
+(2) Nilai saham-saham Perusahaan Perseroan (PERSERO) PT. Pupuk Sriwijaya, PT. Petrokimia Gresik, PT. Pupuk Kalimantan Timur, PT. Pupuk Iskandar Muda dan PT. Pupuk Kujang yang dialihkan pemilikannya dan pinjaman dari Bank Dunia beserta biaya bunga dan commitment charge pada PT. Koneba sebagaimana dimaksud dalam ayat (1) ditetapkan oleh Menteri Keuangan.
+(3) Dengan dialihkannya saham ke lima Perusahaan Perseroan (PERSERO) tersebut kepada PT. Koneba sebagaimana dimaksud dalam ayat (1), maka status PT. Koneba berubah menjadi Perusahaan Perseroan (PERSERO) sebagaimana dimaksud dalam Undang-undang Nomor 9 Tahun 1969.

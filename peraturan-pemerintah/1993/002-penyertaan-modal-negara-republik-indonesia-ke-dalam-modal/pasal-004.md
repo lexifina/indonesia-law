@@ -1,0 +1,2 @@
+# Pasal 4
+Pelaksanaan penyertaan modal negara kedalam modal saham PT. Koneba sebagaimana dimaksud dalam Pasal 1 dilakukan menurut ketentuan Kitab Undang-undang Hukum Dagang (Staatsblad Tahun 1847 nomor 23) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-undang nomor 4 Tahun 1971 dengan memperhatikan ketentuan-ketentuan yang tercantum dalam PP Nomor 12 Tahun 1969 sebagaimana telah diubah dengan PP Nomor 24 Tahun 1972.
