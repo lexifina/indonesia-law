@@ -1,0 +1,2 @@
+# Pasal 6
+Dengan memperhatikan ketentuan dalam Pasal 5 dan Pasal 6 Peraturan Pemerintah Nomor 12 Tahun 1969, pelaksanaan hal-hal yang berhubungan dengan penyesuaian anggaran dasar Perseroan Terbatas Semen Baturaja menjadi Perusahaan Perseroan (PERSERO) dilakukan oleh Menteri Keuangan yang selanjutnya dapat menguasakan dengan hak substitusi kepada Menteri Perindustrian, dengan ketentuan bahwa rancangan perubahan anggaran dasar yang dimaksud harus terlebih dahulu mendapatkan persetujuan Menteri Keuangan.
