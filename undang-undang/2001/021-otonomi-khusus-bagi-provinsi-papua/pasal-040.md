@@ -1,0 +1,3 @@
+# Pasal 40
+(1) Perizinan dan perjanjian kerja sama yang telah dilakukan oleh Pemerintah dan/atau Pemerintah Provinsi dengan pihak lain tetap berlaku dan dihormati.
+(2) Perizinan dan perjanjian sebagaimana dimaksud pada ayat (1) yang oleh putusan pengadilan yang telah mempunyai kekuatan hukum tetap dinyatakan cacat hukum, merugikan hak hidup masyarakat atau bertentangan dengan ketentuan Undang-undang ini, wajib ditinjau kembali, dengan tidak mengurangi kewajiban hukum yang dibebankan pada pemegang izin atau perjanjian yang bersangkutan. Pasal 41 …

@@ -1,0 +1,3 @@
+# Pasal 38
+(1) Perekonomian Provinsi Papua yang merupakan bagian dari perekonomian nasional dan global, diarahkan dan diupayakan untuk menciptakan sebesar-besarnya kemakmuran dan kesejahteraan seluruh rakyat Papua, dengan menjunjung tinggi prinsip-prinsip keadilan dan pemerataan.
+(2) Usaha-usaha perekonomian di Provinsi Papua yang memanfaatkan sumber daya alam dilakukan dengan tetap menghormati hak-hak masyarakat adat, memberikan jaminan kepastian hukum bagi pengusaha, serta prinsip-prinsip pelestarian lingkungan, dan pembangunan yang berkelanjutan yang pengaturannya ditetapkan dengan Perdasus.
