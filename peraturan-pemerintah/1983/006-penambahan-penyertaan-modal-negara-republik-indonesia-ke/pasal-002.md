@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penambahan penyertaan Modal Negara Republik Indonesia sebagaimana dimaksud dalam Pasal 1 Peraturan Pemerintah ini berasal dari seluruh kekayaan negara yang tertanam dalam Perusahaan Perseroan (PERSERO) PT. Perkebunan XXX.
+(2) Besarnya nilai penambahan penyertaan Modal Negara Republik Indonesia ke dalam Modal Saham Perusahaan Perseroan (PERSERO) PT. Perkebunan XII, Perusahaan Perseroan (PERSERO) PT. Perkebunan XIII, dan Perusahaan Perseroan (PERSERO) PT Perkebunan XIV ditetapkan oleh Menteri Keuangan melalui penilaian yang dilakukan bersama oleh Departemen Pertanian dan Departemen Keuangan.
