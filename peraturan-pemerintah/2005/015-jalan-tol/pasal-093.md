@@ -1,0 +1,2 @@
+# Pasal 93
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan pelaksanaan yang berkaitan dengan Peraturan Pemerintah Nomor 8 Tahun 1990 tentang Jalan Tol dan Peraturan Pemerintah Nomor 40 Tahun 2001 tentang Perubahan Atas Peraturan Pemerintah Nomor 8 Tahun 1990 tentang Jalan Tol dinyatakan masih tetap berlaku sepanjang tidak bertentangan dan/atau belum diganti dengan peraturan yang baru berdasarkan Peraturan Pemerintah ini.
