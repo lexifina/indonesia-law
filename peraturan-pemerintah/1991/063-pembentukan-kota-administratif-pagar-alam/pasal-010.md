@@ -1,0 +1,4 @@
+# Pasal 10
+(1) Susunan organisasi pemerintahan wilayah Kecamatan Pagar Alam yang telah ada pada saat ditetapkannya Peraturan Pemerintah ini dinyatakan tetap berlaku sampai dengan dikeluarkannya Keputusan Menteri Dalam Negeri yang mengatur Pola Organisasi Pemerintah Kota Administratif Pagar Alam.
+(2) Segala Peraturan Daerah dan Keputusan-keputusan Kepala Daerah Tingkat II Lahat yang berlaku bagi Pemerintah Wilayah Kecamatan Pagar Alam sebelum ditetapkannya Peraturan Pemerintah ini tetap berlaku bagi Pemerintah Kota Administratif Pagar Alam.
+(3) Masalah-masalah yang menyangkut bidang kepegawaian, keuangan, materiil dan lain-lain yang timbul sebagai akibat perubahan status dan batas wilayah sebagaimana dimaksud dalam Peraturan Pemerintah ini diselesaikan oleh Bupati Kepala Daerah Tingkat II Lahat atas nama Gubernur Kepala Daerah Tingkat I Sumatera Selatan.
