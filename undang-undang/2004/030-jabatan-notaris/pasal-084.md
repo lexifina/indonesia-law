@@ -1,0 +1,2 @@
+# Pasal 84
+Tindakan pelanggaran yang dilakukan oleh Notaris terhadap ketentuan sebagaimana dimaksud dalam Pasal 16 ayat (1) huruf i, Pasal 16 ayat (1) huruf k, Pasal 41, Pasal 44, Pasal 48, Pasal 49, Pasal 50, Pasal 51, atau Pasal 52 yang mengakibatkan suatu akta hanya mempunyai kekuatan pembuktian sebagai akta di bawah tangan atau suatu akta menjadi batal demi hukum dapat menjadi alasan bagi pihak yang menderita kerugian untuk menuntut penggantian biaya, ganti rugi, dan bunga kepada Notaris.
