@@ -1,0 +1,3 @@
+# Pasal 49
+(1) Pada saat mulai berlakunya Peraturan Pemerintah ini, maka semua peta wilayah dan rencana tata ruang wilayah yang telah ada harus disesuaikan dengan ketentuan Peraturan Pemerintah ini.
+(2) Penyesuaian sebagaimana dimaksud pada ayat (1) harus diselesaikan selambat-lambatnya dalam tiga tahun setelah berlakunya Peraturan Pemerintah ini. BAB VIII …
