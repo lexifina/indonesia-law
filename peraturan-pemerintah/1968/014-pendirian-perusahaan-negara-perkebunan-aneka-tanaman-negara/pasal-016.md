@@ -1,0 +1,2 @@
+# Pasal 16
+Laporan perhitungan hasil usaha berkala dan kegiatan Perusahaan. 1.Laporan perhitungan hasil usaha berkala dan kegiatan Perusahaan dikirim oleh Direksi langsung kepada Menteri i.c. Direktur Jenderal. 2.Tindasan laporan perhitungan hasil usaha berkala dan kegiatan Perusahaan dikirimkan kepada Kepala Perwakilan Daerah Departemen Perkebunan untuk dinilai dan selanjutnya diteruskan kepada Menteri i.c. Inspektur Jenderal.
