@@ -1,0 +1,2 @@
+# Pasal 5
+Hal-hal yang bersangkutan dengan pelaksanaan pemotongan Pajak Penghasilan oleh pihak-pihak sebagaimana dimaksud dalam Pasal 21 Undang-undang Pajak Penghasilan 1984 atas penghasilan pegawai atau karyawan harian dan mingguan serta atas penghasilan berupa honorarium yang tidak termasuk pembayaran yang teratur, dan pelaksanaan pemungutan Pajak Penghasilan oleh pihak-pihak sebagaimana dimaksud dalam Pasal 22 Undang-undang Pajak Penghasilan 1984, diatur lebih lanjut oleh Menteri Keuangan.

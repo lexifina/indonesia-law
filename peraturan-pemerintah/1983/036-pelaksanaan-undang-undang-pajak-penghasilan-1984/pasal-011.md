@@ -1,0 +1,3 @@
+# Pasal 11
+(1) Besarnya angsuran PPh Pasal 25 setiap bulan bagi Wajib Pajak baru yang wajib menyelenggarakan pembukuan, adalah jumlah yang dihasilkan dari penerapan tarif menurut Pasal 17 Undang-undang Pajak Penghasilan 1984 atas penghasilan netto berdasarkan pembukuannya yang dijadikan 1 (satu) tahun dibagi 12 (dua belas).
+(2) Besarnya angsuran PPh Pasal 25 setiap bulan bagi Wajib Pajak baru dengan peredaran atau penerimaan bruto yang berjumlah kurang dari Rp. 60.000.000,- (enam puluh juta rupiah) yang tidak wajib menyelenggarakan pembukuan, adalah jumlah yang dihasilkan dari penerapan tarif 15% (lima belas persen) atas persentase penghasilan netto berdasarkan Norma Penghitungan dikalikan peredaran atau penerimaan bruto dibagi 12 (dua belas).
