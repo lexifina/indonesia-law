@@ -1,0 +1,2 @@
+# Pasal 41
+Dalam hal Perusahaan Efek bertindak sebagai Manajer Investasi dan juga sebagai Perantara Pedagang Efek atau Pihak terafiliasi dari Perusahaan Efek tersebut bertindak sebagai Perantara Pedagang Efek untuk Reksa Dana, Perusahaan Efek atau Pihak terafiliasi dimaksud dilarang memungut komisi atau biaya dari Reksa Dana yang lebih tinggi dari komisi atau biaya yang dipungut oleh Perantara Pedagang Efek yang tidak terafiliasi.
