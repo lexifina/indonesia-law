@@ -1,0 +1,12 @@
+# Pembukaan
+Menimbang: a. bahwa arus penumpang, barang dan pesawat udara pada Bandar Udara Sultan Mahmud Badaruddin II di Palembang dan Supadio di Pontianak dewasa ini terus meningkat, sehingga dipandang perlu untuk mengalihkan pengelolaan Bandar Udara Sultan Mahmud Badaruddin II dan Sentra Operasi Keselamatan Penerbangan (SENOPEN) di Palembang serta Bandar Udara Supadio di Pontianak kepada Perusahaan Umum (PERUM) Angkasa Pura II;
+b. bahwa kekayaan Negara pada Bandar Udara Sultan Mahmud Badaruddin II dan Sentra Operasi Keselamatan Penerbangan (SENOPEN) di Palembang serta Bandar Udara Supadio di Pontianak, yang pada saat ini dikelola oleh Direktorat Jenderal Perhubungan Udara Departemen Perhubungan dapat dialihkan dan ditetapkan sebagai tambahan penyertaan modal Negara ke dalam modal Perusahaan Umum (PERUM) Angkasa Pura II;
+c. bahwa pengalihan dan penambahan penyertaan modal Negara tersebut, perlu ditetapkan dengan Peraturan Pemerintah;
+Mengingat: 1. Pasal 5 ayat (2) Undang-Undang Dasar 1945;
+2. Undang-undang Nomor 83 Tahun 1958 tentang Penerbangan (Lembaran-Negara Tahun 1958 Nomor 159, Tambahan Lembaran Negara Nomor 1687);
+3. Undang-undang Nomor 19 Prp Tahun 1960 tentang Perusahaan Negara (Lembaran Negara Tahun 1960 Nomor 59, Tambahan Lembaran Negara Nomor 1989);
+4. Undang-undang Nomor 9 Tahun 1969 tentang Penetapan Peraturan Pemerintah Pengganti Undang-undang Nomor 1 Tahun 1969 tentang Bentuk-bentuk Usaha Negara (Lembaran Negara Tahun 1969 Nomor 16, Tambahan Lembaran Negara Nomor 2890) menjadi Undang-undang (Lembaran Negara Tahun 1969 Nomor 40, Tambahan Lembaran Negara Nomor 2904);
+5. Peraturan Pemerintah Nomor 3 Tahun 1983 tentang Tata Cara Pembinaan dan Pengawasan Perusahaan Jawatan (PERJAN), Perusahaan Umum (PERUM), dan Perusahaan Perseroan (PERSERO) (Lembaran Negara Tahun 1983 Nomor 3, Tambahan Lembaran Negara Nomor 3246) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 28 Tahun 1983 (Lembaran Negara Tahun 1983 Nomor 37);
+6. Peraturan Pemerintah Nomor 20 Tahun 1984 tentang Perusahaan Umum (PERUM) Pelabuhan Udara Jakarta Cengkareng (Lembaran Negara Tahun 1984 Nomor 3) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 26 Tahun 1986 (Lembaran Negara Tahun 1986 Nomor 36);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH REPUBLIK INDONESIA TENTANG PENAMBAHAN PENYERTAAN MODAL NEGARA REPUBLIK INDONESIA KE DALAM MODAL PERUSAHAAN UMUM (PERUM) ANGKASA PURA II.
