@@ -1,0 +1,13 @@
+# Penutup
+Agar supaya setiap orang dapat mengetahuinya, memerintahkan peng undangan Undang-undang ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.
+Disahkan di Jakarta, pada tanggal 6 Nopember 1974
+PRESIDEN REPUBLIK INDONESIA,
+ttd
+SOEHARTO
+JENDERAL TNI.
+Diundangkan di Jakarta pada tanggal 6 Nopember 1974
+MENTERI/SEKRETARIS NEGARA
+REPUBLIK INDONESIA,
+ttd
+SUDHARMONO, S H.
+LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 1974 NOMOR 53
