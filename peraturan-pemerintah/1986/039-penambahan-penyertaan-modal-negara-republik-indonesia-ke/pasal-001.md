@@ -1,0 +1,2 @@
+# Pasal 1
+Terhitung mulai tanggal 1 Januari 1986 kekayaan Negara Republik Indonesia yang berasal dari perusahaan bis kota milik Swasta dan bis kota milik Bantuan Luar Negeri yang telah diterima oleh Perusahaan Umum Pengangkutan Penumpang Djakarta (PERUM PPD) serta suku cadangnya masing-masing, dipisahkan dari kekayaan Negara menjadi tambahan penyertaan modal Negara Republik Indonesia ke dalam modal Perusahaan Umum Pengangkutan Penumpang Djakarta (PERUM PPD).
