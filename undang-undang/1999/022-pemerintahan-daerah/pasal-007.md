@@ -1,0 +1,3 @@
+# Pasal 7
+(1) Kewenangan Daerah mencakup kewenangan dalam seluruh bidang pemerintahan, kecuali kewenangan dalam bidang politik luar negeri, pertahanan keamanan, peradilan, moneter dan fiskal, agama, serta kewenangan bidang lain.
+(2) Kewenangan bidang lain, sebagaimana dimaksud pada ayat (1), meliputi kebijakan tentang perencanaan nasional dan pengendalian pembangunan nasional secara makro, dana perimbangan keuangan, sistem administrasi negara dan lembaga perekonomian negara, pembinaan dan pemberdayaan sumber daya manusia, pendayagunaan sumber daya alam serta teknologi tinggi yang strategis, konservasi, dan standardisasi nasional.
