@@ -1,0 +1,2 @@
+# Pasal 1
+Yang dimaksud dengan Kotamadya Daerah Tingkat II Tegal dan Kabupaten Daerah Tingkat II Tegal adalah Kotamadya Daerah Tingkat II Tegal dan Kabupaten Daerah Tingkat II Tegal sebagaimana dimaksud dalam Undang-undang Nomor 13 Tahun 1950 tentang Pembentukan Daerah-daerah Kabupaten Dalam Lingkungan Propinsi Jawa Tengah dan Undang-undang Nomor 17 Tahun 1950 tentang Pembentukan Daerah Kota Kecil Dalam Lingkungan Propinsi Jawa Timur, Jawa Tengah, dan Jawa Barat.
