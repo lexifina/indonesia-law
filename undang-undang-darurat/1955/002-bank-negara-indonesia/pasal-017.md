@@ -1,0 +1,2 @@
+# Pasal 17
+Segala perbuatan-perbuatan serta hak-hak dan kewajiban-kewajiban yang timbul dari perbuatan-perbuatan yang sudah diadakan oleh Bank berdasarkan Peraturan Pemerintah pengganti Undang-undang tahun 1946 No. 2 tetap berlaku dan diselesaikan selanjutnya menurut peraturan itu, dengan ketentuan bahwa Menteri Keuangan akan menetapkan hak-hak dan kewajiban-kewajiban yang akan diambil oleh Negara.
