@@ -1,0 +1,2 @@
+# Pasal 2
+Untuk kepentingan kemajuan pendidikan, ilmu pengetahuan, dan kegiatan penelitian dan pengembangan, Pemerintah dapat minta, dan jika tidak bersedia membebankan kewajiban, kepada pemegang Hak Cipta sesuatu ciptaan yang selama 3 (tiga) tahun sejak diumumkan dimanapun juga belum diterjemahkan ke dalam bahasa Indonesia atau diperbanyak di wilayah Negara Republik Indonesia, untuk menerjemahkan ciptaannya tersebut ke dalam bahasa Indonesia dan/atau memperbanyaknya di wilayah Negara Republik Indonesia.
