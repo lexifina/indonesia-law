@@ -1,0 +1,2 @@
+# Pasal 3
+Untuk melaksanakan pengendalian harga yang bermanfaat, siapapun yang mempunyai pekerjaan memperdagangkan barang-barang, memberikan jasa-jasa atau menyewakan sesuatau, dapat diwajibkan oleh atau atas nama Menteri Perdagangan untuk mengumumkan harga-harga, penggantian-penggantian atau sewa-sewa yang diperhitungkannya, dengan cara yang terang dan dapat dilihat oleh umum, pada barang-barang atau ditempat dimana barang-barang itu diperdagangkannya atau jasa-jasa itu dikerjakan atau penyewaan dilakukan.

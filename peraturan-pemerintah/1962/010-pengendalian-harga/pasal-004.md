@@ -1,0 +1,2 @@
+# Pasal 4
+Menahan barang-barang yang diperuntukan buat dijual atau menolak memberikan jasa-jasa atau menolak menyewakan sesuatu didalam menjalankan sesuatu perusahaan atau matapencaharian, dilarang, jika hal-hal tersebut dilakukan untuk memperoleh harga atau penggantian atau sewa yang lebih tinggi dari pada harga, penggantian atau sewa yang diperkenankan pada saat menahan barang-barang atau penolakan memberikan jasa atau menolak penyewaan itu atau minta balas jasa yang lain.

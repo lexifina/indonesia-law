@@ -1,0 +1,2 @@
+# Pasal 9
+Dengan tidak mengurangi ketentuan dalam pasal 6 Kitab Undang-undang Hukum Dagang oleh atau atas nama Menteri Perdagangan dapat diadakan peraturan tentang keharusan mempunyai catatan bagi seseorang atau segolongan orang-orang yang menjalankan perusahaan atau mata-pencaharian, mengenai harga-harga, penggantian-penggantian atau sewasewa, yang diperhitungkan atau yang dibayarkan kepadanya, dari catatan-catatan mana dapat diketahui dengan mudah pembentukan harga-harga, penggantian-penggantian atau sewa-sewa.

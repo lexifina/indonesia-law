@@ -1,0 +1,2 @@
+# Pasal 2
+Harga-harga, penggantian-penggantian atau sewa-sewa dalam bentuk apapun juga yang diminta atau yang diperhitungkan untuk barang-barang, jasa-jasa atau sewa-sewa untuk mana tidak ditetapkan maksimum harga, penggantian-penggantian atau sewa-sewa dalam bentuk apapun juga sebagai dimaksud dalam pasal 1, tidak boleh melampaui batas-batas yang layak dengan memperhatikan faktor-faktor ekonomi perusahaan.
