@@ -1,0 +1,5 @@
+# Pasal 26
+(1) Semua peraturan perundang-undangan yang saat ini berlaku bagi Kabupaten Kampar tetap berlaku bagi Kabupaten Pelalawan dan Kabupaten Rokan Hulu sebelum diubah, diganti, atau dicabut berdasarkan Undang-undang ini.
+(2) Semua peraturan perundang-undangan yang saat ini berlaku bagi Kabupaten Bengkalis tetap berlaku bagi Kabupaten Rokan Hilir dan Kabupaten Siak sebelum diubah, diganti, atau dicabut berdasarkan Undang-undang ini.
+(3) Semua peraturan perundang-undangan yang saat ini berlaku bagi Kabupaten Kepulauan Riau tetap berlaku bagi Kabupaten Karimun dan Kabupaten Natuna sebelum diubah, diganti, atau dicabut berdasarkan Undang-undang ini.
+(4) Semua peraturan perundang-undangan yang saat ini berlaku bagi Kabupaten Indragiri Hulu tetap berlaku bagi Kabupaten Kuantan Singingi sebelum diubah, diganti, atau dicabut berdasarkan undang-undang ini. dan (5) Semua peraturan perundang-undangan yang saat ini berlaku bagi Propinsi Riau tetap berlaku bagi Kota Batam sebelum diubah, diganti, atau dicabut berdasarkan Undang-undang ini.

@@ -1,0 +1,2 @@
+# Pasal 20
+Untuk kelengkapan perangkat pemerintahan, di Kabupaten Pelalawan, Kabupaten Rokan Hulu, Kabupaten Rokan Hilir, Kabupaten Siak, Kabupaten Karimun, Kabupaten Natuna, Kabupaten Kuantan Singingi, dan Kota Batam, di Kabupaten/Kota masing-masing dibentuk Sekretariat Dewan Perwakilan Rakyat Daerah Kabupaten/Kota, Sekretariat Kabupaten/Kota, dinas-dinas Kabupaten/Kota, dan lembaga teknis Kabupaten/Kota, sesuai dengan peraturan perundang-undangan.
