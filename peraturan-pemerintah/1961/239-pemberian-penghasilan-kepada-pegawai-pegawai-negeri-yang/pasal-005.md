@@ -1,0 +1,4 @@
+# Pasal 5
+(1) Pegawai Negeri tetap atau sementara, yang belum berusia 50 tahun, dalam rangka retooling ini dapat pula diberhentikan dari jabatannya atau dibebaskan dari pekerjaannya selain berdasarkan pasal 1 ayat (1) huruf a Peraturan Pemerintah Nomor 15 tahun 1951 seperti disebutkan dalam pasal 3 ayat (2) dan pasal 4 ayat (1) di atas juga dengan alasan karena dianggap tidak cakap menurut pasal 1 ayat (1) huruf b Peraturan Pemerintah Nomor 15 tahun 1951 itu.
+(2) Kepada pegawai Negeri termaksud pada ayat (1) diberikan uang tunggu dalam hal ia adalah pegawai negeri tetap dan tunjangan yang bersifat uang tunggu, apabila ia adalah pegawai negeri sementara dan jumlah serta pemberiannya disamakan dengan jumlah dan cara pemberian uang tunggu.
+(3) "Tidak cakap" termaksud pada ayat (1) diartikan tidak memenuhi syarat-syarat dalam rangka retooling untuk dapat dipertahankan memegang suatu jabatan tertentu.

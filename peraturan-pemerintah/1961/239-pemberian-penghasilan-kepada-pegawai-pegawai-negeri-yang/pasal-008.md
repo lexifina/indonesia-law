@@ -1,0 +1,2 @@
+# Pasal 8
+Ketentuan-ketentuan dalam Peraturan Pemerintah ini berlaku pula untuk pegawai negeri tetap atau sementara yang diberhentikan dari jabatannya karena menjalankan sesuatu kewajiban Negara menurut Peraturan Pemerintah Nomor 41 tahun 1952 yang diperbantukan kepada Badan-badan Pemerintahan Umum. Badan-badan yang diselenggarakan oleh Pemerintah tidak sebagai Jawatan negeri atau Badan-badan internasional dan yang diberikan istirahat diluar tanggungan Negara.
