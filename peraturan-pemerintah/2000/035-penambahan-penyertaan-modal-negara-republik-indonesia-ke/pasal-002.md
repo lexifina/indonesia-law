@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penambahan penyertaan modal Negara sebagaimana dimaksud dalam pasal 1 berupa seluruh kekayaan Negara yang tertanam pada Bandar Udara EI Tari Kupang di Propinsi Nusa Tenggara Timur.
+(2) Nilai penambahan penyertaan modal Negara sebagaimana dimaksud dalam ayat (1) sebesar Rp.28.157.871.692,81 (dua puluh delapan miliar seratus lima puluh tujuh juta delapan ratus tujuh puluh satu ribu enam ratus sembilan puluh dua rupiah delapan puluh satu sen), dengan rincian sebagaimana terlampir. BAB II …
