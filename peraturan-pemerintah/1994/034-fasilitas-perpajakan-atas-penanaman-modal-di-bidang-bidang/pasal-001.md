@@ -1,0 +1,4 @@
+# Pasal 1
+Dalam Peraturan Pemerintah ini, yang dimaksud dengan:
+1. bidang-bidang usaha tertentu adalah bidang-bidang usaha di sektor-sektor kegiatan ekonomi yang mendapat prioritas tinggi dalam dalam skala nasional khususnya dalam rangka peningkatan ekspor termasuk bidang usaha perkebunan tanaman keras dan pertambangan, yang batasnya ditetapkan dengan Keputusan Presiden.
+b. daerah-daerah tertentu adalah daerahterpencil yaitu daerah yang secara ekonomis mempunyai potensi yang layak dikembangkan tetapi keadaan prasarana ekonomi pada umumnya kurang memadai dan sulit dijangkau oleh transpotasi umum, sehingga untuk mengubah potensi ekonomi yang tersedia menjadi kekuatan ekonomi yang nyata, penanam modal menanggung resiko yang cukup tinggi dan masa pengembalian yang relatif panjang, termasuk daerah perairan laut yang mempunyai kedalaman lebih dari 50 (lima puluh) meter yang dasar lautnya memiliki cadangan mineral termasuk gas bumi.
