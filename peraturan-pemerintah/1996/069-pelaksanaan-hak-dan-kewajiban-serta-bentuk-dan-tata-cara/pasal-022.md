@@ -1,0 +1,3 @@
+# Pasal 22
+(1) Tata Cara peran serta masyarakat dalam pemanfaatan ruang wilayah Nasional termasuk kawasan tertentu dilakukan sesuai dengan ketentuan peraturan perundang-undangan yang berlaku.
+(2) Pelaksanaan peran serta masyarakat sebagaimana dimaksud dalam ayat (1) diatur lebih lanjut oleh Menteri. Pasal 23…
