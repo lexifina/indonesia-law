@@ -1,0 +1,4 @@
+# Pasal 30
+(1) Dalam hal penyelenggaraan jaringan telekomunikasi dan atau penyelenggara jasa telekomunikasi belum dapat menyediakan akses di daerah tertentu, maka penyelenggara telekomunikai khusus sebagaimana dimaksud dalam Pasal 9 ayat (3) huruf a, dapat menyelenggarakan jaringan telekomunikasi dan atau jasa telekomunikasi dan atau jasa telekomunikasi sebagaimana dimaksud dalam Pasal 7 ayat (1) huruf a dan huruf b setelah mendapat izin Menteri.
+(2) Dalam hal penyelenggara jaringan telekomunikasi dan atau penyelenggara jasa telekomunikasi sudah dapat menyediakan akses di daerah sebagaimana dimaksud pada ayat (1), maka penyelenggara telekomunikasi khusus dimaksud tetap dapat melakukan penyelenggaraan jaringan telekomunikasi dan atau jasa telekomunikasi.
+(3) Syarat-syarat untuk mendapatkan izin sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Pemerintah.
