@@ -1,0 +1,3 @@
+# Pasal 3
+(1) Batas baru sebagai akibat berpindahnya satu desa secara penuh ke wilayah Pemerintahan lain sebagaimana dimaksud Pasal 2 ayat (1), (2), (3), dan (4) ditetapkan menurut batas-batas desa yang bersangkutan.
+(2) Batas baru sebagai akibat berpindahnya satu desa secara sebagian (tidak penuh) ke wilayah Pemerintahan lain sebagaimana dimaksud Pasal 2 ayat (1), (2), (3), dan (4) ditetapkan secara pasti di lapangan dan dipetakan dengan Skala 1 : 1.000 oleh Menteri Dalam Negeri dengan berpedoman pada penetapan batas secara garis besar dan yang bersifat sementara sebagaimana tergambar dalam peta Lampiran Peraturan Pemerintah ini.
