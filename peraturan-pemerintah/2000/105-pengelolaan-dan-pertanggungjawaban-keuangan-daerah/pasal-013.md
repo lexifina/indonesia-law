@@ -1,0 +1,3 @@
+# Pasal 13
+(1) Daerah dapat membentuk Dana Cadangan guna membiayai kebutuhan dana yang tidak dibebankan dalam satu tahun anggaran.
+(2) Dana Cadangan dibentuk dengan kontribusi tahunan dari penerimaan APBD, kecuali dari dana Alokasi Khusus, Pinjaman Daerah, dan Dana Darurat. Bagian Ketiga …

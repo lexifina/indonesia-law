@@ -1,0 +1,2 @@
+# Pasal 48
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan pelaksanaan Peraturan Pemerintah Nomor 5 Tahun 1975 tentang Pengurusan, Pertanggungjawaban, dan Pengawasan Keuangan Daerah dan Peraturan Pemerintah Nomor 6 Tahun 1975 tentang Cara Penyusunan Anggaran Pendapatan dan Belanja Daerah, Pelaksanaan Tata Usaha Keuangan Daerah, dan Penyusunan Perhitungan Anggaran pendapatan dan Belanja Daerah, dinyatakan masih tetap berlaku sepanjang tidak bertentangan dan atau belum diganti dengan peraturan yang baru berdasarkan Peraturan Pemerintah ini.

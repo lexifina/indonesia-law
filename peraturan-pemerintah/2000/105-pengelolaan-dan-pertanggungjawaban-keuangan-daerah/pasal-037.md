@@ -1,0 +1,3 @@
+# Pasal 37
+(1) Pemerintah Daerah menyampaikan laporan triwulanan pelaksanaan APBD kepada DPRD.
+(2) Laporan triwulan sebagaimana dimaksud dalam ayat (1) disampaikan paling lama 1 (satu) bulan setelah berakhirnya triwulan yang bersangkutan. Pasal 38 …
