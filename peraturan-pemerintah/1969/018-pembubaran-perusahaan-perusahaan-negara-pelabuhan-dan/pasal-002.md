@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Setiap Unit Pelabuhan dari masing-masing Perusahaan Negara Pelabuhan termaksud dalam pasal 1 Peraturan Pemerintah ini ditempatkan ke dalam Organisasi Pembinaan Pelabuhan yang terdapat pada tempat kedudukan dari Unit yang bersangkutan dan diusahakan sesuai dengan ketentuan pasal 21 ayat (1) Peraturan Pemerintah Nomor 1 tahun 1969 (Lembaran-Negara Republik Indonesia tahun 1969 Nomor 1);
+(2) Pelaksanaan usaha seperti yang dimaksud dalam pasal 2 ayat (1) Peraturan Pemerintah ini, sepanjang usaha tersebut didasarkan pada "Indonesische Bedrijvenwet 1927 (Stbl. 1927, 419)", diatur oleh Menteri Perhubungan bersama dengan Menteri Keuangan.

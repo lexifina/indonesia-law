@@ -1,0 +1,2 @@
+# Pasal 1
+Perusahaan-perusahaan Negara Pelabuhan Daerah I sampai dengan VII sebagaimana ditetapkan dalam Surat Keputusan Menteri Perhubungan Laut Nomor Th. 5/l/7 sampai dengan Nomor Th. 5/1/13 tanggal 13 Januari 1965 (Lembaran-Negara Republik Indonesia tahun 1961 Nomor 139 sampai dengan Nomor 146); serta Perusahaan-perusahaan Negara Pelabuhan Daerah VIII dan IX sebagaimana ditetapkan dalam Surat Keputusan Menteri Maritim NomorKb.4/1/16 tanggal 14 Maret 1968 dan NomorKb.4/l/17 tanggal 20 Maret 1968, dibubarkan.
