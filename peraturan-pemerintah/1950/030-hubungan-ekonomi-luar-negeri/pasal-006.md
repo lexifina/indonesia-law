@@ -1,0 +1,3 @@
+# Pasal 6
+1. Tiap-tiap kali perlu dibentuk suatu delegasi buat mengadakan perundingan untuk Hubungan Ekonomi Luar Negeri, maka delegasi itu dibentuk atas usul Panitia tersebut dalam Pasal 2 oleh Dewan Ekonomi dan Keuangan. Penetapan delegasi dilakukan oleh Menteri Perdagangan dan Perindustrian, sedang pengangkatannya oleh Menteri Luar Negeri.
+2. Kepada Ketua delegasi itu, jika dipandang perlu, dalam menjalankan hubungan dengan Luar Negeri menurut tugas yang diberikan dalam penetapannya tersebut pada ayat (1) pasal ini. dengan surat pengangkatan Menteri Luar Negeri dapat diberi kedudukan diplomatik yang dipandang tepat.
