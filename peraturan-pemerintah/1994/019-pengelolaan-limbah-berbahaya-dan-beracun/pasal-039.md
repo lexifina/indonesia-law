@@ -1,0 +1,2 @@
+# Pasal 39
+Badan usaha yang melanggar ketentuan Pasal 5, Pasal 6, Pasal 8, Pasal 10, Pasal 13, Pasal 14, Pasal 17, Pasal 18 ayat (2), Pasal 19, Pasal 20, Pasal 21, Pasal 28 dan Pasal 35 ayat (1) yang mengakibatkan terjadinya pencemaran dan/atau kerusakan lingkungan diancam dengan pidana sebagaimana dimaksud dalam ketentuan Pasal 22 Undang-undang Nomor 4 Tahun 1982 tentang Ketentuan-ketentuan Pokok Pengelolaan Lingkungan Hidup.
