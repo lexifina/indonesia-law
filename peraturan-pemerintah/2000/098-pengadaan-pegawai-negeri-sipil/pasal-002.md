@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Pengadaan Pegawai Negeri Sipil dilakukan mulai dari perencanaan, pengumuman, pelamaran, penyaringan, pengangkatan Calon Pegawai Negeri Sipil sampai dengan pengangkatan menjadi Pegawai Negeri Sipil.
+(2) Pengadaan Pegawai Negeri Sipil dilaksanakan oleh Pejabat Pembina Kepegawaian. Pasal 3 …

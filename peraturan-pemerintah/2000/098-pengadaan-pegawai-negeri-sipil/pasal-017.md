@@ -1,0 +1,3 @@
+# Pasal 17
+(1) Calon Pegawai Negeri Sipil yang tewas, diangkat menjadi Pegawai Negeri Sipil terhitung mulai awal bulan yang bersangkutan dinyatakan tewas.
+(2) Calon Pegawai Negeri Sipil yang cacat karena dinas, yang oleh Tim Penguji Kesehatan dinyatakan tidak dapat bekerja lagi dalam semua jabatan negeri diangkat menjadi Pegawai Negeri Sipil terhitung mulai tanggal surat keterangan Tim Penguji Kesehatan yang bersangkutan. BAB VI …
