@@ -1,0 +1,3 @@
+# Pasal 10
+(1) Dalam rangka mendukung penyelenggaraan urusan sebagaimana dimaksud dalam Pasal 2 dan Pasal 5, Menteri dapat menyerahkan, memperbantukan atau mempekerjakan Pegawai Negeri Sipil Pusat Departemen Kehutanan dan Perkebunan kepada Pemerintah Daerah atas persetujuan Kepala Daerah yang bersangkutan.
+(2) Pengalihan jenis kepegawaian sebagaimana dimaksud pada ayat (1) ditetapkan dengan keputusan Menteri dengan memperhatikan pertimbangan Menteri Dalam Negeri dan Kepala Badan Administrasi Kepegawaian Negara sesuai dengan ketentuan peraturan perundang-undangan yang berlaku. Pasal 11 …
