@@ -1,0 +1,2 @@
+# Pasal 1
+Dengan tidak mengurangi ketentuan dalam Staatsblad 1919 No. 204, kepada Pegawai Negeri Sipil dapat diberikan pengganti kerugian atas tanggungan Negara untuk barang-barang miliknya atau barang-barang yang dibawanya untuk dipakai sendiri yang bukan karena salah atau kelalaiannya sendiri, tidak dapat dipakai lagi, rusak atau hilang karena kecelakaan, termaksud dalam pasal 3, pada waktu melakukan perjalanan dinas.
