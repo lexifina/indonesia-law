@@ -1,0 +1,5 @@
+# Pasal 20
+(1) Gubernur atau Wakil Gubernur, Bupati atau Wakil Bupati, Walikota atau Wakil Walikota yang telah ditetapkan secara resmi oleh KPU sebagai calon Presiden atau calon Wakil Presiden dinyatakan non aktif sebagai Gubernur/Wakil Gubernur atau Bupati/Wakil Bupati atau Walikota/Wakil Walikota.
+(2) Status non aktif sebagaimana dimaksud pada ayat (1) ditetapkan dengan Keputusan Presiden bagi Gubernur/Wakil Gubernur, dan dengan Keputusan Menteri Dalam Negeri atas nama Presiden bagi Bupati/Wakil Bupati atau Walikota/Wakil Walikota.
+(3) Apabila Gubernur dan Wakil Gubernur, Bupati dan Wakil Bupati, atau Walikota dan Wakil Walikota yang telah ditetapkan secara resmi secara bersamaan oleh KPU sebagai calon Presiden atau calon Wakil Presiden, pelaksanaan tugas pemerintahan sehari-hari di daerah yang bersangkutan dilaksanakan oleh Sekretaris Daerah.
+(4) Pelaksanaan tugas pemerintahan oleh Sekretaris Daerah sebagaimana dimaksud pada ayat (3) ditetapkan dengan Keputusan Menteri Dalam Negeri atas nama Presiden.
