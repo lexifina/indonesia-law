@@ -1,0 +1,5 @@
+# Pasal 12
+(1) Apabila terhadap Hakim Pengadilan Negeri atau Pengadilan Tinggi diadakan perintah penahanan atau diperintahkan untuk dimasukkan dalam rumah sakit jiwa, maka ia diberhentikan sementara dari jabatannya.
+(2) Apabila Hakim yang tersebut dalam ayat (1) tersangkut dalam suatu perkara dengan tidak dikenakan tahanan atau setelah diadakan penyelidikan secara administratif timbul hal-hal terhadapnya yang tidak membenarkan pelanjutan tugasnya sebagai Hakim ia dapat diberhentikan sementara dari jabatannya oleh Menteri Kehakiman setelah mendapat pertimbangan dari Ketua Mahkamah Agung.
+(3) Apabila hal tersebut dalam ayat (2) mengenai Hakim Mahkamah Agung, maka pemberhentian sementara dilakukan oleh Presiden atas pertimbangan Ketua Mahkamah Agung dan Menteri Kehakiman.
+(4) Pemberhentian untuk sementara itu hanya dapat dicabut oleh Menteri Kehakiman bagi para Hakim Pengadilan Negeri dan Pengadilan Tinggi dan oleh Presiden bagi Hakim Mahkamah Agung, setelah mendapat pertimbangan dari Ketua Mahkamah Agung dan Menteri Kehakiman.
