@@ -1,0 +1,5 @@
+# Pasal 2
+(1) Perusahaan Jawatan (PERJAN) Kereta Api yang didirikan berdasarkan Peraturan Pemerintah Nomor 61 Tahun 1971, dialihkan bentuknya menjadi Perusahaan Umum (PERUM) sebagaimana dimaksud dalam Pasal 2 ayat (2) Undang-undang Nomor 9 Tahun 1969, dengan nama Perusahaan Umum (PERUM)
+Kereta Api dan meneruskan usaha-usaha selanjutnya berdasarkan ketentuan-ketentuan dalam Peraturan Pemerintah ini.
+(2) Dengan dialihkannya bentuk Perusahaan Jawatan (PERJAN) Kereta Api menjadi Perusahaan Umum (PERUM) sebagaimana dimaksud dalam ayat (1), Perusahaan Jawatan (PERJAN) Kereta Api dinyatakan bubar pada saat pendirian PERUM tersebut dengan ketentuan segala hak dan kewajiban, kekayaan dan termasuk seluruh pegawai Perusahaan Jawatan (PERJAN) Kereta Api yang ada pada saat pembubarannya beralih kepada PERUM yang bersangkutan.
+(3) Hal-hal yang timbul dari dan yang berhubungan dengan pelaksanaan ketentuan sebagaimana dimaksud dalam ayat (2) diatur lebih lanjut oleh Menteri berdasarkan peraturan perundang-undangan yang berlaku.
