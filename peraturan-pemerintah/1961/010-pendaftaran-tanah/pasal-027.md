@@ -1,0 +1,4 @@
+# Pasal 27
+1)Jika sesuatu hak atas tanah yang belum dibukukan dilelang, maka Kepala Kantor Lelang dengan segera menyampaikan kepada Kepala Kantor Pendaftaran tanah : a.kutipan otentik dari berita acara lelang, b.surat keterangan Kepala Kantor Pendaftaran Tanah yang menyatakan bahwa hak atas tanah itu tidak mempunyai sertipikat sementara, c.surat bukti hak dan keterangan Kepala Desa yang dikuatkan oleh Asisten Wedana, yang membenarkan surat bukti hak itu. 2)Setelah menerima surat-surat yang dimaksud dalam ayat (1) pasal ini dari Kepala Kantor Lelang, maka Kepala Kantor Pendaftaran Tanah membukukan pemindahan hak itu dalam daftar buku-tanah yang bersangkutan.
+3) Kepada yang memperoleh hak tersebut oleh Kepala Pendaftaran Tanah diberikan sertifikat sementara.
+D. Penolakan Pendaftaran Peralihan Hak.

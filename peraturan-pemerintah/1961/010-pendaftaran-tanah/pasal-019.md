@@ -1,0 +1,2 @@
+# Pasal 19
+Setiap pejanjian yang bermaksud memindahkan hak atas tanah, memberikan sesuatu hak baru atas tanah, menggadaikan tanah atau meminjam uang dengan hak atas tanah sebagai tanggungan, harus dibuktikan dengan suatu akte yang dibuat oleh dan dihadapan penjabat yang ditunjuk oleh Menteri Agraria (selanjutnya dalam Peraturan Pemerintah ini disebut : penjabat). Akte tersebut bentuknya ditetapkan oleh Menteri Agraria.

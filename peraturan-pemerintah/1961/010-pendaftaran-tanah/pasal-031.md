@@ -1,0 +1,2 @@
+# Pasal 31
+Semua surat-keputusan, akta, kutipan otentik berita acara lelang, surat-wasiat, surat keterangan warisan, surat atau surat- surat bukti-hak, keterangan Kepala Desa yang membenarkan hak seseorang dan surat-surat pemberitahuan dari Panitera Pengadilan Negeri yang dimaksud dalam Pasal 14, 18, 19, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30 dan semua warkah lain yang perlu untuk pendaftaran, setelah dibubuhi tanda-tanda pendaftaran diberi nomor surat dan ditahan oleh Kepala Kantor Pendaftaran Tanah untuk disimpan dan kemudian dijilid menjadi buku.

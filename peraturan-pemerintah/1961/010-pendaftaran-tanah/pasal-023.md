@@ -1,0 +1,3 @@
+# Pasal 23
+1) Untuk pendaftaran peralihan hak karena warisan mengenai tanah yang telah dibukukan maka kepada Kepala Kantor Pendaftaran Tanah harus diserahkan sertifikat hak atas tanah itu beserta surat-wasiat dan jika tidak ada surat-wasiat, surat keterangan warisan dari instansi yang berwenang.
+2) Setelah peralihan-hak tersebut dicatat dalam daftar buku-tanah yang bersangkutan dan pada sertifikatnya, maka sertifikat itu dikembalikan kepada ahliwaris, setelah kepada Kepala Kantor Pendaftaran Tanah disampaikan surat-keterangan tentang pelunasan pajak tanah sampai pada saat meninggalnya pewaris.

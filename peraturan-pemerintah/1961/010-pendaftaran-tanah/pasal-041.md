@@ -1,0 +1,2 @@
+# Pasal 41
+1)Kealpaan ahli waris terhadap kewajiban yang dimaksud dalam Pasal 20 dikenakan denda Rp. 100,- untuk tiap-tiap hak atas tanah dan selanjutnya untuk tiap-tiap bulan kelambatan berikutnya ditambah dengan Rp. 25,- yang harus dibayar kepada Kepala Kantor Pendaftaran Tanah. 2)Jika kealpaan itu disebabkan oleh hal-hal yang di luar kesalahan ahli waris yang bersangkutan, Kepala Jawatan Pendaftaran Tanah atau penjabat yang ditunjuk olehnya dapat membebaskan ahli waris tersebut dari pembayaran seluruh atau sebagian dari denda yang dimaksud dalam ayat (1) pasal ini.

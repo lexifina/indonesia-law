@@ -1,0 +1,7 @@
+# Pasal 28
+1)Kepala Kantor Pendaftaran Tanah menolak untuk melakukan pendaftaran peralihan sesuatu hak atas tanah, jika salah satu syarat di bawah ini tidak dipenuhi: a.akta yang dimaksud dalam Pasal 19 disampaikan tanpa sertifikat atau surat-keterangan atau pernyataan yang dimaksud dalam Pasal 25 ayat (1) dan warkah lainnya. b.sertifikat dan surat keterangan tentang keadaan hak atas tanah tidak sesuai lagi dengan daftar-daftar yang ada pada Kantor Pendaftaran Tanah. c.jika orang yang memindahkan, memberikan hak baru, menggadaikan atau menanggungkan hak atas tanah itu tidak berwenang berbuat demikian.
+d.didalam hal jual-beli, penukaran, penghibahan, pemberian dengan wasiat, pemberian menurut adat dan perbuatan-perbuatan lain yang dimaksudkan untuk memindahkan hak milik tidak diperoleh izin dari Menteri Agraria atau penjabat yang ditunjuknya.
+2) Oleh Menteri Agraria diadakan ketentuan mengenai permintaan dan pemberian ijin pemindahan hak yang dimaksud dalam ayat (1) huruf d pasal ini. 3)Penolakan Kepala Kantor Pendaftaran Tanah dilakukan secara tertulis, dengan menyebut alasan-alasan penolakan itu. 4)Surat penolakan beserta akta dan warkah lain yang diterima dari penjabat yang membuat akta itu dikirim kembali kepada penjabat tersebut dan kepada yang bersangkutan disampaikan salinan surat penolakan itu.
+BAGIAN III:PENCATATAN PENGHAPUSAN HAK DAN BEBAN-BEBAN ATAS HAK
+WARKAH PENDAFTARAN, PEMISAHAN TANAH SERTA
+PENGGABUNGAN TANAH YANG TELAH DIBUKUKAN.
