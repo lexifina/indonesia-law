@@ -1,0 +1,3 @@
+# Pasal 37
+(1) Jika negara tujuan mensyaratkan surat keterangan transit, dokter hewan karantina dapat memberikan surat keterangan transit dimaksud.
+(2) Surat keterangan transit sebagaimana dimaksud dalam ayat (1), sekurang-kurangnya menerangkan status kesehatan atau sanitasi media pembawa, tindakan karantina dan pengamanan yang pernah dilakukan selama transit di wilayah negara Republik Indonesia dan keterangan lain yang diperlukan oleh negara tujuan. Pasal 38 …

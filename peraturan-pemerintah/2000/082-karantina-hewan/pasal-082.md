@@ -1,0 +1,3 @@
+# Pasal 82
+(1) Media pembawa yang berpotensi menularkan hama penyakit hewan karantina dan mempunyai sifat penularan serta cara mendeteksinya memerlukan masa pengamatan relatif lebih lama, dilakukan tindakan karantina di instalasi karantina pasca masuk.
+(2) Instalasi karantina pasca masuk dan pelaksanaan tindakan karantinanya sebagaimana dimaksud dalam ayat (1), ditetapkan dengan Keputusan Menteri. Pasal 83 …
