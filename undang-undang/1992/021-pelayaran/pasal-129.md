@@ -1,0 +1,3 @@
+# Pasal 129
+(1) Tindak pidana sebagaimana dimaksud dalam Pasal 100 ayat (1), ayat (2)huruf c dan ayat (3), Pasal 104 ayat (3), Pasal 105, Pasal 106, Pasal 114, Pasal 115 ayat (1), Pasal 118, Pasal 119, Pasal 120, dan Pasal 125 ayat (2) adalah kejahatan.
+(2) Tindak pidana sebagaimana dimaksud dalam Pasal 100 ayat (2) huruf a dan b, Pasal 101, Pasal 102, Pasal 103, Pasal 104 ayat (1) dan ayat (2), Pasal 107, Pasal 108, Pasal 109, Pasil 110, Pasal 111, Pasal 112, Pasal 113, Pasal 115 ayat (2) dan ayat (3), Pasal 116, Pasal 117, Pasal 121, Pasal 122, Pasal 123, Pasal 124, Pasal 125 ayat (1), Pasal 126, Pasal 127, dan Pasal 128 adalah pelanggaran.
