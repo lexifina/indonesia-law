@@ -1,0 +1,3 @@
+# Pasal 6
+(1) Mengenai hibah atau pembelian rumah/tanah tersebut dalam pasal 1 yang sudah ada aktenya atau perjanjian jual-belinya yang dibuat atau dilegalisasi tanda tangan dan tanggalnya oleh notaris sebelum tanggal 3 Desember 1957 dan yang pada tanggal 9 Pebruari 1960 belum dilaksanakan pemindahan hak-nya, Menteri Agraria dapat mengambil kebijaksanaan yang menyimpang dari yang tersebut pada ayat (2) pasal 1.
+(2) Dengan tidak mengurangi apa yang disebutkan pada ayat (1) pasal ini, Menteri Agraria dapat menyesuaikan keputusan-keputusan yang telah diambil sebelum mulai berlakunya Peraturan pemerintah ini, dengan ketentuan-ketentuan dalam pasal-pasal diatas.
