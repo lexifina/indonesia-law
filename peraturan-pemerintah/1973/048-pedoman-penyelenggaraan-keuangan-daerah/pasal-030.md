@@ -1,0 +1,2 @@
+# Pasal 30
+Pengeluaran Daerah yang tidak berupa uang tunai atau surat berharga, dan tidak melalui Kas, tetapi mengakibatkan penambahan satu atau beberapa ayat penerimaan dan/atau pengurangan satu atau beberapa pasal-pasal pengeluaran sampai suatu jumlah yang sama, tidak diselesaikan dengan penerbitan S.P.M.U.; pengeluaran sedemikian dimuat dalam Perhitungan Anggaran Keuangan, dengan mempergunakan Daftar Pembukuan Administratip (D.P.A.) menurut contoh yang ditetapkan.

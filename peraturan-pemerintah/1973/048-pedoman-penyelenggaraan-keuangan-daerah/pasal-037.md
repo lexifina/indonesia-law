@@ -1,0 +1,2 @@
+# Pasal 37
+(1). Dalam Perhitungan Anggaran Daerah dimasukkan penerimaan dan pengeluaran yang telah dipertanggung-jawabkan dalam tahun anggaran yang bersangkutan. (2). Hutang-hutang/kewajiban-kewajiban yang sampai penutupan tahun anggaran belum diselesaikan dan belum kedaluwarsa dibuat daftar menurut contoh yang ditetapkan. (3). Untuk tagihan-tagihan yang sudah diterbitkan S.P.M.U. - nya, dan sampai pada akhir tahun anggaran belum diuangkan, dibuat daftar menurut contoh yang ditetapkan.
