@@ -1,0 +1,2 @@
+# Pasal 17
+Semua ketentuan peraturan perundang-undangan yang berlaku bagi Kabupaten Daerah Tingkat II Lampung Utara tetap berlaku bagi Kabupaten Daerah Tingkat II Tulang Bawang dan semua ketentuan peraturan perundang-undangan yang berlaku bagi Kabupaten Daerah Tingkat II Lampung Selatan tetap berlaku bagi Kabupaten Daerah Tingkat II Tanggamus, sebelum diubah, diganti atau dicabut berdasarkan Undang-undang ini.
