@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penambahan penyertaan modal Negara Republik Indonesia sebagaimana dimaksud dalam Pasal 1 berasal dari sebagian pokok pinjaman eks kredit luar negeri OECF Jepang yang dipergunakan untuk membiayai Proyek Renovasi Pabrik Pemintalan (Patal) Cilacap.
+(2) Besarnya nilai penambahan penyertaan modal Negara Republik Indonesia ke dalam modal saham Perusahaan Perseroan (PERSERO) PT Industri Sandang II sebagaimana dimaksud dalam ayat (1) sebesar Rp. 56.659.580.512,01 (lima puluh enam milyar enam ratus lima puluh sembilan juta lima ratus delapan puluh ribu lima ratus dua belas satu perseratus rupiah).
