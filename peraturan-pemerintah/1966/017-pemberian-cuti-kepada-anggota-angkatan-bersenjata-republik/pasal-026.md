@@ -1,0 +1,2 @@
+# Pasal 26
+(1)Selain dari berbagai macam cuti tersebut dalam pasal 1 peraturan ini, bilamana tidak merugikan kepentingan jabatan /dinas pejabat tersebut dalam pasal 3 peraturan ini dapat mempertimbangkan pemberian kesempatan kepada seorang anggota Militer untuk menjalankan cuti di luar Negeri. (2)Segala biaya yang bersangkutan dengan cuti di luar Negeri ditanggung seluruhnya oleh yang berkepentingan.

@@ -1,0 +1,2 @@
+# Pasal 10
+(1)Dalam hal cuti diberikan karena sakit yang disebabkan di dalam atau oleh karena menjalankan tugas dinas, maka dengan menyimpang dari ketentuan tersebut dalam pasal 9 peraturan ini kepada anggota Militer yang bersangkutan selama masa cuti sakitnya diberikan penghasilan penuh sebagai dimaksud dalam pasal 8. (2)Pernyataan tentang sakit sebagai yang dimaksud dalam ayat (1) pasal ini harus dilakukan oleh dokter yang berwenang atas dasar keterangan-keterangan dari Komandan yang bersangkutan.

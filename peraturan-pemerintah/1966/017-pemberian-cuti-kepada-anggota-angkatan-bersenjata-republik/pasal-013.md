@@ -1,0 +1,2 @@
+# Pasal 13
+(1)Apabila anggota Militer tersebut dalam pasal 11 peraturan ini sesudah berakhirnya masa bebas tugas atas dasar surat keterangan Majelis Penguji Badan Militer ternyata belum dapat bekerja kembali, maka mulai tanggal 1 bulan berikutnya ia diberhentikan dengan hormat dari dinas militer. (2)Perlakuan sebagai akibat pemberhentian dari dinas militer disesuaikan dengan peraturan-peraturan yang berlaku.

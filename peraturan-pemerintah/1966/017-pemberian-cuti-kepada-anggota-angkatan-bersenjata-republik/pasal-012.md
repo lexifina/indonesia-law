@@ -1,0 +1,2 @@
+# Pasal 12
+(1)Penghasilan sebagai yang dimaksudkan dalam pasal 11 peraturan ini berjumlah 2/3 (dua pertiga) dari gaji pokok, ditambah dengan tunjangan-tunjangan menurut peraturan yang berlaku. (2)Penghasilan tersebut pada ayat (1) Pasal ini di mulai tanggal dan bulan berikutnya. (3)Apabila anggota Militer yang bersangkutan meninggal dunia, penghasilan tersebut dibayarkan sampai dengan bulan ia meninggal dunia.
