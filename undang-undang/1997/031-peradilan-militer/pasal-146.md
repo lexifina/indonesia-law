@@ -1,0 +1,4 @@
+# Pasal 146
+(1) Terhadap putusan Majelis Hakim yang menyatakan keberatan diterima, Oditur dapat mengajukan perlawanan kepada Pengadilan tingkat banding melalui Pengadilan yang bersangkutan dan paling lambat dalam waktu 7 (tujuh) hari sejak perlawanan diterima, Pengadilan wajib meneruskan perkara tersebut kepada Pengadilan tingkat banding.
+(2) Dalam waktu paling lambat 14 (empat belas) hari sesudah diterima perlawanan Oditur sebagaimana dimaksud pada ayat (1), Pengadilan tingkat banding dengan putusannya menerima atau menolak keberatan Oditur.
+(3) Dalam hal perlawanan Oditur diterima, Pengadilan tingkat banding dengan putusannya membatalkan putusan Pengadilan yang bersangkutan dengan memerintahkan pemeriksaan tetap dilanjutkan, sebaliknya apabila perlawanan Oditur ditolak, Pengadilan tingkat banding menguatkan putusan Pengadilan yang bersangkutan.

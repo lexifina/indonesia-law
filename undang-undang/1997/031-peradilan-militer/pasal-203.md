@@ -1,0 +1,6 @@
+# Pasal 203
+(1) Dalam hal perkara pidana sebagaimana dalam Pasal 198 ayat (1) diadili oleh Pengadilan dalam lingkungan peradilan umum atau Pengadilan dalam lingkungan peradilan militer, yang mengadili perkara tersebut adalah Majelis Hakim yang terdiri dari sekurang-kurangnya 3 (tiga) orang Hakim.
+(2) Dalam hal Pengadilan dalam lingkungan peradilan umum yang mengadili perkara pidana sebagaimana dimaksud dalam Pasal 198 ayat (1), Majelis Hakim terdiri dari Hakim Ketua dari Pengadilan dalam lingungan peradilan umum dan Hakim Anggota yang masing-masing ditetapkan secara berimbang dari Pengadilan dalam lingkungan peradilan umum dan Pengadilan lingkungan peradilan militer.
+(3) Dalam hal Pengadilan dalam lingkungan peradilan militer yang mengadili perkara pidana sebagaimana dimaksud dalam Pasal 198 ayat (1), Majelis Hakim terdiri dari Hakim Ketua dari Pengadilan dalam lingkungan peradilan militer dan Hakim Anggota ditetapkan secara berimbang yang masing-masing dari Pengadilan dalam lingkungan peradilan militer dan dari Pengadilan dalam lingkungan peradilan umum yang diberi pangkat militer tituler.
+(4) Ketentuan sebagimana dimaksud pada ayat (2) dan ayat (3) berlaku juga bagi Pengadilan Tingkat Banding.
+(5) Menteri Kehakiman dan Menteri secara timbal balik mengusulkan pengangkatan Hakim Anggota sebagaimana dimaksud pada ayat (2), ayat (3), dan ayat (4).

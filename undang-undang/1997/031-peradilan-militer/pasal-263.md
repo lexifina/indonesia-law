@@ -1,0 +1,3 @@
+# Pasal 263
+(1) Oditur mengirimkan salinan berita acara pelaksanaan putusan Pengadilan yang ditandatangani oleh Oditur, Kepala Lembaga Pemasyarakatan Militer, dan Terpidana kepada Pengadilan yang memutus, Atasan yang Berhak Menghukum, dan Perwira Penyerah Perkara, selanjutnya salinan berita acara pelaksanaan putusan yang diterima Pengadilan tersebut dicatat oleh Panitera dalam buku register pengawasan dan pengamatan.
+(2) Buku register pengawasan dan pengamatan sebagaimana dimaksud pada ayat (1) wajib dikerjakan, ditutup, dan ditandatangani oleh Panitera pada setiap hari kerja dan untuk diketahui ditandatangani juga oleh Hakim sebagaimana dimaksud dalam Pasal 262.
