@@ -1,0 +1,2 @@
+# Pasal 72
+Kantor Menteri Negara Badan Usaha Milik Negara menjadi unsur dalam Dewan Pengawas sebagaimana dimaksud dalam Pasal 33 Peraturan Pemerintah ini.
