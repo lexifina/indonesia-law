@@ -1,0 +1,7 @@
+# Pasal 5
+(1) Menteri Dalam Negeri dengan pertimbangan Menteri Keuangan mengesahkan, menolak untuk mengesahkan, atau meminta penyempurnaan terlebih dahulu Peraturan Daerah sebagaimana dimaksud dalam Pasal 4 ayat (1).
+(2) Pengesahan, penolakan untuk pengesahan, atau permintaan untuk penyempurnaan terlebih dahulu Peraturan Daerah sebagaimana dimaksud pada ayat (1) dilakukan dalam jangka waktu paling lama 3 (tiga) bulan sejak diterimanya Peraturan Daerah dimaksud.
+(3) Jangka Waktu 3 (tiga) bulan sebagaimana dimaksud pada ayat (2) hanya dapat diperpanjang 3 (tiga) bulan lagi, dengan memberitahukan kepada Pemerintah Daerah yang bersangkutan sebelum jangka waktu sebagaimana dimaksud pada ayat (2) berakhir.
+(4) Apabila setelah jangka waktu 6 (enam) bulan sejak diterimanya Peraturan Daerah sebagaimana dimaksud pada ayat (2) atau jangka waktu perpanjangan sebagaimana dimaksud pada ayat (3) telah lewat, menteri Dalam Negeri tidak mengambil keputusan, Peraturan Daerah tersebut dianggap telah disahkan, berlaku, dan dapat dilaksanakan.
+(5) Menteri Dalam Negeri dengan pertimbangan Menteri Keuangan dapat membatalkan atau meminta untuk menyempurnakan Peraturan Daerah yang telah atau dianggap telah disahkan apabila Peraturan Daerah tersebut di kemudian hari ternyata bertentangan dengan peraturan perundang-undangan yang lebih tinggi;
+(6) Ketentuan lebih lanjut mengenai pengesahan, penolakan untuk pengesahan, permintaan untuk penyempurnaan, dan pembatalan Peraturan Daerah sebagaimana dimaksud pada ayat (2), ayat (4), dan ayat (5) diatur dengan Peraturan pemerintah.
