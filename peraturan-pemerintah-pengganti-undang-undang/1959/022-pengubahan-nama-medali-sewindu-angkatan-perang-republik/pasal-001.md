@@ -1,0 +1,2 @@
+# Pasal 1
+Dimana dalam Undang-undang No. 30 tahun 1954 tentang Tanda Kehormatan Sewindu Angkatan Perang Republik Indonesia (Lembaran-Negara tahun 1954 No. 85) serta lampirannya dan selanjutnya dalam peraturan-peraturan/keputusan-keputusan pelaksanaannya terdapat perkataan "Medali Sewindu Angkatan Perang Republik Indonesia", maka perkataan tersebut diubah menjadi "Bintang Sewindu Angkatan Perang Republik Indonesia".
