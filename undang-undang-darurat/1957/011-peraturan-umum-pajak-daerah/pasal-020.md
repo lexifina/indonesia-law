@@ -1,0 +1,2 @@
+# Pasal 20
+Peraturan pajak daerah untuk mengadakan,merubah atau meniadakan opsen atas suatu pajak, harus sudah diterima Menteri Dalam Negeri untuk mendapat pengesahan Presiden, selambat-lambatnya empat bulan sebelum permulaan tahun pajak, terhadap tahun pajak mana peraturan daerah tentang mengadakan, merubah atau meniadakan opsen atas pokok pajak itu harus mulai dijalankan menurut ketentuan dalam peraturan daerah itu.
