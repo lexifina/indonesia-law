@@ -1,0 +1,2 @@
+# Pasal 9
+(1). Analisis sifat dasar tanah sebagaimana dimaksud dalam Pasal 8 ayat (1) huruf a dilakukan oleh laboratorium tanah yang memenuhi syarat di daerah. (2). Gubernur/Bupati/Walikota menunjuk laboratorium tanah sebagaimana dimaksud dalam ayat (1). (3). Ketentuan lebih lanjut mengenai persyaratan penunjukan laboratorium tanah sebagaimana dimaksud dalam ayat (2) diatur oleh Kepala Instansi yang bertanggung jawab.
