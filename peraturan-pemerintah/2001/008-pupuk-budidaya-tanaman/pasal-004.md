@@ -1,0 +1,3 @@
+# Pasal 4
+(1) Perorangan atau badan hukum yang akan memproduksi pupuk an-organik harus terlebih dahulu mendapat izin dari Bupati atau Walikota setempat.
+(2) Ketentuan lebih lanjut mengenai syarat dan tata cara pemberian izin sebagaimana dimaksud dalam ayat (1), diatur oleh Bupati atau Walikota dengan memperhatikan pedoman teknis atau standar teknis yang ditetapkan oleh Menteri Perindustrian dan Perdagangan. Pasal 5 …
