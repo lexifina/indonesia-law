@@ -1,0 +1,3 @@
+# Pasal 24
+(1) Ancaman hukuman penjara dan denda tersebut dalam pasal 209, 210, 415 sampai 420, 423, 425 dan 435,. Kitab Undang-undang Hukum Pidana diubah menjadi ,hukuman penjara selama-lamanya dua belas tahun dan/atau denda setinggi-tingginya satu juta rupiah".
+(2) Dalam pasal-pasal Kitab Undang-undang Hukum Pidana terebut dalam ayat (1) dengan "ambtenaar", disamakan seorang yang menerima gaji atau upah dari keuangan Negara atau Daerah, atau yang menerima gaji atau upah dari suatu badan yang menerima bantuan dari keuangan Negara atau Daerah atau badan hukum lain yang mempergunakan modal dan kelonggaran-kelonggaran dari Negara atau masyarakat.
