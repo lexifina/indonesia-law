@@ -1,0 +1,3 @@
+# Pasal 3
+(1) Pengurus semua perusahaan/badan yang berusaha/bekerja di Indonesia wajib memberikan segala keterangan dan angka-angka yang diperlukan oleh Menteri yang bersangkutan untuk kepentingan pelaksanaan ketentuan-ketentuan yang ditetapkan dalam atau berdasarkan Peraturan Pemerintah Pengganti Undang-undang ini.
+(2) Untuk kepentingan penyelidikan akan kebenaran keterangan-keterangan dan angka-angka yang diberikannya, pengurus semua perusahaan/badan yang berusaha/bekerja di Indonesia, atas permintaan Menteri yang bersangkutan atau pejabat yang ditunjuknya wajib memperlihatkan buku-buku dan segala surat-surat lainnya untuk diperiksa.

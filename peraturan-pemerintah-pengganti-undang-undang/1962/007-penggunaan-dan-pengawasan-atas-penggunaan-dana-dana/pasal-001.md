@@ -1,0 +1,5 @@
+# Pasal 1
+Dalam Peraturan Pemerintah Pengganti Undang-undang ini yang dimaksudkan dengan :
+a. dana investasi, ialah : dana-dana yang menurut ketetapan Menteri yang bersangkutan tersedia untuk diperbungakan karena tidak/belum segera diperlukan untuk memenuhi maksud pemupukannya, termasuk dana-dana cadangan pada perusahaan-perusahaan/badan-badan pada umumnya;
+b. perusahaan/badan, ialah perusahaan/badan yang dalam menjalankan fungsi utamanya harus secara teratur memperbungakan dana-dana investasinya dalam obyek-obyek pembungaan berjangka atau perusahaan/badan yang memupuk dana-dana cadangan untuk keperluan perluasan atau untuk menutup kerangka yang mungkin diderita atau perusahaan/ badan lain semacam itu yang ditetapkan oleh Menteri yang bersangkutan.
+c. Menteri yang bersangkutan, ialah: Menteri Urusan Pendapatan, Pembiayaan dan Pengawasan sepanjang mengenai pengaturan dana investasi yang ada pada perusahaan-perusahaan asuransi dan Menteri Urusan Bank Sentral sepanjang mengenai pengaturan dana investasi yang ada pada perusahaan-perusahaan/badan-badan lain.
