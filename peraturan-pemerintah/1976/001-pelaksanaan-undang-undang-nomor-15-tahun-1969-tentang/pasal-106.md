@@ -1,0 +1,2 @@
+# Pasal 106
+Sesudah diadakan perhitungan suara oleh Panitia Pemilihan Daerah Tingkat I, sebagai dimaksud dalam Pasal 101 dan Panitia Pemilihan Daerah Tingkat II sebagai dimaksud dalam pasal 99, maka Panitia Pemilihan Daerah Tingkat I dan Panitia Pemilihan Daerah Tingkat II menetapkan Bilangan Pembagi Pemilihan untuk daerahnya masing-masing, yaitu bilangan hasil bagi yang diperoleh dari pembagian jumlah suara sah yang diberikan dalam Daerah Pemilihan yang bersangkutan dengan jumlah Anggota DPRD yang dipilih dalam Daerah Pemilihan itu, dibulatkan keatas.

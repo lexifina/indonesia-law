@@ -1,0 +1,3 @@
+# Pasal 28
+(1) Panitia Pemungutan Suara selambat-lambatnya 15 (lima belas) hari sesudah jangka waktu sebagai dimaksud dalam Pasal 27 ayat (2) berakhir, mengesahkan Daftar Pemilih Sementara yang telah diperbaiki sebagai dimaksud dalam Pasal 27 ayat (3), menjadi Daftar Pemilih, dengan memperhatikan keputusan atas pengaduan-pengaduan sebagai dimaksud dalam Pasal 27 ayat (6).
+(2) Sesudah itu Ketua Panitia Pemungutan Suara mengirimkan sehelai salinan Daftar Pemilih yang sudah disahkan kepada Ketua Panitia Pendaftaran Pemilih yang bersangkutan, sehelai Daftar Pemilih aslinya disimpan di Kantor Panitia Pemungutan Suara.
