@@ -1,0 +1,2 @@
+# Pasal 36
+Ujian dinas sebagaimana dimaksud dalam Pasal 35 dilaksanakan oleh Menteri, Jaksa Agung, Pimpinan Kesekretariatan Lembaga Tertinggi/Tinggi Negara, Pimpinan Lembaga Pemerintah Non Departemen, dan pejabat lain yang ditentukan oleh Presiden dalam lingkungannya masing-masing sesuai dengan ketentuan-ketentuan teknis dari Kepala Badan Administrasi Kepegawaian Negara dan Ketua Lembaga Administrasi Negara.
