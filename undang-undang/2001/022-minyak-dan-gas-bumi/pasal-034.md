@@ -1,0 +1,3 @@
+# Pasal 34
+(1) Dalam hal Badan Usaha atau Bentuk Usaha Tetap akan menggunakan bidang-bidang tanah hak atau tanah negara di dalam Wilayah Kerjanya, Badan Usaha atau Bentuk Usaha Tetap yang bersangkutan wajib terlebih dahulu mengadakan penyelesaian dengan pemegang hak atau pemakai tanah di atas tanah negara, sesuai dengan ketentuan peraturan perundang-undangan yang berlaku.
+(2) Penyelesaian sebagaimana dimaksud dalam ayat (1) dilakukan secara musyawarah dan mufakat dengan cara jual beli, tukar-menukar, ganti rugi yang layak, pengakuan atau bentuk penggantian lain kepada pemegang hak atau pemakai tanah di atas tanah negara.
