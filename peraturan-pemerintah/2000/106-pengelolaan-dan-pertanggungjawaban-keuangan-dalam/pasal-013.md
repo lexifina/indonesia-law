@@ -1,0 +1,3 @@
+# Pasal 13
+(1) Pelaporan pelaksanaan Tugas Pembantuan dilakukan sesuai dengan ketentuan yang berlaku bagi APBN.
+(2) Ketentuan lebih lanjut mengenai pelaporan sebagaimana dimaksud dalam ayat (1) ditetapkan dengan Keputusan Menteri Keuangan dengan memperhatikan pertimbangan Menteri teknis terkait. BAB V …
