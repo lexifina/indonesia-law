@@ -1,0 +1,3 @@
+# Pasal 27
+(1) Untuk proses-proses dan peralatan-peralatan khusus yang sekaligus menggunakan tekanan yang sangat tinggi atau sangat rendah disertai dengan suhu yang sangat tinggi atau sangat rendah, termasuk proses petrokimia, gas bumi yang dicairkan dan proses-proses lainnya, sepanjang belum diatur atau belum cukup diatur dalam ketentuan-ketentuan Peraturan Pemerintah ini ditentukan lebih lanjut oleh Kepala Inspeksi.
+(2) Untuk permurnian dan pengolahan di daerah lepas pantai termasuk proses, peralatan, bangunan dan instalasi, sepanjang belum diatur atau belum cukup diatur dalam ketentuan-ketentuan Peraturan Pemerintah ini ditentukan lebih lanjut oleh Kepala Inspeksi.

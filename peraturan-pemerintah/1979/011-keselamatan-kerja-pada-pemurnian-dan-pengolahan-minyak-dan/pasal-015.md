@@ -1,0 +1,6 @@
+# Pasal 15
+(1) Pemasangan dan penggunaan kompresor, pompa vakum dan bejana tekan atau bejana vakum dan peralatannya harus memenuhi syarat-syarat sebagaimana tercantum dalam standar yang diakui oleh Menteri, kecuali apabila ditentukan lain dalam Peraturan Pemerintah ini atau oleh Kepala Inspeksi.
+(2) Bejana tekan atau bejana vakum, apabila diisi dengan zat cair atau gas bertekanan tinggi atau di bawah atmosfir ataupun dicairkan, yang dapat menimbulkan bahaya ledakan harus memenuhi syarat-syarat yang ditentukan.
+(3) Kompresor, pompa vakum dan bejana tekan atau bejana vakum harus diperiksa secara berkala dan diuji kemampuannya menurut tatacara yang ditetapkan oleh Kepala Inspeksi.
+(4) Pada kompresor, pompa vakum dan bejana tekan atau bejana vakum harus dipasang alat-alat pengaman yang selalu dapat bekerja dengan baik diatas batas tekanan kerja aman yang telah ditentukan untuk peralatan tersebut.
+(5) Apabila terjadi perubahan, penambahan atau pemindahan terhadap suatu kompresor, pompa vakum atau bejana tekan atau bejana vakum, maka kemampuan alat-alat tersebut harus diuji kembali. Syarat-syarat pemakaian yang diperbolehkan dan jangka waktu pemakaian sebelum inspeksi berikutnya akan ditentukan kembali.

@@ -1,0 +1,7 @@
+# Pasal 34
+(1) Alat pemadam kebakaran beserta perlengkapan penyelamat harus memenuhi syarat-syarat sebagaimana tercantum dalam standar yang diakui oleh Menteri, kecuali apabila ditentukan lain dalam Peraturan Pemerintah ini atau oleh Kepala Inspeksi.
+(2) Pengusaha wajib menyediakan alat pemadam kebakaran beserta perlengkapan penyelamat yang baik yang setiap saat siap untuk digunakan, termasuk instalasi air yang permanen dengan tekanan yang diperlukan lengkap dengan hydrant secukupnya, mobil pemadam kebakaran dengan air dan bahan kimia dalam jumlah yang cukup dan apabila diperlukan, instalasi permanen untuk pemadam kebakaran dengan bahan kimia.
+(3) Instalasi pemadam kebakaran yang permanen disamping dilengkapi dengan sistim pemompaan utama harus dilengkapi pula dengan sistim pemompaan tambahan yang tidak tergantung pada jaringan pusat tenaga listrik tempat pemurnian dan pengolahan.
+(4) Pada tempat-tempat tertentu harus disediakan alat pemadam kebakaran yang portabel dalam jumlah yang cukup yang jenisnya disesuaikan dengan sifat kebakaran yang mungkin timbul, serta pekerja yang bekerja di tempat yang bersangkutan harus dapat melayani atau menggunakan alat tersebut.
+(5) Pada tempat-tempat tertentu harus dipasang alat komunikasi yang dapat berhubungan langsung dengan stasion pemadam kebakaran apabila terjadi kebakaran atau kecelakaan.
+(6) Pada tempat yang mempunyai kemungkinan besar akan timbulnya bahaya kebakaran, harus dipasang sistim alarm yang apabila terjadi kebakaran di tempat tersebut dapat segera diketahui.
