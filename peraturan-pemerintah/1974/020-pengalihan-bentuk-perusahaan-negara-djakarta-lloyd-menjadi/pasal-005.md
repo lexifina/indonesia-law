@@ -1,0 +1,2 @@
+# Pasal 5
+Terhitung mulai saat berdirinya Perusahaan Perseroan (PERSERO) serta dibubarkannya Perusahaan Negara "Djakarta Lloyd" sebagaimana yang dimaksudkan dalam ayat (2) Pasal 1 Peraturan Pemerintah ini, Peraturan Pemerintah Nomor 108 Tahun 1961 (Lembaran Negara Tahun 1961 Nomor 132) jo Peraturan Pemerintah Nomor 53 Tahun 1970 (Lembaran Negara Tahun 1970 Nomor 71, Tambahan Lembaran Negara Nomor 2949) dan semua Peraturan Pelaksanaannya dinyatakan tidak belaku lagi.
