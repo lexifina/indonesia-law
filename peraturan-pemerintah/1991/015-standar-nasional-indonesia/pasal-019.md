@@ -1,0 +1,2 @@
+# Pasal 19
+Ketentuan lebih lanjut bagi pelaksanaan Peraturan Pemerintah ini yang menyangkut perumusan rancangan, penetapan, revisi, dan penerapan SNI, penerbitan sertifikat, dan pembubuhan tanda sertifikasi pada hasil produksi dan/atau jasa maupun pengawasan terhadap pembubuhan tanda sertifikasi, dilakukan oleh instansi-instansi teknis sebagaimana dimaksud dalam Pasal 1 sesuai dengan pedoman-pedoman yang disusun dan ditetapkan oleh Dewan.
