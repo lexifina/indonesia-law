@@ -1,0 +1,3 @@
+# Pasal 9
+(1) Terhadap kewenangan Pemerintah Daerah sebagaimana ditetapkan dalam Peraturan Pemerintah ini yang belum ada ketentuan mengenai kebijakan, standar, norma, kriteria, prosedur dan pedoman dari Pemerintah, dalam pelaksanaannya Pemerintah Daerah menunggu diterbitkannya ketentuan tersebut.
+(2) Ketentuan sebagaimana dimaksud pada ayat (1), ditetapkan selambat-lambatnya dalam waktu enam bulan sejak ditetapkannya Peraturan Pemerintah ini. BAB V …
