@@ -1,0 +1,7 @@
+# Pasal 19
+(1) Menteri wajib mengoordinasikan perumusan kebijakan strategis sebagaimana dimaksud dalam Pasal 18 ayat (2) dengan mempertimbangkan segala masukan dan pandangan yang diberikan oleh unsur kelembagaan ilmu pengetahuan dan teknologi.
+(2) Untuk mendukung Menteri dalam merumuskan arah, prioritas utama, dan kerangka kebijakan pemerintah di bidang penelitian, pengembangan, dan penerapan ilmu pengetahuan dan teknologi, pemerintah membentuk Dewan Riset Nasional yang beranggotakan masyarakat dari unsur kelembagaan ilmu pengetahuan dan teknologi.
+(3) Dalam menetapkan prioritas utama dan mengembangkan berbagai aspek kebijakan penelitian, pengembangan, dan penerapan ilmu pengetahuan dan teknologi, Menteri wajib memperhatikan pentingnya upaya :
+a. penguatan penguasaan ilmu-ilmu dasar, ilmu pengetahuan dan teknologi yang strategis, dan peningkatan kapasitas penelitian dan pengembangan yang merupakan tulang punggung perkembangan kemampuan ilmu pengetahuan dan teknologi, serta penguatan penguasaan ilmu-ilmu sosial dan budaya yang mendukung perkembangan ilmu pengetahuan dan teknologi;
+b. penguatan pertumbuhan industri berbasis teknologi untuk meningkatkan kemampuan perekayasaan, inovasi, dan difusi teknologi serta memperkuat tarikan pasar bagi hasil kegiatan penelitian dan pengembangan;
+c. penguatan kemampuan audit teknologi impor yang dikaitkan dengan penguatan Standar Nasional Indonesia untuk melindungi konsumen dan memfasilitasi pertumbuhan industri dalam negeri.

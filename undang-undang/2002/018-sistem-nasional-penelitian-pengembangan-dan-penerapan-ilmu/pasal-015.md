@@ -1,0 +1,3 @@
+# Pasal 15
+(1) Jaringan Sistem Nasional Penelitian, Pengembangan, dan Penerapan Ilmu Pengetahuan dan Teknologi berfungsi membentuk jalinan hubungan interaktif yang memadukan unsur-unsur kelembagaan ilmu pengetahuan dan teknologi untuk menghasilkan kinerja dan manfaat yang lebih besar dari keseluruhan yang dapat dihasilkan oleh masing-masing unsur kelembagaan secara sendiri-sendiri.
+(2) Untuk mengembangkan jaringan sebagaimana dimaksud dalam ayat (1), perguruan tinggi, lembaga litbang, badan usaha, dan lembaga penunjang, wajib mengusahakan kemitraan dalam hubungan yang saling mengisi, melengkapi, memperkuat, dan menghindarkan terjadinya tumpang tindih yang merupakan pemborosan.
