@@ -1,0 +1,4 @@
+# Pasal 1
+Menteri Keuangan diberi kuasa, untuk membiayai anggaran belanja tahun 1955, mengambil uang-muka pada Bank Indonesia lebih daripada batas yang ditetapkan dalam pasal 19 ayat 2 Undang-undang Pokok Bank Indonesia 1953, sampai jumlah sedemikian, hingga hutang Pemerintah pada Bank tersebut pada akhir tahun 1955 berjumlah sebesar-besarnya Rp. 7,1 milyard, dengan ketentuan, bahwa maksimum itu dapat dikurangi dengan hasil-hasil tindakan-tindakan baru yang direncanakan oleh Pemerintah, yaitu :
+a. penerimaan sebenarnya pada akhir 1955 yang berasal dari pinjaman-pinjaman jangka panjang;
+b. penerimaan sebenarnya pada akhir 1955 yang berasal dari usaha-usaha menambah penerimaan atau mendapatkan sumber-sumber penghasilan baru, masing-masing setelah dikurangi dengan pengeluaran berhubung dengan anggaran-anggaran untuk 1955.
