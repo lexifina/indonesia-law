@@ -1,0 +1,2 @@
+# Pasal 4
+Tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Departemen Kehakiman sebagaimana tercantum dalam Lampiran HA Angka (3) Peraturan Pemerintah Nomor 22 Tahun 1997 tentang Jenis Dan Penyetoran Penerimaan Negara Bukan Pajak sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 52 Tahun 1998, yang belum tercakup dalam lampiran sebagaimana dimaksud dalam Pasal 1, akan disusulkan sebagai bagian yang tidak terpisahkan dalam lampiran Peraturan Pemerintah ini dan pencantumannya dilakukan dengan Peraturan Pemerintah tersendiri.
