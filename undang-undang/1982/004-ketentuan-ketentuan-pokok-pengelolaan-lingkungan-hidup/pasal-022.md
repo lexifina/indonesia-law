@@ -1,0 +1,4 @@
+# Pasal 22
+(1) Barangsiapa dengan sengaja melakukan perbuatan yang menyebabkan rusaknya lingkungan hidup atau tercemarnya lingkungan hidup yang diatur dalam undang-undang ini atau undang-undang lain diancam pidana dengan pidana penjara selama lamanya 10 (sepuluh) tahun dan atau denda sebanyak-banyaknya Rp. 100.000.000,-(seratus juta rupiah).
+(2) Barang siapa karena kelalaiannya melakukan perbuatan yang menyebabkan rusaknya lingkungan hidup atau tercemarnya lingkungan hidup yang diatur dalam undang-undang ini atau undang-undang lain diancam pidana dengan pidana kurungan selama lamanya 1 (satu) tahun dan atau denda sebanyak-banyaknya Rp. 1.000.000,- (satu juta rupiah).
+(3) Perbuatan sebagaimana tersebut dalam ayat (1) pasal ini adalah kejahatan dan perbuatan sebagaimana tersebut dalam ayat (2) pasal ini adalah pelanggaran.
