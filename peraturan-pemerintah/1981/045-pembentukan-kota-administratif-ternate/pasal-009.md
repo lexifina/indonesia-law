@@ -1,0 +1,4 @@
+# Pasal 9
+(1) Struktur Organisasi Pemerintahan Wilayah Kecamatan Kota Ternate yang berlaku sebelum berlakunya Peraturan Pemerintah ini tetap berlaku sampai dengan waktu berlakunya Peraturan Menteri Dalam Negeri yang mengatur tentang Pola Organisasi Pemerintahan Wilayah Kota Administratif Ternate.
+(2) Segala Peraturan Daerah dan Keputusan-keputusan Pemerintah Daerah yang berlaku bagi Pemerintahan Wilayah Kecamatan Kota Ternate sebelum berlakunya Peraturan Pemerintah ini tetap berlaku bagi Pemerintahan Wilayah Kota Administratif Ternate.
+(3) Masalah-masalah yang menyangkut bidang kepegawaian, keuangan, materiil, dan lain-lain yang timbul sebagai akibat perubahan status wilayah dimaksud dalam Peraturan Pemerintah ini diselesaikan Bupati Kepala Daerah Tingkat II Maluku Utara atas nama Gubernur Kepala Daerah Tingkat I Maluku.
