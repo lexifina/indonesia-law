@@ -1,0 +1,2 @@
+# Pasal 2
+Maksud dan tujuan PERSERO adalah untuk menyelenggarakan kegiatan-kegiatan kepariwisataan di daerah Propinsi Bali dengan cara mengarahkan, memanfaatkan, memperuntukkan dan mengusahakan tanah-tanah dan perairan dalam lingkungan yang akan ditentukan batas-batasnya oleh Pemerintah Republik Indonesia sesuai dengan ketentuan-ketentuan peraturan perundangan yang berlaku dalam bidang agraria, serta menyiapkan sarana-sarana wisata dengan segala fasilitas-fasilitasnya.
