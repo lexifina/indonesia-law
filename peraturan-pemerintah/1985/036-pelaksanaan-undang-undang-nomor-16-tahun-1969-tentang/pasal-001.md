@@ -1,0 +1,10 @@
+# Pasal 1
+Yang dimaksud dalam Peraturan Pemerintah ini dengan:
+a. Undang-undang adalah Undang-undang Nomor 16 Tahun 1969 tentang Susunan dan Kedudukan Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, dan Dewan Perwakilan Rakyat Daerah sebagaimana telah diubah dengan Undang-undang Nomor 5 Tahun 1975 dan Undang-undang Nomor 2 Tahun 1985;
+b. Undang-undang Pemilihan Umum adalah Undang-undang Nomor 1.5 Tahun 1969 tentang Pemilihan Umum Anggota-anggota Badan Permusyawaratan/Perwakilan Rakyat, sebagaimana telah diubah dengan Undang-undang Nomor 4 Tahun 1975, Undang-undang Nomor 2 Tahun 1980, dan Undang-undang Nomor 1 Tahun 1985;
+c. Badan Permusyawaratan/Perwakilan Rakyat adalah. Majelis Permusyawaratan Rakyat selanjutnya disebut MPR, Dewan Perwakilan Rakyat selanjutnya disebut DPR, Dewan Perwakilan Rakyat Daerah Tingkat I selanjutnya disebut DPRD I, dan Dewan Perwakilan Rakyat Daerah Tingkat II selanjutnya disebut DPRD II;
+d. Anggota Tambahan MPR adalah Anggota MPR bukan Anggota DPR yang terdiri dari Anggota Utusan Daerah, Anggota Utusan Organisasi peserta Pemilihan Umum dan Utusan golongan karya Angkatan Bersenjata Republik Indonesia serta Utusan Golongan-golongan sebagaimana dimaksud dalam Undang-Undang Dasar 1945;
+e. Utusan Daerah adalah seorang yang diutus oleh Daerah atas hasil pemilihan DPRD I yang bersangkutan untuk menjadi Anggota MPR yang dianggap dapat membawakan kepentingan rakyat yang ada di daerahnya dan mengetahui serta mempunyai tinjauan yang menyeluruh mengenai persoalan Negara pada umumnya;
+f. Organisasi peserta Pemilihan Umum adalah 3 (tiga) organisasi kekuatan sosial politik yakni Golongan Karya, Partai Demokrasi Indonesia, dan Partai Persatuan Pembangunan, sebagaimana dimaksud dalam Pasal 13a Undang-undang Pemilihan Umum.
+g. Utusan Golongan-golongan adalah Utusan badan-badan seperti koperasi, serikat sekerja, dan lain-lain badan kolektif yang mempunyai potensi dalam kehidupan kemasyarakatan dan kenegaraan;
+h. WNRI adalah Warganegara Republik Indonesia.

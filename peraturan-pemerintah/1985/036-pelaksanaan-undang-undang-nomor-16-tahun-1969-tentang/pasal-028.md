@@ -1,0 +1,2 @@
+# Pasal 28
+Apabila pengambilan sumpah/janji sebagaimana dimaksud dalam Pasal 26 ayat (1) dan ayat (3) serta Pasal 27 ayat (1) dan ayat (3) harus dilakukan pada waktu yang sama atau Ketua Pengadilan Tinggi/Pengadilan Negeri yang bersangkutan berhalangan, dapat menunjuk Wakil Ketua atau seorang Hakim Tinggi pada Pengadilan Tinggi/Hakim pada Pengadilan Negeri untuk mewakilinya dalam pengambilan sumpah/janji tersebut.
