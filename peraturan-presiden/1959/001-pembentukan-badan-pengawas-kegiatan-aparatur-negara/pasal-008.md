@@ -1,0 +1,5 @@
+# Pasal 8
+Bapekan mempunyai wewenang, sebagai berikut :
+1. mengajukan pertimbangan kepada Presiden Republik Indonesia/Panglima Tertinggi Angkatan Perang mengenai sesuatu yang menghambat dayaguna dan pencerminan kewibawaan dalam pelaksanaan kebijaksanaan Presiden Republik Indonesia/ Panglima Tertinggi Angkatan Perang; pertimbangan itu mengenai saluran hukum atau saluran kebijaksanaan;
+2. mengajukan pertimbangan dari hasil tugas penelitian kepada Presiden Republik Indonesia/Panglima Tertinggi Angkatan Perang mengenai segala usaha yang dapat mencapai dayaguna dan kewibawaan yang lebih tinggi dalam pelaksanaan kebijaksanaan Presiden Republik Indonesia/Panglima Tertinggi Angkatan Perang;
+3. menerima pengaduan yang langsung berasal dari rakyat dan/ atau petugas-petugas negara mengenai hal-hal yang merupakan hambatan dayaguna dan kewibawaan pelaksanaan kebijaksanaan Presiden Republik Indonesia/Panglima Tertinggi Angkatan Perang, dan pula menerima buah fikiran rakyat dan/atau petugas negara mengenai usaha untuk mencapai dayaguna dan kewibawaan itu yang lebih tinggi.

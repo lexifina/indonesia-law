@@ -1,0 +1,2 @@
+# Pasal 5
+Bidang tugas yang tersebut dalam pasal 4 di atas, meliputi semua pelaksanaan garis kebijaksanaan Presiden Republik Indonesia/Panglima Tertinggi Angkatan Perang dan semua aparatur negara termasuk badan-badan usaha, yayasan-yayasan, perusahaan-perusahaan dan lembaga-lembaga, yang langsung ataupun tidak langsung untuk seluruhnya atau untuk sebagian dimiliki oleh Negara, dengan termasuk didalamnya tata cara kerja dan personilnya, baik sipil maupun militer.
