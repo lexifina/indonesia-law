@@ -1,0 +1,3 @@
+# Pasal 3
+(1) Laporan Gubernur meliputi pelaksanaan desentralisasi, dekonsentrasi, dan tugas pembantuan.
+(2) Laporan Bupati dan Walikota meliputi pelaksanaan desentralisasi, tugas pembantuan serta kebijakan pelaksanaan penyelenggaraan pemerintahan desa dan atau kelurahan. Pasal 4 …
