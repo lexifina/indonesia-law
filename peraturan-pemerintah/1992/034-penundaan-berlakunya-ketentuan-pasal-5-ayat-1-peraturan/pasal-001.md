@@ -1,0 +1,2 @@
+# Pasal 1
+Ketentuan mengenai batas waktu konversi hak atas tanah yang dipegang warga negara asing atau badan hukum asing sebagaimana diatur dalam pasal 5 ayat (1) Peraturan Pemerintah Nomor 18 Tahun 1991 tentang Ketentuan Konversi Hak Atas Tanah di Propinsi Daerah Tingkat I Timor Timur Menurut Undang-undang Pokok Agraria, ditunda berlakunya sampai waktu yang akan ditetapkan lebih lanjut dengan Keputusan Presiden.
