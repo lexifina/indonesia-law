@@ -1,0 +1,3 @@
+# Pasal 7
+1. Menteri Perekonomian dapat menentukan, bahwa dalam daerah yang tertentu, untuk pembelian padi, penggilingan atau pengurus organisasi atau orang yang menjalankan pembelian padi untuk Pemerintah atau untuk diperdagangkan, hanya diperbolahkan mempergunakan pembeli padi, yang mempunyai izin tersebut dalam ayat 2 dari pasal ini.
+2. Izin pembeli padi tersebut dalam ayat 1 diberikan oleh Camat atau lain pegawai Pamong Praja yang ditunjuk oleh Menteri Perekonomian dari daerah di mana pembeli padi itu bertempat tinggal, menurut peraturan dan syarat-syarat yang ditetapkan oleh Menteri Perekonomian.
