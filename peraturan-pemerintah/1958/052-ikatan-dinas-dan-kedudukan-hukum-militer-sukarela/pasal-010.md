@@ -1,0 +1,3 @@
+# Pasal 10
+Sumpah/Janji Prajurit berbunyi sebagai berikut:
+Demi Allah/Demi Tuhan, "Saya ...... (nama) bersumpah/berjanji: - Bahwa saya akan membela Negara Republik Indonesia dan ideologinya terhadap tiap-tiap musuh; - Bahwa saya akan melakukan tugas dan kewajiban saya dengan sungguh-sungguh dengan tidak berhati bimbang dan tidak memajukan syarat apapun juga, baik lahir maupun bathin dan selanjutnya dengan senantiasa lebih mengutamakan kepentingan Negara daripada kepentingan perseorangan atau kepentingan golongan; - Bahwa saya akan setia kepada Negara; - Bahwa saya akan memegang teguh disiplin tentara; - Bahwa saya akan senantiasa tunduk pada undang-undang dan peraturan-peraturan tentara; - Bahwa saya akan memegang rahasia tentara dengan sekeras-kerasnya.

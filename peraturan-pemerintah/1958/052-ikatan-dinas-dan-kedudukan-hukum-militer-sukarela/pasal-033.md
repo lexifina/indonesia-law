@@ -1,0 +1,4 @@
+# Pasal 33
+(1) Menyimpang dari ketentuan tercantum dalam pasal 16 ayat (1) huruf c, mereka yang pada saat mulai berlakunya Undang-undang No. 19 tahun 1958 telah mencapai batas usia termaksud dalam pasal 16 tersebut, dapat memperpanjang masa ikatan dinasnya untuk masa selama-lamanya sampai batas usia untuk pensiun tercapai menurut ketentuan dalam Undang-undang Pensiun.
+(2) Terhadap ketentuan tersebut dalam ayat (1), jika keadaan memerlukan dapat diadakan pengecualian oleh Menteri atau penjabat yang ditunjuk olehnya.
+(3) Terhadap mereka yang pada saat mulai berlakunya Undang-undang No. 19 tahun 1958 telah mencapai batas usia untuk pensiun menurut ketentuan dalam Undang-undang Pensiun, jika keadaan memerlukan dapat memperpanjang ikatan dinasnya untuk waktu yang ditentukan oleh Menteri atau penjabat yang ditunjuk olehnya.

@@ -1,0 +1,2 @@
+# Pasal 31
+Mereka yang sebelum saat mulai berlakunya Undang-undang No. 19 tahun 1958 diterima sebagai anggota tentara melalui suatu pendidikan tertentu dan pda saat berlakunya Undang-undang tersebut masih ada dalam dinas tentara, dianggap sebagai Militer Sukarela, yang sedudah menyelesaikannya terikat oleh ikatan dinas pertama untuk waktu yang ditetapkan khusus untuk penerimaannya sebagai anggota tentara, dengan ketentuan bahwa masa ikatan dinas tersebut tidak boleh kurang dari ketentuan-ketentuan dalam pasal 7 ayat (2) dan 3).

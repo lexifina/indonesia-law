@@ -1,0 +1,8 @@
+# Pasal 18
+(1) Militer Sukarela yang mendapat tugas belajar untuk pendidikan lanjutan yang memerlukan ikatan dinas khusus, baik didalam maupun diluar negeri, diharuskan mengadakan ikatan dinas khusus, dengan ketentuan:
+a. bahwa bila pada saat selesainya pendidikan tersebut masa ikatan dinas khusus termaksud lebih pendek dari sisa masa ikatan dinas yang masih berlaku, ia diharuskan menyelesaikan ikatan dinas semula;
+b. bahwa bila pada saat selesainya pendidikan tersebut ternyata masa ikatan dinas khusus termaksud lebih panjang dari sisa masa ikatan dinas yang masih berlaku ia diharuskan menjalankan masa ikatan dinas khusus;
+c. bahwa bila pendidikan tersebut selesai sesudah berakhirnya ikatan dinas yang berlaku, maka ia harus menyelesaikan ikatan dinas khusus dengan ketentuan, bahwa jangka waktu antara berakhirnya ikatan dinas semula dan saat selesainya pendidikan, dianggap sebagai lanjutan khusus dari ikatan dinas semula.
+(2) Pendidikan lanjutan yang memerlukan ikatan dinas khusus dan ketentuan mengenai lamanya ikatan dinas khusus serta hak, kewajiban, kedudukan dan penghasilan Militer Sukarela selama mengikuti pendidikan tersebut diatur dengan atau berdasarkan Peraturan Pemerintah.
+(3) Sebagai bukti adanya ikatan dinas khusus, sebelum pendidikan termaksud dalam ayat (1) dimulai, Militer Sukarela yang bersangkutan diharuskan menanda-tangani naskah ikatan dinas khusus menurut contoh model H terlampir.
+(4) Militer Sukarela yang tidak menyelesaikan pendidikan termaksud dalam ayat (2), karena disengaja atau kesalahan sendiri, diharuskan mengganti semua beaya yang telah dikeluarkan baginya untuk keperluan pendidikan tersebut, selambat-lambatnya dalam waktu 6 (enam) bulan setelah keluar dari pendidikan tersebut.

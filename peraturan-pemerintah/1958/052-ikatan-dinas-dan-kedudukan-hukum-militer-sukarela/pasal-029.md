@@ -1,0 +1,9 @@
+# Pasal 29
+(1) Mereka yang sebelum 1 Januari 1953 diterima dalam dinas tentara dan pada saat berlakunya Undang-undang No. 19 tahun 1958 masih ada dalam dinas tersebut dipandang sebagai Militer Sukarela yang pada saat berlakunya Undang-undang tersebut mengakhiri ikatan dinas pertama seperti yang termaksud dalam pasal 7.
+(2) Bagi mereka termaksud dalam ayat (1) yang akan memperpanjang ikatan dinasnya, berlaku ketentuan tersebut dalam pasal 15, 16, dan 17, dengan ketentuan bahwa:
+a. permintaan yang termaksud dalam pasal 17 ayat (1) huruf a harus sudah diterima oleh penjabat yang berwajib dalam waktu 6 (enam) bulan setelah tanggal keluarnya peraturan ini;
+b. ikatan dinas lanjutan seperti yang termaksud dalam pasal 15, baginya berlakunya terhitung mulai tanggal berlakunya Undang-undang No. 19 tahun 1958 dan berakhir pada saat yang ditentukan oleh Menteri atau penjabat yang ditunjuk olehnya;
+c. apabila permohonan untuk memperpanjang ikatan dinasnya ditolak, maka masa antara mulai tanggal berlakunya Undang-undang No. 19 tahun 1958 sampai tanggal berlakunya pemberhentiannya, dipandang sebagai lanjutan khusus dari ikatan dinas pertama.
+(3) Bagi mereka termaksud dalam ayat (1) yang tidak akan memperpanjang ikatan dinasnya, berlaku ketentuan dalam pasal 17 dengan ketentuan, bahwa:
+a. permohonan yang termaksud dalam pasal 17 ayat (1) huruf b, harus sudah diterima oleh penjabat yang berwajib dalam waktu 6 (enam) bulan setelah tanggal keluarnya peraturan ini;
+b. bila permohonannya tersebut pada huruf a dikabulkan, ikatan dinas termaksud dalam ayat (1) berakhir pada tanggal berlakunya pemberhentiannya, dengan ketentuan, bahwa masa antara mulai tanggal berlakunya Undang-undang No. 19 tahun 1958 sampai tanggal berlakunya pemberhentiannya dipandang sebagai lanjutan khusus dari ikatan dinas pertama.

@@ -1,0 +1,5 @@
+# Pasal 23
+(1) Mendahului putusan atas pengusulan pemberhentian dari dinas tentara seperti termaksud dalam pasal 19 ayat (1) dan ayat (2) huruf d, maka penjabat yang berhak untuk menentukan penempatan dalam dan pemberhentian dari jabatan yang dipangku oleh Militer Sukarela yang bersangkutan dapat mengeluarkan surat keputusan sementara tentang pemberhentiannya dari dinas tentara.
+(2) Surat keputusan sementara tersebut dikeluarkan atas permintaan Militer Sukarela tersebut dalam hal ia diusulkan berhenti dari dinas tentara karena alasan-alasan tersebut dalam pasal 19 ayat (1) huruf b dan c.
+(3) Bagi Militer Sukarela yang, sambil menunggu keputusan atas pengusulan pemberhentian dengan hormat dari dinas tentara, telah menerima surat keputusan sementara seperti dimaksud dalam ayat (1) dan 2 berlaku ketentuan tersebut dalam pasal 21 ayat (2).
+(4) Dalam hal pengusulan pemberhentian tersebut dalam ayat (3) ditolak oleh penjabat-penjabat tersebut dalam pasal 20, maka surat keputusan sementara dimaksud dalam ayat (1) dan 2 dianggap seperti tidak pernah dikeluarkan.
