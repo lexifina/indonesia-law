@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan "Treaty between the Republic of Indonesia and Australia on the Zone of Cooperation in an Area between the Indonesian Province of East Timor and Northern Australia" (Perjanjian antara Republik Indonesia dan Austaralia mengenai Zona Kerjasama di daerah antara Propinsi Timor Timur dan Australia Bagian utara), yang salinan naskah aslinya beserta lampiran-lampirannya dalam bahasa Inggeris dilampirkan pada Undang-undang ini dan merupakan bagian yang tak terpisahkan.
