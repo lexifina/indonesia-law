@@ -1,0 +1,8 @@
+# Pasal 2
+(1) Satyalancana Perintis berbentuk sebagai berikut: berbentuk bundar dengan disebelah luar setangkai kapas dan setangkai padi, masing-masing terdiri dari 17 daun beserta 8 bunga kapas dan 45 buah padi, yang selainnya melambangkan Keadilan Sosial atau Kesejahteraan, mengingatkan pula kepada detik yang bersejarah, ialah hari Proklamasi Republik Indonesia pada tanggal 17-8-1945.
+Pada lancana terdapat gambar sebilah Keris yang memancarkan sinar sebagai lambang Kesaktian, Kejayaan Pribadi dan Kebesaran tekad para pelopor kita dalam merintis jalan kearah kemerdekaan Negara Republik Indonesia. Bintang bersudut lima disebelah atas melukiskan perwujudan dari dasar-dasar Pancasila Negara.
+Di tengah-tengah lancana dengan melintasi gambar keris tersebut di atas ditulis perkataan "PERINTIS".
+(2) Satyalencana Perintis berukuran sebagai berikut:
+Jari-jari lancana berikut tangkai padi dan kapas 12,5 mm Lebar tangkai padai dan kapas masing-masing 2,5 mm Jari-jari lancana tidak berikut tangkai padi dan kapas 10 mm Jari-jari lingkaran titik-titik sebelah luar 10 mm Jari-jari lingkaran titik-titik sebelah dalam 9,5 mm Jari-jari bintang di atas tulisan Perintis 2 mm Jarak antara titik tengah bintang dengan titik tengah lancana 7 mm Tinggi huruf dari tulisan Perintis 2 mm Jari-jari cincin penggantung bagian luar 3,75 mm Jari-jari cincin penggantung bagian dalam 2,75 mm Tebal cincin (diameter) 1 mm
+(3) Satyalancana Perintis dipakai pada pita-gantung yang berwarna dasar merah tua dan berukuran 25 mm lebar dan 35 mm panjang dengan 5 lajur hijau.
+(4) Satyalancana Perintis ialah seperti tertulis pada lampiran Peraturan Pemerintah ini.
