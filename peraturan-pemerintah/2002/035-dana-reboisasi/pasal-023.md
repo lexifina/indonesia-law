@@ -1,0 +1,3 @@
+# Pasal 23
+(1) Rencana penggunaan Dana Reboisasi untuk pembangunan Hutan Tanaman Industri dengan pola patungan dalam bentuk Penyertaan Modal Pemerintah maupun pinjaman yang telah disetujui sebelum berlakunya Peraturan Pemerintah ini disesuaikan dengan ketentuan Peraturan Pemerintah ini, apabila berdasarkan penilaian masih layak untuk dilanjutkan.
+(2) Dana Reboisasi yang telah digunakan berupa pinjaman atau kredit kepada pihak ketiga dalam rangka pelaksanaan pembangunan Hutan Tanaman Industri dan pembiayaan kegiatan pembangunan kehutanan lainnya sebelum berlakunya Peraturan Pemerintah ini, wajib dibayar kembali oleh pihak yang bersangkutan kepada Pemerintah sesuai perjanjian.
