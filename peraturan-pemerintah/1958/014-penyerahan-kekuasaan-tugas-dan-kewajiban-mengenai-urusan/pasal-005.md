@@ -1,0 +1,10 @@
+# Pasal 5
+Tentang hal pegawai.
+(1) Dengan tidak mengurangi hak daerah untuk mengangkat pegawai daerah dimaksud dalam pasal 53 Undang-undang No. 1 tahun 1957, maka untuk menyelenggarakan urusan-urusan yang diserahkan kepada daerah, setelah mendengar pertimbangan daerah, dengan keputusan Menteri Perburuhan dapat:
+a. diserahkan kepada daerah pegawai Negara Jawatan Hubungan Perburuhan dan Jawatan Penempatan Tenaga dari Kementerian Perburuhan yang ada pada saat pelaksanaan penyerahan berkedudukan dalam wilayah daerah, untuk diangkat menjadi pegawai daerah;
+b. diperbantukan pegawai Negara Jawatan Hubungan Perburuhan dan Jawatan Penempatan Tenaga dari Kementerian Perburuhan untuk dipekerjakan kepada daerah.
+(2) Dengan tidak mengurangi ketentuan-ketentuan dalam peraturan-peraturan yang berlaku bagi pegawai Negara, maka dengan peraturan Menteri Perburuhan dapat diadakan ketentuan- ketentuan tentang kedudukan dan jaminan-jaminan pegawai Negara yang diangkat menjadi pegawai daerah atau yang diperbantukan kepada daerah.
+(3) Penempatan dan pemindahan pegawai Negara yang diperbantukan kepada daerah yang dilakukan di dalam wilayah daerah, diselenggarakan oleh Dewan Pemerintah Daerah dengan memberitahukan hal itu kepada Menteri Perburuhan.
+(4) Pemindahan pegawai Negara yang diperbantukan kepada daerah ke daerah lain, diselenggarakan oleh Menteri Perburuhan setelah mendengar pertimbangan Dewan Pemerintah Daerah yang bersangkutan.
+(5) Penetapan dan kenaikan pangkat dan gaji pegawai Negara yang diperbantukan, diselenggarakan oleh Menteri Perburuhan atau pegawai yang ditunjuk oleh Menteri tersebut dengan memperhatikan pertimbangan Dewan Pemerintah Daerah yang berkepentingan.
+(6) Kenaikan gaji berkala, pemberian istirahat, baik istirahat tahunan, istirahat besar maupun istirahat karena sakit/hamil dan sebagainya dari pegawai Negara yang diperbantukan diputus oleh Dewan Pemerintah Daerah menurut peraturan-peraturan yang berlaku bagi pegawai Negara dan diberitahukan kepada Menteri Perburuhan.

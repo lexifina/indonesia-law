@@ -1,0 +1,6 @@
+# Pasal 6
+Tentang hal tanah, bangunan, gedung dan lain-lain sebagainya yang turut diserahkan.
+(1) Tanah, bangunan, gedung dan barang-barang tidak bergerak lainnya yang sampai pada saat mulai dilaksanakan penyerahan dikuasai dan telah dipergunakan untuk kepentingan penyelenggaraan urusan-urusan kesejahteraan buruh, kesejahteraan penganggur dan pemberian kepada penganggur oleh Jawatan hubungan
+Perburuhan dan Jawatan Penempatan Tenaga dari Kementerian Perburuhan yang menjadi urusan daerah, diserahkan kepada daerah untuk diurus dan dipergunakan oleh daerah guna kepentingan penyelenggaraan urusan-urusan tersebut.
+(2) Bahan, perkakas, alat perlengkapan kantor dan barang bergerak lainnya yang ada pada saat mulai dilaksanakan penyerahan dan dipergunakan untuk kepentingan penyelenggaraan urusan- urusan kesejahteraan buruh, kesejahteraan penganggur dan pemberian kepada penganggur yang menjadi urusan daerah, diserahkan kepada daerah untuk menjadi miliknya.
+(3) Hutang-piutang yang bersangkutan dengan urusan-urusan yang diserahkan kepada daerah, mulai pada saat dilakukan pelaksanaan penyerahan menjadi urusan dan tanggungan daerah, dengan ketentuan bahwa untuk kesulitan-kesulitan yang timbul mengenai hal itu jika dipandang perlu dapat diminta pertimbangan Menteri Perburuhan.
