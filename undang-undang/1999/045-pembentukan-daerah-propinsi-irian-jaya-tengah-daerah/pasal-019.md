@@ -1,0 +1,3 @@
+# Pasal 19
+(1) Untuk kelengkapan perangkat pemerintahan di Propinsi Irian Jaya Tengah dan Propinsi Irian Jaya Barat, masing-masing dibentuk Sekretariat Dewan Perwakilan Rakyat Daerah Propinsi, Sekretariat Propinsi, dinas-dinas Propinsi, dan lembaga teknis Propinsi, sesuai dengan peraturan perundang-undangan.
+(2) Untuk kelengkapan perangkat pemerintahan, di Kabupaten Paniai, Kabupaten Mimika, Kabupaten Puncak Jaya, dan Kota Sorong, masing-masing dibentuk Sekretariat Dewan Perwakilan Rakyat Daerah Kabupaten/Kota, Sekretariat Kabupaten/Kota, dinas-dinas Kabupaten/Kota, dan lembaga teknis Kabupaten/Kota, sesuai dengan peraturan perundang-undangan.
