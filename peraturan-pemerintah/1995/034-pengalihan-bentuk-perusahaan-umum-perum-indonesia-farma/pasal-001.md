@@ -1,0 +1,3 @@
+# Pasal 1
+(1) Perusahaan Umum (PERUM) Indonesia Farma yang didirikan dengan Peraturan Pemerintah Nomor 36 Tahun 1984 (Lembaran Negara Tahun 1984 Nomor 53) dialihkan bentuknya menjadi Perusahaan Perseroan (PERSERO) sebagaimana dimaksud dalam Undang-undang Nomor 9 Tahun 1969.
+(2) Dengan dialihkannya bentuk Perusahaan Umum (PERUM) Indonesia Farma menjadi Perusahaan Perseroan (PERSERO) sebagaimana dimaksud dalam ayat (1), Perusahaan Umum (PERUM) Indonesia Farma dinyatakan bubar pada saat pendirian Perusahaan Perseroan (PERSERO) tersebut dengan ketentuan bahwa segala hak dan kewajiban, kekayaan serta pegawai Perusahaan Umum (PERUM) Indonesia Farma yang ada pada saat pembubarannya beralih kepada Perusahaan Perseroan (PERSERO) yang bersangkutan.
