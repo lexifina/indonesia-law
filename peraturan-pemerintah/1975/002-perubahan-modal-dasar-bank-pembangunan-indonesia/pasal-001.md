@@ -1,0 +1,2 @@
+# Pasal 1
+Modal dasar Bank Pembangunan Indonesia yang berdasarkan Undang-undang Nomor 2 Pnps Tahun 1966 ditetapkan sebesar Rp.110.000.000,-(seratus sepuluh juta rupiah), ditambah dengan jumlah sebesar Rp. 49.890.000.000,- (empat puluh sembilan milyar delapan ratus sembilan puluh juta rupiah), sehingga dengan demikian modal dasar Bank Pembangunan Indonesia seluruhnya berjumlah Rp. 50.000.000.000,-(lima puluh milyar rupiah).
