@@ -1,0 +1,2 @@
+# Pasal 13
+Dengan terbentuknya Kabupaten Daerah Tingkat II Way Kanan, Kabupaten Daerah Tingkat II Lampung Timur, dan Kotamadya Daerah Tingkat II Metro, dibentuk Dewan Perwakilan Rakyat Daerah Kabupaten Daerah Tingkat II Way Kanan, Dewan Perwakilan Rakyat Daerah Kabupaten Daerah Tingkat II Lampung Timur, dan Dewan Perwakilan Rakyat Daerah Kotamadya Daerah Tingkat II Metro, sesuai dengan peraturan perundang-undangan yang berlaku.

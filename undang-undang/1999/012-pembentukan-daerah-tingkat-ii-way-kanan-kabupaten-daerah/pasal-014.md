@@ -1,0 +1,2 @@
+# Pasal 14
+Untuk kelengkapan perangkat pemerintahan di Kabupaten Daerah Tingkat II Way Kanan, Kabupaten Daerah Tingkat II Lampung Timur, dan Kotamadya Daerah Tingkat II Metro, di Wilayah/Daerah tersebut masing-masing dibentuk Sekretariat Wilayah/Daerah Tingkat II, Sekretariat Dewan Perwakilan Rakyat Daerah Kabupaten/Kotamadya Daerah Tingkat II, dinas-dinas Daerah, dan instansi lainnya sesuai dengan peraturan perundang-undangan yang berlaku.
