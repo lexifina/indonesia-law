@@ -1,0 +1,2 @@
+# Pasal 19
+Ketentuan lebih lanjut yang diperlukan sebagai pelaksanaan undang-undang ini diatur sesuai dengan peraturan perundang-undangan.
