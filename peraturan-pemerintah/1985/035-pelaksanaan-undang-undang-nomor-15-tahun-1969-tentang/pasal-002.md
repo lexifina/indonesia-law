@@ -1,0 +1,2 @@
+# Pasal 2
+Dalam penyelenggaraan Pemilihan Umum, semua pihak harus tetap berpedoman kepada Ketetapan Majelis Permusyawaratan Rakyat Republik Indonesia Nomor II/MPR/1978 tentang Pedoman Penghayatan dan Pengamalan Pancasila (Ekaprasetya Pancakarsa), Ketetapan Majelis Permusyawaratan Rakyat Republik Indonesia tentang Garis-garis Besar Haluan Negara, serta tetap memelihara persatuan dan kesatuan bangsa.

@@ -1,0 +1,2 @@
+# Pasal 120
+Setelah waktu menunjukkan pukul 14.00 waktu setempat, Ketua KPPS mengumumkan kepada yang hadir, bahwa waktu telah menunjukkan pukul 14.00 dan yang diperbolehkan memberikan suaranya hanya pemilih yang pada saat itu sudah hadir di dalam TPS menunggu gilirannya, Anggota KPPS, saksi, dan petugas lain yang namanya tercantum dalam Salinan Daftar Pemilih Tetap/Daftar Pemilih Tambahan Untuk TPS (Model AA) atau yang membawa Kutipan Daftar Pemilih Tetap/Daftar Pemilih Tambahan (Model AB).

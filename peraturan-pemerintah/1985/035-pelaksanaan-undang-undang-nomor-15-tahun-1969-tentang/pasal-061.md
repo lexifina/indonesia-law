@@ -1,0 +1,3 @@
+# Pasal 61
+(1) Seorang pemilih yang telah terdaftar dalam Daftar Pemilih Tetap/Daftar Pemilih Tambahan sebagaimana dimaksud dalam Pasal 48 ayat (2) dan Pasal 50, apabila ternyata tidak lagi memenuhi syarat-syarat sebagaimana dimaksud dalam Pasal 10 ayat (2) Undang-undang tidak dapat menggunakan hak memilihnya.
+(2) Bagi seorang pemilih yang telah terdaftar dalam Daftar Pemilih Tetap /Daftar Pemilih Tambahan yang tidak dapat menggunakan hak memilihnya sebagaimana dimaksud dalam ayat (1), diperlukan keterangan dari pihak/instansi yang berwenang, dan bagi yang sedang terganggu jiwa/ingatannya didasarkan pada kenyataan keadaan orang yang bersangkutan pada waktu pemungutan suara dilaksanakan.
