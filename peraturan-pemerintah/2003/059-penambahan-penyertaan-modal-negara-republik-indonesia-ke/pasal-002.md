@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penambahan penyertaan modal sebagaimana dimaksud dalam Pasal 1 berupa 6 (enam) unit kapal penyeberangan dan prasarana Pelabuhan Penyeberangan Ujung-Surabaya, Pelabuhan Penyeberangan Kamal-Madura, Pelabuhan Penyeberangan Ketapang, Pelabuhan Penyeberangan Gilimanuk serta Pelabuhan Penyeberangan Padangbai.
+(2) Nilai penambahan penyertaan modal Negara sebagaimana dimaksud dalam ayat (1) sebesar Rp139.391.984.075,00 (seratus tiga puluh sembilan miliar tiga ratus sembilan puluh satu juta sembilan ratus delapan puluh empat ribu tujuh puluh lima rupiah), dengan rincian sebagaimana dimaksud dalam Lampiran Peraturan Pemerintah ini.
