@@ -1,0 +1,3 @@
+# Pasal 8
+(1) Potongan film hasil penyensoran tidak dapat diminta kembali oleh pemiliknya.
+(2) Film impor yang ditolak secara utuh dikembalikan ke negara asalnya dalam waktu paling lama 2 (dua) bulan. Bagian…
