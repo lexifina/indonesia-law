@@ -1,0 +1,13 @@
+# Pembukaan
+Menimbang: a. bahwa dengan memperhatikan belum siapnya perangkat daerah, terbatasnya fasilitas pendukung, tidak tersedianya pembiayaan yang memadai, belum dibentuknya pengadilan tinggi dan pengadilan negeri pada beberapa kabupaten baru, serta situasi keamanan daerah yang tidak memungkinkan, maka pemilihan umum lokal untuk pengisian keanggotaan Dewan Perwakilan Rakyat Daerah di Propinsi Irian Jaya Tengah, Propinsi Irian Jaya Barat, Kabupaten Paniai, Kabupaten Mimika, Kabupaten Puncak Jaya, dan Kota Sorong sebagaimana diatur dalam Pasal 20 Undang-undang Nomor 45 Tahun 1999 tentang Pembentukan Propinsi Irian Jaya Tengah, Propinsi Irian Jaya Barat, Kabupaten Paniai, Kabupaten Mimika, Kabupaten Puncak Jaya, dan Kota Sorong, tidak dapat dilaksanakan;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a, perlu diubah Undang-undang Nomor 45 Tahun 1999 tentang Pembentukan Propinsi Irian Jaya Tengah, Propinsi Irian Jaya Barat, Kabupaten Paniai, Kabupaten Mimika, Kabupaten Puncak Jaya, dan Kota Sorong dengan Undang-undang;
+Mengingat: 1. Pasal 5 ayat (1), Pasal 18, dan Pasal 20 ayat (2) Undang-Undang Dasar 1945 sebagaimana telah diubah dengan Perubahan Pertama Tahun 1999;
+2. Ketetapan Majelis Permusyawaratan Rakyat Nomor IV/MPR/ 1999 tentang Garis-Garis Besar Haluan Negara Tahun 1999-2004;
+3. Undang-undang Nomor 12 Tahun 1969 tentang Pembentukan Propinsi Daerah Otonom Irian Barat dan Kabupaten-Kabupaten Otonom di Propinsi Irian Barat (Lembaran Negara Tahun 1969 Nomor 47, Tambahan Lembaran Negara Nomor 2907);
+4. Undang-undang Nomor 3 Tahun 1999 tentang Pemilihan Umum (Lembaran Negara Tahun 1999 Nomor 23, Tambahan Lembaran Negara Nomor 3810);
+5. Undang-undang Nomor 4 Tahun 1999 tentang Susunan dan Kedudukan Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, dan Dewan Perwakilan Rakyat Daerah (Lembaran Negara Tahun 1999 Nomor 24, Tambahan Lembaran Negara Nomor 3811);
+6. Undang-undang Nomor 22 Tahun 1999 tentang Pemerintahan Daerah (Lembaran Negara Tahun 1999 Nomor 60, Tambahan Lembaran Negara Nomor 3839);
+7. Undang-undang Nomor 45 Tahun 1999 tentang Pembentukan Propinsi Irian Jaya Tengah, Propinsi Irian Jaya Barat, Kabupaten Paniai, Kabupaten Mimika, Kabupaten Puncak Jaya, dan Kota Sorong (Lembaran Negara Tahun 1999 Nomor 173, Tambahan Lembaran Negara Nomor 3894);
+Dengan persetujuan DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA
+MEMUTUSKAN:
+Menetapkan: UNDANG-UNDANG TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 45 TAHUN 1999 TENTANG PEMBENTUKAN PROPINSI IRIAN JAYA TENGAH, PROPINSI IRIAN JAYA BARAT, KABUPATEN PANIAI, KABUPATEN MIMIKA, KABUPATEN PUNCAK JAYA, DAN KOTA SORONG.
