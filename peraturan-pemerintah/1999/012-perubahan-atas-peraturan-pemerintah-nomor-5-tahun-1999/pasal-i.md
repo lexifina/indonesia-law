@@ -1,0 +1,8 @@
+# Pasal I
+Mengubah ketentuan Pasal 7, 8 dan Pasal 9 Peraturan Pemerintah Nomor 5 Tahun 1999 tentang Pegawai Negeri Sipil Yang Menjadi Anggota Partai Politik, sehingga seluruhnya berbunyi sebagai berikut: "Pasal 7
+(1) Pegawai Negeri Sipil yang telah menjadi anggota dan atau pengurus partai politik pada saat Peraturan Pemerintah ini ditetapkan, maka keanggotaan dan atau kepengurusan yang bersangkutan hapus secara otomatis.
+(2) Pegawai Negeri Sipil sebagaimana dimaksud dalam ayat (1), apabila tetap menjadi anggota dan atau pengurus partai politik, selambat-lambatnya dalam waktu 3 (tiga) bulan setelah berlakunya Peraturan Pemerintah ini harus mengajukan permohonan melalui atasan langsung dan apabila diizinkan maka yang bersangkutan melepaskan jabatan negeri.
+(3) Bagi Pegawai Negeri Sipil sebagaimana dimaksud dalam ayat (2) yang melepaskan jabatan negeri berlaku ketentuan Pasal 8.
+(4) Bagi Pegawai Negeri Sipil sebagaimana dimaksud dalam ayat (1) yang tetap menjadi anggota dan atau pengurus partai politik, apabila dalam tenggang waktu sebagaimana tersebut dalam ayat (2) tidak mengajukan permohonan melalui atasan langsung diberhentikan tidak dengan hormat. Pasal 8 Pegawai Negeri Sipil yang menjadi anggota dan atau pengurus partai politik diberhentikan dari jabatan negeri dan diberikan uang tunggu sebesar gaji pokok terakhir selama satu tahun. Pasal 9
+(1) Pegawai Negeri Sipil yang telah diberhentikan dari jabatan negeri karena keanggotaan dan atau kepengurusannya dalam partai politik, dapat diaktifkan kembali dalam jabatan negeri apabila ia melepaskan keanggotaan dan atau kepengurusannya.
+(2) Pengaktifan kembali sebagaimana dimaksud dalam ayat (1) hanya dapat dilakukan sebelum jangka waktu 1 (satu) tahun sebagaimana ditentukan dalam Pasal 8 berakhir.
