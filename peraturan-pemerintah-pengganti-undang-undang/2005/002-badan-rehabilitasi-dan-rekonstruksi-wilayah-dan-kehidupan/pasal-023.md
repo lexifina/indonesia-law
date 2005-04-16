@@ -1,0 +1,2 @@
+# Pasal 23
+Undang-Undang Nomor 31 Tahun 1999 tentang Pemberantasan Tindak Pidana Korupsi sebagaimana telah diubah dengan Undang-Undang Nomor 20 Tahun 2001 tentang Perubahan Atas Undang-Undang Nomor 31 Tahun 1999 tentang Pemberantasan Tindak Pidana Korupsi dan ketentuan pidana lainnya berlaku terhadap setiap tindak pidana yang terjadi dalam pelaksanaan Peraturan Pemerintah Pengganti Undang-undang ini.
