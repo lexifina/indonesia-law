@@ -1,0 +1,3 @@
+# Pasal 10
+(1) Deputi Kepala Rumah Tangga Kepresidenan Bidang Kerumahtanggan dan Pengelolaan Istana mempunyai tugas membantu Kepala Rumah Tangga Kepresidenan dalam menyelenggarakan pelayanan kerumahtanggaan Presiden dan atau atau istri/suami Presiden, Tamu Negara, dan pengelolaan istana serta kegiatan penting lainnya di lingkungan Rumah Tangga Kepresidenan.
+(2) Deputi Kepala Rumah Tangga Kepresidenan Bidang Protokol, Pers, dan Media mempunyai tugas membantu Kepala Rumah Tangga Kepresidenan dalam menyelenggarakan urusan keprotokolan, pers, dokumentasi, media, dan informasi kegiatan yang dilakukan oleh Presiden dan atau istri/suami Presiden.
