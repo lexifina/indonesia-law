@@ -1,0 +1,4 @@
+# Pasal 19
+(1) Sekretariat Militer dipimpin oleh Sekretaris Militer, berada di bawah dan bertanggung jawab kepada Presiden dan secara administratif dikoordinasikan oleh Menteri Sekretaris Negara.
+(2) Sekretariat Militer mempunyai tugas menyelenggarakan pemberian dukungan teknis dan administrasi kepada Presiden dalam melaksanakan kekuasaan tertinggi atas Angkatan Darat, Angkatan Laut, dan Angkatan Udara, pelayanan teknis dan administrasi pengangkatan atau pemberhentian dalam jabatan serta kepangkatan perwira Angkatan Darat, Angkatan Laut, Angkatan Udara, dan Kepolisian Negara Republik Indonesia serta mengkoordinasikan penyelenggaraan pengamanan Presiden dan Wakil Presiden beserta keluarga, termasuk tamu negara setingkat Kepala Negara/Kepala Pemerintahan negara asing.
+(3) Sekretaris Militer karena jabatannya melaksanakan tugas sebagai Sekretaris Jenderal Dewan Tanda-Tanda Kehormatan Republik Indonesia.

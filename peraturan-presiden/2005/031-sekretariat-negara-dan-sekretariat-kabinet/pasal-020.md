@@ -1,0 +1,9 @@
+# Pasal 20
+Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 19 ayat (2), dan (3), Sekretariat Militer menyelenggarakan fungsi:
+a. pemberian dukungan teknis dan administrasi pelaksanaan tugas Presiden sebagai pemegang kekuasaan tertinggi atas Angkatan Darat, Angkatan Laut, dan Angkatan Udara;
+b. pemberian dukungan teknis dan administrasi pengkoordinasian penyelenggaraan pengamanan dalam rangka pengamanan fisik dan non fisik bagi Presiden dan Wakil Presiden beserta keluarga, termasuk tamu negara setingkat Kepala Negara/Kepala Pemerintahan negara asing;
+c. pelayanan teknis dan administrasi pembinaan personil Angkatan Darat, Angkatan Laut, Angkatan Udara, dan Kepolisian Negara Republik Indonesia yang berkaitan dengan pengangkatan atau pemberhentian dalam jabatan serta kepangkatan perwira Angkatan Darat, Angkatan Laut, Angkatan Udara, dan Kepolisian Negara Republik Indonesia serta pengangkatan atau pemberhentian dari dinas keprajuritan yang wewenang penetapannya berada pada Presiden;
+d. pelaksanaan urusan administrasi penganugerahan gelar pahlawan serta pelaksanaan kegiatan teknis dan administrasi penganugerahan tanda kehormatan yang wewenang penetapannya berada pada Presiden;
+e. pelaksanaan koordinasi dengan instansi terkait mengenai penganugerahan tanda kehormatan secara imbal balik antara Pemerintah Republik Indonesia dengan Pemerintah Negara Asing;
+f. pembinaan administrasi dan pemberian petunjuk teknis di bidang pengamanan kepada Ajudan Presiden dan Ajudan Wakil Presiden, Ajudan isteri/suami Presiden dan Ajudan Isteri/suami Wakil Presiden dan Ajudan Tamu Negara Asing, serta Dokter Pribadi Presiden dan Dokter Pribadi Wakil Presiden;
+g. penyelenggaraan penyusunan perencanaan program dan anggaran, evaluasi dan pengawasan, administrasi keuangan, administrasi kepegawaian, dan administrasi urusan dalam di lingkungan Sekretariat Militer.

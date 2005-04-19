@@ -1,0 +1,3 @@
+# Pasal 23
+(1) Sekretariat Kabinet mempunyai tugas memberikan dukungan teknis dan administrasi, serta analisis kepada Presiden dan Wakil Presiden dalam menyelenggarakan kekuasaan pemerintahan, pemantauan dan evaluasi pelaksanaan kebijakan dan program pemerintah, penyiapan rancangan Peraturan Presiden, Keputusan Presiden, dan Instruksi Presiden, penyiapan penyelenggaraan sidang kabinet serta pengangkatan dan pemberhentian dalam jabatan pemerintahan dan kepangkatan pegawai negeri sipil yang kewenangannya berada di tangan Presiden dan pegawai negeri sipil di lingkungan Sekretariat Kabinet.
+(2) Dalam melaksanakan tugasnya, Sekretaris Kabinet mendapatkan petunjuk dari Presiden dan Wakil Presiden
