@@ -1,0 +1,6 @@
+# Pembukaan
+Menimbang: bahwa dalam rangka melaksanakan Pasal 19 Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2005 tentang Badan Rehabilitasi dan Rekonstruksi Wilayah dan Kehidupan Masyarakat Provinsi Nanggroe Aceh Darussalam dan Kepulauan Nias Provinsi Sumatera Utara, dipandang perlu menetapkan Peraturan Presiden tentang Susunan Organisasi dan Tata Kerja serta Hak Keuangan Badan Rehabilitasi dan Rekonstruksi Wilayah dan Kehidupan Masyarakat Provinsi Nanggroe Aceh Darussalam dan Kepulauan Nias Provinsi Sumatera Utara;
+Mengingat: 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2005 tentang Badan Rehabilitasi dan Rekonstruksi Wilayah dan Kehidupan Masyarakat Provinsi Nanggroe Aceh Darussalam dan Kepulauan Nias Provinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 35, Tambahan Lembaran Negara Republik Indonesia Nomor 4492);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG SUSUNAN ORGANISASI DAN TATA KERJA SERTA HAK KEUANGAN BADAN REHABILITASI DAN REKONSTRUKSI WILAYAH DAN KEHIDUPAN MASYARAKAT PROVINSI NANGGROE ACEH DARUSSALAM DAN KEPULAUAN NIAS PROVINSI SUMATERA UTARA. BAB I SUSUNAN ORGANISASI Bagian Pertama Umum
