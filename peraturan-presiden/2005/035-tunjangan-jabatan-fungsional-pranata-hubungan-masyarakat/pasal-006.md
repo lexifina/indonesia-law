@@ -1,0 +1,2 @@
+# Pasal 6
+Dengan berlakunya Peraturan Presiden ini, maka ketentuan yang mengatur mengenai Tunjangan Jabatan Fungsional Juru Penerang sebagaimana dimaksud dalam Keputusan Presiden Nomor 31 Tahun 1993 tentang Tunjangan Penilai Pajak Bumi dan Bangunan, Pemeriksa Bea dan Cukai, Pengawas Ketenagakerjaan, Pengamat Meteorologi dan Geofisika, Penyuluh Kehutanan, Juru Penerang, Pekerja Sosial, dan Pengawas Keuangan dan Pembangunan, dinyatakan tidak berlaku.
