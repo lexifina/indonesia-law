@@ -1,0 +1,11 @@
+# Penutup
+Ditetapkan di Jakarta pada tanggal 29 April 2005
+PRESIDEN REPUBLIK INDONESIA,
+ttd.
+Dr. H. SUSILO BAMBANG
+YUDHOYONO
+Salinan sesuai dengan aslinya
+Deputi Sekretaris Kabinet
+Bidang Hukum dan
+Perundang-undangan,
+Lambock V. Nahattands
