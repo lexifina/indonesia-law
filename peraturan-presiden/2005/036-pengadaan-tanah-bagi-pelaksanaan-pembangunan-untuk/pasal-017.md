@@ -1,0 +1,4 @@
+# Pasal 17
+(1) Pemegang hak atas tanah yang tidak menerima keputusan panitia pengadaan tanah dapat mengajukan keberatan kepada Bupati/Walikota atau Gubernur atau Menteri Dalam Negeri sesuai kewenangan disertai dengan penjelasan mengenai sebab-sebab dan alasan keberatan tersebut.
+(2) Bupati/Walikota atau Gubernur atau Menteri Dalam Negeri sesuai kewenangan mengupayakan penyelesaian mengenai bentuk dan besarnya ganti rugi tersebut dengan mempertimbangkan pendapat dan keinginan dari pemegang hak atas tanah atau kuasanya.
+(3) Setelah mendengar dan mempelajari pendapat dan keinginan pemegang hak atas tanah serta pertimbangan panitia pengadaan tanah, Bupati/Walikota atau Gubernur atau Menteri Dalam Negeri sesuai kewenangan mengeluarkan keputusan yang dapat mengukuhkan atau mengubah keputusan panitia pengadaan tanah mengenai bentuk dan/atau besarnya ganti rugi yang akan diberikan.
