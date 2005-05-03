@@ -1,0 +1,5 @@
+# Pasal 9
+(1) Musyawarah dilakukan secara langsung antara pemegang hak atas tanah, bangunan, tanaman, dan benda-benda lain yang berkaitan dengan tanah bersama panitia pengadaan tanah, dan instansi Pemerintah atau pemerintah daerah yang memerlukan tanah.
+(2) Dalam hal jumlah pemegang hak atas tanah tidak memungkinkan terselenggaranya musyawarah secara efektif, maka musyawarah sebagaimana dimaksud pada ayat (1) dilaksanakan oleh panitia pengadaan tanah dan instansi Pemerintah atau pemerintah daerah yang memerlukan tanah dengan wakil-wakil yang ditunjuk di antara dan oleh para pemegang hak atas tanah, yang sekaligus bertindak selaku kuasa mereka.
+(3) Penunjukan wakil atau kuasa dari para pemegang hak sebagaimana dimaksud pada ayat (2) harus dilakukan secara tertulis, bermaterai cukup yang diketahui oleh Kepala Desa/Lurah atau surat penunjukan/kuasa yang dibuat di hadapan pejabat yang berwenang.
+(4) Musyawarah sebagaimana dimaksud pada ayat (1) dan ayat (2) dipimpin oleh ketua panitia pengadaan tanah.

@@ -1,0 +1,4 @@
+# Pasal 10
+(1) Dalam hal kegiatan pembangunan untuk kepentingan umum yang tidak dapat dialihkan atau dipindahkan secara teknis tata ruang ke tempat atau lokasi lain, maka musyawarah dilakukan dalam jangka waktu paling lama 90 hari kalender terhitung sejak tanggal undangan pertama.
+(2) Apabila setelah diadakan musyawarah sebagaimana dimaksud pada ayat (1) tidak tercapai kesepakatan, panitia pengadaan tanah menetapkan bentuk dan besarnya ganti rugi sebagaimana dimaksud dalam Pasal 13 dan menitipkan ganti rugi uang kepada pengadilan negeri yang wilayah hukumnya meliputi lokasi tanah yang bersangkutan.
+(3) Apabila terjadi sengketa kepemilikan setelah penetapan ganti rugi sebagaimana dimaksud pada ayat (2), maka panitia menitipkan uang ganti rugi kepada pengadilan negeri yang wilayah hukumnya meliputi lokasi tanah yang bersangkutan.

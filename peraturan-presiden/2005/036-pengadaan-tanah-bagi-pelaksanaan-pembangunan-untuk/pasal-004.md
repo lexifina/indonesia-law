@@ -1,0 +1,4 @@
+# Pasal 4
+(1) Pengadaan dan rencana pemenuhan kebutuhan tanah yang diperlukan bagi pelaksanaan pembangunan untuk kepentingan umum hanya dapat dilakukan apabila berdasarkan pada Rencana Tata Ruang Wilayah yang telah ditetapkan lebih dahulu.
+(2) Bagi daerah yang belum menetapkan Rencana Tata Ruang Wilayah, pengadaan tanah sebagaimana dimaksud pada ayat (1) dilakukan berdasarkan perencanaan ruang wilayah atau kota yang telah ada.
+(3) Apabila tanah telah ditetapkan sebagai lokasi pelaksanaan pembangunan untuk kepentingan umum berdasarkan surat keputusan penetapan lokasi yang ditetapkan oleh Bupati/ Walikota atau Gubernur, maka bagi siapa yang ingin melakukan pembelian tanah di atas tanah tersebut, terlebih dahulu harus mendapat persetujuan tertulis dari Bupati/ Walikota atau Gubernur sesuai dengan kewenangannya.
