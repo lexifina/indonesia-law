@@ -1,0 +1,5 @@
+# Pasal 26
+(1) Standar kompetensi lulusan pada jenjang pendidikan dasar bertujuan untuk meletakkan dasar kecerdasan, pengetahuan, kepribadian, ahklak mulia, serta keterampilan untuk hidup mandiri dan mengikuti pendidikan lebih lanjut.
+(2) Standar kompetensi lulusan pada satuan pendidikan menengah umum bertujuan untuk meningkatkan kecerdasan, pengetahuan, kepribadian, ahklak mulia, serta keterampilan untuk hidup mandiri dan mengikuti pendidikan lebih lanjut.
+(3) Standar kompetensi lulusan pada satuan pendidikan menengah kejuruan bertujuan untuk meningkatkan kecerdasan, pengetahuan, kepribadian, ahklak mulia, serta keterampilan untuk hidup mandiri dan mengikuti pendidikan lebih lanjut sesuai dengan kejuruannya.
+(4) Standar kompetensi lulusan pada jenjang pendidikan tinggi bertujuan untuk mempersiapkan peserta didik menjadi anggota masyarakat yang berakhlak mulia, memiliki pengetahuan, keterampilan, kemandirian, dan sikap untuk menemukan, mengembangkan, serta menerapkan ilmu, teknologi, dan seni, yang bermanfaat bagi kemanusiaan.

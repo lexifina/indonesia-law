@@ -1,0 +1,3 @@
+# Pasal 49
+(1) Pengelolaan satuan pendidikan pada jenjang pendidikan dasar dan menengah menerapkan manajemen berbasis sekolah yang ditunjukkan dengan kemandirian, kemitraan, partisipasi, keterbukaan, dan akuntabilitas
+(2) Pengelolaan satuan pendidikan pada jenjang pendidikan tinggi menerapkan otonomi perguruan tinggi yang dalam batas-batas yang diatur dalam ketentuan perundang-undangan yang berlaku memberikan kebebasan dan mendorong kemandirian dalam pengelolaan akademik, operasional, personalia, keuangan, dan area fungsional kepengelolaan lainnya yang diatur oleh masing-masing perguruan tinggi.

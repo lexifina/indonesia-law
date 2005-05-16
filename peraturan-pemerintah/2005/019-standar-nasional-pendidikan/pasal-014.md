@@ -1,0 +1,4 @@
+# Pasal 14
+(1) Kurikulum untuk SMP/MTs/SMPLB atau bentuk lain yang sederajat dan kurikulum untuk SMA/MA/SMALB atau bentuk lain yang sederajat dapat memasukkan pendidikan berbasis keunggulan lokal.
+(2) Pendidikan berbasis keunggulan lokal sebagaimana dimaksud pada ayat (1) dapat merupakan bagian dari pendidikan kelompok mata pelajaran agama dan akhlak mulia, pendidikan kelompok mata pelajaran kewarganegaraan dan kepribadian, pendidikan kelompok mata pelajaran ilmu pengetahuan dan teknologi, pendidikan kelompok mata pelajaran estetika, atau kelompok mata pelajaran pendidikan jasmani, olah raga, dan kesehatan.
+(3) Pendidikan berbasis keunggulan lokal sebagaimana dimaksud pada ayat (1) dan (2) dapat diperoleh peserta didik dari satuan pendidikan yang bersangkutan atau dari satuan pendidikan nonformal yang sudah memperoleh akreditasi.
