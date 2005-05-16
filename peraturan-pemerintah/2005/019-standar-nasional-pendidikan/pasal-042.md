@@ -1,0 +1,3 @@
+# Pasal 42
+(1) Setiap satuan pendidikan wajib memiliki sarana yang meliputi perabot, peralatan pendidikan, media pendidikan, buku dan sumber belajar lainnya, bahan habis pakai, serta perlengkapan lain yang diperlukan untuk menunjang proses pembelajaran yang teratur dan berkelanjutan.
+(2) Setiap satuan pendidikan wajib memiliki prasarana yang meliputi lahan, ruang kelas, ruang pimpinan satuan pendidikan, ruang pendidik, ruang tata usaha, ruang perpustakaan, ruang laboratorium, ruang bengkel kerja, ruang unit produksi, ruang kantin, instalasi daya dan jasa, tempat berolahraga, tempat beribadah, tempat bermain, tempat berkreasi, dan ruang/tempat lain yang diperlukan untuk menunjang proses pembelajaran yang teratur dan berkelanjutan.

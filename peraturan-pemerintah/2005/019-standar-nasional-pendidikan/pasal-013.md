@@ -1,0 +1,5 @@
+# Pasal 13
+(1) Kurikulum untuk SMP/MTs/SMPLB atau bentuk lain yang sederajat, SMA/MA/SMALB atau bentuk lain yang sederajat, SMK/MAK atau bentuk lain yang sederajat dapat memasukkan pendidikan kecakapan hidup.
+(2) Pendidikan kecakapan hidup sebagaimana dimaksud pada ayat (1) mencakup kecakapan pribadi, kecakapan sosial, kecakapan akademik, dan kecakapan vokasional.
+(3) Pendidikan kecakapan hidup sebagaimana dimaksud pada ayat (1) dan (2) dapat merupakan bagian dari pendidikan kelompok mata pelajaran agama dan akhlak mulia, pendidikan kelompok mata pelajaran kewarganegaraan dan kepribadian, pendidikan kelompok mata pelajaran ilmu pengetahuan dan teknologi, kelompok mata pelajaran pendidikan estetika, atau kelompok mata pelajaran pendidikan jasmani, olah raga, dan kesehatan.
+(4) Pendidikan kecakapan hidup sebagaimana dimaksud pada ayat (1), (2), dan (3) dapat diperoleh peserta didik dari satuan pendidikan yang bersangkutan atau dari satuan pendidikan nonformal yang sudah memperoleh akreditasi.
