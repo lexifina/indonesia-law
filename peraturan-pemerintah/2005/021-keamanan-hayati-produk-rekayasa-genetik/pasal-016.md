@@ -1,0 +1,6 @@
+# Pasal 16
+(1) Terhadap hasil evaluasi dan kajian teknis yang disampaikan kepada KKH sebagaimana dimaksud dalam Pasal 15 ayat (5), maka BKKH selaku perangkat KKH paling lambat dalam jangka waktu 15 (lima belas) hari mengumumkan penerimaan permohonan, proses dan ringkasan hasil pengkajian di tempat yang dapat diakses oleh masyarakat selama 60 (enam puluh) hari untuk memberikan kesempatan kepada masyarakat menyampaikan tanggapan.
+(2) Informasi yang dapat disampaikan sebagaimana dimaksud pada ayat (1) tidak termasuk informasi yang bersifat komersial yang berkaitan dengan Hak Kekayaan Intelektual (HKI) dan tidak berkaitan dengan keamanan hayati.
+(3) Apabila dalam jangka waktu pengumuman sebagaimana dimaksud pada ayat (1) masyarakat tidak memberikan tanggapan, maka masyarakat dianggap tidak berkeberatan atas usul rekomendasi dari KKH.
+(4) Setelah berakhirnya jangka waktu pengumuman kepada publik sebagaimana dimaksud pada ayat (1), BKKH menyampaikan laporan tanggapan masyarakat kepada KKH dalam jangka waktu paling lambat 7 (tujuh) hari.
+(5) KKH menyampaikan rekomendasi keamanan lingkungan kepada Menteri, rekomendasi keamanan pangan dan/atau keamanan pakan kepada Menteri yang berwenang atau Kepala LPND yang berwenang dalam jangka waktu paling lambat 14 (empat belas) hari sejak diterimanya laporan dari BKKH.
