@@ -1,0 +1,2 @@
+# Pasal 19
+Ketentuan mengenai pembentukan, susunan organisasi, rincian fugas, tata keqa unit keg'a, dan penetapan prosedur pengelolaan dan alih teknologi kekayaan intelektual serta hasil kegiatan penelitian dan pengembangan sebagaimana dimaksud dalam Pasal 16, Pasal 17, dan Pasal 18, diatur lebih lanjut oleh Pimpinan perguruan tinggi dan lembaga litbang sesuai dengan ketentuan peraturan perundang-undangan.
