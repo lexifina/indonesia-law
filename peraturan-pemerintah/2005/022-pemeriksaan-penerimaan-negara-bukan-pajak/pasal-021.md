@@ -1,0 +1,2 @@
+# Pasal 21
+dugaan tindak pidana(1) Dalam hal Pemeriksa menemukan adanya Pemeriksa dalam pemeriksaan terhadap Wajib Bayar, merekomendasikan kepada Pimpinan Instansi Pemerintah yafig meminta pemeriksaan untuk menindaklanjuti sesuai dengan peraturan perundang-undangan yang berlaku. pidana (2) Dalam hal Pemeriksa menemukan adanya dugaan tindak dalam pemeriksaan terhadap Instansi Pemerintah, Pemeriksa merekomendasikan kepada Menteri untuk menindaklanjuti sesuai dengan peraturan perundan g-undangan yang berlaku.
