@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Amendment to the Basel Convention on the Control of Transboundary Movements of Hazardous Wastes and Their Disposal (Amendemen atas Konvensi Basel tentang Pengawasan Perpindahan Lintas Batas Limbah Berbahaya dan Pembuangannya), yang merupakan hasil Sidang Ketiga Konferensi Para Pihak Konvensi Basel di Jenewa pada Tahun 1995, yang naskah aslinya dalam bahasa Inggris dan terjemahannya dalam bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
