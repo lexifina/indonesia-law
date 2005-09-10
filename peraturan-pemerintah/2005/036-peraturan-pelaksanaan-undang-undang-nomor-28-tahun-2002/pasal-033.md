@@ -1,0 +1,6 @@
+# Pasal 33
+(1) Setiap bangunan gedung, strukturnya harus direncanakan kuat/kokoh, dan stabil dalam memikul beban/kombinasi beban dan memenuhi persyaratan kelayanan (serviceability) selama umur layanan yang direncanakan dengan mempertimbangkan fungsi bangunan gedung, lokasi, keawetan, dan kemungkinan pelaksanaan konstruksinya.
+(2) Kemampuan memikul beban diperhitungkan terhadap pengaruh-pengaruh aksi sebagai akibat dari beban-beban yang mungkin bekerja selama umur layanan struktur, baik beban muatan tetap maupun beban muatan sementara yang timbul akibat gempa dan angin.
+(3) Dalam perencanaan struktur bangunan gedung terhadap pengaruh gempa, semua unsur struktur bangunan gedung, baik bagian dari sub struktur maupun struktur gedung, harus diperhitungkan memikul pengaruh gempa rencana sesuai dengan zona gempanya.
+(4) Struktur bangunan gedung harus direncanakan secara daktail sehingga pada kondisi pembebanan maksimum yang direncanakan, apabila terjadi keruntuhan kondisi strukturnya masih dapat memungkinkan pengguna bangunan gedung menyelamatkan diri.
+(5) Ketentuan lebih lanjut mengenai pembebanan, ketahanan terhadap gempa bumi dan/atau angin, dan perhitungan strukturnya mengikuti pedoman dan standar teknis yang berlaku.

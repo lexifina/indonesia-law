@@ -1,0 +1,6 @@
+# Pasal 85
+(1) Penetapan bangunan gedung dan lingkungannya sebagaimana dimaksud dalam Pasal 84 berdasarkan klasifikasi tingkat perlindungan dan pelestarian bangunan gedung dan lingkungannya sesuai dengan nilai sejarah, ilmu pengetahuan, dan kebudayaan termasuk nilai arsitektur dan teknologi.
+(2) Klasifikasi bangunan gedung dan lingkungannya sebagaimana dimaksud pada ayat (1) terdiri atas klasifikasi utama, madya dan pratama.
+(3) Klasifikasi utama sebagaimana dimaksud pada ayat (2) diperuntukkan bagi bangunan gedung dan lingkungannya yang secara fisik bentuk aslinya sama sekali tidak boleh diubah.
+(4) Klasifikasi madya sebagaimana dimaksud pada ayat (2) diperuntukkan bagi bangunan gedung dan lingkungannya yang secara fisik bentuk asli eksteriornya sama sekali tidak boleh diubah, namun tata ruang-dalamnya dapat diubah sebagian dengan tidak mengurangi nilai-nilai perlindungan dan pelestariannya.
+(5) Klasifikasi pratama sebagaimana dimaksud pada ayat (2) diperuntukkan bagi bangunan gedung dan lingkungannya yang secara fisik bentuk aslinya dapat diubah sebagian dengan tidak mengurangi nilai-nilai perlindungan dan pelestariannya serta dengan tidak menghilangkan bagian utama bangunan gedung tersebut.

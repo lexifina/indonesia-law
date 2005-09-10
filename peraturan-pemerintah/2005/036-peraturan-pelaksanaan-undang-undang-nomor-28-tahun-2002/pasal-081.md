@@ -1,0 +1,5 @@
+# Pasal 81
+(1) Perpanjangan sertifikat laik fungsi bangunan gedung pada masa pemanfaatan diterbitkan oleh pemerintah daerah dalam jangka waktu 20 (dua puluh) tahun untuk rumah tinggal tunggal dan rumah tinggal deret, dan dalam jangka waktu 5 (lima) tahun untuk bangunan gedung lainnya, berdasarkan hasil pemeriksaan kelaikan fungsi bangunan gedung terhadap pemenuhan persyaratan teknis dan fungsi bangunan gedung sesuai dengan izin mendirikan bangunan gedung.
+(2) Pemilik dan/atau pengguna bangunan gedung wajib mengajukan permohonan perpanjangan sertifikat laik fungsi kepada pemerintah daerah paling lambat 60 (enam puluh) hari kalender sebelum masa berlaku sertifikat laik fungsi berakhir.
+(3) Sertifikat laik fungsi bangunan gedung diberikan atas dasar permintaan pemilik untuk seluruh atau sebagian bangunan gedung sesuai dengan hasil pemeriksaan kelaikan fungsi bangunan gedung.
+(4) Pemeriksaan kelaikan fungsi bangunan gedung sebagaimana dimaksud pada ayat (1) dilakukan oleh penyedia jasa pengkajian teknis bangunan gedung, kecuali untuk rumah tinggal tunggal dan rumah tinggal deret oleh pemerintah daerah.
