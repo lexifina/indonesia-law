@@ -1,0 +1,3 @@
+# Pasal 13
+(1) Dengan berlakunya Peraturan Presiden ini, segala kegiatan penanggulangan kemiskinan yang menjadi tugas Komite Penanggulangan Kemiskinan yang dibentuk berdasarkan Keputusan Presiden Nomor 124 Tahun 2001 tentang Komite Penanggulangan Kemiskinan sebagaimana telah beberapa kali diubah terakhir dengan Keputusan Presiden Nomor 34 Tahun 2002, dilanjutkan oleh Tim Koordinasi Penanggulangan Kemiskinan yang dibentuk berdasarkan Peraturan Presiden ini.
+(2) Dengan berlakunya Peraturan Presiden ini, maka Keputusan Presiden Nomor 124 Tahun 2001 tentang Komite Penanggulangan Kemiskinan sebagaimana telah beberapa kali diubah terakhir dengan Keputusan Presiden Nomor 34 Tahun 2002, dinyatakan tidak berlaku.
