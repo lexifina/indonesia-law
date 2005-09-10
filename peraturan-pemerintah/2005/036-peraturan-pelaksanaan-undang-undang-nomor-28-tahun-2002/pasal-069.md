@@ -1,0 +1,8 @@
+# Pasal 69
+(1) Kegiatan pelaksanaan konstruksi bangunan gedung meliputi pemeriksaan dokumen pelaksanaan, persiapan lapangan, kegiatan konstruksi, pemeriksaan akhir pekerjaan konstruksi dan penyerahan hasil akhir pekerjaan.
+(2) Pemeriksaan dokumen pelaksanaan sebagaimana dimaksud pada ayat (1) meliputi pemeriksaan kelengkapan, kebenaran, dan keterlaksanaan konstruksi (constructability) dari semua dokumen pelaksanaan pekerjaan.
+(3) Persiapan lapangan sebagaimana dimaksud pada ayat (1) meliputi penyusunan program pelaksanaan, mobilisasi sumber daya, dan penyiapan fisik lapangan.
+(4) Kegiatan konstruksi sebagaimana dimaksud pada ayat (1) meliputi pelaksanaan pekerjaan konstruksi fisik di lapangan, pembuatan laporan kemajuan pekerjaan, penyusunan gambar kerja pelaksanaan (shop drawings) dan gambar pelaksanaan pekerjaan sesuai dengan yang dilaksanakan (as built drawings), serta kegiatan masa pemeliharaan konstruksi.
+(5) Pelaksanaan konstruksi bangunan gedung sebagaimana dimaksud pada ayat (1) harus menerapkan prinsip-prinsip keselamatan dan kesehatan kerja (K3).
+(6) Kegiatan pemeriksaan akhir pekerjaan konstruksi sebagaimana dimaksud pada ayat (1) meliputi pemeriksaan hasil akhir pekerjaan konstruksi bangunan gedung terhadap kesesuaian dengan dokumen pelaksanaan.
+(7) Hasil akhir pekerjaan pelaksanaan konstruksi berwujud bangunan gedung yang laik fungsi termasuk prasarana dan sarananya yang dilengkapi dengan dokumen pelaksanaan konstruksi, gambar pelaksanaan pekerjaan sesuai dengan yang dilaksanakan (as built drawings), pedoman pengoperasian dan pemeliharaan bangunan gedung, peralatan serta perlengkapan mekanikal dan elektrikal bangunan gedung serta dokumen penyerahan hasil pekerjaan.
