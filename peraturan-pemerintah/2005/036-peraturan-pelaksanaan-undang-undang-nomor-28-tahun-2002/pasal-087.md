@@ -1,0 +1,6 @@
+# Pasal 87
+(1) Pemanfaatan bangunan gedung yang dilindungi dan dilestarikan sebagaimana dimaksud dalam Pasal 83 ayat (2) dilakukan oleh pemilik dan/atau pengguna sesuai dengan kaidah pelestarian dan klasifikasi bangunan gedung yang dilindungi dan dilestarikan serta sesuai dengan peraturan perundang-undangan.
+(2) Dalam hal bangunan gedung dan/atau lingkungannya yang telah ditetapkan menjadi cagar budaya akan dimanfaatkan untuk kepentingan agama, sosial, pariwisata, pendidikan, ilmu pengetahuan dan kebudayaan maka pemanfaatannya harus sesuai dengan ketentuan dalam klasifikasi tingkat perlindungan dan pelestarian bangunan gedung dan lingkungannya.
+(3) Dalam hal bangunan gedung dan/atau lingkungannya yang telah ditetapkan menjadi cagar budaya akan dialihkan haknya kepada pihak lain, pengalihan haknya harus dilaksanakan sesuai dengan peraturan perundang-undangan.
+(4) Setiap pemilik dan/atau pengguna bangunan gedung dan/atau lingkungannya yang dilestarikan wajib melindungi bangunan gedung dan/atau lingkungannya sesuai dengan klasifikasinya.
+(5) Setiap bangunan gedung dan/atau lingkungannya yang ditetapkan untuk dilindungi dan dilestarikan, pemiliknya dapat memperoleh insentif dari Pemerintah dan/atau pemerintah daerah.

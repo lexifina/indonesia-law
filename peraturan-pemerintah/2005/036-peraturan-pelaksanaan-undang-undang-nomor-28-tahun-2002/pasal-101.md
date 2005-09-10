@@ -1,0 +1,3 @@
+# Pasal 101
+(1) Masyarakat dapat menyampaikan pendapat dan pertimbangan kepada instansi yang berwenang terhadap penyusunan rencana tata bangunan dan lingkungan, rencana teknis bangunan gedung tertentu dan/atau kegiatan penyelenggaraan yang menimbulkan dampak penting terhadap lingkungan agar masyarakat yang bersangkutan ikut memiliki dan bertanggung jawab dalam penataan bangunan dan lingkungannya.
+(2) Pendapat dan pertimbangan masyarakat sebagaimana dimaksud pada ayat (1) disampaikan baik secara perorangan, kelompok, organisasi kemasyarakatan, maupun melalui tim ahli bangunan gedung dengan mengikuti prosedur dan dengan mempertimbangkan nilai-nilai sosial budaya setempat.
