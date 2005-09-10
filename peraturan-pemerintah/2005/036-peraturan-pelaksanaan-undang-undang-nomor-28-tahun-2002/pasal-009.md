@@ -1,0 +1,5 @@
+# Pasal 9
+(1) Dalam menetapkan persyaratan bangunan gedung adat sebagaimana dimaksud dalam Pasal 8 ayat (4) dilakukan dengan mempertimbangkan ketentuan peruntukan, kepadatan dan ketinggian, wujud arsitektur tradisional setempat, dampak lingkungan, serta persyaratan keselamatan dan kesehatan pengguna dan lingkungannya.
+(2) Dalam menetapkan persyaratan bangunan gedung semi-permanen dan darurat sebagaimana dimaksud dalam Pasal 8 ayat (4) dilakukan dengan mempertimbangkan fungsi bangunan gedung yang diperbolehkan, keselamatan dan kesehatan pengguna dan lingkungan, serta waktu maksimum pemanfaatan bangunan gedung yang bersangkutan.
+(3) Dalam menetapkan persyaratan bangunan gedung yang dibangun di lokasi bencana sebagaimana dimaksud dalam Pasal 8 ayat (4) dilakukan dengan mempertimbangkan fungsi bangunan gedung, keselamatan pengguna dan kesehatan bangunan gedung, dan sifat permanensi bangunan gedung yang diperkenankan.
+(4) Pengaturan sebagaimana dimaksud pada ayat (1), ayat (2) dan ayat (3) diatur dalam peraturan daerah dengan mengacu pada pedoman dan standar teknis yang berkaitan dengan bangunan gedung yang bersangkutan.

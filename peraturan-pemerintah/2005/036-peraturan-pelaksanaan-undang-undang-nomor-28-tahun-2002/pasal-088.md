@@ -1,0 +1,3 @@
+# Pasal 88
+(1) Pelaksanaan pemeliharaan, perawatan, pemeriksaan secara berkala bangunan gedung dan lingkungannya yang dilindungi dan/atau dilestarikan dilakukan oleh pemilik dan/atau pengguna bangunan gedung sesuai dengan ketentuan dalam Pasal 73 sampai dengan Pasal 80.
+(2) Khusus untuk pelaksanaan perawatan sebagaimana dimaksud pada ayat (1) harus dibuat rencana teknis pelestarian bangunan gedung yang disusun dengan mempertimbangkan prinsip perlindungan dan pelestarian yang mencakup keaslian bentuk, tata letak, sistem struktur, penggunaan bahan bangunan, dan nilai-nilai yang dikandungnya sesuai dengan tingkat kerusakan bangunan gedung dan ketentuan klasifikasinya.
