@@ -1,0 +1,4 @@
+# Pasal 75
+(1) Setiap dokter atau dokter gigi yang dengan sengaja melakukan praktik kedokteran tanpa memiliki surat tanda registrasi sebagaimana dimaksud dalam Pasal 29 ayat (1) dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau denda paling banyak Rp 100.000.000,00 (seratus juta rupiah).
+(2) Setiap dokter atau dokter gigi warga negara asing yang dengan sengaja melakukan praktik kedokteran tanpa memiliki surat tanda registrasi sementara sebagaimana dimaksud dalam Pasal 31 ayat (1) dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau denda paling banyak Rp 100.000.000,00 (seratus juta rupiah).
+(3) Setiap dokter atau dokter gigi warga negara asing yang dengan sengaja melakukan praktik kedokteran tanpa memiliki surat tanda registrasi bersyarat sebagaimana dimaksud dalam Pasal 32 ayat (1) dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau denda paling banyak Rp 100.000.000,00 (seratus juta rupiah).
