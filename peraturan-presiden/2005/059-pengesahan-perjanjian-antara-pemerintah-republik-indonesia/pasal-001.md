@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Perjanjian antara Pemerintah Republik Indonesia dan Pemerintah Republik Rakyat China mengenai Pembebasan Visa Bagi Pemegang Paspor Diplomatik dan Dinas, yang telah ditandatangani Pemerintah Republik Indonesia di Jakarta, pada tanggal 25 April 2005, sebagai hasil perundingan antara Delegasi-delegasi Pemerintah Republik Indonesia dan Pemerintah Republik Rakyat China yang salinan naskah aslinya dalam bahasa Indonesia, China dan Inggris sebagaimana terlampir pada Peraturan Presiden ini.
