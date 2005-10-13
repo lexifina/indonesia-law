@@ -1,0 +1,2 @@
+# Pasal 15
+Upaya pengharmonisasian, pembulatan, dan pemantapan konsepsi Rancangan Undang-Undang sebagaimana dimaksud dalam Pasal 14, diarahkan pada perwujudan keselarasan konsepsi tersebut dengan falsafah negara, tujuan nasional berikut aspirasi yang melingkupinya, Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Undang-Undang lain yang telah ada berikut segala peraturan pelaksanaannya dan kebijakan lainnya yang terkait dengan bidang yang diatur dalam Rancangan Undang-Undang tersebut.
