@@ -1,0 +1,12 @@
+# Pembukaan
+Menimbang : a. bahwa Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 menjamin semua warga Negara mempunyai kedudukan yang sama di dalam hukum dan pemerintahan;
+b. bahwa berdasarkan Pancasila, Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Konvensi Mengenai Penghapusan Segala Bentuk Diskriminasi Terhadap Wanita Tahun 1979 (Convention on The Elimination of All Forms of Discrimination Against Women), dan Konvensi Menentang Penyiksaan dan Perlakuan atau Penghukuman Lain yang Kejam, Tidak Manusiawi, atau Merendahkan Martabat Wanita (Convention Against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment), dan Deklarasi Perserikatan Bangsa-Bangsa 1993 tentang Penghapusan Kekerasan Terhadap Perempuan, segala bentuk kekerasan terhadap perempuan merupakan salah satu bentuk pelanggaran atas hak-hak asasi manusia;
+c. bahwa sesuai dengan prinsip-prinsip negara berdasar atas hukum, upaya yang dilakukan dalam rangka mencegah terjadinya dan menghapus segala bentuk kekerasan terhadap perempuan perlu lebih ditingkatkan dan diwujudkan secara nyata;
+d. bahwa segala bentuk kekerasan terhadap perempuan merupakan salah satu bentuk pelanggaran atas hak-hak asasi manusia;
+e. bahwa berdasarkan pertimbangan pada huruf a, huruf b, huruf c, dan huruf d, dipandang perlu menyempurnakan Keputusan Presiden Nomor 181 Tahun 1998 tentang Komisi Nasional Anti Kekerasan Terhadap Perempuan;
+Mengingat : 1. Pasal 4 ayat (1), Pasal 27, Pasal 28 B ayat (2), Pasal 28 G ayat (1) dan ayat (2), Pasal 28 I ayat (1), ayat (2), ayat (4), dan ayat (5) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 7 Tahun 1984 tentang Pengesahan Konvensi Mengenai Penghapusan Segala Bentuk Diskriminasi Terhadap Wanita (Convention on the Elimination of All Forms of Discrimination Against Women) (Lembaran Negara Republik Indonesia Tahun 1984 Nomor 29, Tambahan Lembaran Negara Republik Indonesia Nomor 3277);
+3. Undang-Undang Nomor 5 Tahun 1998 tentang Pengesahan Convention Against Torture and Other Cruel, Inhuman or Degrading Treatment or Punishment (Konvensi Menentang Penyiksaan dan Perlakuan atau Penghukuman Lain yang Kejam, Tidak Manusiawi, atau Merendahkan Martabat Manusia) (Lembaran Negara Republik Indonesia Tahun 1998 Nomor 164, Tambahan Lembaran Negara Republik Indonesia Nomor 3783);
+MEMUTUSKAN :
+Menetapkan : PERATURAN PRESIDEN TENTANG KOMISI NASIONAL
+ANTI KEKERASAN TERHADAP PEREMPUAN.
