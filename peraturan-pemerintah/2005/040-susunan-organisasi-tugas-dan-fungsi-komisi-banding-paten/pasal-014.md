@@ -1,0 +1,2 @@
+# Pasal 14
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua Peraturan Perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Pemerintah Nomor 31 Tahun 1995 tentang Komisi Banding Paten (Lembaran Negara Republik Indonesia Tahun 1995 Nomor 54, Tambahan Lembaran Negara Republik Indonesia Nomor 3606) dinyatakan masih tetap berlaku sepanjang tidak bertentangan atau belum diganti berdasarkan Peraturan Pemerintah ini.
