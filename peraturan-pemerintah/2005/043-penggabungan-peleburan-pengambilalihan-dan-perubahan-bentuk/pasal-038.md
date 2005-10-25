@@ -1,0 +1,3 @@
+# Pasal 38
+(1) Ringkasan atas rancangan perubahan bentuk badan hukum BUMN sebagaimana dimaksud dalam Pasal 37 wajib diumumkan oleh Direksi BUMN yang akan melakukan perubahan bentuk badan hukum paling sedikit dalam 1 (satu) surat kabar dan diumumkan secara tertulis kepada karyawan paling lambat 7 (tujuh) hari setelah Rancangan perubahan bentuk badan hukum BUMN ditandatangani.
+(2) Pengumuman sebagaimana dimaksud pada ayat (1) memuat juga pemberitahuan bahwa pihak yang berkepentingan dapat memperoleh Rancangan Perubahan Bentuk Badan Hukum BUMN di kantor pusat BUMN yang bersangkutan terhitung sejak tanggal pengumuman.
