@@ -1,0 +1,2 @@
+# Pasal 103
+Pada saat berlakunya Peraturan Pemerintah ini, semua ketentuan pelaksanaan yang telah ditetapkan dan diberlakukan berdasarkan Peraturan Pemerintah Nomor 12 Tahun 1998 sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 45 Tahun 2001, dan Peraturan Pemerintah Nomor 13 Tahun 1998, masih tetap berlaku sepanjang tidak bertentangan dan belum diganti dengan ketentuan baru yang ditetapkan dan diberlakukan berdasarkan Peraturan Pemerintah ini.
