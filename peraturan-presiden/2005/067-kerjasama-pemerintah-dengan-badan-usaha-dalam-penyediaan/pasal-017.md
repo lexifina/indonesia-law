@@ -1,0 +1,7 @@
+# Pasal 17
+(1) Dukungan Pemerintah kepada Badan Usaha dilakukan dengan memperhatikan prinsip pengelolaan dan pengendalian resiko keuangan dalam Anggaran Pendapatan dan Belanja Negara (APBN) atau Anggaran Pendapatan dan Belanja Daerah (APBD).
+(2) Pengendalian dan pengelolaan resiko sebagaimana dimaksud pada ayat (1), dilaksanakan oleh Menteri Keuangan atau Kepala Satuan Kerja Pengelola Keuangan Daerah dalam hal Dukungan Pemerintah diberikan oleh Pemerintah Daerah.
+(3) Dalam melaksanakan tugas dan fungsi sebagaimana dimaksud pada ayat (2), Menteri Keuangan atau Kepala Satuan Kerja Pengelola Keuangan Daerah, berwenang untuk:
+a. memperoleh data dan informasi yang diperlukan dari pihak-pihak yang terkait dengan proyek kerjasama Penyediaan Infrastruktur yang memerlukan Dukungan Pemerintah;
+b. menyetujui atau menolak usulan pemberian Dukungan Pemerintah kepada Badan Usaha dalam rangka Penyediaan Infrastruktur, berdasarkan kriteria yang ditetapkan oleh Menteri Keuangan dalam hal Dukungan Pemerintah diberikan oleh Pemerintah Pusat, atau Kepala Satuan Kerja Pengelola Keuangan Daerah dalam hal Dukungan Pemerintah diberikan oleh Pemerintah Daerah;
+c. menetapkan tata cara pembayaran kewajiban Menteri/Kepala Lembaga/Kepala Daerah yang timbul dari proyek Penyediaan Infrastruktur dalam hal penggantian atas hak kekayaan intelektual, pembayaran subsidi, dan kegagalan pemenuhan Perjanjian Kerjasama.
