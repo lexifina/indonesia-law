@@ -1,0 +1,3 @@
+# Pasal 6
+(1) Pengangkatan tenaga honorer menjadi Calon Pegawai Negeri Sipil berdasarkan Peraturan Pemerintah ini dilakukan bertahap mulai Tahun Anggaran 2005 dan paling lambat selesai Tahun Anggaran 2009, dengan prioritas tenaga honorer yang penghasilannya dibiayai oleh Anggaran Pendapatan dan Belanja Negara dan Anggaran Pendapatan dan Belanja Daerah.
+(2) Dalam hal tenaga honorer sebagaimana dimaksud pada ayat (1) seluruhnya telah diangkat menjadi Calon Pegawai Negeri Sipil sebelum tahun Anggaran 2009, maka tenaga honorer yang bekerja pada instansi pemerintah dan penghasilannya tidak dibiayai oleh Anggaran Pendapatan dan Belanja Negara dan Anggaran Pendapatan dan Belanja Daerah dapat diangkat menjadi Calon Pegawai Negeri Sipil.
