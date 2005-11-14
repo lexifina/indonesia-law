@@ -1,0 +1,2 @@
+# Pasal 20
+(1) Apabila Presiden berpendapat Rancangan Undang-Undang masih mengandung permasalahan, Presiden menugaskan Menteri dan Pemrakarsa untuk mengkoordinasikan kembali penyempurnaan Rancangan Undang-Undang tersebut. (2 Rancangan Undang-Undang yang telah disempurnakan disampaikan oleh Pemrakarsa kepada Presiden dalam jangka waktu paling lama 30 (tiga puluh) hari kerja sejak diterimanya penugasan sebagaimana dimaksud pada ayat (1) dengan tembusan kepada Menteri.

@@ -1,0 +1,3 @@
+# Pasal 27
+(1) Dalam pembahasan Rancangan Undang-Undang di Dewan Perwakilan Rakyat, menteri yang ditugasi sebagaimana dimaksud dalam Pasal 26 ayat (2) huruf a wajib melaporkan perkembangan dan permasalahan yang dihadapi kepada Presiden untuk memperoleh keputusan dan arahan.
+(2) Apabila dalam pembahasan sebagaimana dimaksud pada ayat (1) terdapat masalah yang bersifat prinsipil dan arah pembahasannya akan mengubah isi serta arah Rancangan Undang-Undang, menteri yang ditugasi mewakili Presiden wajib terlebih dahulu melaporkannya kepada Presiden disertai dengan saran pemecahannya untuk memperoleh keputusan.
