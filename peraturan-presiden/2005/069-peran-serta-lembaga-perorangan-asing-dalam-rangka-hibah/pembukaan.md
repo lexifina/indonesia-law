@@ -1,0 +1,10 @@
+# Pembukaan
+Menimbang: a. bahwa dalam rangka pelaksanaan rehabilitasi dan rekonstruksi wilayah dan kehidupan masyarakat Provinsi Nanggroe Aceh Darussalam dan Kepulauan Nias Provinsi Sumatera Utara, dipandang perlu memberikan kesempatan kepada semua pihak untuk berperan serta, termasuk Lembaga/Perorangan Asing;
+b. bahwa keterlibatan Lembaga/Perorangan Asing dalam kegiatan rehabilitasi dan rekonstruksi wilayah dan kehidupan masyarakat Provinsi Nanggroe Aceh Darussalam dan Kepulauan Nias Provinsi Sumatera Utara, perlu diatur agar tetap sejalan dengan Rencana Induk Rehabilitasi dan Rekonstruksi Wilayah dan Kehidupan Masyarakat Provinsi Nanggroe Aceh Darussalam dan Kepulauan Nias Provinsi Sumatera Utara;
+c. bahwa berdasarkan pertimbangan sebagaimana tersebut pada huruf a dan huruf b, perlu ditetapkan Peraturan Presiden tentang Peran Serta Lembaga/Perorangan Asing Dalam Rangka Hibah Untuk Rehabilitasi dan Rekonstruksi Wilayah dan Kehidupan Masyarakat Provinsi Nanggroe Aceh Darussalam dan Kepulauan Nias Provinsi Sumatera Utara;
+Mengingat: 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2005 tentang Badan Rehabilitasi dan Rekonstruksi Wilayah dan Kehidupan Masyarakat Provinsi Nanggroe Aceh Darussalam dan Kepulauan Nias Provinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 35, Tambahan Lembaran Negara Republik Indonesia Nomor 4492);
+3. Peraturan Presiden Nomor 30 Tahun 2005 tentang Rencana Induk Rehabilitasi dan Rekonstruksi Wilayah dan Kehidupan Masyarakat Provinsi Nanggroe Aceh Darussalam dan Kepulauan Nias Provinsi Sumatera Utara;
+4. Peraturan Presiden Nomor 34 Tahun 2005 tentang Susunan Organisasi dan Tata Kerja Serta Hak Keuangan Badan Rehabilitasi dan Rekonstruksi Wilayah dan Kehidupan Masyarakat Provinsi Nanggroe Aceh Darussalam dan Kepulauan Nias Provinsi Sumatera Utara;
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG PERAN SERTA LEMBAGA/PERORANGAN ASING DALAM RANGKA HIBAH UNTUK REHABILITASI DAN REKONSTRUKSI WILAYAH DAN KEHIDUPAN MASYARAKAT PROVINSI NANGGROE ACEH DARUSSALAM DAN KEPULAUAN NIAS PROVINSI SUMATERA UTARA.
