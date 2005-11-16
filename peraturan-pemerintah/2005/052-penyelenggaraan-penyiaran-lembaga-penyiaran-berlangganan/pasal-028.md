@@ -1,0 +1,6 @@
+# Pasal 28
+(1) Lembaga Penyiaran Berlangganan didirikan dengan modal awal seluruhnya hanya dimiliki oleh warga negara Indonesia dan/atau badan hukum Indonesia yang seluruh sahamnya dimiliki oleh warga negara Indonesia.
+(2) Lembaga Penyiaran Berlangganan dapat melakukan penambahan dan pengembangan dalam rangka pemenuhan modal yang berasal dari warga negara asing dan/atau badan hukum asing, yang jumlahnya tidak lebih dari 20% (dua puluh perseratus) dari seluruh modal yang ditempatkan dan disetor penuh serta minimum dimiliki oleh dua pemegang saham.
+(3) Pembatasan kepemilikan saham oleh warga negara asing dan/atau badan hukum asing sebagaimana dimaksud pada ayat (2) dilakukan baik langsung maupun tidak langsung.
+(4) Paling sedikit 80% (delapan puluh perseratus) dari saham Lembaga Penyiaran Berlangganan harus tetap dimiliki warga negara Indonesia dan/atau badan hukum Indonesia yang seluruh sahamnya dimiliki oleh warga negara Indonesia.
+(5) Setiap transaksi atas saham Lembaga Penyiaran Berlangganan yang menyebabkan kepemilikan pihak asing melebihi 20% (dua puluh perseratus) dari seluruh modal yang ditempatkan dan disetor penuh wajib dikembalikan ke pagu 20% (dua puluh perseratus) sebagaimana dimaksud pada ayat (2).

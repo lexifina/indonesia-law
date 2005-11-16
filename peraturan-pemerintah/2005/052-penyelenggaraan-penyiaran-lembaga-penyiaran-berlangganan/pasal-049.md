@@ -1,0 +1,2 @@
+# Pasal 49
+Lembaga Penyiaran Berlangganan dalam menyelenggarakan jasa penyiaran isi siarannya tidak menjaga netralitas dan mengutamakan kepentingan golongan tertentu sebagaimana dimaksud dalam Pasal 18 ayat (3) dan/atau tidak mengikuti Pedoman Perilaku Penyiaran dan Standar Program Siaran sebagaimana dimaksud dalam Pasal 18 ayat (6) dikenai sanksi administratif berupa penghentian sementara mata acara yang bermasalah setelah melalui tahap tertentu.
