@@ -1,0 +1,3 @@
+# Pasal 51
+(1) Lembaga Penyiaran Berlangganan dalam menyelenggarakan jasa penyiaran televisi dalam mata acara berbahasa asing tidak memberi teks bahasa Indonesia atau secara selektif menyulihsuarakan ke dalam Bahasa Indonesia sesuai dengan keperluan mata acara tertentu sebagaimana dimaksud dalam Pasal 20 dikenai sanksi administratif berupa teguran tertulis.
+(2) Lembaga Penyiaran Berlangganan yang telah mendapat teguran tertulis sebagaimana dimaksud pada ayat (1) sebanyak 2 (dua) kali, dikenai sanksi administratif berupa penghentian sementara mata acara yang bermasalah sampai dengan dipenuhinya ketentuan sebagaimana dimaksud dalam Pasal 20.
