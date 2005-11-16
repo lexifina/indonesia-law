@@ -1,0 +1,2 @@
+# Pasal 47
+Lembaga Penyiaran Swasta dalam menyelenggarakan jasa penyiaran yang isi siarannya tidak menjaga netralitas dan/atau mengutamakan kepentingan golongan tertentu sebagaimana dimaksud dalam Pasal 14 ayat (4) dan/atau tidak mengikuti Pedoman Perilaku Penyiaran dan Standar Program Siaran sebagaimana dimaksud dalam Pasal 14 ayat (7) dikenai sanksi administratif berupa penghentian sementara mata acara yang bermasalah setelah melalui tahap tertentu.
