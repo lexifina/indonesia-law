@@ -1,0 +1,3 @@
+# Pasal 48
+(1) Lembaga Penyiaran Berlangganan dalam menyelenggarakan jasa penyiaran ternyata isi siarannya tidak memberikan perlindungan dan pemberdayaan kepada anak-anak dan remaja, dengan menyiarkan mata acara pada waktu yang tidak tepat dan tidak mencantumkan dan/atau menyebutkan klasifikasi kelayakan sesuai dengan isi siaran sebagaimana dimaksud dalam Pasal 18 ayat (2) dikenai sanksi administratif berupa teguran tertulis.
+(2) Lembaga Penyiaran Berlangganan yang telah mendapat teguran tertulis sebagaimana dimaksud pada ayat (1) sebanyak 2 (dua) kali dikenai sanksi administratif berupa penghentian sementara mata acara yang bermasalah sampai dengan dipenuhinya ketentuan sebagaimana dimaksud dalam Pasal 18 ayat (2).
