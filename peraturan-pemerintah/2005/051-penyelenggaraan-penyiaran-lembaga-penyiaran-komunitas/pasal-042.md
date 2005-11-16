@@ -1,0 +1,3 @@
+# Pasal 42
+(1) Lembaga Penyiaran Komunitas dalam menyelenggarakan jasa penyiaran yang isi siarannya tidak memberikan perlindungan dan pemberdayaan kepada anak-anak dan remaja, dengan menyiarkan mata acara pada waktu yang tidak tepat dan tidak mencantumkan dan/atau menyebutkan klasifikasi khalayak sesuai dengan isi siaran sebagaimana dimaksud dalam Pasal 18 ayat (3) dikenai sanksi administratif berupa teguran tertulis.
+(2) Lembaga Penyiaran Komunitas yang telah mendapat teguran tertulis sebagaimana dimaksud pada ayat (1) sebanyak 2 (dua) kali, dikenai sanksi administratif berupa penghentian sementara mata acara yang bermasalah sampai dengan dipenuhinya ketentuan sebagaimana dimaksud dalam Pasal 18 ayat (3).
