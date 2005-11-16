@@ -1,0 +1,4 @@
+# Pasal 64
+(1) Apabila sebelum berlakunya Peraturan Pemerintah ini kepemilikan modal asing atas saham Lembaga Penyiaran Berlangganan telah melebihi 20% (dua puluh perseratus) dari seluruh modal, kelebihan kepemilikan saham modal asing wajib dikembalikan ke pagu kepemilikan modal asing.
+(2) Kelebihan kepemilikan modal asing sebagaimana dimaksud pada ayat (1) wajib dialihkan kepada warga negara Indonesia dan/atau badan hukum Indonesia yang seluruh sahamnya dimiliki oleh warga negara Indonesia dalam jangka waktu paling lambat 5 (lima) tahun sejak ditetapkan Peraturan Pemerintah ini.
+(3) Dalam hal jumlah 20% (dua puluh perseratus) kepemilikan saham atas modal asing pada Lembaga Penyiaran Berlangganan dimiliki oleh 1 (satu) pemodal asing, pemodal asing yang bersangkutan wajib mengalihkan sebagian sahamnya kepada pemodal asing lain atau mengalihkan seluruh sahamnya kepada warga negara Indonesia dan/atau badan hukum Indonesia paling lambat tanggal 28 Desember 2006.
