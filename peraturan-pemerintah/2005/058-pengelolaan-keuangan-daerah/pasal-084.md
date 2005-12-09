@@ -1,0 +1,5 @@
+# Pasal 84
+(1) Proses evaluasi dan penetapan rancangan peraturan daerah tentang perubahan APBD dan rancangan peraturan kepala daerah tentang penjabaran perubahan APBD menjadi peraturan daerah dan peraturan kepala daerah berlaku ketentuan sebagaimana dimaksud dalam Pasal47, Pasal 48, Pasal 52, dan Pasal 53.
+(2) Apabila hasil evaluasi sebagaimana dimaksud pada ayat (1) tidak ditindaklanjuti oleh kepala daerah dan DPRD, dan kepala daerah tetap menetapkan rancangan peraturan daerah tentang perubahan APBD dan rancangan peraturan kepala daerah tentang penjabaran perubahan APBD, peraturan daerah dan peraturan kepala daerah dimaksud dibatalkan dan sekaligus menyatakan berlakunya pagu APBD tahun berjalan termasuk untuk pendanaan keadaan darurat.
+(3) Pembatalan peraturan daerah tentang perubahan APBD provinsi dan peraturan gubernur tentang penjabaran perubahan APBD sebagaimana dimaksud pada ayat (21 dilakukan oleh Menteri Dalam Negeri.
+(4) Pembatalan peraturan daerah tentang perubahan APBD kabupaten/kota dan peraturan bupati/walikota tentang penjabaran perubahan APBD sebagaimana dimaksud pada ayat (2) dilakukan oleh gubernur.
