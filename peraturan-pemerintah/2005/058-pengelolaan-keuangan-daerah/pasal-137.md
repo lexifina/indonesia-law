@@ -1,0 +1,4 @@
+# Pasal 137
+(1) Kerugian daerah wajib dilaporkan oleh atasan langsung atau kepala SKPD kepada kepala daerah dan diberitahukan kepada BPK selambat-lambatnya 7 (tujuh) hari kerja setelah kerugian daerah itu diketahui.
+(2) Segera setelah kerugian daerah tersebut diketahui, kepada bendahara, pegawai negeri bukan bendahara, atau pejabat lain yang nyata-nyata melanggar hukum atau melalaikan kewajibannya sebagaimana dimaksud dalam Pasal 136 ayat (2) segera dimintakan surat pernyataan kesanggupan dan/atau pengakuan bahwa kerugian tersebut menjadi tanggung jawabnya dan bersedia mengganti kerugian daerah dimaksud.
+(3) Jika surat keterangan tanggung jawab mutlak tidak mungkin diperoleh atau tidak dapat menjamin pengembalian kerugian daerah, kepala daerah segera mengeluarkan surat keputusan pembebanan penggantian kerugian sementara kepada yang bersangkutan.
