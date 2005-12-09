@@ -1,0 +1,2 @@
+# Pasal 55
+Kriteria umum sebagaimana dimaksud dalam Pasal 51 dirumuskan berdasarkan kemampuan keuangan daerah yang dicerminkan dari penerimaan umum APBD setelah dikurangi belanja Pegawai Negeri Sipil Daerah. Kemampuan keuangan daerah sebagaimana dimaksud pada ayat (1) dihitung melalui indeks fiskal netto. Daerah yang memenuhi krietria umum merupakan daerah dengan indeks fiskal netto tertentu yang ditetapkan setiap tahun.

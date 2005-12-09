@@ -1,0 +1,2 @@
+# Pasal 49
+DAU disalurkan dengan cara pemindahbukuan dari Rekening Kas Umum Negara ke Rekening Kas Umum Daerah. Penyaluran DAU sebagaimana dimaksud dalam Pasal 40 dilaksanakan setiap bulan masing-masing sebesar 1/12 (satu per duabelas) dari alokasi DAU daerah yang bersangkutan. Tata cara penyaluran DAU sebagaimana dimaksud dalam Pasal 40, Pasal 46 ayat (2), dan Pasal 47 ayat (2) diatur lebih lanjut dengan Peraturan Menteri Keuangan.

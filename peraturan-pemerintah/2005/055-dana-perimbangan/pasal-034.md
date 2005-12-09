@@ -1,0 +1,2 @@
+# Pasal 34
+Apabila hasil pemantauan dan evaluasi mengindikasikan adanya penyimpangan pelaksanaan Pasal 16 ayat (5) dan Pasal 25, Menteri Keuangan meminta aparat pengawasan fungsional untuk melakukan pemeriksaan. Hasil pemeriksaan sebagaimana dimaksud pada ayat (1) dapat dijadikan sebagai bahan pertimbangan dalam pengalokasian DBH sebagaimana dimaksud dalam dalam Pasal 21 ayat (3), Pasal 22 ayat (3), Pasal 23 ayat (3), dan Pasal 24 ayat (3) untuk tahun anggaran berikutnya.
