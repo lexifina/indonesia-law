@@ -1,0 +1,2 @@
+# Pasal 42
+Dalam hal Pemerintah Daerah tidak menyampaikan perjanjian pinjaman yang telah dilakukan sebagaimana dimaksud dalam Pasal 19 ayat (7) dan/atau Pemerintah Daerah membuat perjanjian pinjaman yang tidak sesuai dengan pertimbangan Menteri Dalam Negeri sebagaimana dimaksud dalam Pasal 19 ayat (2), maka Pemerintah Daerah yang bersangkutan dilarang melakukan Pinjaman Daerah selama 3 (tiga) tahun berturut-turut.
