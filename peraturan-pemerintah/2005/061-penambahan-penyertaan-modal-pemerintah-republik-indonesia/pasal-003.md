@@ -1,0 +1,2 @@
+# Pasal 3
+Pelaksanaan Penambahan Penyertaan Modal Pemerintah ke dalam Modal Saham Perusahaan Perseroan (PERSERO) PT Kereta Api Indonesia sebagaimana dimaksud dalam Pasal 1 dilakukan menurut ketentuan Undang-Undang Nomor 1 Tahun 1995, dengan memperhatikan ketentuan-ketentuan yang tercantum dalam Undang-Undang Nomor 19 Tahun 2003, dan Peraturan Pemerintah Nomor 12 Tahun 1998 sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 45 Tahun 2OOl, dan Peraturan Pemerintah Nomor 4l Tahun 2003 serta peraturan perundang-undangan lainnya yang berlaku.
