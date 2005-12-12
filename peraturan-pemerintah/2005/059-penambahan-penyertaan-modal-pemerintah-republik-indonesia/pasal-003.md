@@ -1,0 +1,2 @@
+# Pasal 3
+Pelaksanaan Penambahan Penyertaan Modal Pemerintah Ke Dalam Modal Saham Perusahaan Perseroan (PERSERO) PT 1Merpati Nusantara Airlines sebagaimana dimaksud dalam Pasal dilakukan menurut ketentuan Undang-Undang Nomor 1 Tahun yang1995, dengan memperhatikan ketentuan-ketentuan tercantum dalam Undang-Undang Nomor 19 Tahun 2003, dan Peraturan Pemerintah Nomor 12 Tahun 1998 sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 45 Tahun 2OO1, dan Peraturan Pemerintah Nomor 4l Tahun 2003 serta peraturan perundang-undangan lainnya yang berlaku.
