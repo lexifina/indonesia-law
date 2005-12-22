@@ -1,0 +1,2 @@
+# Pasal 26
+Bagi Pegawai Negeri yang dipekerjakan pada Komisi dan menduduki jabatan yang disetarakan dengan jabatan sebagaimana dimaksud dalam Pasal 6 ayat (1) yang pangkatnya 2 (dua) tingkat di bawah jenjang pangkat terendah yang ditentukan, sebelum ditetapkan Peraturan Pemerintah ini dapat diberikan kenaikan pangkat pilihan, apabila sekurang-kurangnya telah 4 (empat) tahun dalam pangkat terakhir.
