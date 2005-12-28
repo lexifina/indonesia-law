@@ -1,0 +1,6 @@
+# Pembukaan
+Menimbang bahwa untuk melaksanakan ketentuan Pasal 11 ayat (a) dan Pasal 14 ayat (3) Undang-Undang Nomor 32 Tahun 2OO4 tentang Pemerintahan Daerah sebagaimana telah diubah dengan Undang-Undang Nomor 8 Tahun 2005 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 3 Tahun 2005 tentang Perubahan Undang-Undang Nomor 32 Tahun 2OO4 tentang Pemerintahan Daerah Menjadi Undang-Undang, perlu menetapkan Peraturan Pemerintah tentang Pedoman Pen5rusunan dan Penerapan Standar Pelayanan Minimal;
+Mengingat: 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun L945;
+2. Undang-Undang Nomor 32 Tahun 2OO4 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor L25, Tambahan Lembaran Negara Republik Indonesia Nomor 44371 sebagaimana telah diubah dengan Undang-Undang Nomor 8 Tahun 2005 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 3 Tahun 2005 tentang Perubahan Undang-Undang Nomor 32 Tahun 2OO4 tentang Pemerintahan Daerah Menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 108, Tambahan Lembaran Negara Republik Indonesia Nomor a5a8);
+MEMUTUSKAN:
+Menetapkan PERATURAN PEMERINTAH TENTANG PEDOMAN PENYUSUNAN DAN PENERAPAN STANDAR PELAYANAN MINIMAL.

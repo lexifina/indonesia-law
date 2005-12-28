@@ -1,0 +1,5 @@
+# Pasal 9
+(1) Pemerintahan Daerah menerapkan SPM sesuai dengan ketentuan yang diatur dalam Peraturan Menteri.
+(2) SPM yang telah ditetapkan Pemerintah menjadi salah satu acuan bagr Pemerintahan Daerah untuk men5rusun perencanaan dan penganggaran penyelenggaraan Pemerintahan Daerah.
+(3) Pemerintahan Daerah men5rusun rencana pencapaian SPM yang memuat target tahunan pencapaian SPM dengan mengacu pada batas waktu pencapaian SPM sesuai dengan Peraturan Menteri. (3)(4) Rencana pencapaian SPM sebagaimana dimaksud pada ayat dituangkan dalam Rencana Pembangunan Jangka Menengah Daerah (RPJMD) dan Rencana Strategi Satuan Kerja Perangkat Daerah (Renstra SKPD). pada ayat(5) Target tahunan pencapaian SPM sebagaimana dimaksud
+(3) dituangkan ke dalam Rencana Kerja Pemerintah Daerah (RKPD), Rencana Kerja Satuan Kerja Perangkat Daerah (Renja SKPD), Kebijakan Umum Anggaran (KUA), Rencana Kerja dan Anggaran Satuan Kerja Perangkat Daerah (RKA-SKPD) sesuai klasifikasi belanja daerah dengan mempertimbangkan kemampuan keuangan daerah.

@@ -1,0 +1,11 @@
+# Pasal 1
+Dalam Peraturan Pemerintah ini yang dimaksud dengan:
+1. Pemerintah Pusat selanjutnya disebut Pemerintah adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan Negara Republik Indonesia sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
+2. Daerah adalah kesatuan masyarakat hukum yang mempunyai batas-batas wilayah yang berwenang mengatur dan mengurus urusan pemerintahan dan kepentingan masyarakat setempat menurut prakarsa sendiri berdasarkan aspirasi masyarakat dalam sistem Negara Kesatuan Republik Indonesia.
+3. Pemerintahan Daerah adalah penyelenggaraa.n urusan pemerintahan oleh Pemerintah Daerah dan DPRD menurut asas otonomi dan tugas pembantuan dengan prinsip otonomi seluas-luasnya dalam sistem dan prinsip Negara Kesatuan Republik Indonesia sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
+4. Pemerintah Daerah adalah Gubernur, Bupati, Walikota dan perangkat daerah sebagai unsur penyelenggara pemerintahan daerah.
+5. Urusan Wajib adalah urusan pemerintahan yang berkaitan dengan hak dan pelayanan dasar warga negara yang penyelenggaraannya diwajibkan oleh peraturan perundang-undangan kepada Daerah untuk perlindungan hak konstitusional, kepentingan nasional, kesejahteraan masyarakat, serta ketenteraman dan ketertiban umum dalam rangka menjaga keutuhan Negara Kesatuan Republik Indonesia serta pemenuhan komitmen nasional yang berhubungan dengan perjanjian dan konvensi internasional.
+6. Standar Pelayanan Minimal yang selanjutnya disingkat SPM adalah ketentuan tentang jenis dan mutu pelayanan dasar yang merupakan urusan wajib daerah yang berhak diperoleh setiap warga secara minimal.
+7. Indikator SPM adalah tolok ukur prestasi kuantitatif dan kuatitatif yang digunakan untuk menggambarkan besaran sasaran yang hendak dipenuhi dalam pencapaian suatu SPM tertentu, berupa masukan, proses, hasil dartlatau manfaat pelayanan.
+8. Pelayanan Dasar adalah jenis pelayanan publik yang mendasar dan mutlak untuk memenuhi kebutuhan masyarakat dalam kehidupan sosial, ekonomi dan pemerintahan.
+9. Dewan Pertimbangan Otonomi Daerah selanjutnya disingkat DPOD adalah dewan yang bertugas memberikan saran dan pertimbangan kepada Presiden terhadap kebijakan otonomi daerah.

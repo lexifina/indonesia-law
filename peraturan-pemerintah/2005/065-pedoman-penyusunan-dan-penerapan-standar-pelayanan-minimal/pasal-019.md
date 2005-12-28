@@ -1,0 +1,2 @@
+# Pasal 19
+(1) Pemerintah dapat memberikan sanksi kepada Pemerintahan Daerah yang tidak berhasil mencapai SPM dengan baik dalam batas waktu yang ditetapkan dalam Peraturan Menteri sebagaimana dimaksud dalam Pasal 9 ayat (3) berdasarkan hasil monitoring dan evaluasi sebagaimana dimaksud dalam Pasal 15 dengan mempertimbangkan kondisi khusus Daerah yang bersangkutan. (21 Sanksi sebagaimana dimaksud pada ayat (1) mengacu pada peraturan perundang-undangan.
