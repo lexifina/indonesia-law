@@ -1,0 +1,2 @@
+# Pasal 2
+(1) Pedoman Penyusunan dan Penerapan SPM menjadi acua.n dalam pen5rusunan SPM oleh Menteri/Pimpinan l,embaga Pemerintah Non-Departemen dan dalam penerapannya oleh Pemerintahan Provinsi dan Pemerintahan Kabupaten/ Kota. (21 SPM disusun dan diterapkan dalam rangka penyelenggaraan urusan wajib Pemerintahan Daerah Provinsi dan Pemerintahan Daerah Kabupaten/Kota yang berkaitan dengan pelayanan dasar sesuai dengan peraturan perundang-undangan.
