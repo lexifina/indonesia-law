@@ -1,0 +1,3 @@
+# Pasal 13
+(1) Dalam rangka pelaksanaan urusan pemerintahan yang mengakibatkan dampak lintas daerah dan/atau untuk menciptakan efisiensi, daerah wajib mengelola pelayanan publik secara bersama dengan daerah sekitarnya sesuai peratrrran perundang-undangan. bagian(2) Dalam pengelolaan pelayanan dasar secara bersama sebagai (1), dari pelayanan publik sebagaimana dimaksud pada ayat rencana pencapaian SPM sebagaimana dimaksud dalam Pasal 9 ayat (3) perlu disepakati bersama dan dijadikan sebagai dasar dalam merencanakan dan menganggarkan kontribusi masing-masing daerah.
+(3) Dalam upaya pencapaian SPM, Pemerintahan Daerah dapat bekerjasama dengan pihak swasta.
