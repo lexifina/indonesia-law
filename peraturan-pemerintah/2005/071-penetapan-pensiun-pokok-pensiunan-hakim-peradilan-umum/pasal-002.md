@@ -1,0 +1,5 @@
+# Pasal 2
+Terhitung mulai tanggal 1 Januari 2006:
+a. Pensiunan Hakim yang dipensiun terhitung mulai tanggal 1 Januari 2006 dan sebelumnya, pensiun pokoknya disesuaikan menjadi sebagaimana tersebut dalam lajur 3 segaris dengan pensiun pokok lama sebagaimana tersebut dalam lajur 2 Daftar IV A Peraturan sampai dengan Daftar IV - Q Lampiran IV Pemerintah ini;
+b. Pensiunan Janda/Duda Hakim yang dipensiun terhitung mulai tanggal 1 Januari 2006 dan sebelumnya, pensiun pokoknya disesuaikan menjadi sebagaimana tersebut dalam lajur 3 segaris dengan pensiun pokok A lama sebagaimana tersebut dalam lajur 2 Daftar V - Lampiran V Peraturan sampai dengan Daftar V a Pemerintah ini; dan
+c. Pensiun JandalDuda dari Hakim yang tewas dipensiun terhitung mulai tanggal 1 Januari 2006 dan sebelumnya, pensiun pokoknya disesuaikan menjadi sebagaimana tersebut dalam lajur 3 segaris dengan pensiun pokok A lama sebagaimana tersebut dalam lajur 2 Daftar VI - Peraturan sampai dengan Daftar VI - Q Lampiran VI Pemerintah ini.
