@@ -1,0 +1,3 @@
+# Pasal 5
+Lembaga(1) Pen5rusunan SPM oleh masing-masing Menteri/Pimpinan Pemerintah Non-Departemen dilakukan melalui konsultasi yang dikoordinasikan oleh Menteri Dalam Negeri. oleh(2) Konsultasi sebagaimana dimaksud pada ayat (1) dilakukan masing-masing Menteri/Pimpinan Lembaga Pemerintah Non-Departemen dengan tim konsultasi yang terdiri dari unsur-unsur Departemen Dalam Negeri, Kementerian Negara Perencanaan Pembangunan Nasional/Kepala Badan Perencanaan Pembangunan Negara Nasional, Departemen Keuangan, Kementerian Pendayagunaan Aparatur Negara, dengan melibatkan Menteri/Pimpinan Lembaga Pemerintah Non-Departemen terkait sesuai kebutuhan.
+(3) Tim konsultasi sebagaimana dimaksud pada ayat (21 dibentuk dengan Keputusan Menteri Dalam Negeri.

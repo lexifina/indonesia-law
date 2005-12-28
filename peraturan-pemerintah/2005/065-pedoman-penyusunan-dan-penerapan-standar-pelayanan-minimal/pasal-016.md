@@ -1,0 +1,5 @@
+# Pasal 16
+(1) Pemerintah wajib mendukung pengembangan kapasitas Pemerintahan Daerah yang belum mampu mencapai SPM. pengembangan(2) Pemerintah dapat melimpahkan tanggungjawab kapasitas Pemerintahan Daerah Kabupaten/ Kota yang belum mampu mencapai SPM kepada Gubernur sebagai Wakil Pemerintah di Daerah.
+(3) Ketidakmampuan Pemerintahan Daerah dalam mencapai SPM sebagaimana dimaksud pada ayat (1) ditetapkan Pemerintah berdasarkan pelaporan dan hasil evaluasi penyelenggaraan Pemerintahan Daerah sesuai dengan peraturan perundang-undangan.
+(4) Dukungan pengembangan kapasitas Pemerintahan Daerah sebagaimana dimaksud pada ayat (1) dapat berupa fasilitasi, pemberian orientasi umum, petunjuk teknis, bimbingan teknis, pendidikan dan pelatihan atau bantuan teknis lainnya sesuai dengan peraturan perundang-undangan.
+(5) Fasilitasi, pemberian orientasi umum, petunjuk teknis, bimbingan teknis, pendidikan dan pelatihan atau bantuan teknis lainnya sebagaimana dimaksud pada ayat (41 mempertimbangkan kemampuan kelembagaan, personil dan keuangan negara serta keuangan daerah.
