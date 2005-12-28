@@ -1,0 +1,3 @@
+# Pasal I
+1. Mengubah Lampiran Peraturan Pemerintah Nomor 29 Tahun 2001 tentang Peraturan Gaji Anggota Kepolisian Negara Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 2001 Nomor 52, Tambahan Lembaran Negara Republik Indonesia Nomor 4094), sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 14 Tahun 2003 tentang Peraturan Pemerintah Nomor 29 Tahun 2001 tentang Peraturan Gaji Anggota Kepolisian Negara Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 20), sehingga menjadi sebagaimana tercantum dalam Lampiran Peraturan Pemerintah ini.
+2. Ketentuan sebagaimana dimaksud dalam angka 1 berlaku 1 Januari 2006.
