@@ -1,0 +1,2 @@
+# Pasal 23
+Dengan berlakunya Peraturan Presiden ini, segala kegiatan penanggulangan bencana dan penanganan pengungsi yang menjadi tugas dan fungsi Badan Koordinasi Nasional Penanggulangan Bencana dan Penanganan Pengungsi yang dibentuk dengan Keputusan Presiden Nomor 3 Tahun 2001 tentang Badan Koordinasi Nasional Penanggulangan Bencana dan Penanganan Pengungsi sebagaimana telah diubah dengan Keputusan Presiden Nomor 111 Tahun 2001, dilanjutkan oleh Badan Koordinasi Nasional Penanganan Bencana yang dibentuk berdasarkan Peraturan Presiden ini.
