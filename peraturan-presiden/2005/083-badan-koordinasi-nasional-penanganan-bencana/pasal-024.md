@@ -1,0 +1,3 @@
+# Pasal 24
+(1) Dengan berlakunya Peraturan Presiden ini, maka Keputusan Presiden Nomor 3 Tahun 2001 tentang Badan Koordinasi Nasional Penanggulangan Bencana dan Penanganan Pengungsi sebagaimana telah diubah dengan Keputusan Presiden Nomor 111 Tahun 2001, dinyatakan tidak berlaku.
+(2) Semua peraturan pelaksanaan dari Keputusan Presiden Nomor 3 Tahun 2001 tentang Badan Koordinasi Nasional Penanggulangan Bencana dan Penanganan Pengungsi sebagaimana telah diubah dengan Keputusan Presiden Nomor 111 Tahun 2001 masih tetap berlaku sepanjang tidak bertentangan dan belum diubah dan/atau diganti dengan peraturan yang baru berdasarkan Peraturan Presiden ini.
