@@ -1,0 +1,7 @@
+# Pembukaan
+Menimbang a. bahwa Peraturan Pemerintah Nomor 26 Tahun 1999 tentang Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen Kehakiman dan Peraturan Pemerintah Nomor 4 Tahun 2OO4 tentang Perubahan atas Peraturan Pemerintah Nomor 26 Tahun 1999 tentang Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen Kehakiman sudah tidat sesuai lagi dengan perkembangan keadaan;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Pemerintah tentang Tarif Atas Jenis Penerimaan Negara Bukan Pajak yang berlaku pada Departemen Hukum dan Hak Asasi Manusia;
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 20 Tahun L997 tentang Penerimaan Negara Bukan Pajak (Lembaran Negara Republik Indonesia Tahun 1997 Nomor 43, Tambahan Lembaran Negara Nomor 3687);.M-T$z €\\\.rr._rrl=' '-)o<5 PRESIDEN REPUBLIK INDONESIA 2
+4. Peraturan Pemerintah Nomor 22 Tahun 1997 teriang Jenis dan Penyetoran Penerimaan Negara Bukan Pajak (kmbaran Negara Republik Indonesia Tahun 1997 Nomor 57, Tambahan Lembaran Negara Nomor 3694) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 52 Tahun 1998 (Lembaran Negara Republik Indonesia Tahun 1998 Nomor 85, Tambahan Lembaran Negara Nomor 3760); MEMUTUSI(AN:
+Menetapkan PERATURAN PEMERINTAH TENTANG JENIS DAN TARIF ATAS JENIS PENERIMAAN NEGARA BUKAN PAJAKYANG BERLAKU PADA DEPARTEMEN HUKUM DAN HAK ASASI MANUSIA.
