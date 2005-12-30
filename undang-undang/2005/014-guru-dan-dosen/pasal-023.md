@@ -1,0 +1,2 @@
+# Pasal 23
+(1) Pemerintah mengembangkan sistem pendidikan gurLl ikatan dinas berasrama di lembaga pendidikan tenaga kependidikan untuk menjamin efisiensi dan mutu pendidikan. (21 Kurikulum pendidikan guru pada lembaga pendidikan tenaga kependidikan sebagaimana dimaksud pada ayat (1) harus mengembangkan kompetensi yang diperlukan untuk mendukung pelaksanaan pendidikan nasional, pendidikan bertaraf internasional, dan pendidikan berbasis keunggulan lokal.

@@ -1,0 +1,2 @@
+# Pasal 61
+(1) Dalam keadaan darurat, Pemerintah dapat memberlakukan ketentuan wajib kerja kepada dosen dan/atau warga negara Indonesia lain yang memenuhi kualifikasi akademik dan kompetensi untuk melaksanakan tugas sebagai dosen di daerah khusus. (21 Ketentuan lebih lanjut mengenai penugasan warga negara Indonesia sebagai dosen dalam keadaan darurat sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Pemerintah.

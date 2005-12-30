@@ -1,0 +1,3 @@
+# Pasal 52
+( 1) Penghasilan di atas kebutuhan hidup minimum sebagaimana dimaksud dalam Pasal 51 ayat (1) huruf a meliputi gaji pokok, tunjangan yang melekat pada gaji, serta penghasilan lain yang berupa tunjangan profesi, tunjangan fungsional, tunjangan khusus, tunjangan kehormatan, serta maslahat tambahan yang terkait dengan tugas sebagai dosen yang ditetapkan dengan prinsip penghargaan atas dasar prestasi. (21 Dosen yang diangkat oleh satuan pendidikan tinggi yang diselenggarakan oleh Pemerintah atau pemerintah daerah diberi gaji sesuai dengan peraturan perundang-undangan.
+(3) Dosen yang diangkat oleh satuan pendidikan tinggi yang diselenggarakan oleh masyarakat diberi gaji berdasarkan perjanjian kerja atau kesepakatan kerja bersama.

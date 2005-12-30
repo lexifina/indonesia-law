@@ -1,0 +1,5 @@
+# Pasal 28
+(1) Guru yang diangkat oleh Pemerintah atau pemerintah daerah dapat dipindahtugaskan antarprovinsi, antarkabupaten/antarkota, antarkecamatan maupun antarsatuan pendidikan karena alasan kebutuhan satuan pendidikan dan/atau promosi. (21 Guru yang diangkat oleh Pemerintah atau pemerintah daerah dapat mengajukan permohonan pindah tugas, baik antarprovinsi, antarkabupaten/antarkota, antarkecamatan maupun antarsatuan pendidikan sesuai dengan peraturan perundang-undangan.
+(3) Dalam hal permohonan kepindahan dikabulkan, Pemerintah atau pemerintah daerah memfasilitasi kepindahan guru sebagaimana dimaksud pada ayat (21 sesuai dengan kewenangan.
+(4) Pemindahan 'L4 (41 Pemindahan guru pada satuan pendidikan yang diselenggarakan oleh masyarakat diatur oleh penyelenggara pendidikan atau satuan pendidikan yang bersangkutan berdasarkan perjanjian kerja atau kesepakatan kerja bersama.
+(5) Ketentuan lebih lanjut mengenai pemindahan guru sebagaimana dimaksud pada ayat (1), ayat (21, dan ayat (3) diatur dengan Peraturan Pemerintah.

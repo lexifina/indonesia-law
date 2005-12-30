@@ -1,0 +1,7 @@
+# Pasal 75
+(1) Pemerintah, pemerintah daerah, masyarakat, organisasi profesi, dan/atau satuan pendidikan tinggi wajib memberikan perlindungan terhadap dosen dalam pelaksanaan tugas. (21 Perlindungan sebagaimana dimaksud pada ayat (1) meliputi perlindungan hukum, perlindungan profesi, serta perlindungan keselamatan dan kesehatan kerja.
+(3) Perlindungan hukum sebagaimana dimaksud pada ayat (2) mencakup perlindungan terhadap tindak kekerasan, ancaman, perlakuan diskriminatif, intimidasi, atau perlakuan tidak adil dari pihak peserta didik, orang tua peserta didik, masyarakat, birokrasi, dan/atau pihak lain.
+(4) Perlindungan profesi sebagaimana dimaksud pada ayat (2) mencakup perlindungan terhadap pelaksanaan tugas dosen sebagai tenaga profesional yang meliputi pemutusan hubungan kerja yang tidak sesuai dengan peraturan perundang-undangan, pemberian imbalan yang tidak wajar, pembatasan kebebasan akademik, mimbar akademik, dan otonomi keilmuan, serta pembatasanf pelarangan lain yang dapat menghambat dosen dalam pelaksanaan tugas.
+(5) Perlindungan keselamatan dan kesehatan kerja sebagaimana dimaksud pada ayat (21 meliputi perlindungan terhadap risiko gangguan keamanan kerja, kecelakaan kerja, kebakaran pada waktu kerja, bencana alam, kesehatan lingkungan kerja, dan/atau risiko lain.
+(6) Dalam..
+(6) Dalam rangka kegiatan akademik, dosen mendapat perlindungan untuk menggunakan data dan sumber yang dikategorikan terlarang oleh peraturan perundang-undangan.
