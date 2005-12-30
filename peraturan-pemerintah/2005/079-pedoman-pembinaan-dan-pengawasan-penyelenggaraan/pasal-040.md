@@ -1,0 +1,3 @@
+# Pasal 40
+(1) Gubernur dan Bupati/Walikota menindaklanjuti hasil evaluasi sebagaimana dimaksud dalam Pasal 39 ayat (1) dan ayat (2) paling lambat 7 (tujuh) hari kerja sejak diterima. (21 Apabila Gubernur tidak menindaklanjuti sebagaimana pada ayat (1) dan tetap menetapkan menjadi peraturan daerah dan/atau peraturan kepala daerah, Menteri dapat membatalkan peraturan daerah dan peraturan kepala daerah tersebut dengan peraturan Menteri.
+(3) Apabila Bupati/Walikota tidak menindaklanjuti sebagaimana pada ayat (1) dan tetap menetapkan menjadi peraturan daerah dan/atau peraturan kepala daerah, Gubernur dapat membatalkan peraturan daerah dan peraturan kepala daerah tersebut dengan peraturan Gubernur. L7
