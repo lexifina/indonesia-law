@@ -1,0 +1,6 @@
+# Pembukaan
+Menimbang: bahwa untuk melaksanakan ketentuan Pasal 223 Undang-Undang Nomor 32 Tahun 2OO4 tentang Pemerintahan Daerah sebagaimana telah diubah dengan Undang-Undang Nomor 8 Tahun 2005 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 3 Tahun 2005 tentang Perubahan Undang-Undang Nomor 32 Tahun 2OO4 tentang Pemerintahan Daerah Menjadi Undang-Undang, perlu menetapkan peraturan Pemerintah tentang Pedoman Pembinaan dan Pengawasan Penyelenggaraan Pemerintahan Daerah;
+Mengingat: 1. Pasal 5 ayat (2) Undang-undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 32 Tahun 2oo4 tentang pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2oo4 Nomor 125, Tambahan Lembaran Negara Republik Indonesia Nomor 44371 sebagaimana telah diubah dengan Undang-Undang Nomor 8 Tahun 2005 tentang Penetapan peraturan Pemerintah Pengganti Undang-Undang Nomor 3 Tahun 2005 tentang Perubahan Undang-Undang Nomor 32 Tahun 2OO4 tentang Pemerintahan Daerah Menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 108, Tambahan Lembaran Negara Republik Indonesia Nomor a5a$;
+MEMUTUSKAN
+MEMUTUSKAN: MCNCtapKan: PERATURAN PEMERINTAH TENTANG PEDOMAN PEMBINAAN DAN PENGAWASAN PEI{YELENGGARAAN PEMERINTAHAN DAERAH.
