@@ -1,0 +1,3 @@
+# Pasal 20
+(1) Kepala desa yang diberhentikan sementara sebagaimana dimaksud dalam Pasal 18 ayat (1) dan pasal 19, setelah melalui proses peradilan ternyata terbukti tidak bersalah berdasarkan putusan pengadilan yang terah memperoleh kekuatan hukum sejak ditetapkan putusan tetap, paling F*.30 (tiga puluh) hari pengadilan, Bupati/walikota harus merehabilitasi dan/atau mengaktifkan kembali kepala desa yang bersangkutan sampai dengan akhir masa jabatan.
+(2) Apabila kepala desa yang diberhentikan sementara sebagaimana dimaksud pada ayat (1) telah berakhir masa jabatannya Bupati/walikota hanya merehabilitasi kepala desa yang bersangkutan.
