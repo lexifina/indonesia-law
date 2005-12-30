@@ -1,0 +1,5 @@
+# Pasal 24
+(1) Pemerintah wajib memenuhi kebutuhan guru, baik dalam jumlah, kualifikasi akademik, maupun dalam kompetensi secara merata untuk menjamin keberlangsungan satuan pendidikan anak usia dini jalur pendidikan formal serta untuk menjamin keberlangsungan pendidikan dasar dan menengah yang diselenggarakan oleh Pemerintah.
+(2) Pemerintah provinsi wajib memenuhi kebutuhan guru, baik dalam jumlah, kualifikasi akademik, maupun dalam kompetensi secara merata untuk menjamin keberlangsungan pendidikan menengah dan pendidikan khusus sesuai dengan kewenangan.
+(3) Pemerintah kabupaten/kota wajib memenuhi kebutuhan guru, baik dalam jumlah, kualifikasi akademik, maupun dalam kompetensi secara merata untuk menjamin keberlangsungan pendidikan dasar dan pendidikan anak usia dini jalur pendidikan formal sesuai dengan kewenangan.
+(4) Penyelenggara pendidikan atau satuan pendidikan anak usia dini jalur pendidikan formal, pendidikan dasar, dan pendidikan menengah yang diselenggarakan oleh masyarakat wajib memenuhi kebutuhan guru-tetap, baik dalam jumlah, kualifikasi akademik, maupun kompetensinya untuk menjamin keberlangsungan pendidikan.
