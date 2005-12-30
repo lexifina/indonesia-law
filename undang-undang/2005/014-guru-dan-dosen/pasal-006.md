@@ -1,0 +1,2 @@
+# Pasal 6
+Kedudukan guru dan dosen sebagai tenaga profesional bertujuan untuk melaksanakan sistem pendidikan nasional dan mewujudkan tujuan pendidikan nasional, yaitu berkembangnya potensi peserta didik agar menjadi manusia yang beriman dan bertakwa kepada T\rhan Yang Maha Esa, berakhlak mulia, sehat, berilmu, cakap, kreatif, mandiri, serta menjadi warga negara yang demokratis dan bertanggung jawab.

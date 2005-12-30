@@ -1,0 +1,6 @@
+# Pasal 39
+(1) Pemerintah, pemerintah daerah, masyarakat, organisasi profesi, dan/atau satuan pendidikan wajib memberikan perlindungan terhadap guru dalam pelaksanaan tugas.
+(2) Perlindungan sebagaimana dimaksud pada ayat (1) meliputi perlindungan hukum, perlindungan profesi, serta perlindungan keselamatan dan kesehatan kerja.
+(3) Perlindungan hukum sebagaimana dimaksud pada ayat (21 mencakup perlindungan hukum terhadap tindak kekerasan, ancaman, perlakuan diskriminatif, intimidasi, atau perlakuan tidak adil dari pihak peserta didik, orang tua peserta didik, masyarakat, birokrasi, atau pihak lain.
+(4) Perlindungan profesi sebagaimana dimaksud pada ayat (2) mencakup perlindungan terhadap pemutusan hubungan kerja yang tidak sesuai dengan peraturan perundang-undangan, pemberian imbalan yang tidak wajar, pembatasan dalam menyampaikan pandangan, pelecehan terhadap profesi, dan pembatasan/pelarangan lain yang dapat menghambat guru dalam melaksanakan tugas.
+(5) Perlindungan keselamatan dan kesehatan kerja sebagaimana dimaksud pada ayat (2) mencakup perlindungan terhadap risiko gangguan keamanan kerja, kecelakaan kerja, kebakaran pada waktu kerja, bencana alam, kesehatan lingkungan kerja, dan/atau risiko lain.
