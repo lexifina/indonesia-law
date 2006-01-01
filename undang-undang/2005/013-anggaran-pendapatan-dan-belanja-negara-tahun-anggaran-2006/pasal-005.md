@@ -1,0 +1,4 @@
+# Pasal 5
+(1) Anggaran Belanja Negara Tahun Anggaran 2006 terdiri dari: a.Anggaran belanja pemerintah pusat; b.Anggaran belanja daerah.
+(2) Anggaran belanja pemerintah pusat sebagaimana dimaksud pada ayat (1) huruf a direncanakan sebesar Rp427.598.300.000.000,00 (empat ratus dua puluh tujuh triliun lima ratus sembilan puluh delapan miliar tiga ratus juta rupiah).
+(3) Anggaran belanja daerah sebagaimana dimaksud pada ayat ( 1 ) huruf b direncanakan sebesar Rp22o.o69. 5 1 6. 1 40.000,00 (dua ratus dua puluh triliun enam puluh sembilan miliar lima ratus enam belas juta seratus empat puluh ribu rupiah). (41 Jumlah anggaran belanja negara Tahun Anggaran 2006 sebagaimana dimaksud pada ayat (21dan ayat (3) direncanakan sebesar Rp647.667.816.140.000,00 (enam ratus empat puruh tujuh triliun enam ratus enam puluh tujuh miliar delapan ratus enam belas juta seratus empat puluh ribu rupiah).
