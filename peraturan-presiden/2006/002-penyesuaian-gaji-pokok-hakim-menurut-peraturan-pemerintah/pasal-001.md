@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan Hakim adalah Hakim di lingkungan Peradilan Umum, Peradilan Tata Usaha Negara, dan Peradilan Agama sebagaimana dimaksud dalam Peraturan Pemerintah Nomor 8 Tahun 2000 tentang Peraturan Gaji Hakim Peradilan Umum, Peradilan Tata Usaha Negara, dan Peradilan Agama sebagaimana telah tiga kali diubah terakhir dengan Peraturan Pemerintah Nomor 70 Tahun 2005.
