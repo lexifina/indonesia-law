@@ -1,0 +1,10 @@
+# Pembukaan
+Menimbang: bahwa dalam rangka meningkatkan kinerja dan semangat pengabdian Pegawai Negeri Sipil yang diangkat menjadi Anggota dan Sekretaris Pengganti Mahkamah Pelayaran, dipandang perlu menetapkan kembali Tunjangan Jabatan Anggota dan Sekretaris Pengganti Mahkamah Pelayaran dengan Peraturan Presiden;
+Mengingat: 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 8 Tahun 1974 tentang Pokok-pokok Kepegawaian (Lembaran Negara Republik Indonesia Tahun 1974 Nomor 55, Tambahan Lembaran Negara Republik Indonesia Nomor 3041) sebagaimana telah diubah dengan Undang-Undang Nomor 43 Tahun 1999 (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 169, Tambahan Lembaran Negara Republik Indonesia Nomor 3890);
+3. Undang-Undang Nomor 21 Tahun 1992 tentang Pelayaran (Lembaran Negara Republik Indonesia Tahun 1992 Nomor 98, Tambahan Lembaran Negara Republik Indonesia Nomor 2493);
+4. Peraturan Pemerintah Nomor 7 Tahun 1977 tentang Peraturan Gaji Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 1977 Nomor 11, Tambahan Lembaran Negara Republik Indonesia Nomor 3098) sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Pemerintah Nomor 66 Tahun 2005 (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 151);
+5. Peraturan Pemerintah Nomor 1 Tahun 1998 tentang Pemeriksaan Kecelakaan Kapal (Lembaran Negara Republik Indonesia Tahun 1998 Nomor 1, Tambahan Lembaran Negara Republik Indonesia Nomor 3724) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 8 Tahun 2004 (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 21, Tambahan Lembaran Negara Republik Indonesia Nomor 4369);
+6. Peraturan Pemerintah Nomor 9 Tahun 2003 tentang Wewenang Pengangkatan, Pemindahan, dan Pemberhentian Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 15, Tambahan Lembaran Negara Republik Indonesia Nomor 4263);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG TUNJANGAN JABATAN ANGGOTA DAN SEKRETARIS PENGGANTI MAHKAMAH PELAYARAN.
