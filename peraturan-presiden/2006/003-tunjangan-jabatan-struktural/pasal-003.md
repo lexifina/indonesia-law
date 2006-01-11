@@ -1,0 +1,3 @@
+# Pasal 3
+(1) Tunjangan jabatan struktural sebagaimana dimaksud dalam Pasal 2, diberikan terhitung mulai tanggal 1 Januari 2006.
+(2) Sejak mulai tanggal pemberian tunjangan jabatan struktural sebagaimana dimaksud pada ayat (1), bagi Pegawai Negeri Sipil yang telah menerima tunjangan jabatan struktural berdasarkan Keputusan Presiden Nomor 99 Tahun 2000 tentang Tunjangan Jabatan Struktural, kepadanya hanya diberikan selisih kekurangan besarnya tunjangan jabatan struktural berdasarkan Peraturan Presiden ini dengan besarnya tunjangan jabatan struktural yang telah diterimanya sampai dengan diberikannya tunjangan jabatan struktural berdasarkan Peraturan Presiden ini.
