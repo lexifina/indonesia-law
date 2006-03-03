@@ -1,0 +1,8 @@
+# Pasal 36
+Sebelum menyetujui pemberial Bantuart sebagaimana dimaksud dalam Pasal 35, Menteri hala.s mendapatkan jaminan dari Negara Perninta tersebut berkaitan dengan hal-hal sebagai berikut:
+a. bahwa orarg yang diminta untuk diatur kehadirannya tidak akan:
+1. ditahan, dituntut, atau diadili atas pelanggaran terhadap hukum Negara Peminta tersebut yang dituduhkan telah dilakukan orarlg tersebut sebelum keberangkatannya dari Indonesia;
+2. digugat dalam perkara perdata yang dapat diajukan kepada orang tersebut apabila ia berada di Negara Peminta; atau
+3. diminta memberikan keterangan atau menunjukkan alat bukti lainnya sehubungan dengan setiap suatu penyidikan, penuntutan, dan pemeriksaan di sidang pengadilan di Negara Peminta tersebut selain dari suatu penyidikan, penuntutan, dan pemeriksaan di sidang pengadilan yang terkait dengan permintaan tersebut; kecuali yang bersangkutan telah meninggalkan negara asing atau telah mendapatkan kesempatan untuk meninggalkan negara asing tersebut, tetapi tetap berada di negara asing tersebut di luar keperluan memberikan keterangan atau menunjukkan alat bukti lainnya sehubungan dengan suatu penyidikan, penuntutan, dan pemeriksaan di sidang pengadilan yang berkaitan dengan permintaan tersebut.
+b. bahwa setiap keterangan yang diberikan oleh orang yang diminta kehadirannya tidak dapat digunakan dalam penuntutan terhadap orang tersebut atas pelanggaran terhadap hukum Negara Peminta tersebut, kecuali pelanggaran berupa pemberian keterangan palsu atau sumpah palsu.
+c. bahwa orang yang diminta kehadirannya akan dipulangkan ke Indonesia sesuai dengan pengaturan yang disetujui oleh Menteri sesegera mungkin setelah memberikan Keterarlgan tersebut.
