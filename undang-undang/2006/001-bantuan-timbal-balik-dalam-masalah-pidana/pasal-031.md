@@ -1,0 +1,5 @@
+# Pasal 31
+(1) Negara Peminta dapat mengajukan permintaan Bantuan kepada Menteri untuk mencari atau mengidentifikasi orang yang diyakini berada di Indonesia.
+(1) di(2) Permintaan Bantuan sebagaimana dimaksud pada ayat sebagaimana samping harus memenuhi persyaratan dimaksud dalam Pasal 28, hanrs memuat pula keterangan bahwa: suatu a. permintaan Bantuan berkaitan dengan penyidikan, penuntutan, dan pemeriksaan di sidang pengadilan di Negara Peminta tersebut; permintaan Bantuan tersebut b. orang yang terkait dengan diduga atau patut diduga berhubungan dengan suatu Pernyataan tindak pidana, atau dapat memberikan penyidikan, atau Bantuan lainnya dalam suatu penuntutan, dan pemeriksaan di sidang pengadilan; dan Indonesia. c. orang tersebut diduga berada di
+(3) Apabila permintaan Bantuan sebagaimana dimaksud pada ayat (1) telah memenuhi syarat sebagaimana dimaksud pada ayat (2) dan dalam Pasal 28, Menteri meminta Kapolri untuk melaksanakan, memberitahukan, serta menyerahkan hasilnya kepada Menteri.
+(4) Menteri memberitahukan kepada Negara Peminta hasil pelaksanaan permintaan Bantuan sebagaimana dimaksud pada ayat (1).. Bagian Ketiga.
