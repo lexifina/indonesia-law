@@ -1,0 +1,2 @@
+# Pasal 49
+Sebelum menyetujui pemberian Bantuan atas permintaan sebagaimana dimaksud dalam Pasal 48 ayat (2) huruf c, Menteri telah mendapatkan jaminan dari Negara Peminta tersebut bahwa orang yang terkait dengan permintaan Bantuan tersebut tidak akan dikenai sanksi, dibebani kewajiban apa pun, atau dituntut berdasarkan hukum hanya karena penolakan atau kelalaiannya untuk memenuhi panggilan tersebut.

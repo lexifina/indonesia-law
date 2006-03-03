@@ -1,0 +1,5 @@
+# Pasal 41
+(1) Negara Peminta dapat mengajukan permintaan Bantuan kepada Menteri untuk melakr:kan penggeledatran dan penyitaan suatu barang, benda, atau harta kekayaan yang berada di Indonesia berdasarkan izin danlatau penetapan pengadilan untuk kepentingan penyidikan atau pemeriksaan di sidang pengadilan. di(2) Permintaan sebagaimana dimaksud pada ayat (1), sebagaimana samping harus memenuhi persyaratan juga surat dimaksud dalam Pasal 28, hanrs melampirkan perintah penggeledahan dan surat perintah penyitaan yang dikeluarkan oleh pejabat yang belwenang di Negara Peminta.
+(3) Dalam.
+(3) Dalam hal permintaan Bantuan tersebut telah memenuhi persyaratan yang ditentukan dalam Undang-Undang ini' Menteri dapat meneruskan kepada Kapolri untuk kepentingan penyidikan atau kepada Jaksa Agung untuk kepentingan pemeriksaan di sidang pengadilan Negara Peminta.
+(4) UntukmelaksanakanpermintaanBantuansebagaimana dimaksud pada ayat (3), Kapolri atau Jaksa Agung mengajukan permohonan surat izin penggeledakran dan penyitaan kepada ketua pengadilan negeri setempat'
