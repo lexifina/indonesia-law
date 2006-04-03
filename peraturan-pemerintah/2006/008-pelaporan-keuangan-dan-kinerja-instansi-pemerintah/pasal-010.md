@@ -1,0 +1,3 @@
+# Pasal 10
+(1) Kepala Satuan Kerja Perangkat Daerah selaku Pengguna Anggaran men5rusun Laporan Keuangan sebagaimana dimaksud dalam Pasal 5 ayat (21 sebagai pertanggungjawaban pelaksanaan APBD pada Satuan Kerja Perangkat Daerah yang bersangkutan dan menyampaikannya kepada gubernurlbupatilwalikota melalui Pejabat Pengelola Keuangan Daerah. (21 Pejabat Pengelola Keuangan Daerah selaku Bendahara Umum Daerah men)rusun Laporan Keuangan sebagaimana dimaksud dalam Pasal 5 ayat (3) sebagai pertanggungjawaban pengelolaan perbendaharaan daerah dan menyampaikannya kepada gubernur I bup ati I walikota.
+(3) Laporan Keuangan sebagaimana dimaksud pada ayat (1) dan ayat (2) disampaikan selambat-lambatnya 2 (dua) bulan setelah tahun anggaran berakhir.

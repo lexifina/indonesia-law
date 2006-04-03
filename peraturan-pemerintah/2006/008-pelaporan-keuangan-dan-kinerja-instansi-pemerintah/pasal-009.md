@@ -1,0 +1,3 @@
+# Pasal 9
+(1) Menteri Keuangan men5rusun Laporan Keuangan pemerintah pusat sebagaimana dimaksud dalam Pasal 5 ayat (1) untuk memenuhi pertanggungjawaban pelaksanaan APBN. (21 Laporan Keuangan pemerintah pusat sebagaimana dimaksud pada ayat (1) disusun berdasarkan Laporan Keuangan Kementerian Negara/Lembaga serta laporan pertanggungjawaban pengelolaan perbendaharaan negara sebagaimana dimaksud dalam Pasal 8.
+(3) Laporan Keuangan sebagaimana dimaksud pada ayat (1) disampaikan oleh Menteri Keuangan kepada Presiden, untuk selanjutnya disampaikan kepada Badan Pemeriksa Keuangan selambat-lambatnya 3 (tiga) bulan setelah tahun anggaran berakhir.

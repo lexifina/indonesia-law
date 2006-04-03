@@ -1,0 +1,5 @@
+# Pasal 27
+(1) Kepala satuan kerja sebagai kuasa Pengguna Anggaran di lingkungan Kementerian Negara/Lembaga menyampaikan Laporan Keuangan dan Kinerja interim sekurang-kurangnya setiap triwulan kepada Menteri / Pimpinan Lembaga.
+(2) Menteri/Pimpinan Lembaga men5rusun Laporan Keuangan dan Kinerja interim Kementerian Negara/Lembaga berdasarkan Laporan Keuangan dan Kinerja interim kuasa Pengguna Anggaran sebagaimana dimaksud pada ayat (1) dan menyampaikannya kepada Menteri Keuangan, Menteri Perencanaan, dan Menteri Negara Pendayagunaan Aparatur Negara.
+(3) Kepala Satuan Kerja Perangkat Daerah sebagai Pengguna Anggaran/kuasa Pengguna Anggaran menyampaikan Laporan Keuangan dan Kinerja interim sekurang-kurangnya setiap triwulan kepada gubernurlbupatilwalikota, dilampiri dengan Laporan Keuangan dan Kinerja interim atas pelaksanaan kegiatan Dana Dekonsentrasi/Tugas Pembantuan.
+(4) Ketentuan lebih lanjut mengenai bentuk, isi, dan tata cara penyampaian Laporan Keuangan dan Kinerja interim di lingkungan pemerintah pusat diatur dalam Peraturan Menteri Keuangan, dan di lingkungan pemerintah daerah diatur dalam Peraturan Menteri Dalam Negeri.

@@ -1,0 +1,4 @@
+# Pasal 8
+(1) Menteri/Pimpinan Lembaga selaku Pengguna Anggaran menJrusun Laporan Keuangan sebagaimana dimaksud dalam Pasal 5 ayat (2) sebagai pertanggungjawaban pelaksanaan APBN pada Kementerian NegaralLembaga yang bersangkutan dan menyampaikannya kepada Presiden melalui Menteri Keuangan.
+(2) Menteri Keuangan selaku Bendahara Umum Negara men)rusun Laporan Keuangan sebagaimana dimaksud dalam Pasal 5 ayat (3) sebagai pertanggungjawaban pengelolaan perbendaharaan negara dan menyampaikannya kepada Presiden.
+(3) Laporan Keuangan sebagaimana dimaksud pada ayat (1) dan ayat (21 disampaikan selambat-lambatnya 2 (dua) bulan setelah tahun anggaran berakhir. (41 Untuk pelaksanaan pemeriksaan keuangan, Laporan Keuangan sebagaimana dimaksud pada ayat (1) dan (2) disampaikan pula kepada Badan Pemeriksa Keuangan.
