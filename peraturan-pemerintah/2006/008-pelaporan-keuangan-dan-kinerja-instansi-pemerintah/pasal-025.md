@@ -1,0 +1,3 @@
+# Pasal 25
+(1) Laporan Keuangan tahunan Kementerian Negara/Lembaga/pemerintah daerahl Satuan Kerja Perangkat Daerah sebagaimana dimaksud dalam Pasal 5 disertai dengan pernyataan tanggung jawab yang ditandatangani oleh menteri/pimpinan lembaga/ Kerja gubernur lbupatilwalikota/kepala Satuan Perangkat Daerah.
+(2) Laporan Keuangan tahunan bagian Anggaran Pembiayaan dan Perhitungan yang dialokasikan kepada Kementerian NegaralLembaga, dan pemerintah daerah, disampaikan secara terpisah dan disertai dengan pernyataan tanggung jawab yang ditandatangani oleh menteri/pimpinan lembaga/gubernur/bupati/walikota yang menerima alokasi Anggaran Pembiayaan dan Perhitungan tersebut.

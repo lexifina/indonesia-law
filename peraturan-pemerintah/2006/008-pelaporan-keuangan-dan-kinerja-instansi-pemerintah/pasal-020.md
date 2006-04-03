@@ -1,0 +1,6 @@
+# Pasal 20
+(1) Laporan Kinerja sebagaimana dimaksud dalam Pasal 17 dihasilkan dari suatu sistem akuntabilitas kinerja instansi pemerintah yang diselenggarakan oleh masing-masing Entitas Pelaporan dan/atau Entitas Akuntansi.
+(2) Sistem akuntabilitas kinerja instansi pemerintah sebagaimana dimaksud pada ayat (1) dikembangkan secara terintegrasi dengan sistem perencanaan, sistem penganggaran, sistem perbendaharaan, dan Sistem Akuntansi Pemerintahan.
+(3) Ketentuan lebih lanjut mengenai sistem akuntabilitas kinerja instansi pemerintah sebagaimana dimaksud pada ayat (2) ditetapkan dalam Peraturan Presiden. (41 Peraturan Presiden sebagaimana dimaksud pada ayat (3) diusulkan oleh Menteri Keuangan setelah berkoordinasi dengan Menteri Negara Perencanaan Pembangunan Nasional, Menteri Negara Pendayagunaan Aparatur Negara, dan Menteri Dalam Negeri.
+(5) Sistem akuntabilitas kinerja instansi pemerintah sebagaimana dimaksud pada ayat (1) setidak-tidaknya mencakup perkembangan keluaran dari masing-masing kegiatan dan hasil yang dicapai dari masing-masing program sebagaimana ditetapkan dalam dokumen pelaksanaan APBN/APBD.
+(6) Hubungan Laporan Kinerja dan Laporan Keuangan digambarkan pada diagram yang tercantum pada Lampiran IV.
