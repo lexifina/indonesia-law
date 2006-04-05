@@ -1,0 +1,3 @@
+# Pasal 1
+Suppression (1) Mengesahkan International Conuention for the of tlrc Financing of Terrorism, 7999 (Konvensi Internasional Pemberantasan Pendanaan Terorisme Tahun 1999) dengan Pernyataan (Declaration)terhadap Pasal 2 ayat (2) huruf a dan Pasal 7 serta Pensyaratan (Reseruation)terhadap Pasal 24 ayat (ll.
+(2) Salinan naskah asli International Conuention the fo, Suppression of the Financing of Tenorism, 7999 (Konvensi Internasional Pemberantasan Pendanaan Terorisme Tahun 1999), Pernyataan (Declaration) terhadap Pasal 2 ayat (2) huruf a dan Pasal 7 serta Pensyaratan (Reseruation) terhadap Pasal 24 ayat (1) dalam bahasa Inggris dan terjemahannya dalam bahasa Indonesia sebagaimana terlampir merupakan bagian yang tidak terpisahkan dari Undang-Undang ini.

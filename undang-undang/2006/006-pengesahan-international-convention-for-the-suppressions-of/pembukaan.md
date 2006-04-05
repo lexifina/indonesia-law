@@ -1,0 +1,12 @@
+# Pembukaan
+Menimbang: a. bahwa dalam Pembukaan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 telah ditegaskan tujuan nasional untuk melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa serta ikut melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial;
+b. bahwa tindak pidana terorisme merupakan kejahatan internasional yang menimbulkan bahaya terhadap keamanan dan perdamaian dunia serta kemanusiaan dan peradaban sehingga pencegahan dan pemberantasannya memerlukan kerja sama antarnegara; c bahwa perkembangan tindak pidana terorisme dipengaruhi oleh pendanaan yang diperoleh teroris dan merupakan masalah yang sangat memprihatinkan bagi masyarakat internasional sehingga diperlukan pemberantasan pendanaan untuk kegiatan tersebut;
+d. bahwa
+d. bahwa Pemerintah Negara Republik Indonesia sebagai bagian dari masyarakat internasional ikut bertanggung jawab dalam memelihara perdamaian dan keamanan internasional serta ikut aktif dalam pemberantasan pendanaan tindak pidana terorisme; e bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, huruf c, dan huruf d, perlu mengesahkan International Conuention for the Suppression of tlle Financing of Terrorism, 1999 (Konvensi Internasional Pemberantasan Pendanaan Terorisme, 1999) dengan Undang-Undang;
+Mengingat 1. Pasal 5 ayat (1), Pasal 11, dan Pasal 20 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 37 Tahun L999 tentang Hubungan Luar Negeri (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 156, Tambahan Lembaran Negara Republik Indonesia Nomor 3882);
+3. Undang-Undang Nomor 24 Tahun 2000 tentang Perjanjian Internasional (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 185, Tambahan Lembaran Negara Republik Indonesia Nomor aOI2);
+4. Undang-Undang Nomor 15 Tahun 2OO3 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2OO2 tentang Pemberantasan Tindak Pidana Terorisme menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2OO3 Nomor 45, Tambahan Lembaran Negara Republik Indonesia Nomor 4284); Dengan J
+Dengan Persetujuan Bersama DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA
+MEMUTUSKAN:
+Menetapkan: UNDANG -UNDANG TENTANG PENGESAHAN INTERNATIONAL CONWNTION FOR THE SUPPRESS/OJV OF THE FINANCING OF TERRORISM, 1999 (KONVENSI INTERNASIONAL PEMBERANTASAN PENDANAAN TERORISME, 19991.
