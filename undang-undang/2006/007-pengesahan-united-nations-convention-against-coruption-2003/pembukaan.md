@@ -1,0 +1,10 @@
+# Pembukaan
+Menimbang a bahwa dalam rangka mewujudkan masyarakat adil dan makmur berdasarkan Pancasila dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, maka pemerintah bersama-sama masyarakat mengambil langkah-Iangkah pencegahan dan pemberantasan tindak pidana korupsi secara sistematis dan berkesinambungan;
+b. bahwa tindak pidana korupsi tidak lagi merupakan masalah lokal, akan tetapi merupakan fenomena transnasional yang mempengaruhi seluruh masyarakat dan perekonomian sehingga penting adanya kerja sama internasional untuk pencegahan dan pemberantasannya termasuk pemulihan atau pengembalian aset-aset hasil tindak pidana korupsi; c bahwa kerja sama internasional dalam pencegahan dan pemberantasan tindak pidana korupsi perlu didukung oleh integritas, akuntabilitas, dan manajemen pemerintahan yang baik;
+d. bahwa bangsa Indonesia telah ikut aktif dalam upaya masyarakat internasional untuk pencegahan dan pemberantasan tindak pidana korupsi dengan telah menandatangani United Nations Conuention Against Comtption, 2003 (Konvensi Perserikatan Bangsa-Bangsa Anti Korupsi, 2003); e bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, huruf c, dan huruf d, perlu membentuk Undang-Undang tentang Pengesahan United Nations Conuention Against Comtption, 2003 (Konvensi Perserikatan Bangsa-Bangsa Anti Korupsi, 2003);
+Mengingat 1. Pasal 5 ayat (1), Pasal 11, dan Pasal 20 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 37 Tahun 1999 tentang Hubungan Luar Negeri (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 156, Tambahan Lembaran Negara Republik Indonesia Nomor 3882);
+3. Undang-Undang Nomor 24 Tallurr 2000 tentang Perjanjian Internasional (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 185, Tambahan Lembaran Negara Republik Indonesia Nomor aOl2l;
+Dengan Persetujuan Bersama DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA
+MEMUTUSKAN:
+Menetapkan UNDANG-UNDANG TENTANG PENGESAHAN UNITED ]VATIO]VS CONVENTION AGAINST CORRUPTION, 2OO3 (KONVENSI PERSERIKATAN BANGSA-BANGSA ANTI KORUPSr,2003).
