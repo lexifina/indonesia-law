@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Perjanjian antara Republik Indonesia dan Republik Ralryat China mengenai Bantuan Hukum Timbal Balik dalam Masalah Pidana (Treaty Between the Republic of Indonesia and TLte People's Republic of China on Mutual Legal pada Assistance in Ciminal Matters) yang ditandatangani tanggal 24 J:uli 2000 di Jakarta yang salinan naskah aslinya dalam bahasa Indonesia, bahasa China, dan bahasa Inggris sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Undang-Undang ini.
