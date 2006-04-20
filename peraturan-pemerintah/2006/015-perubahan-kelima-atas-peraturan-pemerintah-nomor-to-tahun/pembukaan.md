@@ -1,0 +1,6 @@
+# Pembukaan
+Menimbang bahwa besaran tunjangan kehormatan yang diberikan kepada Bekas Anggota Komite Nasional Indonesia Pusat dan Janda/Dudarrya sebagaimdna ditetapkan dalam Peraturan Pemerintah Nomor 10 Tahun 1980 tentang Pemberian Trrnjangan Kehormatan kepada Bekas Anggota Komite Nasional Indonesia Pusat dan Janda/ Dudanya, sebagaima.na telah empat kali diubah terakhir dengan Peraturan Pemerintatr Nomor 35 Tahun 2001, tidak sesuai lagi dengan perkembangan keadaan, sehingga perlu diubah besaran tunj angannya dengan Peraturan Pemerintah;
+Mengingat t. Pasal 5 ayat (2) Undang Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Peraturan Pemerintah Nomor tO Tahun f98O tentang Pemberian Tunjangan Kehormatan Kepada Bekas Anggota Komite Nasional Indonesia Pusat dan Janda/Dudanya (Lembaran Negara Republik Indonesia Tahun f 980 Nomor 17), sebagaimana telah empat kali diubah terakhir dengan Peraturan Pemerintah Nomor 35 Tahun 2OO1 (Lembaran Negara Republik Indonesia Tahun 2OOl Nomor 58);
+MEMUTUSKAN
+Menetapkan PERATURAN PEMEzuNTAH TENTANG PERUBA}IAN KELIMA ATAS PERATURAN PEMERINTAH NOMOR 10 TAHUN I98O TENTANG PEMBERIAN TUNJANGAN KEHORMAIAN KEPADA BEKAS ANGGOTA KOMITE NASIONAL INDONESIA PUSAT DAN JANDA/DUDANYA.
