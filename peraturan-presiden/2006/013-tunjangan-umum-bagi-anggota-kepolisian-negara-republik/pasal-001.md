@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan Tunjangan Umum Bagi Anggota Kepolisian Negara Republik Indonesia di Lingkungan Kepolisian Negara Republik Indonesia yang selanjutnya disebut Tunjangan Umum adalah tunjangan yang diberikan kepada Anggota Kepolisian Negara Republik Indonesia di lingkungan Kepolisian Negara Republik Indonesia yang tidak menerima Tunjangan Jabatan Struktural atau Tunjangan Jabatan Fungsional.

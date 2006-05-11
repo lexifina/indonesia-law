@@ -1,0 +1,4 @@
+# Penutup
+Ditetapkan di Jakarta pada tanggal 11 Mei 2006
+PRESIDEN REPUBLIK INDONESIA,
+DR. H. SUSILO BAMBANG YUDHOYONO
