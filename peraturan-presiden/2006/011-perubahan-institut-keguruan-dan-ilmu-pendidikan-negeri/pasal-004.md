@@ -1,0 +1,2 @@
+# Pasal 4
+Peraturan pelaksanaan mengenai Institut Keguruan dan Ilmu Pendidikan Negeri Singaraja sebagaimana dimaksud dalam Keputusan Presiden Nomor 19 Tahun 2001 tentang Perubahan Sekolah Tinggi Keguruan dan Ilmu Pendidikan Gorontalo menjadi Institut Keguruan dan Ilmu Pendidikan Negeri Gorontalo dan Sekolah Tinggi Keguruan dan Ilmu Pendidikan Singaraja menjadi Institut Keguruan dan Ilmu Pendidikan Negeri Singaraja masih tetap berlaku sepanjang tidak bertentangan dan belum diubah dan/atau diganti dengan peraturan baru berdasarkan Peraturan Presiden ini.
