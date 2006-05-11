@@ -1,0 +1,2 @@
+# Pasal 5
+Sejak berlakunya Peraturan Presiden ini, bagi Pegawai Negeri Sipil yang menerima penghasilan yang terdiri dari gaji pokok, tunjangan keluarga, tunjangan pangan, dan tunjangan umum kurang dari Rp. 1.000.000,00 (satu juta rupiah) sebelum digunakan untuk membayar iuran wajib Pegawai Negeri Sipil sesuai dengan ketentuan peraturan perundang-undangan, kepada Pegawai Negeri Sipil yang bersangkutan diberikan tambahan Tunjangan Umum sehingga penghasilan seluruhnya menjadi Rp. 1.000.000,00 (satu juta rupiah).

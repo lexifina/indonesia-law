@@ -1,0 +1,6 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan :
+1. Pegawai Negeri Sipil adalah Calon Pegawai Negeri Sipil dan Pegawai Negeri Sipil sebagaimana dimaksud dalam Undang-Undang Nomor 8 Tahun 1974 tentang Pokok-pokok Kepegawaian sebagaimana telah diubah dengan Undang-Undang Nomor 43 Tahun 1999.
+2. Tunjangan Jabatan Struktural adalah tunjangan jabatan yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam jabatan struktural sesuai dengan ketentuan peraturan perundang-undangan.
+3. Tunjangan Jabatan Fungsional adalah tunjangan jabatan yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam jabatan fungsional sesuai dengan ketentuan peraturan perundang-undangan.
+4. Tunjangan yang dipersamakan dengan tunjangan jabatan adalah Tunjangan Tenaga Kependidikan, Tunjangan Jabatan Anggota dan Sekretaris Pengganti Mahkamah Pelayaran, Tunjangan Jabatan Bagi Pejabat Tertentu yang Ditugaskan pada Badan Pemeriksa Keuangan, Tunjangan Hakim, Tunjangan Panitera, Tunjangan Jurusita dan Jurusita Pengganti, Tunjangan Pengamat Gunungapi bagi Pegawai Negeri Sipil Golongan I dan II, dan tunjangan jabatan lain yang diberikan kepada Pegawai Negeri Sipil yang diangkat dalam jabatan tertentu berdasarkan peraturan perundang-undangan.
