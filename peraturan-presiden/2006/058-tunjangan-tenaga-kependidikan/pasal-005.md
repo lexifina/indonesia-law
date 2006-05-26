@@ -1,0 +1,3 @@
+# Pasal 5
+(1) Tunjangan Tenaga Kependidikan sebagaimana dimaksud dalam Pasal 4, diberikan terhitung mulai tanggal 1 Januari 2006.
+(2) Sejak mulai tanggal pemberian tunjangan sebagaimana dimaksud pada ayat (1), bagi Pegawai Negeri Sipil yang telah menerima tunjangan Tenaga Kependidikan berdasarkan Keputusan Presiden Nomor 3 Tahun 2003 tentang Tunjangan Tenaga Kependidikan, kepadanya hanya diberikan selisih kekurangan besarnya tunjangan Tenaga Kependidikan berdasarkan Peraturan Presiden ini dengan besarnya tunjangan Tenaga Kependidikan yang telah diterimanya sampai dengan diberikannya tunjangan Tenaga Kependidikan berdasarkan Peraturan Presiden ini.
