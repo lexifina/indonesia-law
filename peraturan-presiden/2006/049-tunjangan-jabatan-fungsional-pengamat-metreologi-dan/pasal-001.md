@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan Tunjangan Jabatan Fungsional Pengamat Meteorologi dan Geofisika, yang selanjutnya disebut dengan Tunjangan Pengamat Meteorologi dan Geofisika adalah tunjangan jabatan fungsional yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Pengamat Meteorologi dan Geofisika sesuai dengan ketentuan peraturan perundang-undangan.
