@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan Tunjangan Jabatan Fungsional Perantara Hubungan Industrial, yang selanjutnya disebut dengan Tunjangan Perantara Hubungan Industrial adalah tunjangan jabatan fungsional yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Perantara Hubungan Industrial sesuai dengan ketentuan peraturan perundang-undangan.
