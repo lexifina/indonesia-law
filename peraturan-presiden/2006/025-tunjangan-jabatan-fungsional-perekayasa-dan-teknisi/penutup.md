@@ -1,0 +1,15 @@
+# Penutup
+Ditetapkan di Jakarta pada tanggal 26 Mei 2006
+PRESIDEN REPUBLIK INDONESIA,
+ttd.
+DR. H. SUSILO BAMBANG YUDHOYONO
+Salinan sesuai dengan aslinya
+Deputi Sekretaris Kabinet
+Bidang Hukum,
+Lambock V. Nahattands
+LAMPIRAN I
+PERATURAN PRESIDEN REPUBLIK INDONESIA
+NOMOR :
+TANGGAL :
+TUNJANGAN JABATAN FUNGSIONAL PEREKAYASA
+JABATAN BESARNYA
