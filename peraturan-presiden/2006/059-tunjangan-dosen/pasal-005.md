@@ -1,0 +1,3 @@
+# Pasal 5
+(1) Tunjangan Dosen diberikan terhitung mulai tanggal 1 Januari 2006.
+(2) Sejak mulai tanggal pemberian tunjangan Dosen sebagaimana dimaksud pada ayat (1), bagi Pegawai Negeri Sipil yang telah menerima tunjangan Dosen berdasarkan Keputusan Presiden Nomor 9 Tahun 2001 tentang Tunjangan Dosen sebagaimana telah diubah dengan Keputusan Presiden Nomor 63 Tahun 2001, kepadanya hanya diberikan selisih kekurangan besarnya tunjangan Dosen berdasarkan Peraturan Presiden ini dengan besarnya tunjangan Dosen yang telah diterimanya sampai dengan diberikannya tunjangan Dosen berdasarkan Peraturan Presiden ini.
