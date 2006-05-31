@@ -1,0 +1,2 @@
+# Pasal 3
+Pelaksanaan Penambahan Penyertaan Modal Negara ke dalam Modal Saham Perusahaan Perseroan (PERSERO) PT Kertas Kraft Aceh sebagaimana dimaksud dalam Pasal 1 dilakukan menurut ketentuan Undang-Undang Nomor 1 Tahun 1995, dengan memperhatikan ketentuan-ketentuan yang tercantum dalam Undang-Undang Nomor 19 Tahun 2OO3, Peraturan Pemerintah Nomor 41 Tahun 2OO3, dan Peraturan Pemerintah Nomor 44 Tahun 2005 serta peraturan perundang-undangan lainnya.
