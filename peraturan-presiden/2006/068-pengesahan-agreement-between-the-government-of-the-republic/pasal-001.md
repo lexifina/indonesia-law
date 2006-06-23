@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Agreement between the Government of the Republic of Indonesia and the Government of the People’s Republic of Bangladesh for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with Respect to Taxes on Income beserta Protocol yang telah ditandatangani pada tanggal 19 Juni 2003 di Dhaka, Bangladesh yang salinan naskah aslinya dalam bahasa Inggris sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
