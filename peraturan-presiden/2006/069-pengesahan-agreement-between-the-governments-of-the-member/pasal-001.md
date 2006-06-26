@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Agreement between the Governments of the Member Countries of the Association of Southeast Asian Nations and the Government of the Russian Federation on Economic and Development Cooperation (Persetujuan antara Pemerintah Negara-Negara Anggota Perhimpunan Bangsa-Bangsa Asia Tenggara dan Pemerintah Federasi Rusia tentang Kerjasama Ekonomi dan Pembangunan) yang naskah aslinya dalam bahasa Inggris dan terjemahannya dalam bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
