@@ -1,0 +1,2 @@
+# Pasal 3
+Biaya ibadah haji bagi jemaah haji yang diselenggarakan oleh penyelenggara ibadah haji khusus adalah sebesar USD 4,500.00 per orang yang dipergunakan untuk biaya penerbangan, akomodasi, katering, transport lokal, dan operasional pelayanan oleh penyelenggara ibadah haji khusus di Arab Saudi dan di dalam negeri, ditambah biaya dalam rupiah sebesar Rp. 405.000,00 yang dipergunakan untuk biaya operasional dalam negeri, administrasi bank, dan asuransi haji.
