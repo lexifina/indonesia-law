@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang bahwa dalam rangka mendorong percepatan diversifikasi energi untuk pembangkit tenaga listrik ke non-bahan bakar minyak dan meningkatkan investasi swasta dalam usaha penyediaan tenaga listrik, perlu menetapkan Peraturan Pemerintah tentang Perubahan Kedua Atas Peraturan Pemerintah Nomor 10 Tahun 1989 tentang Penyediaan dan Pemanfaatan Tenaga Listrik;
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-undang Nomor 15 Tahun 1985 tentang Ketenagalistrikan (Lembaran Negara Republik Indonesia Tahun 1985 Nomor 74, Tambahan Lembaran Negara Republik Indonesia Nomor 3317);
+3. Undang-Undang Nomor 32 Tahun 2OO4 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor L25, Tambahan Lembaran Negara Republik Indonesia Nomor 44371 sebagaimana telah diubah dengan Peraturan Pemerintah Pengganti Undang-Undang Nomor 3 Tahun 2005 tentang Perubahan Atas Undang-Undang Nomor 32 Tahun 2OO4 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2O0S Nomor 38, Tambahan Lembaran Negara Republik Indonesia Nomor 4493) yang telah ditetapkan dengan Undang-Undang Nomor 8 Tahun 2005 (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 108, Tambahan Lembaran Negara Republik Indonesia Nomor alag;
+4. Peraturan
+4. Peraturan Pemerintah Nomor 10 Tahun 1989 tentang Penyediaan dan Pemanfaatan Tenaga Listrik (Lembaran Negara Republik Indonesia Tahun 1989 Nomor 24, Tambahan Lembaran Negara Republik Indonesia Nomor 3394) sebagaimana telah diubah dengan peraturan Pemerintah Nomor 3 Tahun 2005 tentang Perubahan Atas Peraturan Pemerintah Nomor 10 Tahun 1989 Tentang Penyediaan dan Pemanfaatan Tenaga Listrik (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 5, Tambahan Lembaran Negara Republik Indonesia Nomor aa6!;
+MEMUTUSKAN:
+Menetapkan PERATURAN PEMERINTAH TENTANG PERUBAHAN KEDUA ATAS PERATURAN PEMERINTAH NOMOR 10 TAHUN 1989 TENTANG PENYEDIAAN DAN PEMANFAATAN TENAGA LISTRIK.
