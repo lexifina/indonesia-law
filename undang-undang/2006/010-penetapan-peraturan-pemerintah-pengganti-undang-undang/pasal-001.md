@@ -1,0 +1,2 @@
+# Pasal 1
+Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2006 tentang Perubahan Kedua Atas Undang-Undang Nomor 12 Tahun 2OO3 tentang Pemilihan Umum Anggota Dewan Perwakilan Ra}ryat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Ralryat Daerah (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 19, Tambahan Lembaran Negara Republik Indonesia Nomor 4608) ditetapkan menjadi Undang-Undang, dan melampirkannya sebagai bagian yang tidak terpisahkan dari Undang-Undang lnl.
