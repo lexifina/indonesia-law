@@ -1,0 +1,4 @@
+# Pasal 44
+Pada saat Undang-Undang ini mulai berlaku
+a. Undang-Undang Nomor 62 Tahun 1958 tentang Kewarganegaraan Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 1958 Nomor 113, Tambahan Lembaran Negara Nomor 164T) sebagaimana telah diubah dengan Undang-Undang Nomor 3 Tahun 1976 tentang Perubahan Pasal 18 Undang-Undang Nomor 62 Tahun 1958 tentang Kewarganegaraan Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 19T6 Nomor 20, Tambahan Lembaran Negara Republik Indonesia Nomor 3077) dicabut dan dinyatakan tidak berlaku;
+b. Peraturan pelaksanaan Undang-Undang Nomor 62 Tahun 1958 tentang Kewarganegaraan Republik Indonesia sebagaimana telah diubah dengan Undang-Undang Nomor 3 Tahun 1976 tentang perubahan pasal 1g Undang-Undang Nomor 62 Tahun 19S8 tentang Kewarganegaraan Republik Indonesia dinyatakan masih tetap berlaku sepanjang tidak bertentangan atau berum diganti berdasarkan ketentuan dalam Undang-Undang ini.
