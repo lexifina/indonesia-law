@@ -1,0 +1,2 @@
+# Pasal 42
+warga Negara Indonesia yang bertempat tinggar di luar wilayah negara Republik Indonesia selama 5 (lima) tahun atau lebih tidak melaporkan diri kepada perwakilan Republik Indonesia dan telah kehilangan Kewarganegaraan Republik Indonesia sebelum Undang-Undang ini diundangkan dapat memperoleh kembali kewarganegaraannya dengan mendaftarkan diri di Perwakilan Republik Indonesia dalam waktu paling lambat 3 (tiga) tahun sejak Undang-Undang ini diundangkan sepanjang tidak mengakibu.tku.., kewarganegaraan ganda.

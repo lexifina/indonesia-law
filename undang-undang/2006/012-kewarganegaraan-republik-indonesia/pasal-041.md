@@ -1,0 +1,2 @@
+# Pasal 41
+Anak yang lahir sebagaimana dimaksud dalam pasar 4 huruf c, huruf d, huruf h, huruf I dan anak yang diakui atau diangkat secara sah sebagaimana dimaksud dalam pasal 5 sebelum Undang-Undang ini diundangkan dan belum berusia 18 (delapan belas) tahun atau belum kawin memperoleh Kewarganegaraan Republik Indonesia berdasarkan Undang-Undang ini dengan mendaftarkan diri kepada Menteri melalui Pejabat atau Perwakilan Republik Indonesia paling lambat 4 (empat) tahun setelah Undang-Undang ini diundangkan.
