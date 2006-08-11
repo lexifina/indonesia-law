@@ -1,0 +1,2 @@
+# Pasal 40
+Setiap orang yang menyebabkan dirugikannya atau dikuranginya hak-hak Saksi dan/atau Korban sebagaimana dimaksud dalam Pasal 5, Pasal 6, atau Pasal 7 ayat (1) karena Saksi dan/atau Korban memberikan kesaksian yang benar dalam proses peradilan, dipidana dengan pidana penjara paling singkat 1 (satu) tahun dan paling lama 3 (tiga) tahun dan pidana denda paling sedikit Rp3O.000.000,00 (tiga puluh juta rupiah) dan paling banyak Rp 100.000.000,00 (seratus juta rupiah).

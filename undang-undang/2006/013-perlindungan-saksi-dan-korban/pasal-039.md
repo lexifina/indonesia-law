@@ -1,0 +1,2 @@
+# Pasal 39
+Setiap orang yang menyebabkan Saksi dan/atau Korban atau keluarganya kehilangan pekerjaan karena Saksi dan/atau Korban tersebut memberikan kesaksian yang benar dalam proses peradilan, dipidana dengan pidana penjara paling singkat 2 (dua) tahun dan paling larrra 7 (tujuh) tahun dan pidana denda paling sedikit Rp80.O00.000,O0 (delapan puluh juta rupiah) dan paling banyak Rp500.000.000,00 (lima ratus juta rupiah).
