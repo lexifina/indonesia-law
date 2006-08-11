@@ -1,0 +1,2 @@
+# Pasal 38
+Pasal 38 Setiap orang yang menghalang-halangi dengan cara apapun, sehingga Saksi dan/atau Korban tidak memperoleh perlindungan atau bantuan, sebagaimana dimaksud dalam Pasal 5 ayat (1) huruf a dan huruf d, Pasal 6, atau Pasal 7 ayat (l), dipidana dengan pidana penjara paling singkat 2 (dua) tahun dan paling lama 7 (tujuh) tahun dan pidana denda paling sedikit Rp80.000.000,00 (delapan puluh juta rupiah) dan paling banyak Rp500.000.000,00 (lima ratus juta rupiah).
