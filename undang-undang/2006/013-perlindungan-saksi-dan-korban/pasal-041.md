@@ -1,0 +1,2 @@
+# Pasal 41
+Setiap orang yang memberitahukan keberadaan Saksi dan/atau Korban yang tengah dilindungi dalam suatu tempat khusus yang dirahasiakan oleh LPSK sebagaimana dimaksud dalam Pasal 5 ayat (1) huruf j, dipidana dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 7 (tujuh) tahun dan pidana denda paling sedikit Rp8O.00O.O00,00 (delapan puluh juta rupiah) dan paling banyak Rp500.000.000,00 (lima ratus juta rupiah). -t7-
