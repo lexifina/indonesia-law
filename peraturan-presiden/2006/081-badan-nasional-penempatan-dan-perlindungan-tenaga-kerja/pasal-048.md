@@ -1,0 +1,2 @@
+# Pasal 48
+Pada saat mulai berlakunya Peraturan Presiden ini, Direktorat Jenderal Pembinaan Penempatan Tenaga Kerja Luar Negeri Departemen Tenaga Kerja dan Transmigrasi sebagaimana dimaksud dalam Peraturan Presiden Nomor 10 Tahun 2005 tentang Unit Organisasi dan Tugas Eselon I Kementerian Negara Republik Indonesia sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Presiden Nomor 66 Tahun 2006, dihapus.
