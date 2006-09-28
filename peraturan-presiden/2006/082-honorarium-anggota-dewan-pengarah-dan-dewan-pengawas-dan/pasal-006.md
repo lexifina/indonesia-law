@@ -1,0 +1,2 @@
+# Pasal 6
+Honorarium Anggota Dewan Pengarah dan Dewan Pengawas, dan Remunerasi Kepala Badan Pelaksana, Wakil Kepala Badan Pelaksana, Sekretaris Badan Pelaksana, dan Deputi Badan Pelaksana Badan Rehabilitasi dan Rekonstruksi Wilayah dan Kehidupan Masyarakat Provinsi Nanggroe Aceh Darussalam dan Kepulauan Nias Provinsi Sumatera Utara berdasarkan Peraturan Presiden ini diberikan sejak yang bersangkutan dilantik.
