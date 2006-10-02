@@ -1,0 +1,2 @@
+# Pasal I
+Menangguhkan pelaksanaan tugas dan fungsi Pengadilan Perikanan pada Pengadilan Negeri Jakarta Utara, Medan, Pontianak, Bitung, dan TuaI sebagaimana dimaksud dalam Pasal 7l ayat (5) Undang-Undang Nomor 3 t Tahun 2OO4 tentang Perikanan (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor I I, Tambahan Lembaran Negara Nomor 4433) paling lambat tanggal 6 Oktober 2OO7. Pasal 2 Peraturan Pemerintah Pengganti Undang-Undang ini mulai berlaku pada tanggal diundangkan. Agar
