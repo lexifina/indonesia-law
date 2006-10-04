@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Pengusulan pengangkatan Konsultan Hak Kekayaan Intelektual diajukan secara tertulis kepada Menteri oleh Direktorat Jenderal berdasarkan permohonan untuk diangkat menjadi Konsultan Hak Kekayaan Intelektual sebagaimana diatur dalam Pasal 2 ayat (1) Peraturan Pemerintah.
+(2) Pengusulan pengangkatan Konsultan Hak Kekayaan Intelektual sebagaimana dimaksud pada ayat (1) dilampiri dengan Daftar Pemohon yang memuat nama, data Pemohon, dan kelengkapan persyaratan Pemohon untuk diangkat menjadi Konsultan Hak Kekayaan Intelektual sebagaimana dimaksud dalam Pasal 2 dan Pasal 3 Peraturan Pemerintah.
