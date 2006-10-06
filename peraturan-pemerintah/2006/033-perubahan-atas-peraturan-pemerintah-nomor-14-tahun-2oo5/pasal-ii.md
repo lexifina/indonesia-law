@@ -1,0 +1,4 @@
+# Pasal II
+1. Pada saat Peraturan Pemerintah ini mulai berlaku: a Pengurusan Piutang Perusahaan Negara/Daerah untuk selanjutnya dilakukan sesuai ketentuan peraturan perundang-undangan yang berlaku di bidang Perseroan Terbatas dan Badan Usaha Milik Negara beserta peraturan pelaksanaannya.
+b. Pengurusan Piutang Perusahaan Negara/Daerah yang telah diserahkan kepada Panitia Urusan Piutang Negara c.q. Direktorat Jenderal Piutang dan Lelang Negara dan usul penghapusan Piutang Perusahaan Negara/Daerah yang telah diajukan kepada Menteri Keuangan melalui Direktur Jenderal Piutang dan Lelang Negara tetap dilaksanakan berdasarkan Undang-Undang Nomor 49 Prp Tahun 1960 tentang Panitia Urusan Piutang Negara dan Peraturan Pemerintah Nomor 14 Tahun 2005 tentang Tata Cara Penghapusan Piutang Negaraf Daerah beserta peraturan pelaksanaannya.
+2. Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan. Agar
