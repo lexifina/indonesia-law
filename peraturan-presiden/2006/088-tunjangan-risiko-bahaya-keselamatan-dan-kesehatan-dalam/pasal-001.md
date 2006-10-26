@@ -1,0 +1,5 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan:
+1. Tunjangan Risiko Bahaya Keselamatan dan Kesehatan Dalam Penyelenggaraan Pemasyarakatan Bagi Pegawai Negeri Sipil yang diangkat sebagai Petugas Pemasyarakatan yang selanjutnya disebut dengan Tunjangan Penyelenggaraan Pemasyarakatan adalah tunjangan yang diberikan kepada Pegawai Negeri Sipil yang diangkat sebagai petugas pemasyarakatan di lingkungan instansi pemerintah yang lingkup tugas dan tanggung jawabnya meliputi bidang pemasyarakatan sebagai bentuk kompensasi atas risiko bahaya keselamatan dan kesehatan dalam melaksanakan tugas penyelenggaraan pemasyarakatan.
+2. Penyelenggaraan Pemasyarakatan adalah kegiatan untuk melakukan pembinaan warga binaan pemasyarakatan berdasarkan sistem, kelembagaan, dan cara pembinaan yang merupakan bagian akhir dari sistem pemidanaan dalam tata peradilan serta pengelolaan barang sitaan dan rampasan negara.
+3. Menteri adalah Menteri yang lingkup tugas dan tanggung jawabnya meliputi bidang pemasyarakatan.
