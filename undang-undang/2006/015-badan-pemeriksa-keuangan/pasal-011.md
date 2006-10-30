@@ -1,0 +1,2 @@
+# Pasal 11
+BPK dapat memberikan a pendapat kepada DPR, DPD, DPRD, Pemerintah Pusat/Pemerintah Daerah, Lembaga Negara Lain, Bank Indonesia, Badan Usaha Milik Negara, Badan Layanan Umum, Badan Usaha Milik Daerah, Yayasan, dan lembaga atau badan lain, yang diperlukan karena sifat pekerjaannya; b pertimbangan atas penyelesaian kerugian negara/daerah yang ditetapkan oleh Pemerintah Pusat/Pemerintah Daerah; danlatau C keterangan ahli dalam proses peradilan mengenai kerugian negaraf daerah,
