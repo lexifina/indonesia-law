@@ -1,0 +1,4 @@
+# Pasal 109
+(1) Pengawasan jalan nasional, jalan provinsi, jalan kabupaten/kota, dan jalan desa sebagaimana dimaksud dalam Pasal lO7 dilaksanakan oleh penyelenggara jalan sesuai dengan kewenangannya. (21 Pengawasan jalan nasional, jalan provinsi, jalan kabupatenf kota, dan jalan desa sebagaimana dimaksud dalam Pasal 107 meliputi evaluasi kinerja penyelenggaraan jalan, serta pengendalian fungsi dan manfaat hasil pembangunan jalan.
+(3) Evaluasi kinerja penyelenggaraan jalan sebagaimana dimaksud pada ayat (21 meliputi evaluasi kinerja pengaturan, pembinaan, dan pembangunan.
+(4) Pengendalian fungsi dan manfaat hasil pembangunan jalan sebagaimana dimaksud pada ayat (21 meliputi pengendalian jalan masuk, penjagaan rulang manfaat jalan agar tetap berfungsi, dan pencegahan terhadap gangguan atas fungsi jalan.
