@@ -1,0 +1,4 @@
+# Pasal 23
+(1) Perlengkapan jalan yang berkaitan langsung dengan pengguna jalan sebagaimana dimaksud dalam Pasal 22 ayat (3) diatur oleh menteri yang menyelenggarakan urusan pemerintahan di bidang lalu lintas dan angkutan jalan setelah memperhatikan pendapat Menteri.
+(2) Perlengkapan (21 Perlengkapan jalan yang berkaitan langsung dengan pengguna jalan sebagaimana dimaksud dalam Pasal 22 ayat (3) pada pembangunan jalan baru dan peningkatan jalan dilaksanakan oleh penyelenggara jalan dengan berpedoman pada ketentuan yang ditetapkan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang lalu lintas dan angkutan jalan.
+(3) Perlengkapan jalan yang berkaitan tidak langsung dengan pengguna jalan sebagaimana dimaksud dalam Pasal 22 ayat (5) dilaksanakan oleh penyelenggara jalan sesuai kewenangannya.
