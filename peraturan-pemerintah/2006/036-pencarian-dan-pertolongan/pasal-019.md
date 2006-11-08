@@ -1,0 +1,2 @@
+# Pasal 19
+(1) Unsur SAR negara lain yang akan ditugaskan untuk pelaksanaan operasi SAR ke wilayah Negara Kesatuan Republik Indonesia, harus terlebih dahulu mendapat izin dari Negara Republik Indonesia. (2llzin sebagaimana dimaksud pada ayat (1), diajukan oleh RCC atau Perwakilan negara yang bersangkutan di Indonesia melalui Badan SAR Nasional atau Perwakilan Indonesia di negara yang bersangkutan untuk pengurusannya sesuai dengan peraturan perundang-undangan.
