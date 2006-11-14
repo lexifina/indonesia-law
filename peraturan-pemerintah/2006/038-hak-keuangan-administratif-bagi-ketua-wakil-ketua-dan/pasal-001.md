@@ -1,0 +1,2 @@
+# Pasal 1
+Hak Keuangan/Administratif bagi Ketua, Wakil Ketua, dan Hakim Anggota Mahkamah Konstitusi adalah sarna dengan Hak Keuangan/Administratif bagi Ketua, Wakil Ketua, dan Hakim Anggota pada Mahkamah Agung sebagaimana diatur dalam Undang-Undang Nomor 12 Tahun f gSO tentang Hak Keuangan/Administratif Pimpinan dan Anggota Lembaga Tertinggi/Tinggi Negara serta Bekas Pimpinan t embaga Tertinggi/Inggi Negara dan Bekas Anggota Lembaga Tinggi Negara.
