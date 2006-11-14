@@ -1,0 +1,2 @@
+# Pasal 6
+Pelaksanaan teknis Peraturan Pemerintah ini yang berkaitan dengan tugas pokok dan fungsi Mahkamah Konstitusi yang menimbulkan beban keuangan Negara ditetapkan oleh Sekretaris Jenderal Mahkamah Konstitusi setelah mendapat persetujuan dari Menteri Keuangan. Pasa] 7 Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan. Agar.*ffi,,]9 ='Iltr;yr7{5 ry7v\:-PRESIDEN r:,i i,rli3t_lK INDoNf SIA 4
