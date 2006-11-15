@@ -1,0 +1,5 @@
+# Pasal 32
+dan(1) Untuk menyelenggarakan penyuluhan yang efektif efisien diperlukan tersedianya pembiayaan yang memadai untuk memenuhi biaya penYuluhan.
+(2) Sumber pembiayaan untuk penyuluhan disediakan melalui APBN, APBD baik provinsi maupun kabupaten/kota, baik secara sektoral maupun lintas sektoral, maupun sumber-sumber lain yang sah dan tidak mengikat.
+(3) Pembiayaan pen5ruluhan yang berkaitan dengan tunjangan jabatan fungsional dan profesi, biaya operasional penyuluh PNS, serta sarana dan prasararla bersumber dari APBN, sedangkan pembiayaan penyelenggaraan penyuluhan di provinsi, kabupatenf kota, kecamatan, dan desa bersumber dari APBD yang jumlah dan alokasinya disesuaikan dengan programa penyuluhan.
+(4) Jumlah tunjangan jabatan fungsional dan profesi penyuluh PNS sebagaimana dimaksud pada ayat (3) didasarkan pada jenjang jabatan sesuai dengan peraturan perundang-undangan. oleh(5) Dalam hal penyuluhan yang diselenggarakan penyuluh swasta dan penyuluh swadaya, pembiayaannya dapat dibantu oleh Pemerintah dan pemerintah daerah'
