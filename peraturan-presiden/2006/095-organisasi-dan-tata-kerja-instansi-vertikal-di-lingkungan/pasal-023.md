@@ -1,0 +1,3 @@
+# Pasal 23
+(1) Kantor Wilayah Direktorat Jenderal Bea dan Cukai terdiri dari 1 (satu) Bagian dan paling banyak 4 (empat) Bidang.
+(2) Bagian terdiri dari sebanyak-banyaknya 3 (tiga) Subbagian, dan setiap Bidang terdiri dari paling banyak 9 (sembilan) Seksi. Bagian …
