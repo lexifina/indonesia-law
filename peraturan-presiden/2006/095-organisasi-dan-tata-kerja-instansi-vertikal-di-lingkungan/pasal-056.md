@@ -1,0 +1,2 @@
+# Pasal 56
+Dengan berlakunya Peraturan Presiden ini, semua peraturan pelaksanaan dari Keputusan Presiden Nomor 84 Tahun 2001 tentang Kedudukan, Tugas, Fungsi, Susunan Organisasi, dan Tata Kerja Instansi Vertikal di Lingkungan Departemen Keuangan sebagaimana telah diubah dengan Keputusan Presiden Nomor 37 Tahun 2004, dinyatakan tetap berlaku sepanjang tidak bertentangan atau belum diubah berdasarkan Peraturan Presiden ini.
