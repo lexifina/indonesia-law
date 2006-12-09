@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Republik Ekuador mengenai Pembebasan Visa (Agreement between the Government of the Republic of Indonesia and the Government of the Republic of Ecuador on Visa Exemption) yang telah ditandatangani pada tanggal 14 Juli 2006 di Jakarta yang salinan naskah aslinya dalam bahasa Indonesia, bahasa Inggris, dan bahasa Spanyol sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
