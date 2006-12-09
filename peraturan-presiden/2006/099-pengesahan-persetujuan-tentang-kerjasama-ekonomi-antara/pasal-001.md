@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Persetujuan tentang Kerjasama Ekonomi antara Pemerintah Republik Indonesia dan Pemerintah Republik Slovakia (Agreement on Economic Cooperation between the Government of the Republic of Indonesia and the Government of the Slovak Republic) yang telah ditandatangani pada tanggal 2 Mei 2006 di Jakarta yang salinan naskah aslinya dalam bahasa Indonesia, bahasa Inggris, dan bahasa Slovakia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
