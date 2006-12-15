@@ -1,0 +1,2 @@
+# Pasal 10
+Apabila salah seorang Nazhir yang diangkat oleh Nazhir organisasi mening€al, mengunauitan diri, Serhalangan tetap dan/atau dibatalkan kedudukannya sebagai uazLir yan; diangkat oleh Nazhir organisasi sebagaimana"dimaksud dalam Pasal 8 ayat (2), organisasi yang bersangkutan harus _maka kepada KUA untuk setanlutiya diteruskan kepada T_gJ_"po$an BWI paling lambat 30 (tiga puluh) hari sejak kejadian tersebut.

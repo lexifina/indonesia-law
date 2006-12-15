@@ -1,0 +1,5 @@
+# Pasal 51
+Penukaran terhadap harta benda wakaf yang akan diubahstatusnya dilakukan sebagai berikut:
+a. Nazhir mengajukan permohonan tukar ganti kepada Menteri melalui Kantor Urusan Agama Kecamatan setempat dengan menjelaskan alasan perubahan status/ tukar menukar tersebut;
+b. Kepala KUA Kecamatan meneruskan permohonan tersebut kepada Kantor Departemen Agama kabupate n/kota;
+c. Kepala c Kepala Kantor Departemen Agama kabupaten/kota setelah menerima permohonan tersebut membLntuk tim dengan susunan dan maksud seperti dalam pasal 49 ayat (4), Jan selanjutnya bupati/walikota setempat *.-5r"t surat Keputusan; d Kepala Kantor Departemen Agama kabupaten/kota meneruskan permohonan tersebut dengan dilampiri hasil penilaian dari tim kepada Kepala Kantor wilayah Departemen Agama provinsi dan selanjutnya meneruskan permohonan tersebut kepada Menteri; dan - e setelah mendapatkan persetujuan tertulis dari Menteri, tukar ganti dapat dilaksanakan dan hasilnya harus T3k" dilaporkan oleh Nazhir ke kantor pertanahan ian/atau lembaga terkait untuk pendaftaran lebih lanjut.
