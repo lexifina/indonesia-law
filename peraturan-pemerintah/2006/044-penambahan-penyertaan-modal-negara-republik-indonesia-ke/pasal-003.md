@@ -1,0 +1,2 @@
+# Pasal 3
+Pelaksanaan penambahan penyertaan modal Negara ke dalam modal saham Perusahaan Perseroan (Persero) PT Kertas Kraft dilakukanAceh sebagaimana dimaksud dalam Pasal 1 1995,menurut ketentuan Undang-Undang Nomor 1 Tahun dengan memperhatikan ketentuan-ketentuan yang tercantum dalam Undang-Undang Nomor 19 Tahun 2OO3, Peraturan PemerintahPemerintah Nomor 4l Tahun 2OO3, Peraturan Nomor 44 Tahun 2OO5 serta peraturan perundang-undangan lainnya.
