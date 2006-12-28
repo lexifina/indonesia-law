@@ -1,0 +1,2 @@
+# Pasal 3
+Pelaksanaan penambahan penyertaan modal Negara ke dalam modal saham Perusahaan perseroan (persero) pr pupuk Sriwidjaja sebagaimana dimaksud dalam pasal I dilakukan menurut ketentuan Undang-undang Nomor 1 Tahun 199s, dengan memperhatikan ketentuan-ketentuan yang tercantum dalam Undang-Undang Nomor Lg rahun 2oo}, peraturan Pemerintah Nomor 4l rahun 2003, peraturan pemerintah Nomor 44 Tahun 2005 serta peraturan perundang-undangan lainnya.
