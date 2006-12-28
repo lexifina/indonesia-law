@@ -1,0 +1,2 @@
+# Pasal 3
+Pelaksanaan penambahan penyertaan modal Negara ke dalam modal saham Perusahaan Perseroan (persero) pr pertani sebagaimana dimaksud dalam pasal 1 dilakukan menurut ketentuan Undang-Undang Nomor 1 Tahun 1995, dengan memperhatikan ketentuan-ketentuan yang tercantum dalam Undang-Undang Nomor 19 Tahun 2oog, peraturan pemerintah Nomor 4r rahun 2oo3, Peraturan pemerintah Nomor 44 Tahun 2005 serta peraturan perundang-undangan lainnya.
