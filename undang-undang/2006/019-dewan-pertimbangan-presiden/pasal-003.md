@@ -1,0 +1,2 @@
+# Pasal 3
+Dewan Pertimbangan Presiden berkedudukan di tempat kedudukan Presiden.
