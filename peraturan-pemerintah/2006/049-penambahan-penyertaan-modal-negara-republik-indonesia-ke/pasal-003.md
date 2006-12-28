@@ -1,0 +1,2 @@
+# Pasal 3
+Pelaksanaan penambahan penyertaan modal Negara ke dalam modal saham Perusahaan Perseroan (Persero) PT Perikanan Nusantara sebagaimana dimaksud dalam Pasal 1 dilakukan menurut ketentuan Undang-Undang Nomor 1 Tahun 1995, dengan memperhatikan ketentuan-ketentuan yang tercantum dalam Undang-Undang Nomor 19 Tahun 2OO3, Peraturan Pemerintah Nomor 4I Tahun 2OO3, Peraturan Pemerintah Nomor 44 Tahun 2005 serta peraturan perundang-undangan lainnya.
