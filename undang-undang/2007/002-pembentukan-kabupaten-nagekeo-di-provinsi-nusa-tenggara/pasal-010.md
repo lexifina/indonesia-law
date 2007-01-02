@@ -1,0 +1,6 @@
+# Pasal 10
+(1) Pengisian keanggotaan Dewan perwakilan Rakyat Daerah Kabupaten Nagekeo untuk pertama tiati dilakukan dengan cara penetapan berdasarkan perimbangan hasil perolehan suara partai potitik peserta Pemilihan Umum Tahun 2OO4 yang dilaksanakan di Kabupaten Ngada.
+(2) Jumlah dan tata cara pengisian keanggotaan Dewan Perwakilan Ra}ryat Daerah Kabupaten Nagekeo sebagaimana dimaksud pada ayat (l), sesuai dengan peraturan perundang-undangan.
+(3) Anggota Dewan Perwakilan Ralryat Daerah Kabupaten Ngada yang asal daerah pemilihannya pada Pemilihan Umum Tahun 2OO4 terbagi ke dalam wilayah Kabupaten Ngada dan Kabupaten Nagekeo sebagai akibat dari Undang-Undang ini, yang bersangkutan dapat memilih untuk mengisi keanggotaan Dewan Perwakilan Ralcyat Daerah I(abupaten Nagekeo atau tetap pada keanggotaan Dewan Perwakilan Ralryat Daerah Kabupaten Ngada.
+(4) Penetapan keanggotaan Dewan Perwakilan Ra}ryat Daerah Kabupaten Nagekeo sebagaimana dimaksud pada ayat (1), ayat (2) dan ayat (3) dilakukan oleh Komisi Pemilihan Umum (KPU) Kabupaten Ngada.
+(5) Peresmian pelantikan anggota Dewan Perwakilan Rakyat Daerah l(abupaten Nagekeo dilaksanakan paling lambat 6 (enam) bulan setelah pelantikan Penjabat Bupati Nagekeo.
