@@ -1,0 +1,3 @@
+# Pasal 18
+penyelenggaraan(1) Untuk mengefektifkan pemerintahan daerah, Pemerintah dan Pemerintah Provinsi Nusa Tenggara Timur melakukan pembinaan dan fasilitasi secara khusus terhadap Kabupaten sejak Nagekeo dalam waktu 3 (tiga) tahun diresmikan. (21 Setelah 5 (lima) tahun sejak diresmikan, Pemerintah bersama Gubernur Nusa Tenggara Timur melakukan evaluasi terhadap penyelenggaraan Pemerintahan Kabupaten Nagekeo.
+(2) (3) Hasil evaluasi sebagaimana dimaksud pada ayat oleh dijadikan acuan kebijakan lebih lanjut Pemerintah dan Gubernur Nusa Tenggara Timur sesuai dengan peraturan perundang-undangan.
