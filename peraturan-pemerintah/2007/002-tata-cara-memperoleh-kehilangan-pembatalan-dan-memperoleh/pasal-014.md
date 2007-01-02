@@ -1,0 +1,3 @@
+# Pasal 14
+(1) Presiden dapat memberi Kewarganegaraan Republik Indonesia kepada Orang Asing karena alasan kepentingan negara setelah memperoleh pertimbangan Dewan Perwakilan Rakyat Republik Indonesia, kecuali dengan pemberian kewarganegaraan tersebut mengakibatkan yang bersangkutan berkewarganegaraan ganda.
+(2) Kewarganegaraan Republik Indonesia sebagaimana dimaksud pada ayat (1) diberikan kepada Orang Asing yang dinilai oleh negara telah dan dapat memberikan sumbangan yang luar biasa untuk kepentingan memantapkan kedaulatan negara dan meningkatkan kemajuan khususnya di bidang perekonomian Indonesia.
