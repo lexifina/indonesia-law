@@ -1,0 +1,8 @@
+# Pasal 15
+(1) Pemerintah Kabupaten Bolaang Mongondow sesuai kesanggupannya memberikan hibah berupa uang untuk menunjang kegiatan penyelenggaraan pemerintahan Kota Kotamobagu sebesar Rp.5.000.000.000,00 (lima miliar rupiah) pada tahun pertama dan Rp.5.000.000.000,00 (lima miliar rupiah) pada tahun kedua.
+(2) Pemerintah Provinsi Sulawesi Utara memberikan bantuan dana untuk menunjang kegiatan penyelenggaraan pemerintahan Kota Kotamobagu sebesar Rp.2.500.000.000,00 (dua miliar lima ratus juta rupiah) pada tahun pertama dan Rp.5.000.000.000,00 (lima miliar rupiah) pada tahun kedua.
+(3) Hibah dan bantuan dana sebagaimana dimaksud pada ayat (1) dan ayat (2) dimulai sejak pelantikan Penjabat Walikota Kotamobagu.
+(4) Apabila Kabupaten Bolaang Mongondow tidak memenuhi kesanggupannya memberikan hibah sesuai ketentuan sebagaimana dimaksud pada ayat (1) Pemerintah mengurangi penerimaan dana alokasi umum dari Kabupaten Bolaang Mongondow untuk diberikan kepada Pemerintah Kota Kotamobagu.
+(5) Apabila Provinsi Sulawesi Utara tidak memenuhi kesanggupannya memberikan bantuan dana sesuai ketentuan sebagaimana dimaksud pada ayat (2) Pemerintah mengurangi penerimaan dana alokasi umum dari Provinsi Sulawesi Utara untuk diberikan kepada Pemerintah Kota Kotamobagu.
+(6) Penjabat Walikota Kotamobagu menyampaikan realisasi penggunaan hibah sebagaimana dimaksud pada ayat (1) kepada Bupati Bolaang Mongondow.
+(7) Penjabat Walikota Kotamobagu menyampaikan laporan pertanggungjawaban realisasi penggunaan dana hibah dan dana bantuan sebagaimana dimaksud pada ayat (1) dan ayat (2) kepada Gubernur Sulawesi Utara.
