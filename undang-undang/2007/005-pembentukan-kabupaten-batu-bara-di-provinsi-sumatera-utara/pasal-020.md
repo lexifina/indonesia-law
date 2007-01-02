@@ -1,0 +1,2 @@
+# Pasal 20
+(1) Sebelum Kabupaten Batu Bara menetapkan Peraturan Daerah dan Peraturan Bupati sebagai pelaksanaan Undang-Undang ini, semua Peraturan Daerah dan Peraturan Bupati Asahan tetap berlaku dan dilaksanakan oleh Pemerintah Kabupaten Batu Bara. Asahan,l2l Semua Peraturan Daerah Kabupaten Peraturan dan Keputusan Bupati Asahan yang selama ini berlaku di Kabupaten Batu Bara harus disesuaikan dengan Undang-Undang ini.

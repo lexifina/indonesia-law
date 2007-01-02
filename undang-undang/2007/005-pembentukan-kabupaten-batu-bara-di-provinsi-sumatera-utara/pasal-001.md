@@ -1,0 +1,7 @@
+# Pasal 1
+Dalam Undang-Undang ini yang dimaksud dengan:
+1. Pemerintah selanjutnya disebut pemerintah, ryusat, adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan negara Repubfk Indonesia s_ebagaima,a dimaksud dalar, undang-Undang Dasar Negara Republik Indonesia Tahun 1946.
+2. Daerah otonom..
+2. Daerah otonom, selanjutnya disebut daerah, adalah kesatuan masyarakat hukum yang mempunyai batas-batas wilayah yang berwenang mengatur dan mengurus urusan pemerintahan dan kepentingan masyarakat setempat menurut prakarsi sendiri berdasarkan aspirasi masyaraka[ aaam sistem Negara Kesatuan Republik Indonesia.
+3. Provinsi sumatera utara adalah daerah otonom sebagaimana dimaksud dalam Undang-Undang Nomor 24 Tahun 19s6 tentang pembentukan Daerah otonom Propinsi Aceh dan perubatran peraturan Pembentukan Propinsi sumatera utara (Lembaran Nomor 64, I"eT^ Republik Indonesia Tahun 1956 Tambahan Lembaran Negara Republik Indonesia Nomor 1103) jo. peraturan pemerintah Nomor 2L Tahun 1950 tentang pembentukan Daerah propinsi (kmbaran Negara Republik Indonesia Tahun 19so Nomor 59, Tambahan Lembaran Negara Republik Indonesia Nomor 40).
+4. Kabupaten Asahan adalah sebagairnana dimaksud dalam undang-undang Danrrat Nomor 7 Tahun r9s6 tentang Pembentukan Daerah otonom Kabupaten-propinsi Kabupaten dalam Lingkr:ngan Daerah Sumatera Utara (Lembaran Negara RepuUtit lndonesia Tahun 1956 Nomor 5g, Tambahan Lembaran Negara Republik Indonesia iro*o, rog2l, Iang merupakan kabupaten asal Kabupaten Batu Bara.

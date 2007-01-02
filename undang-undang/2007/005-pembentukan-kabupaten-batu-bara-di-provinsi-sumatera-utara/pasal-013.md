@@ -1,0 +1,2 @@
+# Pasal 13
+(1) Untuk menyelenggarakan pemerintahan di Kabupaten Batu Bara dibentuk perangkat daerah yang meliputi Sekretariat Daerah, Sekretiriat Dewan Perwakilan Ralryat Daerah, Dinas Daerah, Lembaga Teknis Daerah, serta unsur perangkat daerah yaig lain dengan mempertimbangkan kebutuhan dan kemampuan kemampuan keuangan daerah sesuai dengan peraturan perundang-undangan. (21 Perangkat daerah sebagaimana dimaksud pada ayat (1) telah dibentuk oleh Penjabat Bupati paling lama 6 (enam) bulan sejak tanggal pelantikan.
