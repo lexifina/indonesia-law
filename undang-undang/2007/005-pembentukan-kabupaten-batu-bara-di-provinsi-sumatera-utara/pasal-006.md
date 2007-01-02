@@ -1,0 +1,2 @@
+# Pasal 6
+(1) Dengan terbentuknya Kabupaten Bahr Bara sebagaimana dimaksud dalam pasal 2, pemerintatr Kabupaten Batu Bara menetapkan Rencana Tata Ruang wilayatr sesuai dengan peraturan perundang-undangan. (21 Penetapan Rencana Tata Ruang wilayatr Kabupaten Batu Bara sebagaimana dimaksud pada ayat (1) dilak,ka' sesuai denga' Rencana Tata hr"rrg wuayati Nasional dan Rencana Tata Rua,g wilayali provinsi sumatera utara serta memperhatitcan Rlncana Tata Ruang Wllayah Kabupaten/Kota dl sekltarnya.
