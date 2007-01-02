@@ -1,0 +1,2 @@
+# Pasal 13
+(1) Untuk menyelenggarakan pemerintahan di Kabupaten Nagekeo dibentuk perangkat daerah yang meliputi Sekretariat Daerah, Sekretariat Dewan Perwakilan Ralryat Daerah, Dinas Daerah, Lembaga Teknis Daerah, serta unsur perangkat daerah yang lain dengan mempertimbangkan kebutuhan dan kemampuan keuangan daerah eesuai dcngan peraturan perundang.undangan, (21 Porangkat daerah uobagalmena dlmakrud pade ayat (1) telah dibentuk oleh Peqjabat Bupetl pallng lama 6 (enam) bulan sejak tanggal pelantikan.
