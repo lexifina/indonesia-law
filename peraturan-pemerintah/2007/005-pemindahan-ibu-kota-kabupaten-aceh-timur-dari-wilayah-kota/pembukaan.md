@@ -1,0 +1,12 @@
+# Pembukaan
+Menimbang a. bahwa berdasarkan Pasal 2 ayat (1) Undang-Undang Darurat Nomor 7 Tahun 1956 tentang Pembentukan Daerah Otonom Kabupaten-Kabupaten dalam Lingkungan Daerah Provinsi Sumatera Utara, Ibu Kota Kabupaten Aceh Timur berkedudukan di Langsa;
+b. bahwa dengan terbentuknya Kota Langsa sebagai daerah otonom berdasarkan Undang-Undang Nomor 3 Tahun 2OOl tentang Pembentukan Kota Langsa, maka perlu dilakukan pemindahan Ibu Kota Kabupaten Aceh Timur dari wilayah Kota Langsa;
+c. bahwa berdasarkan usulan Gubernur Provinsi Nanggroe Aceh Darussalam dan Bupati Aceh Timur, dan Keputusan Dewan Perwakilan Ralryat Daerah Kabupaten Aceh Timur, serta hasil Kajian Tim Pemerintah, wilayah Kecamatan Idi Rayeuk layak menjadi Ibu Kota Kabupaten Aceh Timur;
+d. bahwa -L-1
+d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c perlu menetapkan Peraturan Pemerintah tentang Pemindahan Ibu Kota Kabupaten Aceh Timur dari wilayah Kota Langsa ke Kecamatan Idi Rayeuk wilayah Kabupaten Aceh Timur;
+Mengingat 1. Pasal 5 ayat (21 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Darurat Nomor 7 Tahun 1956 tentang Pembentukan Daerah Otonom Kabupaten-Kabupaten Dalam Lingkungan Daerah Propinsi Sumatera Utara (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 58; Tambahan Lembaran Negara Republik Indonesia Nomor lO92);
+3. Undang-Undang Nomor 3 Tahun 2OOl tentang Pembentukan Kota Langsa (Lembaran Negara Republik Indonesia Tahun 2OOl Nomor 83; Tambahan Lembaran Negara Republik Indonesia Nomor a 1 10);
+4. Undang-Undang Nomor 32 Tahun 2OO4 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor L25, Tambahan Lembaran Negara Republik Indonesia Nomor 4437) sebagaimana telah diubah dengan Undang-Undang Nomor 8 Tahun 2005 tentang Penetapan Peraturan Pemerintah Pemerintah Pengganti Undang-Undang Nomor 3 Tahun 2005 tentang Perubahan Atas Undang-Undang Nomor 32 Tahun 2OO4 tentang Pemerintahan Daerah Menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 108, Tambahan Lembaran Negara Republik Indonesia Nomor a1a$;
+5. Undang-Undang Nomor 11 Tahun 2006 tentang Pemerintahan Aceh (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 62; Tambahan Lembaran Negara Republik Indonesia Nomor affiQ; MEMUTUSI(AN:
+Menetapkan PERATURAN PEMERINTAH TENTANG PEMINDAHAN IBU KOTA KABUPATEN ACEH TIMUR DARI WILAYAH KOTA LANGSA KE WILAYAH KECAMATAN IDI RAYEUK KABUPATEN ACEH TIMUR.
