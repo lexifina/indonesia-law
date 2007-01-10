@@ -1,0 +1,6 @@
+# Pasal 2
+Terhitung mulai tanggal 1 Januari 2OO7:
+a. Bagi Pensiunan Pegawai Negeri Sipil yang dipensiun tanggal 1 Januari 2OO7 dan sebelum tanggal I Januari 2OO7, pensiun pokoknya disesuaikan menjadi sebagaimana tersebut dalam lajur 3 segaris dengan pensiun pokok lama sebagaimana tersebut dalam lajur 2 Daftar V-A sampai dengan Daftar V-Q Lampiran V Peraturan Pemerintah ini;
+b. Bagi Pensiunan Janda/Duda Pegawai Negeri Sipil yang 1 dipensiun tanggal I Januari 2OO7 dan sebelum tanggal Januari 2OO7, pensiun pokoknya disesuaikan menjadi sebagaimana tersebut dalam lajur 3 segaris dengan pensiun pokok lama sebagaimana tersebut dalam lajur 2 Daftar VI-A sampai dengan Daftar VI-g Lampiran VI Peraturan Pemerintah ini;
+c. Bagi Pensiunan Janda/Duda Pegawai Negeri Sipil yang tewas yang dipensiun tanggal I Januari 2OO7 dan sebelumnya, pensiun pokoknya disesuaikan menjadi sebagaimana tersebut dalam lajur 3 seg€ris dengan pensiun pokok lama sebagaimana tersebut dalam lajur 2 Daftar VII-A sampai dengan Daftar VII-Q Lampiran VII Peraturan Pemerintah ini;
+d. Pensiun yang diberikan kepada or€mg tua Pegawai Negeri Sipil yang tewas tanggal I Januari 2OO7 dan sebelum tanggal 1 Januari 2OO7, pensiun pokoknya disesuaikan menjadi sebagaimana tersebut dalam lajur 2 Daftar VIII-A sampai dengan Daftar VIII-Q Lampiran VIII Peraturan Pemerintah ini;
