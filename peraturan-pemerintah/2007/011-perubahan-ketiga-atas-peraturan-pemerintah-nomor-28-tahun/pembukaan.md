@@ -1,0 +1,12 @@
+# Pembukaan
+Menimbang a. bahwa dalam rangka meningkatkan daya guna dan hasil guna serta kesejahteraan Tentara Nasional Indonesia, perlu mengubah gaji pokok Tentara Nasional Indonesia sebagaimana diatur dalam Peraturan Pemerintah Nomor 67 Tahun 2OOS tentang Perubahan Kedua atas Peraturan Pemerintah Nomor 28 Tahun 2001 tentang Peraturan Gaji Anggota Tentara Nasional Indonesia;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Pemerintah tentang Perubahan Ketiga atas Peraturan Pemerintah Nomor 28 Tahun 2OOL tentang Peraturan Gaji Anggota Tentara Nasional lndonesia;
+Mengingat l. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 19 Tahun 1958 tentang Penetapan Undang-Undang Darurat Nomor 26 Tahun 1957 tentang Anggota Angkatan Perang berdasarkan Ikatan Dinas Sukarela (Militer Sukarela) (Lembaran Negara Tahun L957 Nomor 83) sebagai Undang-Undang (Lembaran Negara Tahun 1958 Nomor 6O, Tambahan Lembaran Negara Nomor 16 1 6);
+3. Undang-Undang Nomor 8 Tahun 1974 tentang Pokok-Pokok Kepegawaian (Lembaran Negara Tahun L974 Nomor 55, Tambahan Lembaran Negara Nomor 3041) sebagaimana telah diubah dengan Undang-Undang Nomor 43 Tahun 1999 (Lembaran Negara Tahun 1999 Nomor 169, Tambahan Lembaran Negara Nomor 3890);
+4. Undang-Undang Nomor 34 Tahun 2OO4 tentang Tentara Nasional Indonesia (Lembaran Negara Republik Indoneisa Tahun 2OO4 Nomor L27, Tambahan Lembaran Negara Republik Indonesia Nomor 3890);
+5. Peraturan Pemerintah Nomor 24 Tahun L973 tentang Kepangkatan Militer/Polisi dalam Angkatan Bersenjata Republik Indonesia (Lembaran Negara Tahun 1973 Nomor 30, Tambahan Lembaran Negara Nomor 3O06);
+6. Peraturan Pemerintah Nomor 6 Tahun 1990 tentang Administrasi Prajurit Angkatan Bersenjata Republik Indonesia (Lembaran Negara Tahun 1990 Nomor 9, Tambahan Lembaran Negara Nomor 3402);
+7. Peraturan Pemerintah Nomor 28 tahun 2001 tentang Peraturan Gaji Anggota Tentara Nasional Indonesia (Lembaran Negara Republik Indonesia Tahun 2001 Nomor 51, Tambahan Lembaran Negara Republik Indonesia Nomor 4093), sebagaimana telah dua kali diubah terakhir dengan Peraturan Pemerintah Nomor 67 Tahun 2OO5 (l,embaran Negara Republik Indonesia Tahun 2OO5 Nomor 152):
+MEMUTUSKAN:
+Menetapkan PERATURAN PEMERINTAH TENTANG PERUBAHAN KETIGA ATAS PERATURAN PEMERINTAH NOMOR 28 TAHUN 2OOL TENTANG PERATURAN GAJI ANGGOTA TENTARA NASIONAL INDONESIA.
