@@ -1,0 +1,6 @@
+# Pasal 1
+Pensiunan Pegawai Negeri Sipil dan Janda/Dudanya yang dipensiun setelah berlakunya Peraturan Pemerintah Nomor 9 Tahun 2OO7 tentang Perubahan Kesembilan atas Peraturan Pemerintah Nomor 7 Tahun 1977 tentang Peraturan Gaji Pegawai Negeri Sipil, pensiun pokoknya ditetapkan sebagai berikut:
+a. pensiun Pegawai Negeri Sipil yang hasil perhitungan pensiun pokoknya sebagaimana tersebut dalam lajur 2, ditetapkan menjadi sebagaimana tersebut dalam l4iur 3 Daftar I-A sampai dengan Daftar I-Q L^ampiran I Peraturan Pemerintah ini;
+b. pensiun Janda/Duda Pegawai Negeri Sipil yang hasil perhitungan pensiun pokoknya sebagaimana tersebut dalam la}ur 2, ditetapkan menjadi sebagaimana tersebut dalam l4iur 3 Daftar II-A sampai dengan Daftar II-e Lampiran II Peraturan Pemerintah ini;
+c. pensiun Janda/Duda Pegawai Negeri Sipil yang tewas yang hasil perhitungan pensiun pokoknya sebagaimana tersebut dalam lajur 2, ditetapkan menjadi sebagaimana tersebut dalam lajur 3 Daftar III-A sampai dengan Daftar III-Q Lampiran III Peraturan Pemerintah ini; dan
+d. pensiun yang diterimakan kepada orang tua Pegawai Negeri Sipil yang tewas yang hasil perhitungan pensiun pokoknya sebagaimana tersebut dalam lajur 2, ditetapkan menjadi sebagaimana tersebut dalam lajur 3 Daftar IV-A sampai dengan Daftar IV-Q Lampiran IV Peraturan Pemerintah ini.
