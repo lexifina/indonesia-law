@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Rancangan undang-undang yang telah disetujui bersama oleh Dewan Perwakilan Rakyat dan Presiden, disampaikan oleh Pimpinan Dewan Perwakilan Rakyat kepada Presiden untuk disahkan menjadi Undang-Undang.
+(2) Penyampaian rancangan undang-undang sebagaimana dimaksud pada ayat (1) dilakukan dalam jangka waktu paling lambat 7 (tujuh) hari terhitung sejak tanggal persetujuan bersama. Pasal 3 …

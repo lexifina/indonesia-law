@@ -1,0 +1,9 @@
+# Pasal 30
+(1) Dalam rangka penyebarluasan melalui media cetak sebagaimana dimaksud dalam Pasal 29 ayat (6) huruf a:
+a. Menteri:
+i. menyampaikan salinan peraturan perundang-undangan yang diundangkan dalam Lembaran Negara Republik Indonesia, dan Berita Negara Republik Indonesia kepada Kementerian/Lembaga yang memprakarsai atau menetap-kan peraturan perundang-undangan tersebut; dan ii. menyediakan salinan peraturan perundang-undangan yang diundangkan dalam Lembaran Negara Republik Indonesia, dan Berita Negara Republik Indonesia bagi masyarakat yang membutuhkan.
+b. Sekretariat Negara dan Sekretariat Kabinet menyampaikan salinan otentik naskah peraturan perundang-undangan yang disahkan atau ditetapkan oleh Presiden, baik yang diundangkan maupun yang tidak diundangkan kepada Lembaga Negara, Kementerian/Lembaga Pemerintah Non Departemen, Pemerintah Daerah dan pihak terkait.
+c. Sekretariat Lembaga sebagaimana dimaksud dalam Pasal 12 ayat (2) menyampaikan salinan otentik naskah peraturan perundang-undangan yang ditetapkan oleh Lembaga yang bersangkutan, yang diundangkan dalam Lembaran Negara Republik Indonesia kepada Lembaga Negara, Kementerian/ Lembaga Pemerintah Non Departemen, dan pihak terkait.
+d. Sekretariat …
+d. Sekretariat Kementerian/sekretariat Lembaga sebagaimana dimaksud dalam Pasal 26 ayat (1) menyampaikan salinan otentik naskah peraturan perundang-undangan yang ditetap-kan oleh Kementerian/Lembaga yang bersangkutan, yang diundangkan dalam Berita Negara Republik Indonesia kepada Lembaga Negara, Kementerian/Lembaga Pemerintahan Non Departemen, dan pihak terkait.
+(2) Pihak yang untuk keperluan tertentu membutuhkan salinan otentik peraturan perundang-undangan sebagaimana dimaksud pada ayat (1) huruf b, huruf c, dan huruf d dapat mengajukan permintaan kepada Sekretariat Negara, Sekretariat Kabinet, sekretariat Kementerian dan sekretariat Lembaga yang bersangkutan.
