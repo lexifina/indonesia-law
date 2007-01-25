@@ -1,0 +1,3 @@
+# Pasal 28
+(1) Menteri menandatangani pengundangan peraturan perundang-undangan sebagaimana dimaksud dalam Pasal 26 ayat (2) dengan membubuhkan tanda tangan pada naskah peraturan perundang-undangan tersebut.
+(2) Naskah peraturan perundang-undangan yang telah diundangkan dalam Berita Negara Republik Indonesia disampaikan oleh Menteri kepada Kementerian/Pimpinan Lembaga yang bersangkutan untuk disimpan sesuai peraturan perundang-undangan yang berlaku. BAB IV …
