@@ -1,0 +1,8 @@
+# Pembukaan
+Menimbang: bahwa dengan ditetapkannya gaji pokok Hakim berdasarkan Peraturan Pemerintah Nomor 10 Tahun 2007, perlu mengatur penyesuaian gaji pokok Hakim menurut Peraturan Pemerintah Nomor 70 Tahun 2005 ke dalam gaji pokok Hakim menurut Peraturan Pemerintah Nomor 10 Tahun 2007;
+Mengingat: 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 8 Tahun 1974 tentang Pokok-pokok Kepegawaian (Lembaran Negara Republik Indonesia Tahun 1974 Nomor 55, Tambahan Lembaran Negara Republik Indonesia Nomor 3041) sebagaimana telah diubah dengan Undang-Undang Nomor 43 Tahun 1999 (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 169, Tambahan Lembaran Negara Republik Indonesia Nomor 3890);
+3. Peraturan Pemerintah Nomor 7 Tahun 1977 tentang Peraturan Gaji Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 1977 Nomor 11, Tambahan Lembaran Negara Republik Indonesia Nomor 3098) sebagaimana telah sembilan kali diubah terakhir dengan Peraturan Pemerintah Nomor 9 Tahun 2007 (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 25);
+4. Peraturan Pemerintah Nomor 8 Tahun 2000 tentang Peraturan Gaji Hakim Peradilan Umum, Peradilan Tata Usaha Negara, dan Peradilan Agama (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 16), sebagaimana telah empat kali kali diubah terakhir dengan Peraturan Pemerintah Nomor 10 Tahun 2007 (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 26);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG PENYESUAIAN GAJI POKOK HAKIM MENURUT PERATURAN PEMERINTAH NOMOR 70 TAHUN 2005 KE DALAM GAJI POKOK HAKIM MENURUT PERATURAN PEMERINTAH NOMOR 10 TAHUN 2007.
