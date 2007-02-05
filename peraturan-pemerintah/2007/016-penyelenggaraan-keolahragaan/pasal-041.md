@@ -1,0 +1,2 @@
+# Pasal 41
+Pembinaan dan pengembangan olahraga penyandang cacat menjadi tanggung jawab Menteri bersama menteri yang menyelenggarakan urusan pemerintahan di bidang sosial, menteri yang menyelenggarakan urusan pemerintahan di bidang kesehatan, menteri yang menyelenggarakan urusan pemerintahan di bidang pendidikan nasional, dan menteri yang menyelenggarakan urusan pemerintahan di bidang budaya dan pariwisata.
