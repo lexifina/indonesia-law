@@ -1,0 +1,3 @@
+# Pasal 7
+(1) Pendapatan Pemerintah yang diperoleh dari jasa layanan keolahragaan atau terkait dengan keolahragaan dalam penyelenggaraan keolahragaan dan sumber pendanaan sebagaimana dimaksud dalam Pasal 6 merupakan Penerimaan Negara Bukan Pajak. (21 Pendapatan pemerintah daerah yang diperoleh dari jasa layanan keolahragaan atau terkait dengan keolahragaan dalam penyelenggaraan keolahragaan dan sumber pendanaan sebagaimana dimaksud dalam Pasal 6 merupakan pendapatan daerah.
+(3) Pendapatan sebagaimana dimaksud pada ayat (1) dan ayat (21 dikelola sesuai dengan ketentuan Peraturan Perundang-undangan.
