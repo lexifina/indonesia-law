@@ -1,0 +1,2 @@
+# Pasal 3
+RPJP Nasional merupakan penjabaran dari tujuan dibentuknya Pemerintahan Negara Indonesia yang tercantum dalam Pembukaan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, yaitu untuk melindungi segenap bangsa dan seluruh tumpah darah Indonesia, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial dalam bentuk rumusan visi, misi dan arah Pembangunan Nasional.
