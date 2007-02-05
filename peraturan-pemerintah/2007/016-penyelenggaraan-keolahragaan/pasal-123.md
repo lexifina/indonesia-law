@@ -1,0 +1,8 @@
+# Pasal 123
+(1) Dalam hal ketua umum komite olahraga nasional berhalangan tetap dan/atau menjalani pidana penjara berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum tetap, ketua umum wajib diganti melalui forum tertinggi organisasi sesuai anggaran dasar dan anggaran rumah tangga.
+(2) Dalam hal ketua umum induk organisasi cabang olahraga atau induk organisasi olahraga fungsional berhalangan tetap dan/atau menjalani pidana penjara berdasarkan keputusan pengadilan yang telah memperoleh kekuatan hukum tetap, ketua umum induk organisasi wajib diganti melalui forum tertinggi organisasi sesuai anggaran dasar dan anggaran rumah tangga.
+(3) Dalam hal mekanisme forum tertinggi organisasi tidak berjalan sebagaimana dimaksud pada ayat (1) dan ayat (2), Menteri dapat memfasilitasi terselenggaranya forum tertinggi organisasi.
+(4) Dalam hal terjadi dualisme kepemimpinan dalam suatu induk organisasi cabang olahraga atau induk organisasi olahraga fungsional, komite olahraga nasional dapat merekomendasi terselenggaranya forum tertinggi organisasi.
+(5) Dalam hal rekomendasi komite olahraga nasional sebagaimana dimaksud pada ayat (4) tidak dilaksanakan, Menteri dapat memfasilitasi terselenggaranya forum tertinggi organisasi.
+(6) Dalam hal terjadi pelanggaran terhadap ketentuan Pasal 56, Menteri dapat memfasilitasi untuk terselenggaranya pemilihan pengurus baru sesuai dengan ketentuan organisasi olahraga dan peraturan perundang-undangan.
+(7) Dalam hal pemilihan pengurus sebagaimana dimaksud pada ayat (6) tidak diselenggarakan, Menteri dapat merekomendasi kepada pihak terkait dengan pendanaan untuk menunda penyaluran dana kepada komite olahraga nasional, komite olahraga provinsi, atau komite olahraga kabupaten/kota.
