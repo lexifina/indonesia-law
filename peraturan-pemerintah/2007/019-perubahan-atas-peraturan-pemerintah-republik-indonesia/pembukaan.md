@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang: a. bahwa beberapa ketentuan mengenai jenis dan tarif atas jenis penerimaan negara bukan pajak yang tercantum dalam Peraturan Pemerintah Nomor 75 Tahun 2005 tentang Jenis dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak yang berlaku pada Departemen Hukum dan Hak Asasi Manusia sudah tidak sesuai lagi dengan perkembangan perekonomian nasional;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Pemerintah tentang Perubahan Atas Peraturan Pemerintah Nomor 75 Tahun 2005 tentang Jenis dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak yang berlaku pada Departemen Hukum dan Hak Asasi Manusia;
+Mengingat 1. Pasal 5 ayat (21 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 20 Tahun 1997 tentang Penerimaan Negara Bukan Pajak (Lembaran Negara Republik Indonesia Tahun 1997 Nomor 43, Tambahan Lembaran Negara Nomor 36871;
+3. Peraturan Pemerintah Nomor 22 Tahun 1997 tentang Jenis dan Penyetoran Penerimaan Negara Bukan Pajak (Lembaran Negara Republik Indonesia Tahun 1997 Nomor 57, Tambahan Lembaran Negara Republik Indonesia Nomor 3694) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 52 Tahun 1998 (Lembaran Negara Republik Indonesia Tahun 1998 Nomor 85, Tambahan Lembaran Negara Republik Indonesia Nomor 3760);
+4. Peraturan.
+4. Peraturan Pemerintah Nomor 75 Tahun 2005 tentang Jenis dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak Yang Berlaku Pada Departemen Hukum dan Hak Asasi Manusia (Lembaran Negara Republik Indonesia Tahun 2OO5 Nomor 161, Tambahan Lembaran Negara Nomor a589);
+MEMUTUSKAN: MenetapKan: PERATURAN PEMERINTAH TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 75 TAHUN 2OO5 TENTANG JENIS DAN TARIF ATAS JENIS PENERIMAAN NEGARA BUKAN PAJAK YANG BERLAKU PADA DEPARTEMEN HUKUM DAN HAK ASASI MANUSIA.
