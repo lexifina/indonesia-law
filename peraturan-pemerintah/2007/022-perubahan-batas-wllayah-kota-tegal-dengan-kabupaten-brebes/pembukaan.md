@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang a. bahwa Sungai Kaligangsa yang merupakan batas wilayah antara Kota Tegal dan Kabupaten Brebes telah mengalami perubahan aliran sungai atau telah terjadi pelurusan pada bagian muara sungai sehingga terjadi enklave;
+b. bahwa dengan terjadinya enklave sebagaimana dimaksud dalam huruf a, Pemerintah Kota Tegal dengan Pemerintah Kabupaten Brebes telah bersepakat untuk mengusulkan perubahan batas Kota Tegal dengan Kabupaten Brebes di muara Sungai Kaligangsa;
+c. bahwa berdasarkan Pasal 7 ayat (2) Undang-Undang Nomor 32 Tahun 2OO4 tentang Pemerintahan Daerah, untuk perubahan batas suatu daerah yang tidak mengakibatkan penghapusan suatu daerah ditetapkan dengan Peraturan Pemerintah;
+Mengingat
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 13 Tahun 1950 tentang Pembentukan Daerah-Daerah Kabupaten dalam Lingkungan Propinsi Djawa Tengah sebagaimana telah diubah dengan Undang-Undang Nomor 9 Tahun 1965 tentang Pembentukan Daerah Tingkat II Batang dengan Mengubah Undang-Undang Nomor 13 Tahun 1950 tentang Pembentukan Daerah-Daerah Kabupaten dalam Lingkungan Propinsi Djawa Tengah (Lembaran Negara Republik Indonesia Tahun 1965 Nomor 52, Tambahan Lembaran Negara Republik Indonesia Nomor 27571;
+3. Undang-Undang Nomor 26 Tahun 1959 tentang Penetapan Undang-Undang Darurat Nomor 17 Tahun 1955 tentang Perpanjangan Jangka Waktu Berlakunya Peraturan-Peraturan Daerah yang dimaksud dalam Pasal 6 Undang-Undang Pembentukan Daerah-Daerah Otonom di Jawa (Lembaran Negara Republik Indonesia Tahun 1955 Nomor 53) sebagai Undang-Undang (Lembaran Negara Republik Indonesia Tahun 1959 Nomor 7l, Tambahan Lembaran Negara Republik Indonesia Nomor 1819);
+4. Undang-Undang Nomor 32 Tahun 2OO4 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor 125, Tambahan Lembaran Negara Republik Indonesia Nomor 4437) sebagaimana
