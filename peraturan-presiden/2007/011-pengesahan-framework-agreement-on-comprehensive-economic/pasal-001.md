@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Framework Agreement on Comprehensive Economic Cooperation among the Governments of the Member Countries of the Association of Southeast Asian Nations and the Republic of Korea (Persetujuan Kerangka Kerja mengenai Kerjasama Ekonomi Menyeluruh antar Pemerintah Negara-Negara Anggota Perhimpunan Bangsa-Bangsa Asia Tenggara dan Republik Korea) yang naskah aslinya dalam Bahasa Inggris dan terjemahannya dalam Bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
