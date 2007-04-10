@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Persetujuan antara Pemerintah Republik Indonesia dan di Bidang Pemerintah Republik Filipina tentang Kegiatan Kerjasama pertahanan dan Keamanan (Agreement betuteen the Gouernment of the Republic of Ind.onesia and. the Gouentment of the Repubtic of the Philippines on Cooperatiue Actiuities in the Field. of Defense and. seamtg)yang telah ditandatangani pada tanggal 27 Agustus 1997 di Jakarta yang salinan naskah aslinya dalam bahasa Ind,onesia dan bahasa Inggris sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Undang-Undang ini'
