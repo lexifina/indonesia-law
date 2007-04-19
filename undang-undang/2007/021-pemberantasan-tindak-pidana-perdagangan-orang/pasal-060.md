@@ -1,0 +1,2 @@
+# Pasal 60
+(1) Masyarakat berperan serta membantu upaya pe han dan penanganan korban tindak pidana perdagangan orang. (21 Peran serta masyarakat sebagaimana dimaksud pada ayat (I) diwujudkan dengan tindakan memberikan informasi dan/atau melaporkan adanya tindak pidana perdagangan orang kepada penegak hukum atau pihak yang berwajib, atau turut serta dalam menangani korban tindak pidana perdagangan orang.

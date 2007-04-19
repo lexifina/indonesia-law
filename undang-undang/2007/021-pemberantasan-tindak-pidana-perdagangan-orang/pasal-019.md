@@ -1,0 +1,2 @@
+# Pasal 19
+Setiap orang yang memberikan atau memasukkan keterangan palsu pada dokumen negara atau dokumen lain atau memalsukan dokumen negara atau dokumen lain, untuk mempermudah terjadinya tindak pidana perdagangan orang, dipidana dengan pidana penjara paling singkat I (satu) tahun dan paling Iama 7 (tujuh) tahun dan pidana denda paling sedikit Rp40.000.000,00 (empat puluh juta rupiah) dan paling banyak Rp280.00o.o0o,oo (dua ratus delapan puluh juta rupiah).

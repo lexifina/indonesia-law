@@ -1,0 +1,2 @@
+# Pasal 9
+setjap orang yang berusaha menggerakkan orang rain supaya melakukan tindak. pidana perdagangan orang, dan-tind"r. pii".,"itu tidak terjadi, dipidana a"rrg"i pia.rr. p";L* paring singkat I (satu) tahun dan paling lama-6 (enam) tirru'" a"n pid"ana "J"r,a.-J.r,paling sedikit lp40:90-0.ooo,oo_ 1"-p"1 p"r"r,-empatjuta rupiahjpaling banyak Rp2ao.00o.ooo,oo (dLa ratus puruh jutarupiah).. irl l()
