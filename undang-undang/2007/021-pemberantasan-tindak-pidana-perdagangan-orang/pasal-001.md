@@ -1,0 +1,16 @@
+# Pasal 1
+Dalam Undang-Undang ini yang dimaksud dengan:
+1. Perdagangan orang adalah tindakan perekrutan, pengangkutan, penampungan, pengiriman, pemindahan, atau penerimaan seseorang dengan kekerasan, penggunaan kekerasan, penculikan, penyekapan,"rr""*"r, pemalsuan, -atau penipuan, penyalahgunaan kekuasaan po"i"i rentan, penjeratan utang atau memberi bayaran atau manfaat, sehingga memperoleh persetujuan dari brang yang memegang kendali atas orang lain tersebut, baik yang diiakukan di dalam negara maupun antar negara, untuk tujuan eksploitasi atau mengakibatkan orang tereksploitasi.
+2. Tindak
+2. Tindak Pidana Perdagangan Orang adalalr setiap tindakan atau serangkaian tindakan yang memenuhi unsur-unsur tindak pidana yang ditentukan dalam Undang-Undang ini.
+3. Korban adalah seseorang yang mengalami penderitaan psikis, yang mental, fisik, seksual, ekonomi, dan/atau sosial, diakibatkan tindak pidana perdagangan orang. 4, Setiap Orang adalah orang perseorangan atau korpo yang melakukan tindak pidana perdagangan orang.
+5. Anak adalah scseorang yang belum berusia 18 (delapan belas) tahun, termasuk anak yang masih ddam kandungan.
+6. Korporasi adalatr kumpulan orang dan/atau kekayaan yang terorganisasi baik merupakan badan hukum maupun bukan badan hukum.
+7. Eksploitasi adalah tindakan dengan atau tanpa per tujuan korban yang meliputi tetapi tidak terbatas pada pelacuran, kerja atau pelayanan paksa, perbudakan atau praktik serupa perbudakan, penindasan, pemerasan, pemanfaatan fisik, seksual, organ reproduksi, atau secara melawan hukum memindahkan atau mentransplantasi organ dan/atau jaringan tubuh atau memanfaatkan tenaga atau kemampuan seseorang oleh pihak lain untuk mendapatkan keuntungan baik materiil maupun immateriil.
+8. Eksploitasi Seksual adalah segala bentuk pemanfaatan organ tubuh seksual atau organ tubuh lain dari korban untuk mendapatkan keuntungan, termasuk tetapi tidak terbatas pada semua kegiatan pelacuran dan percabulan.
+9. Perekrutan adalah tindakan yang meliputi mengajak, mengumpulkan, membawa, atau memisahkan seseorang dari keluarga atau komunitasnya.
+10. Pengiriman adalah tindakan memberangkatkan atau melabuhkan seseorang dari satu tempat ke tempat lain. 1 1. Kekerasan adalah setiap perbuatan secara melawan hukum, dengan atau tanpa menggunakan sarana terhadap fisik dan pcikir mcnimbulken baheya begi nyjwa, badan, arau -yelS menimbulkan terampasnya kemerdekaa' si""orang. 1 aman
+12. Ancaman kekerasan adalah setiap perbuatan secara rnelawan hukum berupa ucapan, tulisan, gambar, simbol, atau gerakan tubuh, baik dengan atau tanpa menggunakan sarana yang menimbulkan rasa takut atau mengekang kebebasan hakiki seseorang.
+13. Restitusi adalah pembayaran ganti kerugian yang dibebankan kepada pclaku berdasarkan putusan pengadilaqr yang berkekuatan hukum tetap atas kcrugian materiil dan/atau immateriil yang diderita korban atau atrli warisnya.
+14. Rehabilitasi adalah pemulihan dari gangguan terhadap kondisi fisik, psikis, dan sosial agar dapat melaksanakan perannya kembali secara wajar baik dalam keluarga maupLln dalam masyarakat.
+15. Penjeratan utang adalah perbuatan menempatkan orang dalam status atau keadaan menjaminkan atau terpaksa menjaminkan dirinya atau keluarganya atau orang-orang yang menjadi tanggung jawabnya, atau jasa pribadinya..uag^i bentuk pelunasan utang.

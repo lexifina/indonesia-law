@@ -1,0 +1,2 @@
+# Pasal 12
+Setiap orang yang menggunakan atau memanfaatkan korban tindak pidana perdagangan orang dengan cara melakukan persetubuhan atau perbuatan cabul lainnya dengan korba4r tindak pidana perdagangan orang, mempekerjakan korban tindak pidana perdagangan orang untuk menenrskan praktik eksploitasi, atau mengambil keuntungan dari hasil tindak pidana perdagangan dipidana dengan pidana yang s€una sebagaimana diriakJud9r?ng dalam Pasal 2, Pasal 3, pasal 4,-pasll S, dan pasat O.

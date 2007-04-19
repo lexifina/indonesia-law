@@ -1,0 +1,2 @@
+# Pasal 59
+(1) Untuk mengefektifkan penyelenggaraan pencegahan dan pemberantasal tindak pidana perdagangan p.*.rintah - orang, Republik Indon.esia wajib melaksanakan lerja sama internasional, baik yang bersifat bilateral, regional] maupun multilateral. -co-(21 Kerja sama sebagaimana dimaksud pada ayat (1) dapat dilakukan dalam bentuk perjanjian bantuan timbal balik dalam masalah pidana dan/atau kerja sama teknis lainnya sesuai dengan ketentuan peraturan perundang-undangan.

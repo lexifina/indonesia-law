@@ -1,0 +1,2 @@
+# Pasal 3
+Setiap orang yang memasukkan orang ke wilayah rnegara Republik Indonesia dengan maksud untuk diekspl itasi di wilayah ncgara Republik Indonesia atau dieksploitasi di negara lain dipidana dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 15 (lima belas) tahun dan pidana denda paling sedikit Rp120.000.000,00 (seratus dua puluh juta rupiah) dan paling banyak Rp600.000.000,00 (enam ratus juta rupiah).

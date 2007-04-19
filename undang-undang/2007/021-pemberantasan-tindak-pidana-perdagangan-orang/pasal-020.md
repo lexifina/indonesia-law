@@ -1,0 +1,2 @@
+# Pasal 20
+Setiap grTg yang memberikan kesaksian palsu, menyampaikanalat palsu atau barang bukti palsu, atau mempengaruhi.bukti saksi secara melawan hukum di sidang pengadilan tindak p"iarr,^ perd-agangan orang, dipidana dengan- pilan. penjara paling singkat 1-(satu) dan pating lama z (tujuh) tahun-da. jid^r,, ffryndenda p.aling sedikit np+0.boo.ooo,oo (empat puluh juta rupiah)dan paling banyak Rp28o.00o.ooo;oo iaui,"i* deiapan puluhjuta rupiah).

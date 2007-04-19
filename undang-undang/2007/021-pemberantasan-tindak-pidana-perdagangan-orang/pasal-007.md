@@ -1,0 +1,4 @@
+# Pasal 7
+Pasal 7
+(1) Jika tindak pidana sebagaimana dimaksud dalam Pasal 2 ayaL (21, Pasal 3, Pasal 4, Pasal 5, dan Pasal 6 mengakibatkan korban menderita luka berat, gangguan jiwa berat, penyakit menular lainnya yang membahayakan jiwanya, kehamilan, atau terganggu atau hilangnya fungsi reproduksinya, maka '(sepertiga) ancaman pidananya ditambah 1/3 dari ancaman pidana dalam Pasal 2 ayat (2), Pasal 3, Pasal 4, pasal 5, dan Pasal 6
+(2) Jika tindak pidana sebagaimana dimaksud dalam pasal 2 ayat (2l,, Pasal 3, Pasal 4, Pasal 5, dan pasal 6 mengakibatkan matinya korban, dipidana dengan pidana penjara paling singkat 5 (lima) tahun dan paling lama penjara seumur hidup dan pidana denda paling sedikit Rp200.00o.ooo,oo (dua rarus juta rupiah) dan paling banyak RpS.O00.OOO.OO0,0O (lima milyar rupiah).
