@@ -1,0 +1,2 @@
+# Pasal 22
+Setiap orang yang dengan sengaja mencegah, merintangi, atau menggagalkan secara langsung atau tidak langsung penyidikur,, penuntutan, d1r, pemeriksaan di sidang pcngadGn tlrhadap tersangka, terdakwa, atau saksi dalam p.rkira perdagangan or-ang, dipidana dengan pidana penjara paling sinjkat i" (satu) t"lyr d3n palln-g l1T" 5 (lima) tahun aair pid-ana ienda p^ii"g sedikit Rp40.000:099109 (empat puruh juta rupiah) dan Lp.ri"g ' banyak Rp200.00O.OOO,OO (dua raius juta rupiahl.

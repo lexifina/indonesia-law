@@ -1,0 +1,3 @@
+# Pasal 8
+(1) setiap penyelenggara negara yang menyalahgunakan kekuasaan yang mengakibatkan terjadinya tindak pidana perdagangan orang sebagaimana dimaksud dalam pasai 2, Pasal 3, Pasal 4, Pasal s, dan pasal 6 maka pidananya ditambah l/3 (sepertiga) dari ancaman pidana dalam pasal 2, Pasal 3, Pasal 4, pasal 5, dan pasal 6.
+(2) selain sanksi pidana sebagaimana dimaksud pada ayat (t ) pelaku dapat dikenakan pidana tambairan b.rr.p" pemberhentian secara tidak dengan hormat dari jabatannya. (2)\' (3) Pidana tambahan. sebagaimana dimaksud pla" - dicantumkan sekaligus dalam amar puttrsan pingaditan.^y.i

@@ -1,0 +1,3 @@
+# Pasal 52
+(1) Menteri atau instansi yang menangani rehabilitasi sebagaimana dimaksud dalam Pasal 51 ayat (1) wajib memberikan rehabilitasi kesehatan, rehabilitasi sosial, pemulangan, dan reintegrasi sosial paling lambat 7 (tujuh) hari terhitung sejak diajukan permohonan. (21 Untuk penyelenggaraan pelayanan rehabilitasi kesehatan, rehabilitasi sosial, pemulangan, dan reintegrasi sosial sebagaimana dimaksud pada ayat (1), Pemerintah dan Pemerintah Daerah wajib membentuk rumah perlindungan sosial atau pusat trauma.
+(3) Untuk penyelenggaraan pelayanan sebagaimana dimaksud pada ayat (21, masyarakat atau lembaga-lembaga pelayanan sosial lainnya dapat pula membentuk rumah perlindungan sosial atau pusat trauma.
