@@ -1,0 +1,2 @@
+# Pasal 115
+Anggaran penyelenggaraan Pemilu Anggota Dewan Perwakilan Ralryat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Rakyat Daerah, Pemilu Presiden dan Wakil Presiden yang telah ditetapkan dalam Undang-Undang tentang APBN, serta Pemilu Kepala Daerah dan Wakil Kepala Daerah yang telah ditetapkan dalam Peraturan Daerah tentang APBD wajib dicairkan sesuai dengan tahapan penyelenggaraan Pemilu.
