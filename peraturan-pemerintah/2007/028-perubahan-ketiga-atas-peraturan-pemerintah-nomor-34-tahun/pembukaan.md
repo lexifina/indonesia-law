@@ -1,0 +1,6 @@
+# Pembukaan
+Menimbang bahwa besaran Tunjangan Veteran dalam Pemerintah Nomor 34 Tahun 1985 sebagaimana telah dua kali 16 diubah terakhir dengan Peraturan Pemerintah Nomor Tahun 2006, tidak sesuai lagi dengan perkembangan keadaan, sehingga perlu mengubah besaran Tunjangan Veteran dengan Peraturan Pemerintah;
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; 1967 tentang Veteran 2. Undang-Undang Nomor 7 Tahun Republik Indonesia (Lembaran Negara Republik Indonesia Negara Tahun 1967 Nomor !7, Tambahan Lembaran Republik Indonesia Nomor 2826); tentang 3. Peraturan Pemerintah Nomor 38 Tahun 1958 Pendaftaran Penyaringan dan Pengakuan Veteran Pejuang Kemerdekaan Republik Indonesia (Lembaran Negara Tambahan Republik Indonesia Tahun 1958 Nomor 65, Lembaran Negara Republik Indonesia Nomor 1609); tentang 4. Peraturan Pemerintah Nomor 34 Tahun 1985 Pemberian Tunjangan veteran Kepada veteran Republik Indonesia (Lembaran Negara Republik Indonesia Tahun diubah 1985 Nomor 49) sebagaimana telah dua kali terakhir dengan Peraturan Pemerintah Nomor 16 Tahun 2006 (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 37);
+MEMUTUSKAN
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PERUBAHAN KETIGA ATAS PERATURAN PEMERINTAH NOMOR 34 TAHUN 1985 TENTANG PEMBERIAN TUNJANGAN VETERAN KEPADA VETERAN REPUBLIK INDONESIA.
