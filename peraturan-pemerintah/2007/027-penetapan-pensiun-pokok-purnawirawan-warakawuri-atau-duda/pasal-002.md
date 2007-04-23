@@ -1,0 +1,2 @@
+# Pasal 2
+Bagi Purnawirawan yang menerima pensiun karena cacat tetap diberikan tunjangan cacat sesuai dengan peraturan perundang-undangan.
