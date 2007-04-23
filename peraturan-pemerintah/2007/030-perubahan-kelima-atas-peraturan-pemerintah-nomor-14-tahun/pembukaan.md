@@ -1,0 +1,6 @@
+# Pembukaan
+Menimbang bahwa besaran tunjangan Perintis Pemerintah Kebangsaan/Kemerdekaan dalam Peraturan Nomor 14 Tahun 1985 tentang Pemberian T\rnjangan Perintis Pergerakan Kebangsaan/Kemerdekaan, sebagaimana telah empat kali diubah terakhir dengan Peraturan Pemerintah Nomor 17 Tahun 2006 tidak sesuai lagi dengan perkembangan keadaan, sehingga perlu mengubah besaran tunjangan dengan perintis Pergerakan Kebangsaan/Kemerdekaan Peraturan Pemerintah;
+Mengingat 1. Pasal 5 ayat (2) Undang Undang Dasar Negara Republik Indonesia Tahun 1945; tentang 2. Undang-Undang Nomor 5 Prps. Tahun 1964 Perintis Pemberian Penghargaan/T\.rnjangan Kepada pergerakan KebangsaanfKemerdekaan (Lembaran Negara Republik Indonesia Tahun 1964 Nomor 19, Tambahan Lembaran Negara Republik Indonesia Nomor 2636)';
+3. Peraturan Pemerintah Nomor 14 Tahun 1985 tentang Pergerakan Pemberian Tunjangan Perintis Kebangsaan/Kemerdekaan (Lembaran Negara Republik Indonesia Tahun 1985 Nomor 2Ol, sebagaimana telah empat kali diubah terakhir dengan Peraturan Pemerintah Nomor 17 Tahun 2006 (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 38);
+MEMUTUSKAN:
+MEMUTUSKAN: MCNCTAPKAN: PERATURAN PEMERINTAH TENTANG PERUBAHAN KELIMA ATAS PERATURAN PEMERINTAH NOMOR T4 TAHUN 1985 TENTANG PEMBERIAN TUNJANGAN PERINTIS PERGERAKAN KEBANGSAAN / KEMERDEKAAN.
