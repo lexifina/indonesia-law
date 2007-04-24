@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan Badan Pengatur Penyediaan dan Pendistribusian Bahan Bakar Minyak dan Kegiatan Usaha Pengangkutan Gas Bumi Melalui Pipa yang selanjutnya disebut Badan Pengatur adalah suatu badan yang dibentuk untuk melakukan pengaturan dan pengawasan terhadap penyediaan dan pendistribusian bahan bakar minyak dan gas bumi serta pengangkutan gas bumi melalui pipa pada kegiatan usaha hilir sesuai dengan ketentuan peraturan perundang-undangan.
