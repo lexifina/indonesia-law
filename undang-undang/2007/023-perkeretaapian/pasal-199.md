@@ -1,0 +1,2 @@
+# Pasal 199
+Setiap orang yang berada di ruang manfaat jalan kereta api, menyeret barang di atas atau melintasi jalur kereta api tanpa hak, dan menggunakan jalur kereta api untuk kepentingan lain selain untuk angkutan kereta api yang dapat mengganggu perjalanan kereta api sebagaimana dimaksud dalam Pasal 181 ayat (1), dipidana dengan pidana penjara paling lama 3 (tiga) bulan atau denda paling banyak Rp15.000.000,00 (lima belas juta rupiah).

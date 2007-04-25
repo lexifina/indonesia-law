@@ -1,0 +1,2 @@
+# Pasal 189
+Penyelenggara Sarana Perkeretaapian yang mengoperasikan Sarana Perkeretaapian umum yang tidak memenuhi standar kelaikan operasi sarana perkeretaapian sebagaimana dimaksud dalam Pasal 27 yang mengakibatkan kecelakaan kereta api dan kerugian bagi harta benda atau barang, dipidana dengan pidana penjara paling lama 1 (satu) tahun 6 (enam) bulan dan pidana denda paling banyak Rp500.000.000,00 (lima ratus juta rupiah).

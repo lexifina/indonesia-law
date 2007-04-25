@@ -1,0 +1,2 @@
+# Pasal 200
+Pemilik Prasarana Perkeretaapian yang memberi izin pembangunan jalan, jalur kereta api khusus, terusan, saluran air dan/atau prasarana lain yang memerlukan persambungan, dan perpotongan dan/atau persinggungan dengan jalur kereta api umum yang tidak memenuhi ketentuan sebagaimana dimaksud dalam Pasal 92 ayat (1), dipidana dengan pidana penjara paling lama 4 (empat) tahun dan/atau pidana denda paling banyak Rp2.000.000.000,00 (dua milyar rupiah).

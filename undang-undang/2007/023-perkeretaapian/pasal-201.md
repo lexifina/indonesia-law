@@ -1,0 +1,2 @@
+# Pasal 201
+Setiap orang yang membangun jalan, jalur kereta api khusus, terusan, saluran air, dan/atau prasarana lain yang menimbulkan atau memerlukan persambungan, perpotongan, atau persinggungan dengan jalan kereta api umum tanpa izin pemilik prasarana perkeretaapian sebagaimana dimaksud dalam Pasal 92 ayat (2), dipidana dengan pidana penjara paling lama 3 (tiga) tahun dan/atau pidana denda paling banyak Rp1.000.000.000,00 (satu milyar rupiah).

@@ -1,0 +1,2 @@
+# Pasal 202
+Tenaga penguji sarana perkeretaapian yang melakukan pengujian sarana perkeretaapian tidak menggunakan peralatan pengujian dan/atau melakukan pengujian tidak sesuai dengan tata cara pengujian yang ditetapkan sebagaimana dimaksud dalam Pasal 108, mengakibatkan kecelakaan kereta api dan kerugian bagi harta benda, dipidana dengan pidana penjara paling lama 1 (satu) tahun dan/atau pidana denda paling banyak Rp60.000.000,00 (enam puluh juta rupiah).
