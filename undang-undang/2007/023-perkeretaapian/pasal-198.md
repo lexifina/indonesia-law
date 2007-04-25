@@ -1,0 +1,4 @@
+# Pasal 198
+(1) Penyelenggara Prasarana Perkeretaapian yang tidak menempatkan tanda larangan secara jelas dan lengkap di ruang manfaat jalur kereta api dan di jalur kereta api sebagaimana dimaksud dalam Pasal 81 yang mengakibatkan kerugian bagi harta benda, dipidana dengan pidana penjara paling lama 1 (satu) tahun dan pidana denda paling banyak Rp250.000.000,00 (dua ratus lima puluh juta rupiah).
+(2) Dalam hal tindak pidana sebagaimana dimaksud pada ayat (1) mengakibatkan luka berat bagi orang, dipidana dengan pidana penjara paling lama 2 (dua) tahun dan pidana denda paling banyak Rp500.000.000,00 (lima ratus juta rupiah).
+(3) Dalam hal tindak pidana sebagaimana dimaksud pada ayat (1) mengakibatkan matinya orang, dipidana dengan pidana penjara paling lama 3 (tiga) tahun dan pidana denda paling banyak Rp1.000.000.000,00 (satu milyar rupiah).

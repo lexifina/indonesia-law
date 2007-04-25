@@ -1,0 +1,3 @@
+# Pasal 159
+(1) Penyelenggara Sarana Perkeretaapian tidak bertanggung jawab terhadap kerugian yang diderita oleh pihak ketiga yang disebabkan oleh pengoperasian angkutan kereta api, kecuali jika pihak ketiga dapat membuktikan bahwa kerugian disebabkan oleh kesalahan Penyelenggara Sarana Perkeretaapian.
+(2) Hak untuk mengajukan keberatan dan permintaan ganti kerugian dari pihak ketiga kepada Penyelenggara Sarana Perkeretaapian sebagaimana dimaksud pada ayat (1) disampaikan selambat-lambatnya 30 (tiga puluh) hari terhitung mulai tanggal terjadinya kerugian.

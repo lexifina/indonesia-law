@@ -1,0 +1,2 @@
+# Pasal 194
+Tenaga penguji Prasarana Perkeretaapian yang melakukan pengujian Prasarana Perkeretaapian tidak menggunakan peralatan pengujian Prasarana Perkeretaapian dan/atau melakukan pengujian tidak sesuai dengan tata cara pengujian Prasarana Perkeretaapian yang ditetapkan sebagaimana dimaksud dalam Pasal 78, dipidana dengan pidana penjara paling lama 6 (enam) bulan atau pidana denda paling banyak Rp30.000.000,00 (tiga puluh juta rupiah)

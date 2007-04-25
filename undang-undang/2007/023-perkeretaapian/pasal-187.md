@@ -1,0 +1,4 @@
+# Pasal 187
+(1) Penyelenggara Prasarana Perkeretaapian yang mengoperasikan Prasarana Perkeretaapian umum yang tidak memenuhi standar kelaikan operasi prasarana perkeretaapian sebagaimana dimaksud dalam Pasal 20 yang mengakibatkan kecelakaan kereta api dan kerugian bagi harta benda atau barang, dipidana dengan pidana penjara paling lama 1 (satu) tahun 6 (enam) bulan dan pidana denda paling banyak Rp500.000.000,00 (lima ratus juta rupiah).
+(2) Dalam hal tindak pidana sebagaimana dimaksud pada ayat (1) mengakibatkan luka berat bagi orang, dipidana dengan pidana penjara paling lama 3 (tiga) tahun dan pidana denda paling banyak Rp1.000.000.000,00 (satu milyar rupiah).
+(3) Dalam hal tindak pidana sebagaimana dimaksud pada ayat (1) mengakibatkan matinya orang, dipidana dengan pidana penjara paling lama 6 (enam) tahun dan pidana denda paling banyak Rp2.000.000.000,00 (dua milyar rupiah).

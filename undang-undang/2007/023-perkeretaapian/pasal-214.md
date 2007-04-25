@@ -1,0 +1,3 @@
+# Pasal 214
+(1) Pada saat Undang-Undang ini berlaku, Badan Usaha yang telah menyelenggarakan prasarana perkeretaapian dan sarana perkeretaapian tetap menyelenggarakan prasarana perkeretaapian dan sarana perkeretaapian berdasarkan Undang-Undang ini.
+(2) Dalam waktu paling lama 3 (tiga) tahun sejak Undang-undang ini berlaku, penyelenggaraan prasarana perkeretaapian dan sarana perkeretaapian yang dilaksanakan oleh Badan Usaha sebagaimana dimaksud pada ayat (1) serta penyelenggaraan prasarana perkeretaapian milik Pemerintah wajib disesuaikan dengan ketentuan sebagaimana diatur dalam Undang-Undang ini.
