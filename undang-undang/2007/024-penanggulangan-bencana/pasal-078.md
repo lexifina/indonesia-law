@@ -1,0 +1,2 @@
+# Pasal 78
+Pasal 78 menyalahgunakanSetiap orang yang dengan sengaja pengelolaan sumber daya bantuan bencana sebagaimana dimaksud dalam Pasal 65, dipidana dengan pidana penjara dengan penjara seumur hidup atau pidana penjara paling singkat 4 (empat) tahun atau paling lama 20 (dua puluh) tahun dan denda paling sedikit Rp6.000.000.000,00 (enam miliar rupiah) atau denda paling banyak Rp12.0OO'000.000,00 (dua belas miliar rupiah).

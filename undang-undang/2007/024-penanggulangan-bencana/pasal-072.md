@@ -1,0 +1,2 @@
+# Pasal 72
+(1) Dalam melaksanakan pengawasan terhadap laporan upaya pengumpulan sumbangan, Pemerintah dan pemerintah daerah dapat meminta laporan tentang hasil pengumpulan sumbangan agar dilakukan audit. (1)(2) Berdasarkan laporan sebagaimana dimaksud pada ayat Pemerintah dan masyarakat dapat meminta agar dilakukan audit. (21(3) Apabita hasil audit sebagaimana dimaksud pada ayat ditemukan adanya penyimpangan penggunaan terhadap hasil sumbangan, penyelenggara pengumpulan sumbangan dikenai sanksi sesuai dengan Peraturan Perundang-undangan.

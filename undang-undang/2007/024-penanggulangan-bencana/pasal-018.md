@@ -1,0 +1,2 @@
+# Pasal 18
+5(1) Pemerintah daerah sebagaimana dimaksud dalam Pasal membentuk Badan Penanggulangan Bencana Daerah' sebagaimana(2) Badan Penanggulangan Bencana Daerah dimaksud pada ayat (1) terdiri atas: seorang a. badan pada tingkat provinsi dipimpin oleh pejabat setingkat di bawah gubernur atau setingkat eselon Ib; dan oleh b. badan pada tingkat kabupaten/kota dipimpin seorang pejabat setingkat di bawah bupati/walikota atau setingkat eselon IIa.
