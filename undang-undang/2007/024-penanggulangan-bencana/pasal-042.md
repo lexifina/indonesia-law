@@ -1,0 +1,2 @@
+# Pasal 42
+(1) Pelaksanaan dan penegakan rencana tata ruang sebagaimana dimaksud dalam Pasal 35 huruf f dilakukan untuk mengurangi risiko bencana yang mencakup pemberlakuan peraturan tentang penataan ruang, standar keselamatan, dan penerapan sanksi terhadap pelanggar. (21 Pemerintah (21 Pemerintah secara berkala melaksanakan pemantauan dan evaluasi terhadap pelaksanaan tata ruang dan pemenuhan standar keselamatan.
