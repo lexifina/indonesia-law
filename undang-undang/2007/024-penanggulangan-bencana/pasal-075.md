@@ -1,0 +1,5 @@
+# Pasal 75
+melakukan(1) Setiap orang yang karena kelalaiannya pembangunan berisiko tinggi, yang tidak dilengkapi dengan analisis risiko bencana sebagaimana dimaksud dalam Pasal bencana, 40 ayat (3) yang mengakibatkan terjadinya (tiga) dipidana dengan pidana penjara paling singkat 3 tahun atau paling lama 6 (enam) tahun dan denda paling sedikit Rp300.000.000,00 (tiga ratus juta rupiah) atau denda paling banyak Rp2.000.000.000,00 (dua miliar rupiah). pada ayat(2) Dalam hat tindak pidana sebagaimana dimaksud
+(1) mengakibatkan timbulnya kerugian harta benda atau barang, pelaku dipidana dengan pidana penjara paling singkat 6 (enam) tahun atau paling lama 8 (delapan) tahun dan denda paling sedikit Rp6O0.0O0.000,O0 (enam ratus juta rupiah) atau denda paling banyak Rp3.000.000'000,00 (tiga miliar rupiah).
+(3) Dalam pada ayat(3) Dalam hal tindak pidana sebagaimana dimaksud
+(1) mengakibatkan matinya orang, pelaku dipidana dengan pidana penjara paling singkat 8 (delapan) tahun atau paling sedikit lama 10 (seputuh) tahun dan denda paling Rp3.000.000.000,00 (tiga miliar rupiah) atau denda paling banyak Rp6.000.000.000,00 (enam miliar rupiah).
