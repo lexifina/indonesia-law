@@ -1,0 +1,2 @@
+# Pasal 11
+(1) Penyelesaian perselisihan hubungan industrial wajib diupayakan untuk diselesaikan secara musyawarah antara perusahaan penanaman modal dan tenaga kerja. (21 Jika penyelesaian sebagaimana dimaksud pada ayat (1) tidak mencapai hasil, penyelesaiannya dilakukan melalui upaya mekanisme tripartit. (21(3) Jika penyelesaian sebagaimana dimaksud pada ayat tidak mencapai hasil, perusahaan penanaman modal dan tenaga kerja menyelesaikan perselisihan hubungan industrial melalui pengadilan hubungan industrial.

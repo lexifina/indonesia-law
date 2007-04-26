@@ -1,0 +1,6 @@
+# Pasal 12
+(1) Semua bidang usaha atau jenis usaha terbuka bagi kegiatan penanaman modal, kecuali bidang usaha atau jenis usaha yang dinyatakan tertutup dan terbuka dengan persyaratan. (21 Bidang usaha yang tertutup bagi penanam modal asing adalah:
+a. produksi senjata, mesiu, alat peledak, dan peralatan perang; dan
+b. bidang usaha yang secara eksplisit dinyatakan tertutup berdasarkan undang-undang.
+(3) Pemerintah berdasarkan Peraturan Presiden menetapkan bidang usaha yang tertutup untuk penanaman modal, baik asing maupun dalam negeri, dengan berdasarkan kriteria kesehatan, moral, kebudayaan, lingkungan hidup, pertahanan dan keamanan nasional, serta kepentingan nasional lainnya. (41 Kriteria (41 Kriteria dan persyaratan bidang usaha yang tertutup dan yang terbuka dengan persyaratan serta daftar bidang usaha yang tertutup dan yang terbuka dengan persyaratan masing-masing akan diatur dengan Peraturan Presiden.
+(5) Pemerintah menetapkan bidang usaha yang terbuka dengan persyaratan berdasarkan kriteria kepentingan nasional, yaitu perlindungan sumber daya alam, perlindungan, pengembangan usaha mikro, kecil, menengah, dan koperasi, pengawasan produksi dan distribusi, peningkatan kapasitas teknologi, partisipasi modal dalam negeri, serta kerja sama dengan badan usaha yang ditunjuk Pemerintah.
