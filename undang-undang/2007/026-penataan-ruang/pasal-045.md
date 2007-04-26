@@ -1,0 +1,2 @@
+# Pasal 45
+yang (1) Pemanfaatan ruang kawasan perkotaan merupakan bagian wilayah kabupaten merupakan bagian pemanfaatan ruang wilayah kabupaten. (21 Pemanfaatan ruang kawasan perkotaan yang merupakan bagian dari 2 (dua) atau lebih wilayah kabupaten/kota pada satu atau lebih wilayah provinsi dilaksanakan melalui penyusunan program pembangunan beserta pembiayaannya secara terkoordinasi antarwilayah kabupaten/ kota terkait.
