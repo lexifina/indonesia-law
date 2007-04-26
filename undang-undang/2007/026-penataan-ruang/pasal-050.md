@@ -1,0 +1,2 @@
+# Pasal 50
+(satu) (1) Penataan ruang kawasan perdesaan dalam 1 wilayah kabupaten dapat dilakukan pada tingkat wiiayah kecamatan atau beberapa wilayah desa atau yang nama lain yang disamakan dengan desa merupakan bentuk detail dari penataan ruang wilayah kabupaten. yang (2) Rencana tata ruang kawasan perdesaan mencakup 2 (dua) atau lebih wilayah kabupaten merupakan alat koordinasi dalam pelaksanaan pembangunan yang bersifat lintas wilayah. pada (3) Rencana tata ruang sebagaimana dimaksud ayat (21 berisi struktur ruang dan pola ruang yang bersifat lintas wilayah administratif.

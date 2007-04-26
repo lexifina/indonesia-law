@@ -1,0 +1,2 @@
+# Pasal 73
+(1) Setiap pejabat pemerintah yang berwenang yang menerbitkan izin tidak sesuai dengan rencana tata ruang sebagaimana dimaksud dalam Pasal 37 ayat (7), dipidana dengan pidana penjara paling lama 5 (lima) tahun dan denda paling banyak Rp500.000.000,00 (lima ratus juta rupiah). (21 Selain sanksi pidana sebagaimana dimaksud pada ayat (1) pelaku dapat dikenai pidana tambahan berupa pemberhentian secara tidak dengan hormat dari jabatannya.

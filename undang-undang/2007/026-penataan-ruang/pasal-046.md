@@ -1,0 +1,2 @@
+# Pasal 46
+(1) Pengendalian pemanfaatan ruang kawasan perkotaan yang merupakan bagian wilayah pengendalian kabupaten merupakan bagian pemanfaatan ruang wilayah kabupaten. (21 Pengendalian pemanfaatan ruang kawasan perkotaan yang mencakup 2 (dua) atau lebih wilayah kabupaten/kota pada satu atau lebih setiap wilayah provinsi dilaksanakan oleh kabupaten/kota. (dua) (3) Untuk kawasan perkotaan yang mencakup 2 atau.. atau lebih wilayah kabupaten/kota yang mempunyai lembaga pengelolaan tersendiri, pengendaliannya dapat dilaksanakan oleh lembaga dimaksud.

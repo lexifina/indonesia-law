@@ -1,0 +1,12 @@
+# Pembukaan
+Menimbang: a. bahwa ruang wilayah Negara Kesatuan Republik Indonesia yang merupakan negara kepulauan berciri Nusantara, baik sebagai kesatuan wadah yang meliputi ru€rng darat, ruang laut, dan ruang udara, termasuk ruang di dalarn burni, maupun sebagai sumber daya, perlu ditingkatkan upaya pengelolaannya secara bijaksana, berdaya guna, dan berhasil guna dengan berpedoman pada kaidah penataan ruang sehingga kualitas ruang wilayah nasional dapat terjaga keberlanjutannya demi terwujudnya kesejahteraan umum dan keadilan sosial sesuai dengan landasan konstitusional Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+b. bahwa perkembangan situasi dan kondisi nasional dan internasional menuntut penegakan prinsip keterpaduan, keberlanjutan, demokrasi, kepastian hukum, dan keadilan dalam rangka penyelenggaraan penataan ruang yang baik sesuai dengan landasan idiil Pancasila;
+c. bahwa untuk memperkulnrh Ketahanan Nasional berdasarkan Wawasan Nusantara dan sejalan dengan kebijakhn otonomi daerah yang memberikan kewenangan semakin besar kepada pemerintah daerah dalam penyelenggaraan penataan ruang, maka kewenangan tersebut perlu diatur demi menjaga keserasian dan keterpaduan antardaerah dan antara pusat dan daerah agar tidak menimbulkan kesenjangan antardaerah;
+d. bahwa.
+d. bahwa keberadaan rllang yang terbatas dan pemahaman masyarakat yang berkembang terhadap pentingnya penataan rLlang sehingga diperlukan penyelenggaraan penataan ruang yang transparan, efektif, dan partisipatif agar terwujud rulang yang aman, nyaman, produktif, dan berkelanjutan;
+e. bahwa secara geografis Negara Kesatuan Republik Indonesia berada pada kawasan rawan bencana sehingga diperlukan penataan rLlang yang berbasis mitigasi bencana sebagai upaya meningkatkan keselamatan dan kenyamanan kehidupan dan penghidupan;
+f. bahwa Undang-Undang Nomor 24 Tahun 1992 tentang Penataan Ruang sudah tidak sesuai dengan kebutuhan pengaturan penataan rllang sehingga perlu diganti dengan undang-undang penataan ruIang yang baru;
+g. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, huruf c, huruf d, huruf e, dan huruf f, perlu membentuk Undang-Undang tentang Penataan Ruang;
+Mengingat: Pasal 5 ayat (1), Pasal 20, Pasal 25A, dan Pasal 33 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+Dengan Persetujuan Bersama DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA MEMUTUSI(AN:
+Menetapkan: UNDANG-UNDANG TENTANG PENATAAN RUANG.

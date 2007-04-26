@@ -1,0 +1,3 @@
+# Pasal 18
+provinsi(1) Penetapan rancangan peraturan daerah tentang rencana tata ruang wilayah provinsi dan rencana rinci tata ruang terlebih dahulu harus mendapat persetujuan substansi dari Menteri. (21 Penetapan rancangan peraturan daerah kabupaten/kota tentang rencana tata ruang wilayah kabupaten/kota dan rencana rinci tata ruang terlebih dahulu harus mendapat persetujuan substansi dari Menteri setelah mendapatkan rekomendasi Gubernur.
+(3) Ketentuan mengenai muatan, pedoman, dan tata cara pen5rusunan rencana tata ruang wilayah provinsi sebagaimana dimaksud pada ayat (1) dan pen)rusunan rencana tata ruang wilayah kabupaten/kota sebagaimana dimaksud pada ayat (2) diatur dengan peraturan Menteri.
