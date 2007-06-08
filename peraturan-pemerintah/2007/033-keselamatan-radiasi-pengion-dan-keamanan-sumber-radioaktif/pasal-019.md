@@ -1,0 +1,2 @@
+# Pasal 19
+(1) Pemeganglzin wajib membuat Rekaman Paparan Radiasi yang mengakibatkan terjadinya Dosis yang melebihi Nilai Batas Dosis dan melaporkan segera secara lisan kepada BAPETEN. (21 Pemegang - t2-(21 Pemegang lzin wajib menyampaikan laporan tertulis mengenai terjadinya Paparan Radiasi yang melebihi Nilai Batas Dosis sebagaimana dimaksud pada ayat (1) kepada BAPETEN paling lambat 3 (tiga) hari kerja terhitung sejak diterimanya pemberitahuan secara lisan.

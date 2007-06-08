@@ -1,0 +1,2 @@
+# Pasal 87
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua Peraturan Perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Pemerintah Nomor 63 Tahun 2000 tentang Keselamatan dan Kesehatan terhadap Pemanfaatan Radiasi Pengion (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 136, Tambahan Lembaran Negara Republik Indonesia Nomor 3992)' dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini.
