@@ -1,0 +1,3 @@
+# Pasal 5
+(1) Tunjangan jabatan struktural sebagaimana dimaksud dalam Pasal 4, diberikan terhitung mulai tanggal 1 Januari 2007.
+(2) Sejak mulai tanggal pemberian tunjangan sebagaimana dimaksud pada ayat (1), bagi Anggota Kepolisian Negara Republik Indonesia dan Pegawai Negeri Sipil yang diangkat dalam jabatan struktural di lingkungan Kepolisian Negara Republik Indonesia yang telah menerima tunjangan jabatan struktural berdasarkan Peraturan Presiden Nomor 73 Tahun 2006 tentang Tunjangan Jabatan Struktural di Lingkungan Kepolisian Negara Republik Indonesia, kepadanya hanya diberikan selisih kekurangan besarnya tunjangan jabatan struktural.
