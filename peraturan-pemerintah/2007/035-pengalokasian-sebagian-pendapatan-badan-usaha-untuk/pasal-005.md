@@ -1,0 +1,2 @@
+# Pasal 5
+(1) Dalam melakukan kegiatan peningkatan kemampuan perekayasaan, inovasi, dan difusi teknologi, Badan Usaha sebagaimana dimaksud dalam Pasal 2 ayat (2) dapat melakukan kemitraan dengan perguruan tinggi, lembaga penelitian dan pengembangan, dan badan usaha lain. (21 Kemitraan sebagaimana dimaksud pada ayat (1) dapat berbentuk lisensi, kerjasama, dan pelayanan jasa ilmu pengetahuan dan teknologi.
