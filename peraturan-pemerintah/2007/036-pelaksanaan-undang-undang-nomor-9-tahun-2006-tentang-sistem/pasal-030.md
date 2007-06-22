@@ -1,0 +1,5 @@
+# Pasal 30
+(1) Lelang Umum sebagaimana dimaksud dalam Pasal 29 ayat (21 huruf a dilakukan sesuai dengan ketentuan Peraturan Perundang-undangan. (21 Sebelum melakukan Lelang Umum sebagaimana dimaksud dalam Pasal 29 ayat (21 huruf a Pengelola Gudang wajib memberitahukan kepada Pemegang Resi Gudang dan Pusat Registrasi serta mengajukan permohonan persetujuan kepada Badan Pengawas paling lambat 5 (lima) hari sebelum dilakukan Lelang Umum.
+(3) Permohonan sebagaimana dimaksud pada ayat (21harus memuat alasan dan kemungkinan yang terjadi atas barang tersebut, serta tanggal dan tempat pelaksanaan Lelang Umum. (41 Badan
+(4) Badan Pengawas wajib memberikan persetujuan atau penolakan atas permohonan sebagaimana dimaksud pada ayat (2) paling lambat 3 (tiga) hari sebelum dilakukan Lelang Umum.
+(5) Dalam hal Badan Pengawas tidak memberikan persetujuan atau penolakan dalam waktu 3 (tiga) hari sebelum dilakukan Lelang Umum, maka Badan Pengawas dianggap menyetujui Lelang Umum tersebut dengan harga serta tanggal dan tempat pelaksanaan Lelang Umum adalah sesuai dengan pemberitahuan yang disampaikan oleh Pengelola Gudang.
