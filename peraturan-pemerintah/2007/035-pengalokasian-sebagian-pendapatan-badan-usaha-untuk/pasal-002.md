@@ -1,0 +1,2 @@
+# Pasal 2
+(1) Badan Usaha mengalokasikan sebagian pendapatannya untuk meningkatkan kemampuan perekayasaan, inovasi, dan difusi teknologi dalam meningkatkan kinerja produksi dan/atau daya saing barang dan/atau jasa yang dihasilkan. (21 Badan Usaha sebagaimana dimaksud pada ayat (1) meliputi badan usaha swasta berbentuk perseroan terbatas, Badan Usaha Milik Negara, Badan Usaha Milik Daerah, dan Koperasi.
