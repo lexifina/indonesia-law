@@ -1,0 +1,2 @@
+# Pasal 17
+(1) Penerima Hak Jaminan harus memberitahukan perjanjian pengikatan Resi Gudang sebagai Hak Jaminan kepada Pusat Registrasi dan Pengelola Gudang. (21 Pemberitahuan sebagaimana dimaksud pada ayat (1) disampaikan secara tertulis dengan formulir yang bentuk dan isinya ditetapkan oleh Badan Pengawas. (1)(3) Pemberitahuan sebagaimana dimaksud pada ayat dilengkapi dengan fotokopi Perjanjian Hak Jaminan dan fotokopi Resi Gudang.

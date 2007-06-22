@@ -1,0 +1,2 @@
+# Pasal 65
+(1) Apabila dalam Pemeriksaan ditemukan bukti permulaan tentang adanya tindak pidana di bidang Sistem Resi Gudang, Pemeriksa wajib segera membuat laporan kepada Kepala Badan Pengawas mengenai temuan tersebut, dan Pemeriksaan tetap dilanjutkan. (21 Berdasarkan bukti permulaan sebagaimana dimaksud pada ayat (1), Kepala Badan Pengawas Sistem Resi Gudang menetapkan dilaksanakannya penyidikan sebagaimana dimaksud dalam Pasal 39 Undang-Undang Nomor 9 Tahun 2006 tentang Sistem Resi Gudang.

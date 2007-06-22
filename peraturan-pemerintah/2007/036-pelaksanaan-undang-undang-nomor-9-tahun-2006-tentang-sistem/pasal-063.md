@@ -1,0 +1,5 @@
+# Pasal 63
+(1) Apabila pihak yang diperiksa atau wakil atau kuasanya menolak atau menghambat Pemeriksaan, atau menolak menandatangani Berita Acara Pemeriksaan, maka yang bersangkutan wajib menandatangani Surat Pernyataan Menolak, Menghambat Pemeriksaan, atau Menolak Menandatangani Berita Acara Pemeriksaan.
+(2) Apabila pegawai pihak yang diperiksa sebagaimana dimaksud pada ayat (1) menolak untuk membantu atau menghambat kelancaran Pemeriksaan, maka yang bersangkutan wajib menandatangani Surat Pernyataan Menolak Membantu atau Menghambat Kelancaran Pemeriksaan.
+(3) Apabila terjadi penolakan untuk menandatangani surat pernyataan sebagaimana dimaksud pada ayat (1) dan ayat (2), Pemeriksa membuat berita acara tentang penolakan tersebut yang ditandatangani oleh Pemeriksa.
+(4) Surat Pernyataan Menolak atau Menghambat Memeriksaan, atau Surat Pernyataan Menolak Menandatangani Berita Acara Pemeriksaan, Surat Pernyataan Menolak Membantu atau Menghambat Kelancaran Pemeriksaan atau Berita Acara tentang penolakan sebagaimana dimaksud pada ayat (ll, ayat (21 dan ayat (3) dapat dijadikan dasar untuk dilakukan penyidikan.
