@@ -1,0 +1,15 @@
+# Penutup
+Ditetapkan di Jakarta pada tanggal 27 Juni 2007
+PRESIDEN REPUBLIK INDONESIA,
+ttd.
+DR. H. SUSILO BAMBANG YUDHOYONO
+Salinan sesuai dengan aslinya
+Deputi Sekretaris Kabinet
+Bidang Hukum,
+Lambock V. Nahattands
+LAMPIRAN
+PERATURAN PRESIDEN REPUBLIK INDONESIA
+NOMOR : 72 Tahun 2007
+TANGGAL : 28 Juni 2007
+TUNJANGAN PETUGAS PEMASYARAKATAN
+NO JABATAN GOLONGAN BESARNYA TUNJANGAN
