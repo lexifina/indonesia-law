@@ -1,0 +1,3 @@
+# Pasal 78
+(1) Pemeliharaatl, pengamanan dan pengawasan database kependudukan sebagaimana dimaksud dalam Pasal 7 L huruf g, huruf h, dan huruf i dilakukan oleh Pemerintah, pemerintah provinsi dan/atau pemerintah kabupaten/kota. (21 Pemeliharaan, pengamanan dan pengawasan sebagaimana dimaksud pada ayat (1) meliputi data dalam database, perangkat keras, perangkat lunak, jaringan komunikasi, data center dan data cadangan (back-up data/ disaster recouery centre).
+(3) Untuk melaksanakan tanggung jawab sebagaimana dimaksud pada ayat (1) dan ayat (2), Menteri menetapkan tata cara dan prosedur pemeliharaan, pengamanan dan pengawasan database kependudukan.
