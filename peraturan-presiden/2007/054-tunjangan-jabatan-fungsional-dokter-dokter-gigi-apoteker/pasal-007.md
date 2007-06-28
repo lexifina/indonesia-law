@@ -1,0 +1,2 @@
+# Pasal 7
+Dengan berlakunya Peraturan Presiden ini, maka Peraturan Presiden Nomor 47 Tahun 2006 tentang Tunjangan Jabatan Fungsional Dokter, Dokter Gigi, Apoteker, Asisten Apoteker, Pranata Laboratorium Kesehatan, Epidemiolog Kesehatan, Entomolog Kesehatan, Sanitarian, Administrator Kesehatan, Penyuluh Kesehatan Masyarakat, Perawat Gigi, Nutrisionis, Bidan, Perawat, Radiografer, Perekam Medis, dan Teknisi Elektromedis, dicabut dan dinyatakan tidak berlaku.
