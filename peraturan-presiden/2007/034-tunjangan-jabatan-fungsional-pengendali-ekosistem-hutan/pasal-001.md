@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan Tunjangan Jabatan Fungsional Pengendali Ekosistem Hutan, yang selanjutnya disebut dengan Tunjangan Pengendali Ekosistem Hutan adalah tunjangan jabatan fungsional yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Pengendali Ekosistem Hutan sesuai dengan ketentuan peraturan perundang-undangan.
