@@ -1,0 +1,3 @@
+# Pasal 4
+(1) Tunjangan Pemeriksa Pajak, Pemeriksa Bea dan Cukai, dan Penilai Pajak Bumi dan Bangunan sebagaimana dimaksud dalam Pasal 3, diberikan terhitung mulai tanggal 1 Januari 2007.
+(2) Sejak mulai tanggal pemberian tunjangan sebagaimana dimaksud pada ayat (1), bagi Pegawai Negeri Sipil yang telah menerima tunjangan Pemeriksa Pajak, Pemeriksa Bea dan Cukai, dan Penilai Pajak Bumi dan Bangunan berdasarkan Peraturan Presiden Nomor 46 Tahun 2006 tentang Tunjangan Jabatan Fungsional Pemeriksa Pajak, Pemeriksa Bea dan Cukai, dan Penilai Pajak Bumi dan Bangunan, kepadanya hanya diberikan selisih kekurangan besarnya tunjangan Pemeriksa Pajak, Pemeriksa Bea dan Cukai, dan Penilai Pajak Bumi dan Bangunan.
