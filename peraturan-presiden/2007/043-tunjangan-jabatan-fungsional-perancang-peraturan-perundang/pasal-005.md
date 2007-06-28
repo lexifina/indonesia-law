@@ -1,0 +1,2 @@
+# Pasal 5
+Bagi Pegawai Negeri Sipil yang menduduki jabatan fungsional Perancang Peraturan Perundang-undangan yang merangkap jabatan struktural di lingkungan instansi pemerintah yang tugas pokoknya berkaitan erat dengan bidang peraturan perundang-undangan, sesuai dengan ketentuan peraturan perundang-undangan hanya diberikan satu tunjangan jabatan struktural atau fungsional yang menguntungkan bagi yang bersangkutan.
