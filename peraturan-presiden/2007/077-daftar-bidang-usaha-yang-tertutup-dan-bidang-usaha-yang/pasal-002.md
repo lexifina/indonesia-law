@@ -1,0 +1,4 @@
+# Pasal 2
+(1) Bidang usaha yang terbuka dengan persyaratan adalah bidang usaha tertentu yang dapat diusahakan sebagai kegiatan penanaman modal dengan syarat tertentu, yaitu bidang usaha yang dicadangkan untuk UMKMK, bidang usaha yang dipersyaratkan dengan kemitraan, bidang usaha yang dipersyaratkan kepemilikan modalnya, bidang usaha yang dipersyaratkan dengan lokasi tertentu, dan bidang usaha yang dipersyaratkan dengan perizinan khusus.
+(2) Daftar bidang usaha yang terbuka dengan persyaratan sebagaimana dimaksud dalam ayat (1) adalah sebagaimana tercantum dalam Lampiran II Peraturan Presiden ini.
+(3) Persyaratan tersebut merupakan persyaratan bagi pembentukan badan usaha yang berbadan hukum Indonesia bagi penanam modal (khususnya penanam modal asing sebelum melakukan kegiatan penanaman modal di Indonesia).
