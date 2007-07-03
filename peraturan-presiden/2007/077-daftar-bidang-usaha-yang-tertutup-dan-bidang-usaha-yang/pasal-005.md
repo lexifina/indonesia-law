@@ -1,0 +1,4 @@
+# Pasal 5
+Dengan ditetapkannya Peraturan Presiden ini, maka :
+1. Ketentuan-ketentuan sebagaimana dimaksud dalam Pasal 2 Peraturan Presiden ini tidak berlaku bagi penanaman modal yang telah disetujui sebelum Peraturan Presiden ini berlaku. Penanaman modal sebagaimana dimaksud dalam ayat (1) ini wajib dibuktikan dengan surat persetujuan penanaman modal dan perubahannya (bila ada) yang diterbitkan oleh instansi yang berwenang.
+2. Ketentuan Peraturan Presiden ini berlaku sepenuhnya bagi setiap perubahan atas penanaman modal yang telah disetujui dalam surat persetujuan penanaman modal dan perubahannya (kecuali perubahan komposisi pemegang saham dalam batasan prosentase maksimum kepemilikan saham asing dan domestik yang telah disetujui) yang dilakukan oleh penanam modal yang dimaksud dalam ayat (1) tersebut di atas atau perusahaan penanaman modal yang telah ada pada atau sebelum berlakunya Peraturan Presiden ini.
