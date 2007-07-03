@@ -1,0 +1,5 @@
+# Pasal 15
+(1) Bidang usaha yang terbuka dengan syarat kemitraan merupakan usaha yang dilakukan dalam bentuk kerjasama antara UMKMK dengan usaha besar disertai pembinaan dan pengembangan oleh usaha besar dengan memperhatikan prinsip saling memerlukan, saling memperkuat dan saling menguntungkan.
+(2) Bidang usaha yang mewajibkan kemitraan penanam modal skala besar dengan UMKMK sebagaimana dimaksud pada ayat (1) dapat dilakukan dengan pola inti plasma, sub kontraktor, dagang umum, keagenan dan bentuk lainnya, tanpa ada perubahan kepemilikan UMKMK, serta dilaksanakan berdasarkan perjanjian tertulis.
+(3) Perjanjian tertulis sebagaimana dimaksud pada ayat 2 adalah persyaratan bagi penanam modal skala besar untuk dapat membentuk badan usaha yang berbentuk badan hukum.
+(4) Disamping kemitraan dalam bidang usaha yang dicadangkan untuk UMKMK sebagaimana dimaksud pada ayat (1), kemitraan dapat dilakukan oleh penanam modal skala besar dengan UMKMK dalam bidang usaha sesuai dengan izin usahanya sebagai persyaratan perijinan untuk beroperasi/berproduksi komersial.
