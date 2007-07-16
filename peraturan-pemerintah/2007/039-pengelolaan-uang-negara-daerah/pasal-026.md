@@ -1,0 +1,3 @@
+# Pasal 26
+(1) Pada setiap awal tahun anggaran, menteri/pimpinan lembaga selaku Pengguna Anggaran mengangkat Bendahara Penerimaan untuk melaksanakan tugas kebendaharaan dalam rangka pelaksanaan anggaran pendapatan pada kementerian kantor satuan kerja di lingkungan negar a f lembaga bersangkutan.
+(2) Untuk melaksanakan tugas sebagaimana dimaksud pada ayat (1) menteri/pimpinan lembaga atau Kuasa Pengguna membuka Anggaran/Pejabat lain yang ditunjuk dapat rekening penerimaan sebagaimana dimaksud dalam Pasal 20 ayat (1). rekening (3) Penerimaan Negara yang ditampung pada disetor sebagaimana dimaksud pada ayat (2) setiap hari seluruhnya ke Rekening Kas Umum Negara. Bagian srttf hL
