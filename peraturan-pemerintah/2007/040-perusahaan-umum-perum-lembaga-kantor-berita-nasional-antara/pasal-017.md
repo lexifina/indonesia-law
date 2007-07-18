@@ -1,0 +1,4 @@
+# Pasal 17
+(1) Seorang anggota Direksi berhak mengundurkan diri dari jabatannya dengan memberitahukan secara tertulis mengenai maksudnya tersebut kepada Menteri dengan tembusan kepada Dewan Pengawas dan anggota Direksi lainnya.
+(2) Pengunduran diri sebagaimana dimaksud pada ayat (1) disampaikan paling lambat 30 (tiga puluh) hari sebelum tanggal pengunduran dirinya.
+(3) Dalam hal pengunduran diri sebagaimana dimaksud pada ayat (2) tidak menyebutkan tanggal efektif pengunduran diri, maka anggota Direksi tersebut berhenti dengan sendirinya dengan lewatnya waktu 30 (tiga puluh) hari sejak diterimanya surat permohonan pengunduran diri. (41 Dalam hal pengunduran diri sebagaimana dimaksud pada ayat (21 menyebutkan tanggal efektif pengunduran diri, maka anggota Direksi tersebut berhenti dengan sendirinya pada tanggal yang diminta tersebut.
