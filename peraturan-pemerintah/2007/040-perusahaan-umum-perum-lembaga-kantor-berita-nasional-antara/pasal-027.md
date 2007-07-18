@@ -1,0 +1,5 @@
+# Pasal 27
+(1) Dalam rangka melaksanakan ketentuan sebagaimana dimaksud dalam Pasal 26, Direktur Utama berhak dan berwenang bertindak untuk dan atas nama Direksi serta mewakili Perusahaan, dengan ketentuan semua tindakan Direktur Utama dimaksud telah disetujui oleh rapat Direksi.
+(2) Jika Direktur Utama tidak ada atau berhalangan karena sebab apapun, hal mana tidak perlu dibuktikan kepada pihak ketiga, maka salah seorang Direktur yang ditunjuk oleh Direktur Utama berwenang bertindak atas nama Direksi.
+(3) Dalam hal Direktur Utama tidak melakukan penunjukkan, maka salah seorang Direktur yang ditunjuk oleh dan diantara anggota Direksi yang ada berwenang bertindak atas nama Direksi. (41 Dalam hal penunjukkan sebagaimana dimaksud pada ayat (3) tidak dilakukan, maka salah seorang Direktur yang paling lama menjabat sebagai anggota Direksi berwenang bertindak atas nama Direksi.
+(5) Dalam hal Direktur yang paling lama menjabat sebagai anggota Direksi lebih dari 1 (satu) orang, maka Direktur sebagaimana dimaksud pada ayat (41yang tertua dalam usia yang berwenang bertindak atas nama Direksi.
