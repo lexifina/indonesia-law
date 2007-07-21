@@ -1,0 +1,7 @@
+# Pasal 18
+Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 17, Deputi Bidang Kemiskinan, Ketenagakerjaan, dan Usaha Kecil Menengah menyelenggarakan fungsi :
+a. pelaksanaan penyusunan perencanaan pembangunan nasional di bidang penanggulangan kemiskinan, tenaga kerja, dan pengembangan kesempatan kerja, pemberdayaan koperasi dan usaha kecil menengah, serta perlindungan dan kesejahteraan masyarakat;
+b. koordinasi dan sinkronisasi perencanaan pembangunan nasional di bidang penanggulangan kemiskinan, tenaga kerja, dan pengembangan kesempatan kerja, pemberdayaan koperasi dan usaha kecil menengah, serta perlindungan dan kesejahteraan masyarakat;
+c. perumusan kebijakan perencanaan pembangunan nasional di bidang penanggulangan kemiskinan, tenaga kerja, dan pengembangan kesempatan kerja, pemberdayaan koperasi dan usaha kecil menengah, serta perlindungan dan kesejahteraan masyarakat;
+d. pemantauan, evaluasi, dan analisis pelaporan tentang pelaksanaan perencanaan pembangunan nasional di bidang penanggulangan kemiskinan, tenaga kerja, dan pengembangan kesempatan kerja, pemberdayaan koperasi dan usaha kecil menengah, serta perlindungan dan kesejahteraan masyarakat;
+e. pelaksanaan hubungan kerja di bidang perencanaan pembangunan nasional di bidang penanggulangan kemiskinan, tenaga kerja, dan pengembangan kesempatan kerja, pemberdayaan koperasi dan usaha kecil menengah, serta perlindungan dan kesejahteraan masyarakat.
