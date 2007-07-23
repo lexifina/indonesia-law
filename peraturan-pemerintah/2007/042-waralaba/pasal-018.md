@@ -1,0 +1,4 @@
+# Pasal 18
+(1) Sanksi administratif berupa denda sebagaimana dimaksud dalam pasal 16 ayat (2) huruf b, dikenakan kepada Pemberi Waralaba yang tidak melakukan pendaftaran prospektus sebagaimana dimaksud dalam pasal 10 atau Penerima Waralaba yang tidak melakukan pendaftaran perjanjian waralaba sebagaimana dimaksud dalam pasal 11 setelah diterbitkannya surat peringatan tertulis ke 3 (tiga).
+(2) Denda sebagaimana dimaksud pada ayat (1) dikenakan paling banyak Rp. 100.000.000,- (seratus juta rupiah).
+(3) Sanksi administratif berupa pencabutan Surat Tanda Pendaftaran Waralaba sebagaimana dimaksud dalam pasal 16 ayat (2) huruf c, dikenakan kepada Pemberi Waralaba yang tidak melakukan pembinaan kepada Penerima Waralaba sebagaimana dimaksud dalam Pasal 8 setelah diterbitkannya surat peringatan tertulis ke 3 (tiga).
