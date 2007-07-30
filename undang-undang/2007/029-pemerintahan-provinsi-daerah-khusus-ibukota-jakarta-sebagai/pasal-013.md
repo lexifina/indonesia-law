@@ -1,0 +1,3 @@
+# Pasal 13
+(1) Perangkat daerah Provinsi DKI Jakarta terdiri atas sekretariat daerah, sekretariat DPRD, dinas daerah, lembaga teknis daerah, kota administrasi/kabupaten administrasi, kecamatan, dan kelurahan. (21 Jumlah, bentuk, dan susunan jabatan perangkat daerah Provinsi DKI Jakarta sebagaimana dimaksud pada ayat (1) ditetapkan dengan peraturan daerah dan berpedoman pada peraturan perundang-undangan.
+(3) Dalam kedudukannya sebagai Ibukota Negara Kesatuan Republik Indonesia, Pemerintah DKI Jakarta dapat mengusulkan kepada Pemerintah penambahan jumlah dinas, lembaga teknis provinsi serta dinas, dan/atau lembaga teknis daerah baru sesuai dengan kebutuhan dan kemampuan anggaran keuangan daerah.
