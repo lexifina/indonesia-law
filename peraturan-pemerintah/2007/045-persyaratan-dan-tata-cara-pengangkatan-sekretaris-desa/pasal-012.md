@@ -1,0 +1,2 @@
+# Pasal 12
+PNS(1) Sekretaris Desa yang diangkat menjadi sebagaimana dimaksud dalam Pasal 3 ayat (4) wajib mengikuti dan lulus ujian penyetaraan. (1)(21 Ujian penyetaraan sebagaimana dimaksud pada ayat wajib dilaksanakan oleh Pemerintah Daerah paling lambat 2 (dua) tahun sejak Peraturan Pemerintah ini ditetapkan. pada(3) Biaya ujian penyetaraan sebagaimana dimaksud ayat (21 dibebankan pada APBD Kabupaten lKota.
