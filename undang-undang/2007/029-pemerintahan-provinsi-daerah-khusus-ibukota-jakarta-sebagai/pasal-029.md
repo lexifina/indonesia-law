@@ -1,0 +1,5 @@
+# Pasal 29
+(1) Provinsi DKI Jakarta sebagai Ibukota Negara Kesatuan Republik Indonesia memiliki Rencana Tata Ruang Wilayah Ibukota Negara dengan mengacu pada Rencana Tata Ruang Wilayah Nasional. (21 Rencana Tata Ruang Wilayah Ibukota Negara sebagaimana dimaksud pada ayat (1) dikoordinasikan dengan tata ruang provinsi yang berbatasan langsung.
+(3) Rencana Tata Ruang Wilayah Provinsi yang berbatasan langsung sebagaimana dimaksud pada ayat (2) merupakan hasil kerja sama secara terpadu dengan Provinsi Jawa Barat dan Provinsi Banten. (41 Kerja sama secara terpadu sebagaimana dimaksud pada ayat (3) mencakup keterpaduan dalam proses perencanaan, pemanfaatan, dan pengendalian penataan rulang yang dimuat dalam Rencana Tata Ruang -2t-Ruang Wilayah setiap provinsi dengan memperhatikan kepentingan strategis nasional.
+(5) Kerja sama terpadu sebagaimana dimaksud pada ayat (4) dikoordinasikan oleh menteri terkai!
+(6) Ketentuan lebih lanjut mengenai persyaratan dan tata cara kerja sama pen5rusunan tata ruang terpadu sebagaimana dimaksud pada ayat (3), ayat (4), dan ayat (5) diatur dengan peraturan pemerintah.

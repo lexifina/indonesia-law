@@ -1,0 +1,3 @@
+# Pasal 11
+(1) Pasangan calon Gubernur dan Wakil Gubernur yang memperoleh suara lebih dari SOyo (lima puluh persen) ditetapkan sebagai Gubernur dan Wakil Gubernur terpilih. (21 Dalam hal tidak ada pasangan calon Gubernur dan Wakil Gubernur yang memperoleh suara sebagaimana dimaksud pada ayat (1), diadakan pemilihan Gubernur dan Wakil Gubernur putaran kedua yang diikuti oleh pasangan calon yang memperoleh suara terbanyak pertama dan kedua pada putaran pertama.
+(3) Penyelenggaraan pemilihan Gubernur dan Wakil Gubernur sebagaimana dimaksud pada ayat (1) dan ayat (21 dilaksanakan menurut persyaratan dan tata cara yang diatur dalam peraturan perundang-undangan.
