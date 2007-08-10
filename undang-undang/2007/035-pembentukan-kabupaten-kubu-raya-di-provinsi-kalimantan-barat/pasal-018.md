@@ -1,0 +1,3 @@
+# Pasal 18
+pemerintahan(1) Untuk mengefektifkan penyelenggaraan daerah, Pemerintah dan Pemerintah Provinsi Kalimantan Barat melakukan pembinaan dan fasilitasi secara khusus terhadap Kabupaten Kubu Raya dalam waktu 3 (tiga) tahun sejak diresmikan. Pemerintah (2) Setelah 7 (tu:uh) tahun sejak diresmikan, bersama Gubernur Provinsi Kalimantan Barat melakukan evaluasi terhadap penyelenggaraan Pemerintahan Kabupaten Kubu Raya.
+(3) Hasil evaluasi sebagaimana dimaksud pada ayat (2) dijadikan acuan kebijakan lebih lanjut oleh Pemerintah dan Gubernur Provinsi Kalimantan Barat sesuai dengan peraturan perundang-undangan.
