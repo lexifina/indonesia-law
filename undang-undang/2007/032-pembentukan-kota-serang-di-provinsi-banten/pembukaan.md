@@ -1,0 +1,16 @@
+# Pembukaan
+Menimbang a, bahwa untuk memacu perkembangan dan kemajuan Provinsi Banten pada umumnya dan Kabupaten Serang pada khususnya, serta adanya aspirasi yang berkembang dalam masyarakat, perlu dilakukan peningkatan penyelenggaraan pemerintahan, pelaksanaan pembangunan, dan pelayanan publik guna mempercepat terwujudnya kesejahteraan masyarakat;
+b. bahwa dengan memperhatikan kemampuan ekonomi, potensi daerah, Iuas wilayah, kependudukan dan pertimbangan aspek sosial politik, sosial budaya, pertahanan dan keamanan serta meningkatnya beban tugas dan volume kerja dalam bidang pemerintahan, pembangunan, dan kemasyarakatan di Kabupaten Serang, perlu dilakukan pembentukan Kota Serang di wilayah Provinsi Banten;
+c. bahwa pembentukan Kota Serang diharapkan akan dapat me ndorong peningkatan pelayanan dalam bidang pemerintahan, pembangunan, dan kemasyarakatan, serta dapat memberikan kemampuan dalam pemanfaatan potensi daerah;
+d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu membentuk Undang-Undang tentang Pembentukan Kota Serang di Provinsi Banten;
+Mengingat:
+Mengingat: 1. Pasal 18, Pasal 18A, Pasal 188, Pasal 20 dan Pasal 21 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 14 Tahun 1950 tentang Pemerintahan Daerah-Daerah Kabupaten Dalam Lingkungan Jawa Barat;
+3. Undang-Undang Nomor 23 tahun 2000 tentang Pembentukan Propinsi Banten (Lembaran Negara Republik Indonesia Tahun 2OOO Nomor 182, Tambahan Lembaran Negara Republik Indonesia Nomor a010);
+4. Undang-Undang Nomor 12 Tahun 2003 tentang Pemilihan Umum Anggota Dewan Perwakilan Ra}ryat, Dewan Perwakilan Daerah, Dan Dewan Perwakilan Ratryat Daerah (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 37, Tambahan Lembaran Negara Republik Indonesia Nomor a2771;
+5. Undang-Undang Nomor 22 Tahun 2003 tentang Susunan Dan Kedudukan Majelis Permusyawaratan Ralqyat, Dewan Perwakilan Ralqyat, Dewan Perwakilan Daerah Dan Dewan Perwakilan Ralryat Daerah (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 92, Tambahan Lembaran Negara Republik Indonesia Nomor a310);
+6. Undang-Undang Nomor 10 Tahun 2OO4 tentang Pembentukan Peraturan Perundang-undangan (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor 53, Tambahan Lembaran Negara Republik Indonesia Nomor a389); Undang-Undang Nomor 32 Tahun 2OO4 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor 125, Tambahan Lembaran Negara Republik Indonesia Nomor 4437) sebagaimana telah diubah dengan Undang-Undang Nomor 8 Tahun 2005 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 3 Tahun 2005 tentang Perubahan Atas Undang-Undang Nomor 32 Tahun 2OO4 tentang Pemerintahan Daerah Menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2OO5 Nomor 108, Tambahan Lembaran Negara Republik Indonesia Nomor a5a$;
+8. Undang-Undang
+8. Undang-Undang Nomor 33 Tahun 2OO4 tentang Perimbangan Keuangan Antara Pemerintah Pusat Dan Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor L26, Tambahan Lembaran Negara Republik Indonesia Nomor aa3$;
+Dengan Persetujuan Bersama DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA MEMUTUSI(AN:
+Menetapkan: UNDANG-UNDANG TENTANG PEMBENTUKAN KOTA SERANG DI PROVINSI BANTEN.
