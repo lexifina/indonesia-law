@@ -1,0 +1,18 @@
+# Pembukaan
+Menimbang: a. bahwa untuk memacu perkembangan dan kemajuan Provinsi Kalimantan Timur pada umumnya serta Kabupaten Bulungan pada khususnya, serta adanya aspirasi yang berkembang dalam masyarakat, perlu dilakukan peningkatan penyelenggaraan pemerintahan, pelaksanaan pembangunan, dan pelayanan publik guna mempercepat terwujudnya kesejahteraan masyarakat;
+b. Bahwa dengan memperhatikan kondisi geografis, kemampuan ekonomi, potensi daerah, luas wilayah, kependudukan dan pertimbangan aspek sosial politik, sosial budaya, pertahanan dan keamanan serta meningkatnya beban tugas dan volume kerja dalar:r bidang pemerintahan, pembangunan, dan kemasyarakatan di Kabupaten Bulungan, perlu dilakukan pembentukan Kabupaten Tana Tidung di wilayah Provinsi Kalimantan Timur;
+c. bahwa pembentukan Kabupaten Tana Tidung diharapkan akan dapat mendorong peningkatan pelayanan dalam bidang pemerintahan, pembangunan, dan kemasyarakatan, serta dapat memberikan kemampuan dalam pemanfaatan potensi daerah;
+d. bahwa
+d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu membentuk Undang-Undang tentang Pembentukan Kabupaten Tana Tidung di Provinsi Kalimantan Timur;
+Mengingat: 1. Pasal 18, Pasal 18A, Pasal 188, Pasal 20, dan Pasal 21 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 25 Tahun 1956 tentang Pembentukan Daerah-Daerah Otonom Propinsi Kalimantan Barat, Kalimantan Selatan Dan Kalimantan Timur (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 65, Tambahan Lembaran Negara Republik Indonesia Nomor 1106);
+3. Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat Nomor 3 Tahun 1953 tentang Perpanjangan Pembentukan Daerah Tingkat II di Kalimantan (Lembaran Negara Tahun 1953 Nomor 9), Sebagai Undang-Undang (Lembaran Negara Republik Indonesia Tahun 1959 Nomor 72, Tambahan Lembaran Negara Republik Indonesia Nomor 1820);
+4. Undang-Undang Nomor L2 Tahun 2003 tentang Pemilihan Umum Anggota Dewan Perwakilan Ralryat, Dewan Perwakilan Daerah, Dan Dewan Perwakilan Ralryat Daerah (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 37, Tambahan Lembaran Negara Republik Indonesia Nomor a2771;
+5. Undang-Undang Nomor 22 Tahun 2003 tentang Susunan Dan Kedudukan Majelis Permusyawaratan Rakyat, Dewan Perwakilan Ralryat, Dewan Perwakilan Daerah Dan Dewan Perwakilan Ralryat Daerah (Lembaran Negara Republik Indonesia Tahun 2OO3 Nomor Nomor 92, Tambahan Lembaran Negara Republik Indonesia Nomor a310);
+6. Undang-Undang Nomor 10 Tahun 2OO4 tentang Pembentukan Peraturan Perundang-undangan (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor 53, Tambahan Lembaran Negara Republik Indonesia Nomor a389);
+7. Undang-Undang Nomor 32 Tahun 2OO4 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor 125, Tambahan Lembaran Negara Republik Indonesia Nomor 44371 sebagaimana telah diubah dengan Undang-Undang Nomor 8 Tahun 2005 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 3 Tahun 2005 tentang Perubahan Atas Undang-Undang Nomor 32 Tahun 2OO4 tentang Pemerintahan Daerah Menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 108, Tambahan Lembaran Negara Republik Indonesia Nomor 4548);
+8. Undang-Undang Nomor 33 Tahun 2OO4 tentang Perimbangan Keuangan Antara Pemerintah Pusat Dan Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor L26, Tambahan Lembaran Negara Republik Indonesia Nomor aa38);
+Dengan Persetujuan Bersama DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA
+MEMUTUSKAN:
+Menetapkan:
+Menetapkan: UNDANG-UNDANG TENTANG PEMBENTUKAN KABUPATEN TANA TIDUNG DI PROVINSI KALIMANTAN TIMUR.
