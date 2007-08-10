@@ -1,0 +1,7 @@
+# Pasal 10
+( 1) Untuk memimpin penyelenggaraan pemerintahan di Kabupaten Manggarai Timur dipilih dan disahkan Bupati dan Wakil Bupati sesuai dengan peraturan perundang-undangan paling lama 1 (satu) tahun sejak terbentuknya Kabupaten Manggarai Timur.
+(2) Sebelum terpilihnya Bupati dan Wakil Bupati definitif sebagaimana dimaksud pada ayat (1), untuk pertama kalinya Penjabat Bupati diangkat dari pegawai negeri sipil dengan masa jabatan paling lama 1 (satu) tahun dan dilantik oleh Menteri Dalam Negeri atas nama Presiden berdasarkan usul Gubernur Nusa Tenggara Timur.
+(3) Menteri Dalam Negeri dapat menunjuk Gubernur Nusa Tenggara Timur untuk melantik Penjabat Bupati Manggarai Timur.
+(4) Pegawai negeri sipil sebagaimana dimaksud pada ayat (2) adalah pegawai yang memiliki kemampuan dan pengalaman jabatan dalam bidang pemerintatran serta memenuhi persyaratan untuk menduduki jabatan itu sesuai dengan peraturan perundang-undangan.
+(5) Apabila dalam waktu 1 (satu) tahun sebagaimana dimaksud pada ayat (21 belum terpilih dan belum dilantik Bupati definitif, Menteri Dalam Negeri dapat mengangkat kembali Penjabat Bupati untuk 1 (satu) kali masa jabatan berikutnya paling lama I (satu) tahun atau menggantinya dengan penjabat lain sesuai dengan peraturan perundang-undangan.
+(6) Pembinaan, pengawasan, evaluasi, dan fasilitasi tcrhadap kinerja Penjabat Bupati dalam melaksanakan tutas pemerintahan, prooeo pengisian anggota Dewan Perwakilan Perwakilan Ralryat Daerah, dan pemilihan Bupati/Wakil Bupati dilakukan oleh Gubernur.
