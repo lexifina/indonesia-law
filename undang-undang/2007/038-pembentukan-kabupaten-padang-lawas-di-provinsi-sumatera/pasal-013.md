@@ -1,0 +1,6 @@
+# Pasal 13
+(1) Pengisian keanggotaan Dewan Perwakilan Ralryat Daerah Kabupaten Padang Lawas untuk pertama kari dilakukan dengan cara penetapan berdasarkan perimbangan hasil perolehan suara partai politik peserta pemilihan umum Tahun 2oo4 yang dilaksanakan di Kabupaten Tapanuli Selatan.
+(2) Pengaturan tentang jumlah, mekanisme dan tata cara pengisian keanggotaan Dewan perwakilan Ralryat Daerah Kabupaten Padang Lawas sebagaimana dimaksud pada ayat (1), ditetapkan oleh Komisi Pemilihan Umum (Kpu) sesuai dengan peraturan perundang-undangan.
+(3) Penetapan keanggotaan Dewan perwakilan Ralryat Daerah Kabupaten Padang Lawas sebagaimana dimaksud pada ayat (1) dan ayat (2) dilakukan oleh Komisi pemilihan Umum (KPU) Kabupaten Tapanuli Selatan.
+(4) Anggota Dewan Perwakilan Ralcyat Daerah Kabupaten Tapanuli selatan yang asal daerah pemilihannya pada Pemilihan umum Tahun 2004 terbagi ke dalam wilayah Kabupaten Tapanuli selatan dan Kabupaten padang Lawas sebagai sebagai akibat dari Undang-Undang ini, yang bersangkutan dapat mengisi keanggotaan Dewan Perwakilan Ralryat Daerah Kabupaten Padang Lawas, atau tetap berada pada keanggotaan Dewan Perwakilan Rakyat Daerah Kabupaten Tapanuli Selatan.
+(5) Peresmian pelantikan anggota Dewan Perwakilan Ralryat Daerah Kabupaten Padang Lawas dilaksanakan paling lama 6 (enam) bulan setelah pelantikan Penjabat Bupati Padang Lawas.
