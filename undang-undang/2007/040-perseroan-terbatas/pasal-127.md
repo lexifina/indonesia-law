@@ -1,0 +1,9 @@
+# Pasal 127
+(1) Keputusan RUPS mengenai Penggabungan, Peleburan, Pengambilalihan, atau Pemisahan sah apabila diambil sesuai dengan ketentuan Pasal 87 ayat (1) dan Pasal 89.
+(2) Direksi Perseroan yang akan melakukan Penggabungan, Peleburan, Pengambilalihan, atau Pemisahan wajib mengumumkan ringkasan rancangan paling sedikit dalam 1 (satu) Surat Kabar dan mengumumkan secara tertulis kepada karyawan dari Perseroan yang akan melakukan Penggabungan, Peleburan, Pengambilalihan, atau Pemisahan dalam jangka waktu paling lambat 30 (tiga puluh) hari sebelum pemanggilan RUPS.
+(3) Pengumuman sebagaimana dimaksud pada ayat (2) memuat juga pemberitahuan bahwa pihak yang berkepentingan dapat memperoleh rancangan Penggabungan, Peleburan, Pengambilalihan, atau Pemisahan di kantor Perseroan terhitung sejak tanggal pengumuman sampai tanggal RUPS diselenggarakan.
+(4) Kreditor dapat mengajukan keberatan kepada Perseroan dalam jangka waktu paling lambat 14 (empat belas) hari setelah pengumuman sebagaimana dimaksud pada ayat (2) mengenai Penggabungan, Peleburan, Pengambilalihan, atau Pemisahan sesuai dengan rancangan tersebut.
+(5) Apabila dalam jangka waktu sebagaimana dimaksud pada ayat (4) kreditor tidak mengajukan keberatan, kreditor dianggap menyetujui Penggabungan, Peleburan, Pengambilalihan, atau Pemisahan.
+(6) Dalam hal keberatan kreditor sebagaimana dimaksud pada ayat (4) sampai dengan tanggal diselenggarakan RUPS tidak dapat diselesaikan oleh Direksi, keberatan tersebut harus disampaikan dalam RUPS guna mendapat penyelesaian.
+(7) Selama penyelesaian sebagaimana dimaksud pada ayat (6) belum tercapai, Penggabungan, Peleburan, Pengambilalihan, atau Pemisahan tidak dapat dilaksanakan.
+(8) Ketentuan sebagaimana dimaksud pada ayat (2), ayat (4), ayat (5), ayat (6), dan ayat (7) mutatis mutandis berlaku bagi pengumuman dalam rangka Pengambilalihan saham yang dilakukan langsung dari pemegang saham dalam Perseroan sebagaimana dimaksud dalam Pasal 125.

@@ -1,0 +1,6 @@
+# Pasal 13
+(1) Perbuatan hukum yang dilakukan calon pendiri untuk kepentingan Perseroan yang belum didirikan, mengikat Perseroan setelah Perseroan menjadi badan hukum apabila RUPS pertama Perseroan secara tegas menyatakan menerima atau mengambil alih semua hak dan kewajiban yang timbul dari perbuatan hukum yang dilakukan oleh calon pendiri atau kuasanya.
+(2) RUPS pertama sebagaimana dimaksud pada ayat (1) harus diselenggarakan dalam jangka waktu paling lambat 60 (enam puluh) hari setelah Perseroan memperoleh status badan hukum.
+(3) Keputusan RUPS sebagaimana dimaksud pada ayat (2) sah apabila RUPS dihadiri oleh pemegang saham yang mewakili semua saham dengan hak suara dan keputusan disetujui dengan suara bulat.
+(4) Dalam hal RUPS tidak diselenggarakan dalam jangka waktu sebagaimana dimaksud pada ayat (2) atau RUPS tidak berhasil mengambil keputusan sebagaimana dimaksud pada ayat (3), setiap calon pendiri yang melakukan perbuatan hukum tersebut bertanggung jawab secara pribadi atas segala akibat yang timbul.
+(5) Persetujuan RUPS sebagaimana dimaksud pada ayat (2) tidak diperlukan apabila perbuatan hukum tersebut dilakukan atau disetujui secara tertulis oleh semua calon pendiri sebelum pendirian Perseroan.

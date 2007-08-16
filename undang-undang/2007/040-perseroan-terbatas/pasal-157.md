@@ -1,0 +1,5 @@
+# Pasal 157
+(1) Anggaran dasar dari Perseroan yang telah memperoleh status badan hukum dan perubahan anggaran dasar yang telah disetujui atau dilaporkan kepada Menteri dan didaftarkan dalam daftar perusahaan sebelum Undang-Undang ini berlaku tetap berlaku jika tidak bertentangan dengan Undang-Undang ini.
+(2) Anggaran dasar dari Perseroan yang belum memperoleh status badan hukum atau anggaran dasar yang perubahannya belum disetujui atau dilaporkan kepada Menteri pada saat Undang-Undang ini mulai berlaku, wajib disesuaikan dengan Undang-Undang ini.
+(3) Perseroan yang telah memperoleh status badan hukum berdasarkan peraturan perundang-undangan, dalam jangka waktu 1 (satu) tahun setelah berlakunya Undang-Undang ini wajib menyesuaikan anggaran dasarnya dengan ketentuan Undang-Undang ini.
+(4) Perseroan yang tidak menyesuaikan anggaran dasarnya dalam jangka waktu sebagaimana dimaksud pada ayat (3) dapat dibubarkan berdasarkan putusan pengadilan negeri atas permohonan kejaksaan atau pihak yang berkepentingan.
