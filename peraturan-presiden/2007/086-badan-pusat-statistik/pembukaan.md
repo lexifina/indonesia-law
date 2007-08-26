@@ -1,0 +1,12 @@
+# Pembukaan
+Menimbang: a. bahwa statistik mempunyai peranan yang penting bagi perencanaan, pelaksanaan, pemantauan, dan evaluasi penyelenggaraan berbagai kegiatan di segenap aspek kehidupan bermasyarakat, berbangsa, dan bernegara dalam pembangunan nasional sebagai pengamalan Pancasila;
+b. bahwa dengan semakin meningkatnya kebutuhan dan ragam informasi yang berkembang seiring dengan kemajuan kehidupan bangsa, ilmu pengetahuan dan teknologi, serta meningkatnya permintaan data oleh instansi pemerintah baik di pusat maupun di daerah, lembaga swasta, dan masyarakat menjadikan statistik sebagai informasi yang sangat diperlukan;
+c. bahwa Badan Pusat Statistik merupakan penyelenggara statistik dasar, yaitu statistik yang pemanfaatannya ditujukan untuk keperluan yang bersifat luas, baik bagi pemerintah maupun masyarakat;
+d. bahwa kebijakan nasional di bidang statistik dasar perlu disusun dengan memperhatikan aspirasi, kebutuhan, dan peran serta pengguna statistik sehingga hasil statistik dapat dimanfaatkan sebesar-besarnya untuk kepentingan pemerintah dan masyarakat;
+e. bahwa sehubungan dengan dasar menimbang sebagaimana dimaksud pada huruf a, huruf b, huruf c, dan huruf d serta dalam rangka penguatan kelembagaan Badan Pusat Statistik, dipandang perlu mengatur kembali Badan Pusat Statistik dengan Peraturan Presiden;
+Mengingat: 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 16 Tahun 1997 tentang Statistik (Lembaran Negara Republik Indonesia Tahun 1997 Nomor 39, Tambahan Lembaran Negara Republik Indonesia Nomor 3683);
+3. Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 125, Tambahan Lembaran Negara Republik Indonesia Nomor 4437) sebagaimana telah diubah dengan Undang-Undang Nomor 8 Tahun 2005 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 3 Tahun 2005 tentang Perubahan Atas Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah Menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 108, Tambahan Lembaran Negara Republik Indonesia Nomor 4548);
+4. Peraturan Pemerintah Nomor 51 Tahun 1999 tentang Penyelenggaraan Statistik (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 96, Tambahan Lembaran Negara Republik Indonesia Nomor 3854);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG BADAN PUSAT STATISTIK.
