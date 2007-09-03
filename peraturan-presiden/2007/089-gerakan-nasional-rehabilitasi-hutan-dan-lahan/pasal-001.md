@@ -1,0 +1,5 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan:
+1. Rehabilitasi hutan dan lahan adalah upaya untuk memulihkan, mempertahankan dan meningkatkan fungsi hutan dan lahan sehingga daya dukung, produktivitas dan peranannya dalam mendukung sistem penyangga kehidupan tetap terjaga.
+2. Daerah Aliran Sungai yang selanjutnya disebut DAS adalah suatu wilayah daratan yang merupakan satu kesatuan dengan sungai dan anak-anak sungainya, yang berfungsi menampung, menyimpan, dan mengalirkan air yang berasal dari curah hujan ke danau atau ke laut secara alami, yang batas di darat merupakan pemisah topografis dan batas di laut sampai dengan daerah perairan yang masih terpengaruh aktivitas daratan.
+3. Gerakan Nasional Rehabilitasi Hutan dan Lahan yang selanjutnya disebut Gerhan adalah kegiatan terkoordinasi dengan mendayagunakan segenap potensi dan kemampuan pemerintah, pemerintah provinsi, pemerintah kabupaten/kota, badan usaha dan masyarakat dalam rangka rehabilitasi hutan dan lahan pada DAS Prioritas.
