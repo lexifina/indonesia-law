@@ -1,0 +1,3 @@
+# Pasal 15
+(1) Pihak Produsen yang berkepentingan untuk memakai Indikasi-geografis harus mendaftar sebagai Pemakai Indikasi-geogralis kepada Direktorat Jenderal dengan dikenakan biaya sesuai ketentuan Peraturan Perundang-undangan. (21 Produsen sebagaimana dimaksud pada ayat (1), harus mengisi formulir pernyataan sebagaimana yang ditetapkan oleh Direktorat Jenderal dengan disertai rekomendasi dari instansi teknis yang berwenang.
+(3) Dalam jangka waktu paling lama 30 (tiga puluh) hari setelah melengkapi persyaratan sebagaimana dimaksud pada ayat (2), Direktorat Jenderal mendaftarkan Produsen Pemakai Indikasi-geografis dalam Daftar Umum Pemakai Indikasi-geografis dan mengumumkan nama serta informasi pada Berita Resmi Indikasi-geografis.
