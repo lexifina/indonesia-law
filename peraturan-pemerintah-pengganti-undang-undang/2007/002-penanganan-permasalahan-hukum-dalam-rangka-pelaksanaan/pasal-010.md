@@ -1,0 +1,3 @@
+# Pasal 10
+(1) Apabila sebelum lewat waktu 25 (dua puluh lima) tahun sejak penetapan Pengadilan sebagaimana dimaksud dalam Pasal 8 ayat (2) terdapat seseorang yang menyatakan bahwa tanah sebagaimana dimaksud dalam Pasal 8 ayat (1) adalah miliknya, dan telah mendapatkan penetapan sebagai pemilik dari Pengadilan, maka Baitul Mal wajib mengembalikan tanah kepadanya.
+(2) Apabila tanah sebagaimana dimaksud pada ayat (1) telah dilakukan perubahan fisik penggunaan dan/atau pemanfaatannya, atau telah dialihkan kepada pihak lain, maka kepada bekas pemilik atau ahli warisnya wajib diberikan ganti kerugian oleh Baitul Mal.
