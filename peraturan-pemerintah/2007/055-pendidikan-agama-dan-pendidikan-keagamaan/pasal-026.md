@@ -1,0 +1,4 @@
+# Pasal 26
+(1) Pesantren menyelenggarakan pendidikan dengan tujuan menanamkan keimanan dan ketakwaan kepada Allah SWT, akhlak mulia, serta tradisi pesantren untuk mengembangkan kemampuan, pengetahuan, dan keterampilan peserta didik untuk menjadi ahli ilmu agama Islam (mutafaqqih fiddin) dan/atau menjadi muslim yang memiliki keterampilan/keahlian untuk membangun kehidupan yang Islami di masyarakat.
+(2) Pesantren menyelenggarakan pendidikan diniyah atau secara terpadu dengan jenis pendidikan lainnya pada jenjang pendidikan anak usia dini, pendidikan dasar, menengah, dan/atau pendidikan tinggi.
+(3) Peserta didik dan/atau pendidik di pesantren yang diakui keahliannya di bidang ilmu agama tetapi tidak memiliki ijazah pendidikan formal dapat menjadi pendidik mata pelajaran/kuliah pendidikan agama di semua jalur, jenjang, dan jenis pendidikan yang memerlukan, setelah menempuh uji kompetensi sesuai ketentuan Peraturan Perundang-undangan.

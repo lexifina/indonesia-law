@@ -1,0 +1,4 @@
+# Pasal 11
+(1) Peserta didik pada pendidikan keagamaan jenjang pendidikan dasar dan menengah yang terakreditasi berhak pindah ke tingkat yang setara di Sekolah Dasar (SD), Madrasah Ibtidaiyah (MI), Sekolah Menengah Pertama (SMP), Madrasah Tsanawiyah (MTs), Sekolah Menengah Atas (SMA), Madrasah Aliyah (MA), Sekolah Menengah Kejuruan (SMK), Madrasah Aliyah Kejuruan (MAK), atau bentuk lain yang sederajat setelah memenuhi persyaratan.
+(2) Hasil pendidikan keagamaan nonformal dan/atau informal dapat dihargai sederajat dengan hasil pendidikan formal keagamaan/umum/kejuruan setelah lulus ujian yang diselenggarakan oleh satuan pendidikan yang terakreditasi yang ditunjuk oleh Pemerintah dan/atau pemerintah daerah.
+(3) Peserta didik pendidikan keagamaan formal, nonformal, dan informal yang memperoleh ijazah sederajat pendidikan formal umum/kejuruan dapat melanjutkan ke jenjang berikutnya pada pendidikan keagamaan atau jenis pendidikan yang lainnya.
