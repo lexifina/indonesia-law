@@ -1,0 +1,2 @@
+# Pasal 14
+Pada saat Peraturan Pemerintah ini mulai berlaku, pengaturan tentang tunjangan cacat sebagaimana tercantum dalam Peraturan Pemerintah PokokNomor 31 Tahun 1997 tentang Penetapan Kembali Pensiun Furnawirawan/Warakawuri atau Duda, Tunjangan Anak Yatim/Piatu, dan Anak Yatim-Piatu Anggota Angkatan Bersenjata Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 1997 Nomor 70), dicabut dan dinyatakan tidak berlaku.
