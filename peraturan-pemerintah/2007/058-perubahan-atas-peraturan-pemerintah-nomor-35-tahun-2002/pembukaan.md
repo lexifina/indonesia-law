@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang a. bahwa akibat dana reboisasi disetor dengan mata uang rupiah berdasarkan kurs jual dollar Amerika Serikat yang berlaku di Bank Indonesia pada saat pembayaran dengan biaya tran sfer/koresponden si dibebankan pada wajib b ay ar sebagaimana diatur dalam Pasal 7 ayat (5) Peraturan Pemerintah Nomor 35 Tahun 2OO2 tentang Dana Reboisasi terjadi selisih antara mata uang rupiah dengan nilai kurs dollar Amerika Serikat;
+b. bahwa untuk menghindari terjadinya kurang bayar (kurang setor) akibat selisih nilai kurs dollar Amerika Serikat atas penyetoran Dana Reboisasi, perlu mengubah pembayaran atas kewajiban Dana Reboisasi dengan rl:ata uang dollar Amerika Serikat (USD);
+c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan b, perlu menetapkan Perahrran Pemerintah tentang Perubahan Atas Peraturan Pemerintah Nomor 35 Tahun 2OO2 tentang Dana Reboisasi;
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 4l Tahun 1999 tentang Kehutanan (tembaran Negara Republik Indonesia Tahun 1999 Nomor 167, Tarnbahan l.embaran Negara Republik Indonesia Nomor 3888) sebagaimana telah diubah dengan Undang-Undang Nomor L9 Tahun 2OO4 tentang Penetapa.n Peraturan Pemerintatr Pengganti Undang-Undang Nomor I Tahun 2OO4 tentang Perubahan Atas Undang-Undang Nomor 4I Tahun 1999 tentang Kehutanan Menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor 86, Tambahan l.embaran Negara Republik lndonesia Nomor aal};
+3. Peraturan
+3. Peraturan Pemerintah Nomor 35 Tahun 2OO2 tentang Dana Reboisasi (Lembaran Negara Republik Indonesia Tahun 2OO2 Nomor 67, Tambahan l.embaran Negara Republik Indonesia Nomor a2O7); MEMUTUSI(AN:
+Menetapkan: PERATURAN PEMERII{TAH TEI.ITANG PERUBAHAN ATAS PERATURAN PEMERII{TAH NOMOR 35 TAHUN 2002 TENTANG DANA REE}OISASI.
