@@ -1,0 +1,2 @@
+# Pasal 85
+Pada saat Peraturan Pemerintah ini mulai berlaku, Kuasa, Izin Pengusahaan Panas Bumi untuk Pembangkitan Tenaga Listrik atau Kontrak Pengusahaan Sumber Daya Panas Bumi dan/atau Kontrak Beli Uap atau tenaga Listrik dalam Wilayah Kerja yang telah ada sebelum berlakunya Peraturan Pemerintah ini, dinyatakan tetap berlaku sampai berakhirnya Kuasa, lzin atau Kontrak dimaksud dan dapat diperpanjang dengan mengikuti ketentuan Peraturan Pemerintah ini.
