@@ -1,0 +1,8 @@
+# Pembukaan
+Menimbang: a. bahwa Peraturan Pemerintah Nomor 47 Tahun 2OO2 tentang Tarif Atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Depa.rtemen Sosial perlu diganti karena adanya perubahan struktur organisasi, penambahan jenis Penerimaan Negara Bukan Pajak yang baru dan perubahan satuan pengenaFn dan besaran tarif atas jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Departemen Sosial;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a dan unhrk melaksanakaan ketentuan Pasal 2 ayat (2) dan ayat (3) serta Pasal 3 ayat (2) Undang-Undang Nomor 20 Tahun L997 tentang Penerimaan Negara Bukan Pajak, perlu menetapkan Peraturan Pemerintah tentang Jenis dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Departemen Sosial;
+Mengingat 1, Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 20 Tahun 1997 tentang Penerimaan Negara Bukan Pajak (tembaran Negara Republik Indonesia Tahun 1997 Nomor 43, Tambahan l,embaran Negara Republik Indonesia Nomor 3687);
+3. Peraturan Pemerintah Nomor 22 Tahun 1997 tentang Jenis dan Penyetoran Penerimaan Negara Bukan Pajak (Lembaran Negara Republik Indonesia Tahun 1997 Nomor 57, Tambahan l.embaran Negara Republik Indonesia Nomor 36941 sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 52 Tahun 1998 (Lembaran Negara Republik Indonesia Tahun 1998 Nomor 85, Tambahan I-embaran Negara Republik Indonesia Nomor 3760); a
+MEMUTUSKAN:
+Menetapkan PERATURAN PEMERII{TAH TEI{TANG JENIS DAN TARIF ATAS YANG JENIS PENERIMAAN NEGARA BUKAN PAJAK BERI"AKU PADA DEPARTEMEN SOSTAL.
