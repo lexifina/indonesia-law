@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Regional Convention on the Recognition of Studies, Diplomas and Degrees in Higher Education in Asia and the Pacific (Konvensi Regional mengenai Pengakuan Studi, Ijazah dan Gelar Pendidikan Tinggi di Asia dan Pasifik) yang naskah aslinya dalam Bahasa Inggris dan terjemahannya dalam Bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
