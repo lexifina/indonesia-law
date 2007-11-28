@@ -1,0 +1,2 @@
+# Pasal 2
+Pengaturan penyediaan, pendistribusian, dan penetapan harga LPG Tabung 3 Kg dalam Peraturan Presiden ini meliputi perencanaan volume penjualan tahunan dari Badan Usaha, harga patokan dan harga jual eceran serta ketentuan ekspor dan impor LPG Tabung 3 Kg dalam rangka mengurangi subsidi Bahan Bakar Minyak khususnya untuk mengalihkan penggunaan minyak tanah bersubsidi sesuai kebijakan pemerintah.
