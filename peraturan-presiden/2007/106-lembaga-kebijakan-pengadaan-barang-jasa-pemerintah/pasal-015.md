@@ -1,0 +1,2 @@
+# Pasal 15
+Deputi Bidang Monitoring-Evaluasi dan Sistem Informasi mempunyai tugas melaksanakan pemantauan, penilaian, melakukan evaluasi dan memberikan masukan atas pelaksanaan pengadaan barang/jasa Pemerintah tahun sebelumnya untuk menjadi bahan penyusunan proses perencanaan dan anggaran serta pembinaan dan pengembangan sistem informasi pengadaan barang/jasa Pemerintah secara elektronik (electronic procurement).
