@@ -1,0 +1,4 @@
+# Pasal 6
+(1) Syarat teknis sebagaimana dimaksud dalam Pasal 4 meliputi faktor kemampuan ekonomi, potensi daerah, sosial budaya, sosial politik, kependudukan, luas daerah, pertahanan, keamanan, kemampuan keuangan, tingkat kesejahteraan masyarakat, dan rentang kendali penyelenggaraan pemerintahan daerah.
+(2) Faktor sebagaimana dimaksud pada ayat (1) dinilai berdasarkan hasil kajian daerah terhadap indikator sebagaimana tercantum dalam lampiran yang merupakan bagian yang tidak terpisahkan dari Peraturan Pemerintah ini.
+(3) Suatu calon daerah otonom direkomendasikan menjadi daerah otonom baru apabila calon daerah otonom dan daerah induknya mempunyai total nilai seluruh indikator dan perolehan nilai indikator faktor kependudukan, faktor kemampuan ekonomi, faktor potensi daerah dan faktor kemampuan keuangan dengan kategori sangat mampu atau mampu.
