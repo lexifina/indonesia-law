@@ -1,0 +1,2 @@
+# Pasal 1
+Negara Republik Indonesia melakukan penambahan penyertaan modal ke dalam modal saham Perusahaan Perseroan (Persero) PT Perkebunan Nusantara XIV yang didirikan berdasarkan Peraturan Pemerintah Nomor 19 Tahun 1996 tentang Peleburan Perusahaan Perseroan (Persero) PT Perkebunan XXVIII, Perusahaan Perseroan (Persero) PT Perkebunan XXXII, dan Perusahaan Perseroan (Perser"o) PT Bina Mulya Ternak Menjadi Perusahaan Perseroan (Persero) PT Perkebunan Nusantara XIV.
