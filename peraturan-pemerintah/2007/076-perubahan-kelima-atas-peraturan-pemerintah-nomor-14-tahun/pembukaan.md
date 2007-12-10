@@ -1,0 +1,8 @@
+# Pembukaan
+Menimbang a bahwa besarnya santunan cacat total dan cacat sebagian karena hilangnya kemampuan keda fisik, penggantian biaya pengobatan, perawatan dan pengangkutan yang diberikan kepada pekerja/buruh serta santunan kematian karena kecelakaan kerja, santunan kematian bukan karena kecelakaan kerja, dan biaya pemakaman yang diberikan kepada keluarganya, tidak sesuai lagi dengan kondisi saat ini;
+b. bahwa dalam rangka meningkatkan pelayanan bagi pekerja/buruh yang mengalami cacat karena kecelakaan kerja perlu dilakukan pelayanan rehabilitasi medik untuk dapat mengembalikan fungsi tubuh yang mengalami kecacatan; c bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a dan huruf b, perlu menetapkan Peraturan Pemerintah tentang Perubahan Kelima Atas Peraturan Pemerintah Nomor 14 Tahun 1993 tentang Penyelenggaraan Program Jaminan Sosial Tenaga Kerja;
+Mengingat: 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun L945; 2 Undang-Undang Nomor 3 Tahun 1992 tentang Jaminan Sosial Tenaga Kerja (Lembaran Negara Republik Indonesia Tahun 1992 Nomor 14, Tambahan Lembaran Negara Republik Indonesia Nomor 3a6$;
+3. Peraturan
+3. Peraturan Pemerintah Nomor 14 Tahun 1993 tentang Penyelenggaraan Program Jaminan Sosial Tenaga Kerja (Lembaran Negara Republik Indonesia Tahun 1993 Nomor 20, Tambahan Lembaran Negara Republik Indonesia Nomor 3520), sebagaimana diubah terakhir dengan Peraturan Pemerintah Nomor 64 Tahun 2005 (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 147, Tambahan Lembaran Negara Republik Indonesia Nomor a582);
+MEMUTUSKAN
+Menetapkan PERATURAN PEMERINTAH TENTANG PERUBAHAN KELIMA ATAS PERATURAN PEMERINTAH NOMOR 14 TAHUN 1993 TENTANG PENYELENGGARAAN PROGRAM JAMINAN SOSIAL TENAGA KERJA.
