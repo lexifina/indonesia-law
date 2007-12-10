@@ -1,0 +1,2 @@
+# Pasal 1
+Negara Republik Indonesia melakukan penambahan penyertaan modal negara ke dalam modal Perusahaan Umum (Perum) Sarana Pengemba.ngan Usaha yang didirikan berdasarkan Peraturan Pemerintah Nomor sl Tahun r98r pengembangan tentang Pendirian Perusahaan Umum Keuangan Koperasi dan selanjutnya diatur kembali dengan Peraturan Pemerintah Nomor 27 Tahun 1g8S tentang Perusahaan Umum (Perum) Pengemb€rngan Keuangan Koperasi, terakhir dengan Peraturan Pemerintah Nomor 95 Tahun 2O0O tentang Perusahaan Umum (perum) Sarana Pengembangan Usaha.
