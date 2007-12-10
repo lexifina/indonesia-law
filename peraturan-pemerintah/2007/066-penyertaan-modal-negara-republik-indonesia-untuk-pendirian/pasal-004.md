@@ -1,0 +1,2 @@
+# Pasal 4
+MenteriPelimpahan kedudukan, tugas, dan kewenangan UmumKeuangan selaku Pemegang Saham atau Rapat Pemegang Saham pada Perusahaan Perseroan (Persero) kepada Menteri Negara Badan Usaha Milik Negara sebagaimana diatur dalam Peraturan Pemerintah Nomor 41 Tahun 2OO3 tentang pelimpahan Kedudukan, Tugas, dan Kewenangan Menteri Keuangan pada Perusahaan Perseroan (Persero), Perusahaan Umum (Perum) dan Perusatraan Jawatan (Perjan) kepada Menteri Negara Badan Usaha Milik Negara, tidak berlaku bagi Persero yang didirikan berdasarkan Peraturan Pemerintah ini.
