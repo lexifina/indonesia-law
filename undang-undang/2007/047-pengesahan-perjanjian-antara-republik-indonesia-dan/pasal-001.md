@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Perjanjian antara Republik Indonesia dan Australia tentang Kerangka Keda Sama Keamanan (Agreement between tle Republic of Indonesia and Australia on tlv FYamework Seanitg Cooperation) yang telah fo, ditandatangani pada tanggal 13 November 2006 di Mataram, lombok, Nusa Tenggara Barat yang salinan naskah aslinya dalam bahasa Indonesia dan bahasa Inggris sebagaimana terlampir dan merrrpakan bagian yang tidak terpisahkan dari Undang-Undang ini.
