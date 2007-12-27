@@ -1,0 +1,2 @@
+# Pasal 19
+Dengan berlakunya Peraturan Presiden ini maka ketentuan tentan Penataan dan Pembinaan Pasar dan Pertokoan sebagaiman ditetapkan dalam Keputusan Bersama Menteri Perindustrian da Perdagangan dan Menteri Dalam Negeri Nom 145/MPP/Kep/5/1997 dan Nomor 57 Tahun 1997 tanggal 12 M 1997 dan peraturan pelaksanaannya, dinyatakan tetap berlak sepanjang tidak bertentangan dan/atau belum diganti denga yang baru berdasarkan Peraturan Presiden ini.

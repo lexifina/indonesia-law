@@ -1,0 +1,3 @@
+# Pasal 10
+(1) Perkulakan, Hypermarket, Department Store, Supermarke dan Pengelola Jaringan Minimarket, dapat menggunaka merek sendiri dengan mengutamakan barang produk Usaha Kecil dan Usaha Menengah. Formatted: Bullets and Numbering (2) Penggunaan merek Toko Modern sendiri sebagaiman dimaksud pada ayat (1) mengutamakan jenis barang yan diproduksi di Indonesia.
+(3) Toko Modern bertanggung jawab bahwa barang yan menggunakan merek Toko Modern sendiri telah memenu ketentuan peraturan perundang-undangan di bidang Ha Atas Kekayaan Intelektual (HKI), bidang keamanan da kesehatan produk, serta peraturan perundang-undanga lainnya.
