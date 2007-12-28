@@ -1,0 +1,2 @@
+# Pasal 1
+Peraturan Pemerintah Pengganti Undang-Undang tentang Penanganan Permasalahan Hukum Dalam Rangka Pelaksanaan Rehabilitasi Dan Rekonstruksi wilayah Dan Kehidupan Masyarakat Di provinsi Nanggroe Aceh Darussalam Dan Kepulauan Nias provinsi sumatera utara (Lembarar- Negara Republik Indonesia Tahun 2oo7 Nomor 119, Tambahan Lembaran Negara Republik Indonesia Nomor 4765) ditetapkan menjadi Undang-Undang.
