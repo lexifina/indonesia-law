@@ -1,0 +1,7 @@
+# Pasal 8
+(1) Direktur Jenderal Pajak dapat menerbitkan Surat Ketetapan Pajak Kurang Bayar Tambahan berdasarkan:
+a. hasil Pemeriksaan atau Pemeriksaan ulang terhadap data baru yang mengakibatkan penambahan jumlah pajak yang terutang termasuk data yang semula belum terungkap; atau
+b. hasil Penelitian atas Putusan Pengadilan yang telah memperoleh kekuatan hukum tetap terhadap Wajib Pajak yang dipidana karena melakukan tindak pidana di bidang perpajakan atau tindak pidana lainnya yang dapat menimbulkan kerugian pada pendapatan negara.
+(2) Surat Ketetapan Pajak Kurang Bayar Tambahan berdasarkan hasil Pemeriksaan atau Pemeriksaan ulang sebagaimana dimaksud pada ayat (1) huruf a diterbitkan dalam jangka waktu 5 (lima) tahun setelah saat terutangnya pajak atau berakhirnya Masa Pajak, Bagian Tahun Pajak, atau Tahun Pajak.
+(3) Surat Ketetapan Pajak Kurang Bayar Tambahan berdasarkan hasil penelitian terhadap Putusan Pengadilan sebagaimana dimaksud pada ayat (1) huruf b diterbitkan dalam jangka waktu 5 (lima) tahun setelah saat terutangnya pajak atau berakhirnya Masa Pajak, Bagian Tahun Pajak, atau Tahun Pajak.
+(4) Surat Ketetapan Pajak Kurang Bayar Tambahan berdasarkan hasil penelitian terhadap Putusan Pengadilan sebagaimana dimaksud pada ayat (1) huruf b dapat juga diterbitkan setelah jangka waktu 5 (lima) tahun terlampaui sejak saat terutangnya pajak atau berakhirnya Masa Pajak, Bagian Tahun Pajak, atau Tahun Pajak.

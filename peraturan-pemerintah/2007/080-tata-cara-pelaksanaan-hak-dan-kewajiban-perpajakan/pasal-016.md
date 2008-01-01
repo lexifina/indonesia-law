@@ -1,0 +1,4 @@
+# Pasal 16
+(1) Buku, catatan, dan dokumen yang menjadi dasar pembukuan atau pencatatan dan dokumen lain termasuk hasil pengolahan data dari pembukuan yang dikelola secara elektronik atau secara program aplikasi on-line wajib disimpan selama 10 (sepuluh) tahun di Indonesia, yaitu di tempat kegiatan atau tempat tinggal Wajib Pajak orang pribadi, atau di tempat kedudukan Wajib Pajak badan.
+(2) Dalam hal Wajib Pajak melakukan transaksi dengan para pihak yang mempunyai hubungan istimewa dengan Wajib Pajak, kewajiban menyimpan dokumen lain sebagaimana dimaksud pada ayat (1) meliputi dokumen dan/atau informasi tambahan untuk mendukung bahwa transaksi yang dilakukan dengan pihak yang mempunyai hubungan istimewa telah sesuai dengan prinsip kewajaran dan kelaziman usaha.
+(3) Ketentuan lebih lanjut mengenai jenis dokumen dan/atau informasi tambahan sebagaimana dimaksud pada ayat (2) dan tata cara pengelolaannya diatur dengan atau berdasarkan Peraturan Menteri Keuangan.
