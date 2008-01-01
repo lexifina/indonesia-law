@@ -1,0 +1,11 @@
+# Pasal 36
+(1) Terhadap semua hak dan kewajiban perpajakan Tahun Pajak 2001 sampai dengan Tahun Pajak 2007 yang belum diselesaikan, berlaku ketentuan Undang-Undang Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 16 Tahun 2000.
+(2) Terhadap hak dan kewajiban perpajakan yang berkaitan dengan:
+a. penyelesaian permohonan penghapusan Nomor Pokok Wajib Pajak sebagaimana dimaksud dalam Pasal 2 ayat (7) Undang-Undang dan/atau penyelesaian permohonan pencabutan pengukuhan Pengusaha Kena Pajak sebagaimana dimaksud dalam Pasal 2 ayat (9) Undang-Undang untuk permohonan yang diterima secara lengkap setelah tanggal 31 Desember 2007;
+b. penyelesaian permohonan pengembalian kelebihan pembayaran pajak yang seharusnya tidak terutang melalui penelitian sebagaimana dimaksud dalam Pasal 17 ayat (2) Undang-Undang untuk permohonan yang diterima secara lengkap setelah tanggal 31 Desember 2007;
+c. pembetulan terhadap Surat Keputusan Pemberian Imbalan Bunga sebagaimana dimaksud dalam Pasal 16 ayat (1) Undang-Undang untuk penerbitan Surat Keputusan Pemberian Imbalan Bunga setelah tanggal 31 Desember 2007;
+d. batas waktu bagi Direktur Jenderal Pajak untuk menerbitkan Surat Keputusan Pembetulan sebagaimana dimaksud dalam Pasal 16 ayat (2) Undang-Undang untuk pengajuan permohonan yang diterima setelah tanggal 31 Desember 2007;
+e. permohonan pembatalan pemeriksaan sebagaimana dimaksud dalam Pasal 36 ayat (1) huruf d Undang-Undang untuk pemeriksaan yang dimulai setelah tanggal 31 Desember 2007;
+f. proses penyelesaian keberatan sebagaimana dimaksud dalam Pasal 26 dan Pasal 26A Undang-Undang untuk pengajuan keberatan yang diterima setelah tanggal 31 Desember 2007;
+g. pengajuan gugatan terhadap penerbitan surat ketetapan pajak berdasarkan pemeriksaan yang dimulai setelah tanggal 31 Desember 2007 yang dalam penerbitannya tidak sesuai dengan prosedur atau tata cara yang telah diatur dalam ketentuan peraturan perundang-undangan perpajakan; atau
+h. pengajuan gugatan terhadap penerbitan Surat Keputusan Keberatan yang dalam penerbitannya tidak sesuai dengan prosedur atau tata cara yang telah diatur dalam ketentuan peraturan perundang-undangan perpajakan, untuk pengajuan keberatan yang diterima setelah tanggal 31 Desember 2007, berlaku ketentuan berdasarkan Undang-Undang.
