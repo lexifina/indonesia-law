@@ -1,0 +1,2 @@
+# Pasal 20
+(1) Sebelum Kabupaten Dogiyai menetapkan peraturan daerah dan peraturan bupati sebagai pelaksanaan Undang-Undang ini, semua peraturan daerah dan Peraturan Bupati Nabire sepanjang tidak bertentangan dengan Undang-Undang ini tetap berlaku dan dilaksanakan oleh Pemerintah Kabupaten Dogiyai. (21 Semua Peraturan Daerah Kabupaten Nabire serta Peraturan dan Keputusan Bupati Nabire yang selama ini berlaku di Kabupaten Dogiyai harus disesuaikan dengan Undang-Undang ini.
