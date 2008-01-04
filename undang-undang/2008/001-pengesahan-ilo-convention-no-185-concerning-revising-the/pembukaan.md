@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang: a. bahwa Indonesia sebagai negara pengirim tenaga kerja pelaut dengan jumlah yang besar perlu memberikan perlindungan kepada tenaga kerja pelaut Indonesia, karena dalam pelalcsanaan ttrgasnya tenaga kerja pelaut dihadapkan pada risiko persaingan dengan pelaut asing, mobilitas dan ancaman keamanan terhadap keselamatan pelaut;
+b. batrwa trnhrk melindungi tenaga kerja pelaut Indonesia, yang bekerja di kapal-kapal berbendera asing mauPun Indonesia dalam memberikan kemudatran unnlk dapat ijin rurun ke darat Uanding slorc pass/ diperlukan suatu bentuk karfu atau dokumen identitas pelaut sesuai dengan standar Internasional;
+c. bahwa ILO Convention No, 185 oneming Revising Tltc Seafarers' Identitg Docrtments Conuention, 1958 (Konvensi ILO No. 165 mengenai Konvensi Penrbatran Do}:umen Identitas Pelaut, 1958) telah diadopsi dalam Konferensi Ketenagakerjaan Internasional kesembilan puluh satu tanggal 19 Juni 20Og di Jenewa, Swissl F.iFuBi-tr( INDONEStA
+d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b dan huruf c, perlu mengesahkan ILO Conuention lYo. l85 concerning Reuising The Seafarers' Identitg Doatments Conuention (Konvensi ILO No. 185 mengenai Konvensi Perubahan Dokumen Identitas Pelaut) dengan Undang-undang;
+Mengingat 1. Pasal 5 ayat (1), Pasal 11 ayat (2) dan ayat (3), Pasal 20, dan Pasal 27 ayat (1) dan ayat (2) Undang Undang Dasar Negara Republik Indonesia Tahun 1945; 2, Undang-Undang No. 24 Tahun 2000 tentang Pedanjian Internasional (Lembaran Negara Republik Indonesia Tahun 2000, Nomor 185, Tambahan Lembaran Negara Republik Indonesia Nomor aOl2);
+Dengan Persetujuan Bersama DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA MEMUTUSI(AN
+Menetapkan:
+Menetapkan UNDANG-UNDANG TENTANG PENGESAHAN ILO CONVENTION NO, 185 CONCERJVIIrG REY/SIITG SEAEARERS' IDENTITY DOCUMENTS CONVENTION,I7SS (KONVENSI ILO NO. 185 MENGENAI KONVENST PERUBAHAN DOKUMEN IDENTITAS PELAUT, 1958).
