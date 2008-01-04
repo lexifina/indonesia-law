@@ -1,0 +1,6 @@
+# Pasal 1
+Dalam Undang-Undang ini yang dimaksud dengan:
+1. Partai Politik adalah organisasi yang bersifat nasional dan dibentuk oleh sekelompok warga negara Indonesia secara sukarela atas dasar kesamaan kehendak dan cita-cita untuk memperjuangkan dan membela kepentingan politik anggota, masyarakat, bangsa dan negara, serta memelihara keutuhan Negara Kesatuan Republik Indonesia berdasarkan Pancasila dan Undang-undang Dasar Negara Republik Indonesia Tahun 1945.
+2. Anggaran Dasar Partai Politik, selanjutnya disingkat AD, adalah peraturan dasar Partai Politik.
+3. Anggaran Rumah Tangga partai politik, selanjutnya disingkat ART, adalah peraturan yang dibentuk sebagai penjabaran AD.
+4. Pendidikan Politik adalah proses pembelajaran dan pemahaman tentang hak, kewajiban, dan tanggung jawab sitiap warga negara dalam kehidupan berbangsa dan bernegara. 5, Keuangan Partai Politik adalah semua hak dan kewajiban partai Politik yang dapat dinilai dengan uang, berupa uang, atau barang serta segala bentuk kckayaan yang aimiliki dan ilenjadi tanggnng jawab partai politik, 6, Menteri adalah Menteri yang membidangi urusan hukum dan hak asasi manusia, 7, Departemen_ edalah. Departemen yang membidangi ur.-rsar-r hukum dan hak asasi manusia. BAB I]

@@ -1,0 +1,4 @@
+# Pasal 49
+(1) Setiap orang atau perusahaan dan/atau badan usaha yang memberikan sumbangan kepada partai politik melebihi ketentuan sebagaimana dimaksud dalam pasal 35 ayat (1) huruf b dan huruf c dipidana dengan pidana penjara p"ting fam, 6 (enam) bulan dan denda 2 (dua) kali lipat aari iumiah dina yang disumbangkannya.
+(2) Pengurus Partai politik yang menerima sumbangan dari perseorangan dan/atau perusahaan/badan usaha yanfmelebihi ketentuan se^bag?.jmana dimaksud dalam pasal 3s Lyat-(1) huruf b dan huruf c dipidana dengan pidana penjara p,iri"g-t"*u 1 (satu) tahun dan denda 2 (dua) kali lipat iuri irr"iah aina yang diterima.
+(3) sumbangan yang diterima partai politik dari perseorangar.l danl atau perusaha anlbadan usaha yang meiebihi batas -p"""t ketentuan sebagaimana dimaksud dalam 35 ayat (1) huruf b dan.huruf c disita untuk negara.
