@@ -1,0 +1,2 @@
+# Pasal 20
+(1) Kepala/direktur Badan Investasi Pemerintah bertanggung jawab atas pengelolaan dana dan barang yang berada dalam kewenangannya kepada Menteri Keuangan. (21 Menteri Teknis/Pimpinan lcmbaga bertanggung jawab kepada Presiden atas pelaksanaan kebijakan Investasi Langsung dalam penyediaan infrastruktur dan bidang lainnya yang berada dalam penguasaannya, presiden(3) Menteri Keuangan bertanggung jawab kepada dari segi hak dan kewenangan investasi serta ketaatan terhadap peraturan atas pelaksanaan penerimaan dan pengeluaran yang berkaitan dengan Investasi pemerintah,
