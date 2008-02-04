@@ -1,0 +1,2 @@
+# Pasal 27
+(1) Dalam hal Investasi Pemerintah ditakukan dengan poh kerjasama pemerintah dan swasta lhtblic Huate paimershrp) dalam rangka penyediaan_ infraslruktur. dan bidang lainnya, Badan Investasi Pemerintah dapat memberikan dukungarr finansial dan/atau dukunga:r lainnya. (21 Pemberian dukungan hnansial dan/atau L dukunga-n hinnya sebagaimanl dimaksud pada ayat (1) dilakukan melah:i skema pembagian risiko yang harus ditanggung oleh Badan Investasi Pemerintah dan Badan Usaha.
