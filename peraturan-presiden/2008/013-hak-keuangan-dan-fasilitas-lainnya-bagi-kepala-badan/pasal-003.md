@@ -1,0 +1,2 @@
+# Pasal 3
+Besarnya biaya perjalanan dinas bagi Kepala Badan Pelaksana, Wakil Kepala Badan Pelaksana, Sekretaris Badan Pelaksana, dan Deputi Badan Pelaksana sebagaimana dimaksud dalam Pasal 1 ayat (2) yang melaksanakan perjalanan dinas, baik di dalam maupun di luar negeri adalah setara dengan biaya perjalanan dinas yang berlaku bagi pejabat Eselon I sesuai dengan ketentuan peraturan perundang-undangan.
