@@ -1,0 +1,3 @@
+# Pasal 49
+(1) Pada status keadaan darurat bencana, Komandan penanga.nan darurat bencana, sesuai dengan lokasi dan tingkatan bencananya membentuk pos komando lapangan penanggulangan tanggap darurat bencana di lokasi bencana. (21 Pos komando lapangan tanggap darurat bencana sebagaimana dimaksud pada ayat (1) bertugas melakukan penanganan tanggap darurat bencana.
+(3) T\rgas penanganarl tanggap darurat bencana yang dilakukan oleh pos komando lapangan sebagaimana dimaksud pada ayat (21 disampaikan kepada pos komando sebagaimana dimaksud dalam Pasal 48 ayat (1) untuk digunakan sebagai data, informasi, dan bahan pengambilan keputusan untuk penanganan tanggap darurat bencana.
