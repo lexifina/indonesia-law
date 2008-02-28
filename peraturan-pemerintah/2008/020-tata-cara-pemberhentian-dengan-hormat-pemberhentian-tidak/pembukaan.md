@@ -1,0 +1,6 @@
+# Pembukaan
+Menimbang bahwa untuk melaksanakan ketentuan Pasal 16 Undang-Undang Nomor 16 Tahun 2OO4 tentang Kejaksaan Republik Indonesia, perlu menetapkan Peraturan Pemerintah tentang Tata Cara Pemberhentian Dengan Hormat, Pemberhentian Tidak Dengan Hormat, dan Pemberhentian Sementara, serta Hak Jabatan Fungsional Jaksa yang Terkena Pemberhentian;
+Mengingat 1, Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; Pokok- 2. Undang-Undang Nomor I Tahun 1974 tentang Pokok Kepegawaian (Lembaran Negara Republik Indonesia Negara Tahun 1974 Nomor 55, Tambahan Lembaran Republik Indonesia Nomor 3041) sebagaimana telah diubah dengan Undang-Undang Nomor 43 Tahun 1999 tentang Perubahan Atas Undang-Undang Nomor 8 Tahun 1974 tentang Pokok-Pokok Kepegawaian (Lembaran Negara Republik lndonesia Tahun 1999 Nomor 169, Tambahan Lembaran Negara Republik Indonesia Nomor 38e0);
+3. Undang-Undang Nomor 16 Tahun 2OO4 tentang Kejaksaan Republik lndonesia (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor 67, Tambahan Lembaran Negara Republik Indonesia Nomor aaOI); MEMUTUSI(AN:..
+MEMUTUSKAN
+Menetapkan PERATURAN PEMERINTAH TENTANG TATA CARA PEMBERHENTIAN DENGAN HORMAT, PEMBERHENTIAN TIDAK DENGAN HORMAT, DAN PEMBERHENTIAN SEMENTARA, SERTA HAK JABATAN FUNGSIONAL JAKSA YANG TERKENA PEMBERHENTIAN.
