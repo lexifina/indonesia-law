@@ -1,0 +1,3 @@
+# Pasal 59
+(1) Usul permintaan bantuan dari pemerintah daerah sebagaimana dimaksud dalam Pasal 58 ayat (2) dan ayat (3) dilakukan verifikasi oleh tim antar departemen/ Iembaga pemerintah nondepartemen yang dikoordinasikan oleh Kepala BNPB. (21 Verifikasi sebagaimana dimaksud pada ayat (1) menentukan besaran bantuan yang akan diberikan Pemerintah kepada pemerintah daerah secara proporsional.
+(3) Penggunaan bantuan yang diberikan oleh Pemerintah kepada pemerintah daerah sebagaimana dimaksud pada ayat (2) dilakukan pemantauan dan evaluasi oleh tim antar departemen/lembaga pemerintah 'BPBD nondepartemen dengan melibatkan yang dikoordinasikan oleh Kepala BNPB.
