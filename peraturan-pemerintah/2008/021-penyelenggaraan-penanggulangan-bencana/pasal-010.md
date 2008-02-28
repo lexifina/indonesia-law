@@ -1,0 +1,2 @@
+# Pasal 10
+dalam(1) Pemaduan penanggulangan bencana perencanaan pembangunan sebagaimana dimaksud oleh balam Pasal 5 ayat (1) huruf d dilakukan melalui Pemerintah atau pemerintah daerah koordinasi, integrasi, dan sinkronisasi. dalam (21 Pemaduan penanggulangan bencana perencanaan pembangunan sebagaimana dimaksud pada ayat (1) dilakukan dengan cara memasukkan dalam unsur-unsur penanggulangan bencana ke rencana pembangunan nasional dan daerah.
