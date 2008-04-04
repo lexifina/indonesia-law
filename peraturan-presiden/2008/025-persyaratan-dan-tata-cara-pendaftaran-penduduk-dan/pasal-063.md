@@ -1,0 +1,4 @@
+# Pasal 63
+(1) Kelahiran anak Warga Negara Indonesia di atas kapal laut atau pesawat terbang di dalam atau di luar wilayah Negara Kesatuan Republik Indonesia diberikan Surat Keterangan Kelahiran oleh Nakhoda Kapal Laut atau Kapten Pesawat Terbang.
+(2) Persyaratan dan tata cara pencatatan kelahiran sebagaimana dimaksud pada ayat (1), yang terjadi di dalam wilayah Indonesia berlaku ketentuan mengenai pencatatan kelahiran di luar tempat domisili sebagaimana dimaksud dalam Pasal 54.
+(3) Persyaratan dan tata cara pencatatan kelahiran sebagaimana dimaksud pada ayat (1), yang terjadi di luar wilayah Negara Kesatuan Republik Indonesia berlaku ketentuan mengenai pencatatan kelahiran di luar wilayah Negara Kesatuan Republik Indonesia sebagaimana dimaksud dalam Pasal 59, Pasal 60, Pasal 61, dan Pasal 62.
