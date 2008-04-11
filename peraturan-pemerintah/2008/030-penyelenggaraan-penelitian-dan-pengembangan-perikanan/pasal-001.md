@@ -1,0 +1,18 @@
+# Pasal 1
+Dalam Peraturan Pemerintah ini, yang dimaksud dengan:
+1. Penelitian dan Pengembangan Perikanan, yang selanjutnya disebut Litbang Perikanan, adalah kegiatan yang mencakup penelitian dan pengembangan untuk mendukung pembangunan perikanan.
+2. Penelitian adalah kegiatan yang dilakukan menurut kaidah dan metode ilmiah secara sistematis untuk memperoleh informasi, data, dan keterangan yang berkaitan dengan pemahaman dan pembuktian kebenaran atau ketidakbenaran suatu asumsi dan/atau hipotesis di bidang ilmu pengetahuan dan teknologi serta menarik kesimpulan ilmiah bagi keperluan kemajuan ilmu pengetahuan dan teknologi.
+3. Pengembangan
+3. Pengembangan adalah kegiatan ilmu pengetahuan dan teknologi yang bertujuan untuk memanfaatkan kaidah dan teori ilmu pengetahuan yang telah terbukti kebenarannya untuk meningkatkan fungsi, manfaat, dan aplikasi ilmu pengetahuan dan teknologi yang telah ada, atau menghasilkan teknclogi baru.
+4. Peneliti adalah seseorang yang berdasarkan pada kapasitas dan kapabilitasnya berperan aktif dalam pen5rusunan konsep atau penciptaan pengetahuan baru, produk, proses, metode, dan sistem, serta pelaksanaan kegiatan penelitian dan pengembangan perikanan.
+5. Ikan adalah segala jenis organisme yang seluruh atau sebagian dari siklus hidupnya berada di dalam lingkungan perairan.
+6. Perikanan adalah semua kegiatan yang berhubungan dengan pengelolaan dan pemanfaatan sumber daya ikan dan lingkungannya mulai dari praproduksi, produksi, pengolahan sampai dengan pemasaran, yang dilaksanakan dalam suatu sistem bisnis perikanan.
+7. Pengelolaan perikanan adalah semua upaya, termasuk proses yang terintegrasi dalam pengumpulan informasi, analisis, perencanaan, konsuitasi, pembuatan keputusan, alokasi sumber daya ikan, dan implementasi serta penegakan hukum dari peraturan perundang-undangan di bidang perikanan, yang dilakukan oleh pemerintakr atau otoritas lain yang diarahkan untuk mencapai kelangsungan produktivitas sumber daya hayati perairan dan tujuan yang telah disepakati.
+8. Konservasi sumber daya ikan adalah upaya perlindungan, pelestarian, dan pemanfaatan sumber daya ikan, termaiuk ekosistem, jenis, dan genetik untuk menjamin keberadaan, ketersediaan, dan kesinambungannya dengan tetap memelihara dan meningkatkan kualitas nilai dan keanekaragaman srrmber daya ikan.
+9. Lembaga penelitian dan pengembangan perikanan adalah lembaga yang menyelenggarakan kegiatan penelitian dan/atau pengembangan perikanan.
+10. Hak kekayaan intelektual, yang seranjutnya disebut HKI, adalah hak memperoleh perlindungan secara hukum atas kekayaan intelektual sesuai dengan peraturan perundang-undangan.
+11. Aiih 1 1. Alih teknologi adalah pengalihan kemampuan memanfaatkan dan menguasai ilmu pengetahuan dan teknologi antar lembaga, badan, atau orang, baik yang berada di lingkungan dalam negeri maupun yang berasal dari luar negeri ke dalam negeri dan sebaliknya.
+12. Kerusakan lingkungan sumber daya ikan adalah suatu keadaan lingkungan sumber daya ikan di suatu lokasi perairan tertentu yang telah mengalami perubahan fisik, kimiawi dan hayati, sehingga tidak atau kurang berfungsi sebagai tempat hidup, mencari makan, berkembang biak atau berlindung ikan, karena telah mengalami gangguan sedemikian rupa sebagai akibat perbuatan seseorang atau badan hukum.
+13. Pemerintah pusat, yang selanjutnya disebut Pemerintah, adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan negara Republik Indonesia sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
+14. Pemerintah daerah adalah gubernur, bupati/walikota, dan perangkat daerah sebagai unsur penyelenggara pemerintahan daerah.
+15. Menteri adalah menteri yang bertanggung jawab di bidang perikanan.

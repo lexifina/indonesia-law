@@ -1,0 +1,2 @@
+# Pasal 47
+WI-RfSIfJEN RfFTUHLIi\ INDONESIA Pasal 47 Pengenaan sanksi administratif berupa penghentian kegiatan litbang, pengambilalihan hasil Litbang Perikanan, dan/atau pengambilalihan data dan sampel perikanan sebagaimana dimaksud dalam Pasal 36 ayat (5), Pasal 42, Pasal43, dan Pasal 44 dilaksanakan dengan tidak mengurangi kemungkinan kepada yang bersangkutan dikenakan sanksi hukum lainnya sesuai dengan ketentuan peraturan perundang-undangan.
