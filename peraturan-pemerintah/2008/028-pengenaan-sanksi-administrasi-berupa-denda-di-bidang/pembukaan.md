@@ -1,0 +1,5 @@
+# Pembukaan
+Menimbang: a. bahwa dengan diundangkan Undang-Undang Nomor Tahun 1995 tentang Kepabeanan sebagaimana telah diubah dengan Undang-Undang Nomor 17 Tahun 2006 tentang 1995 Perubahan Atas undang-Undang Nomor 10 Tahun tentang Kepabeanan, perlu dilakukan penyesuaian terhadap ketentuan pengenaan sanksi administrasi;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud Pemerintah dalam huruf a, periu menetapkan Peraturan tentang Pengenaan Sanksi Administrasi Berupa Denda di Bidang KePabeanan;
+Mengingat 1. Pasal 5 ayat (21 undang-undang Dasar Negara Repubiik Indonesia Tahun 1945; 2 Undang-Undang Nomor 10 Tahun 1995 tentang Kepabeanan (Lembaian Negara Republik Indonesia Tahun 1995 Nomor 73, iambahan Lembaran Negara Republik Indonesia Nomor 3612) sebagaimana telah diubah d,engan Undang-Undang Nomor 17 Tahun 2006 tentang Perubahan Atas Undang-Undang Nomor 10 Tahun 1995 tentang Kepabeanan (Lembaran Negara Tambahan Republik Indonesia Tahun 2006 Nomor 93, Lembaran Negara Republik Indonesia Nomor a66ll;
+MEMUTUSKAN:: PERATURAN PEMERII{TAH TENTANG PENCENAAN SANKSIMenetapkan ADMINISTRASI BERUPA DENDA DI BIDANG KEPABEANAN.
