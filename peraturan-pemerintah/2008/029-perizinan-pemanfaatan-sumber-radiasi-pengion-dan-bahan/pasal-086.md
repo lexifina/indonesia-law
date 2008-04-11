@@ -1,0 +1,2 @@
+# Pasal 86
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua Peraturan Perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Pemerintah Nomor 64 Tahun 2000 tentang Perizinan Pemanfaatan Tenaga Nuklir (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 137, Tambahan Lembaran Negara Republik Indonesia Nomor 3993) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini.

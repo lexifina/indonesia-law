@@ -1,0 +1,2 @@
+# Pasal 83
+Pada saat berlakunya Peraturan Pemerintah ini, seluruh Pemanfaatan Tenaga Nuklir yang telah memperoleh izin yang diterbitkan berdasarkan Peraturan Pemerintah Nomor 64 Tahun 2000 tentang Perizinan Pemanfaatan Tenaga Nuklir (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 137, Tambahan Lembaran Negara Republik Indonesia Nomor 3993) masih tetap berlaku, hingga masa berlaku izin berakhir.
