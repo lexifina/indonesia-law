@@ -1,0 +1,3 @@
+# Pasal 32
+atau melawan(1) Setiap Orang dengan sengaja dan tanpa hak hukum dengan cara apa pun mengubah, menambah, merusak, mengurangi, melakukan transmisi, menghilangkan, memindahkan, menyembunyikan suatu Informasi Elektronik dan/atau Dokumen Elektronik milik Orang lain atau milik publik. melawan(2) Setiap Orang dengan sengaja dan tanpa hak atau atau hukum dengan cara apa pun memindahkan mentransfer Informasi Elektronik dan/atau Dokumen Elektronik kepada Sistem Elektronik Orang lain yang tidak berhak.
+(1) (3) Terhadap perbuatan sebagaimana dimaksud pada ayat yang mengakibatkan terbukanya suatu Informasi Elektronik danlatau Dokumen Elektronik yang bersifat rahasia menjadi dapat diakses oleh publik dengan keutuhan data yang tidak sebagaimana mestinya.
