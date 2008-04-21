@@ -1,0 +1,2 @@
+# Pasal 51
+sebagaimana (1) Setiap Orang yang memenuhi unsur dimaksud dalam Pasal 35 dipidana dengan pidana penjara paling lama 12 (dua belas) tahun dan/atau denda paling Uanyit Rp12.000.000.000,00 (dua belas miliar rupiah). sebagaimana (21 Setiap Orang yang memenuhi unsur dimaksud dalam Pasal 36 dipidana dengan pidana penjara paling lama 12 (dua belas) tahun dan/atau denda paling banyak Rp12.000.000.000,00 (dua belas miliar rupiah).
