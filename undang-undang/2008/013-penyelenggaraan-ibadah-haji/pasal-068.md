@@ -1,0 +1,2 @@
+# Pasal 68
+Pada saat Undang-Undang ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Undang-Undang Nomor 17 Tahun 1999 tentang Penyelenggaraan Ibadah Haji (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 53, Tambahan Lembaran Negara Republik Indonesia Nomor 3832) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Undang-Undang ini.
