@@ -1,0 +1,3 @@
+# Pasal 63
+(1) Setiap orang yang dengan sengaja dan tanpa hak bertindak sebagai penerima pembayaran BPIH sebagaimana dimaksud dalam Pasal 22 ayat (1) dan/atau sebagai penerima pendaftaran Jemaah Haji sebagaimana dimaksud dalam Pasal 26 ayat (1) dipidana dengan pidana penjara paling lama 4 (empat) tahun dan/atau denda paling banyak Rp500.000.000,00 (lima ratus juta rupiah).
+(2) Setiap orang yang dengan sengaja dan tanpa hak bertindak sebagai penyelenggara perjalanan Ibadah Umrah dengan mengumpulkan dan/atau memberangkatkan Jemaah Umrah sebagaimana dimaksud dalam Pasal 43 ayat (2) dipidana dengan pidana penjara paling lama 4 (empat) tahun dan/atau denda paling banyak Rp500.000.000,00 (lima ratus juta rupiah).
