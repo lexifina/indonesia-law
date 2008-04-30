@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Treaty on Mutual Legal Assistance in Criminal Matters (Perjanjian tentang Bantuan Timbal Balik dalam Masalah Pidana) yang telah ditandatangani pada tanggal 29 November 2004 di Kuala Lumpur, Malaysia, yang salinan naskah aslinya dalam bahasa Inggris dan terjemahannya dalam bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Undang-Undang ini.
