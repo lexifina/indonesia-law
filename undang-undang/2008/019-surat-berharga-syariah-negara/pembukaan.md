@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang: a. bahwa strategi dan kebijakan pembangunan nasional untuk mewujudkan masyarakat adil, makmur, dan sejahtera serta untuk memulihkan sektor ekonomi, perlu disertai dengan upaya pengelolaan keuangan negara secara optimal melalui peningkatan elisiensi dalam pengelolaan barang milik negara dan sumber pembiayaan anggaran negara;
+b. bahwa dalam rangka pengelolaan keuangan negara untuk meningkatkan daya dukung Anggaran Pendapatart dzrir Belanja Negara dalam menggerakkan perekotrortrian dipc'rlui<an nasional secara berkesinambungan, ya!1P, pengembangan berbagai instrumen keuangan rilarnpu memobilisasi dana publik secara luas dengan memperhatikan nilai-nilai ekonomi, sosial dan buclaya yang berkembang dalam masyarakat;
+c. bahwa potensi sumber pembiayaan pembangunan nasional yang menggunakan instrumen keuangan berbasis syariah yang memiliki peluang besar belum dimanfaatkan secara optimal; perJr: d. hatrwa sektor ekonomi dan keuangan syarlah diturnbuhkembangkan melalui pengembangan instrumen keuangan syariah sebagai bagian dari sistern pcrekonomian nasional dalam rangka peningkatan kesejahteraan sosial bagi seluruh ralryat Indonesia:
+e. bahwa instrumen keuangan berdasarkan prinsip syariah mempunyai karakteristik yang berbeda denga-n instrurnen keue:rgan konvensional, sehingga perlu pengelolaan da:r pengaturan secara khusus, baik yang meny'angkut instrumen maupun perangkat hukum yang diperlukan;'
+f. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, huruf c, hurui d, dan.iuruf e, perlu membentuk Undang-undang tentang Surat Berharga Syariah Negara;
+Mengingat: Pasal 5 ayat (l), Pasal 20 ayat (l) dan ayat (21, pasal 2oA ayat (1), Pasal 23, dan pasal 2gc Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+Dengan Persetujuan Bersama DEWAN PERWAKILAN RAICTAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA MEMUTUSI(AN:
+Menetapkan: UNDANG-UNDANG TENTANG SURAT BERHARGA SYARIAH NEGARA.
