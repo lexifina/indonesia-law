@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Agreement between the Government of the Republic of Indonesia and the Government of the Czech Republic on Economic Cooperation (Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Republik Ceko mengenai Kerja Sama Ekonomi) yang telah ditandatangani pada tanggal 12 November 2007 di Jakarta yang naskah aslinya dalam Bahasa Inggris dan terjemahannya dalam Bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
