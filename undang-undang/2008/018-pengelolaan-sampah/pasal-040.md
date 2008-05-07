@@ -1,0 +1,4 @@
+# Pasal 40
+(1) Pengelola sampah yang secara melawan hukum dan dengan sengaja melakukan kegiatan pengelolaan sampah dengan tidak memperhatikan norma, standar, prosedur, atau kriteria yang dapat mengakibatkan gangguan kesehatan masyarakat, gangguan keamanan, pencemaran lingkungan, dan/atau perusakan lingkungan diancam dengan pidana penjara paling singkat 4 (empat) tahun dan paling lama 10 (sepuluh) tahun dan denda paling sedikit Rp100.000.000,00 (seratus juta rupiah) dan paling banyak Rp5.000.000.000,00 (lima miliar rupiah).
+(2) Jika tindak pidana sebagaimana dimaksud pada ayat (1) mengakibatkan orang mati atau luka berat, pengelola sampah diancam dengan pidana penjara paling singkat 5
+(lima) tahun dan paling lama 15 (lima belas) tahun dan denda paling sedikit Rp100.000.000,00 (seratus juta rupiah) dan paling banyak Rp5.000.000.000,00 (lima miliar rupiah).
