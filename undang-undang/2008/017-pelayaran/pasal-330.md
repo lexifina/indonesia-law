@@ -1,0 +1,3 @@
+# Pasal 330
+Nakhoda yang mengetahui adanya bahaya dan kecelakaan di kapalnya, kapal lain, atau setiap orang yang ditemukan dalam keadaan bahaya, yang tidak melakukan tindakan pencegahan dan menyebarluaskan berita mengenai hal tersebut kepada pihak lain, tidak melaporkan kepada Syahbandar atau Pejabat Perwakilan RI terdekat dan pejabat pemerintah negara setempat yang berwenang apabila bahaya dan kecelakaan terjadi di luar wilayah perairan Indonesia serta sebagaimana dimaksud dalam Pasal 244 ayat (3) atau ayat (4), Pasal 247 atau Pasal 248 dipidana dengan pidana penjara paling lama 3
+(tiga) tahun atau denda paling banyak Rp400.000.000,00 (empat ratus juta rupiah).

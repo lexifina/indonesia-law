@@ -1,0 +1,3 @@
+# Pasal 29
+(1) Untuk mendapatkan izin usaha angkutan laut sebagaimana dimaksud dalam Pasal 28 ayat (1) badan usaha wajib memiliki kapal berbendera Indonesia dengan ukuran sekurang-kurangnya GT 175 (seratus tujuh puluh lima Gross Tonnage).
+(2) Orang perseorangan warga negara Indonesia atau badan usaha dapat melakukan kerja sama dengan perusahaan angkutan laut asing atau badan hukum asing atau warga negara asing dalam bentuk usaha patungan (joint venture) dengan membentuk perusahaan angkutan laut yang memiliki kapal berbendera Indonesia sekurang-kurangnya 1 (satu) unit kapal dengan ukuran GT 5000 (lima ribu Gross Tonnage) dan diawaki oleh awak berkewarganegaraan Indonesia.
