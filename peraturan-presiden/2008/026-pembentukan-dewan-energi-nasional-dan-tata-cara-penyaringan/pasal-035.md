@@ -1,0 +1,3 @@
+# Pasal 35
+(1) Menteri selaku Ketua Harian Dewan Energi Nasional dalam waktu 6 (enam) bulan sebelum berakhirnya masa jabatan Anggota Dewan Energi Nasional yang berasal dari pemangku kepentingan telah menyelesaikan dan melaporkan hasil penyaringan Calon Anggota Dewan Energi Nasional untuk periode jabatan berikutnya kepada Presiden.
+(2) Penyaringan Calon Anggota Dewan Energi Nasional yang berasal dari unsur pemangku kepentingan untuk periode jabatan berikutnya sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan mengenai Tata Cara Penyaringan Calon Anggota Dewan Energi Nasional yang berasal dari unsur pemangku kepentingan yang diatur dalam Peraturan Presiden ini. Bagian..
