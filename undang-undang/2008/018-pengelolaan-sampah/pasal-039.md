@@ -1,0 +1,3 @@
+# Pasal 39
+(1) Setiap orang yang secara melawan hukum memasukkan dan/atau mengimpor sampah rumah tangga dan/atau sampah sejenis sampah rumah tangga ke dalam wilayah Negara Kesatuan Republik Indonesia diancam dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 9 (sembilan) tahun dan denda paling sedikit Rp100.000.000,00 (seratus juta rupiah) dan paling banyak Rp3.000.000.000,00 (tiga miliar rupiah).
+(2) Setiap orang yang secara melawan hukum memasukkan dan/atau mengimpor sampah spesifik ke wilayah Negara Kesatuan Republik Indonesia diancam dengan pidana penjara paling singkat 4 (empat) tahun dan paling lama 12 (dua belas) tahun dan denda paling sedikit Rp200.000.000,00 (dua ratus juta rupiah) dan paling banyak Rp5.000.000.000,00 (lima miliar rupiah).
