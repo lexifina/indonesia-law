@@ -1,0 +1,4 @@
+# Pasal 11
+(1) Penggunaan Barang Milik Negara sebagai Aset SBSN sebagaimana dimaksud dalam pasal 10 ayat (2) dilakukan Menteri dengan cara menjual atau menyewakan Hak Manfaat atas Barang Milik Negara atau cara lain yang sesuai dengan Akad yang digunakan dalam rangki penerbitan SBSN.
+(2) Aset SBSN sebagaimana dimaksud pada ayat (1) dapar disewa kembali oleh Menteri berdasarkan suatu Akad.
+(3) Dalam hal Barang Milik Negara sebagaimana dimaksud dalam Pasal 10 ayat (1) sedang digunakan oleh instansi Pemerintah dan akan digunakan sebagai Aset SBSN, Menteri terlebih dahulu memberitahukan kepada instansi Pemerintah pengguna Barang Milik Negara. (41 Jangka waktu penyewaan Aset SBSN oleh pemerintah kepada Perusahaan Penerbit SBSN sebagaimana dimaksud pada ayat (1) ditetapkan paling lama 60 (enam puluh) tahun.
