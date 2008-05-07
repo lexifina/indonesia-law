@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Agreement between the Government of the Republic of Indonesia and the Government of the Republic of Finland on the Promotion and the Protection of Investments (Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Republik Finlandia mengenai Peningkatan dan Perlindungan Penanaman Modal) yang telah ditandatangani pada tanggal 12 September 2006 di Helsinki, Finlandia yang naskah aslinya dalam Bahasa Inggris dan terjemahannya dalam Bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
