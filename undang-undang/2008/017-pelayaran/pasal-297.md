@@ -1,0 +1,3 @@
+# Pasal 297
+(1) Setiap orang yang membangun dan mengoperasikan pelabuhan sungai dan danau tanpa izin sebagaimana dimaksud dalam Pasal 98 ayat (1) dipidana dengan pidana penjara paling lama 2 (dua) tahun atau denda paling banyak Rp300.000.000,00 (tiga ratus juta rupiah).
+(2) Setiap orang yang memanfaatkan garis pantai untuk melakukan kegiatan tambat kapal dan bongkar muat barang atau menaikkan dan menurunkan penumpang untuk kepentingan sendiri di luar kegiatan di pelabuhan, terminal khusus dan terminal untuk kepentingan sendiri tanpa izin sebagaimana dimaksud dalam Pasal 339 dipidana dengan pidana penjara paling lama 2 (dua) tahun dan denda paling banyak Rp300.000.000,00 (tiga ratus juta rupiah).

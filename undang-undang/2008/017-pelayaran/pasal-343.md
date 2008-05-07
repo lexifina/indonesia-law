@@ -1,0 +1,2 @@
+# Pasal 343
+Pelabuhan umum, pelabuhan penyeberangan, pelabuhan khusus, dan dermaga untuk kepentingan sendiri, yang telah diselenggarakan berdasarkan Undang-Undang Nomor 21 Tahun 1992 tentang Pelayaran kegiatannya tetap dapat diselenggarakan dengan ketentuan peran, fungsi, jenis, hierarki, dan statusnya wajib disesuaikan dengan Undang-Undang ini paling lama 2 (dua) tahun sejak Undang-Undang ini berlaku.
