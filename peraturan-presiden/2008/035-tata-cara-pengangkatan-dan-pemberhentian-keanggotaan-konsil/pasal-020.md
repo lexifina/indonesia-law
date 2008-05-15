@@ -1,0 +1,3 @@
+# Pasal 20
+(1) Dengan berlakunya Peraturan Presiden ini, masa jabatan Anggota Konsil Kedokteran Indonesia periode 2005-2008 diperpanjang sampai dengan diangkatnya Anggota Konsil Kedokteran Indonesia periode 2008-2013 berdasarkan Peraturan Presiden ini.
+(2) Selama perpanjangan masa jabatan sebagaimana dimaksud pada ayat (1) Konsil Kedokteran Indonesia sudah harus menetapkan dan mengusulkan kepada Menteri, calon Anggota Konsil Kedokteran Indonesia periode 2008-2013 yang berasal dari unsur Tokoh Masyarakat paling lambat 1 (satu) bulan sejak masa perpanjangan jabatan sebagaimana dimaksud pada ayat (1).
