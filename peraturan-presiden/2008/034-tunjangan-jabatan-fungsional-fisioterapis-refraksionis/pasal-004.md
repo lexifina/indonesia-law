@@ -1,0 +1,2 @@
+# Pasal 4
+Pemberian tunjangan Fisioterapis, Refraksionis Optisien, Terapis Wicara, Okupasi Terapis, Ortotis Prostetis, Teknisi Transfusi Darah dan Teknisi Gigi dihentikan apabila Pegawai Negeri Sipil sebagaimana dimaksud dalam Pasal 2, diangkat dalam jabatan struktural atau jabatan fungsional lain atau karena hal lain yang mengakibatkan pemberian tunjangan dihentikan sesuai dengan ketentuan peraturan perundang-undangan.
