@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Agreement between the Republic of Indonesia and Japan for an Economic Partnership (Persetujuan antara Republik Indonesia dan Jepang mengenai Suatu Kemitraan Ekonomi) yang telah ditandatangani pada tanggal 20 Agustus 2007 di Jakarta yang naskah aslinya dalam Bahasa Inggris dan terjemahannya dalam Bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
