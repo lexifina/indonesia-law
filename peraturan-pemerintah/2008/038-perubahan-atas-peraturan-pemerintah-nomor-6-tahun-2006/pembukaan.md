@@ -1,0 +1,8 @@
+# Pembukaan
+Menimbang a. bahwa ketersedraan infra-s' r'uktur yang merupakan kebutrrhan yang rrrendesak untuk mendukung pelaksanaan pembangunan nasional dalam rangka kesejahteraan meningkatkan perekonomlan dan masyarakat, serta untuk meningkatkan daya saing Indonesia dalam perdagangan global;
+b. bahwa untuk mempercepat pembangunan infrastruktur, yang perlu untuk mengambil langkah-larrgkah komprehensif guna menciptakan iklim investast dalarn bidang infrastruktur; dalam c. bahwa penilaian barang milik negara diperlukan rangka mendapatkan nilai wajar yang merupakan unsur penting dalam rangka penyusunan neraca pemerintah. pemanfaatan, dan pemindahtatrganan barang rnilik negara/daerah;
+d. bahwa berdasarkan pertimbargan scbagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu nrenetapkan Peraturan Pemerintah tentang Perubahan Atas f'eraturan Pengelolaan Pemerintah Nomor 6 Tahun 2006 Tentang Barang Milik Negara/ Daerah;
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; tentang 2. Undang-Undang Nomor 1 Tahun 2OO4 Perbcndaharaan Negara (Lembaran Negara Republik Lembaran Indonesia Tahun 2oo4 Nomor 5, Tambahan Negara Rep'-rb)ik irldonesia Noruor a355); Tentang 3. Peraturan Pemerintah Nomor 6 Tahun 2006 Pengelolaan Barang Milik Negara,/Dacrah (Lembaran Negara Tarmbahan Republik Indonesia Tahun 2006 Nomor 20, Lembaran Negara Republik lndonesia Nomor 4609\'
+MEMUTUSKAN fr Ft E 9llr E l''l ffi I{EPUEL IK I\IDONES;IA
+MEMUTUSKAN
+Menetapkan PERATURAN PEMERINTAH TENTANG PERUBAHAN ATAS 2006 PERATURAN PEMERINTAH NOMOR 6 TAHUN NEGARA/ TENTANG PENGELOLAAN BARANG MILIK DAERAH.
