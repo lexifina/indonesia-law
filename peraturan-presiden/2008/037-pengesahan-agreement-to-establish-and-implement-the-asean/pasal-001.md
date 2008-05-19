@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Agreement to Establish and Implement the ASEAN Single Window (Persetujuan untuk Membangun dan Melaksanakan ASEAN Single Window) beserta Protocol to Establish and Implement the ASEAN Single Window (Protokol untuk Membangun dan Melaksanakan ASEAN Single Window) yang naskah aslinya dalam Bahasa Inggris dan terjemahannya dalam Bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
