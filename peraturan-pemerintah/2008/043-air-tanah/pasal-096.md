@@ -1,0 +1,2 @@
+# Pasal 96
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan perundang-undangan di bidang air tanah yang merupakan peraturan pelaksanaan dari Peraturan Pemerintah Nomor 22 Tahun 1982 tentang Tata Pengaturan Air (Lembaran Negara Republik Indonesia Tahun 1982 Nomor 37, Tambahan Lembaran Negara Republik Indonesia Nomor 3225) dinyatakan masih tetap berlaku sepanjang tidak bertentangan atau belum dikeluarkan peraturan pelaksanaan yang baru berdasarkan Peraturan Pemerintah ini.
