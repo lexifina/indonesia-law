@@ -1,0 +1,3 @@
+# Pasal 49
+(1) Masyarakat di luar penyelenggara dan satuan pendidikan yang didirikan masyarakat serta peserta didik atau orang tua/walinya dapat memberikan sumbangan pendidikan secara sukarela dan sama sekali tidak mengikat kepada satuan pendidikan. rl PRE SIDE N RE P JBLIK INLOrllESlP (21 Sumbangan pendidikan sebagaimana dimaksud pada ayat (1) dibukukan dan dipertanggungjawabkan secara transparan kepada pemangku kepentingan satuan pendidikan.
+(3) Penerimaan, penyimpanan, dan penggunaan sumbangan pendidikan sebagaimana dimaksud pada ayat (1) dan ayat (2) diaudit oleh akuntan publik, diumumkan secara transparan di media cetak berskala nasional, dan dilaporkan kepada Menteri apabila jumlahnya lebih besar dari jumlah tertentu yang ditetapkan oleh Menteri.

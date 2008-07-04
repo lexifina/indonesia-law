@@ -1,0 +1,2 @@
+# Pasal 55
+dapat(1) Peserta didik atau orang tua/walinya memberikan sumbangan pendidikan yang sama sekali tidak mengikat kepada satuan pendidikan secara sukarela di luar yang telah diatur dalam Pasal 52 penggunaan (21 Penerimaan, penyimpanan, dan sumbangan pendidikan yang bersumber dari peserta didik atau orang tua/walinya, diaudit oleh akuntan publik, diumumkan secara transparan di media cetak berskala nasional, dan dilaporkan kepada Menteri apabila jumlahnya lebih besar dari jumtah tertentu yang ditetapkan oleh Menteri.

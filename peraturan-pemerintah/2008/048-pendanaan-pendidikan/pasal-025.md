@@ -1,0 +1,2 @@
+# Pasal 25
+(1) Pendanaan biaya personalia kantor penyelenggaraan dAn/atau pengelolaan pendidikan oleh Pemerintah menjadi tanggung jawab Pemerintah dan dialokasikan dalam anggaran Pemerintah. (21 Pendanaan biaya personalia kantor penyelenggaraan dan/atau pengelolaan pendidikan oleh pemerintah daerah menjadi tanggung jawab pemerintah daerah sesuai kewenangannya dan dialokasikan dalam anggaran pemerintah daerah.

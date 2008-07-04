@@ -1,0 +1,6 @@
+# Pasal 18
+(1) Tanggung jawab pemerintah daerah terhadap pendanaan biaya personalia pegawai negeri sipil di sektor pendidikan meliputi:
+a. biaya personalia satuan pendidikan, baik formal maLrpun nonformal, terdiri atas:
+1. gaji
+1. gaji pokok bagi pegawai negeri sipil daerah; bagi 2. tunjangan yang melekat pada gaji pegawai negeri siPil daerah; pejabat struktural 3. tunjangan struktural bagi pada satuan pendidikan bagi pegawai negeri sipil daerah; pelabat 4. tunjangan fungsional bagi fungsional pegawai negeri sipil daerah di luar guru; pegawai 5. tunjangan fungsional bagi guru negeri sipil daerah; dan maslahat 6. konsekuensi anggaran dari tambahan bagi guru pegawai negeri sipil daerah. dan b. biaya personalia penyelenggaraan pengelolaan pendidikan, baik formal maupun nonformal, oleh pemerintah daerah terdiri atas: pegarvai negeri sipil daerah; 1. gaji pokok bagi bagi 2. tunjangan yang melekat pada gaji pegawai negeri sipil daerah; pejabat struktural 3. tunjangan struktural bagi bagi pegawai negeri sipil daerah di luar guru dan dosen; dan pejabat 4. tunjangan fungsional bagi fungsional bagi pegawai negeri sipil daerah di luar guru dan dosen.
+(2) Pendanaan biaya personalia sebagaimana dalam dimaksud pada ayat (1) dialokasikan anggaran pemerintah daerah.
