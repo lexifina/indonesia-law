@@ -1,0 +1,2 @@
+# Pasal 63
+(1) Penerimaan dana pendidikan yang bersumber dari masyarakat oleh satuan pendidikan yang diselenggarakan oleh Pemerintah dikelola sesuai dengan ketentuan peraturan perundang-undangan, (2\ Dana pendidikan pada satuan pendidikan bukan penyelenggara program wajib belajar yang diselenggarakan oleh Pemerintah atau pemerintah daerah yang belum berbadan hukum dikelola dengan menggunakan pola Pengelolaan Keuangan Badan Layanan Umum.
