@@ -1,0 +1,2 @@
+# Pasal 40
+Setiap orang yang menguntungkan diri sendiri atau orang lain dengan mengaku atau memakai nama Usaha Mikro, Kecil, dan Menengah sehingga mendapatkan kemudahan untuk memperoleh dana, tempat usaha, bidang dan kegiatan usaha, atau pengadaan barang dan jasa untuk pemerintah yang diperuntukkan bagi Usaha Mikro, Kecil, dan Menengah dipidana dengan pidana penjara paling lama 5 (lima) tahun dan pidana denda paling banyak Rp10.000.000.000,00 (sepuluh milyar rupiah).
