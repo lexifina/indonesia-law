@@ -1,0 +1,2 @@
+# Pasal 46
+Pasal 46 Satuan pendidikan pelaksana program wajib belajar yang diselenggarakan masyarakat, yang tidak dikembangkan menjadi bertaraf internasional atau berbasis keunggulan lokal, wajib menerima bantuan biaya nonpersonalia dari Pemerintah dan/atau pemerintah daerah. BAB IV TANGGUNG JAWAB PENDANAAN PENDIDIKAN OLEH MASYARAKAT DI LUAR PENYELENGGARA DAN SATUAN PENDIDIKAN YANG DIDIRIKAN MASYARAKAT
