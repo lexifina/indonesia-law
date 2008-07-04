@@ -1,0 +1,5 @@
+# Penutup
+Ditetapkan di Jakarta
+Pada tanggal 4 Juli 2008
+PRESIDEN REPUBLIK INDONESIA,
+DR. H. SUSILO BAMBANG YUDHOYONO
