@@ -1,0 +1,2 @@
+# Pasal 42
+(1) Untuk kepentingan penyidikan pidana perpajakan, pimpinan Bank Indonesia atas permintaan Menteri Keuangan berwenang mengeluarkan perintah tertulis kepada Bank agar memberikan keterangan dan memperlihatkan bukti tertulis serta surat mengenai keadaan keuangan Nasabah Penyimpan atau Nasabah Investor tertentu kepada pejabat pajak. (21 Perintah tertulis sebagaimana dimaksud pada ayat (1) harus menyebutkan nama pejabat pajak, nama nasabah wajib pajak, dan kasus yang dikehendaki keterangannya.

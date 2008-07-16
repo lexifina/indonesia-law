@@ -1,0 +1,2 @@
+# Pasal 23
+(1) Bank Syariah dan/atau UUS harus mempunyai keyakinan atas kemauan dan kemampuan calon Nasabah penerima Fasilitas untuk melunasi seluruh kewajiban pada waktunya, sebelum Bank Syariah dan/atau UUS menyalurkan dana kepada Nasabah Penerima Fasilitas. (2). Untuk memperoleh keyakinan sebagaimana dimaksud pada ayat (1), Bank Syariah dan/atau UUS wajib melakukan penilaian yang saksama terhadap watak, kemampuan, modal, Agunan, dan prospek usaha dari calon Nasabah Penerima Fasilitas. Bagian..

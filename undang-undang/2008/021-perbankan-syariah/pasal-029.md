@@ -1,0 +1,2 @@
+# Pasal 29
+(1) Dalam jajaran direksi Bank Syariah sebagaimana dimaksud dalam Pasal 28 wajib terdapat 1 (satu) orang direktur yang bertugas untuk memastikan kepatuhan Bank Syariah terhadap pelaksanaan ketentuan Bank Indcnesia dan peraturan pemndang-undangan lainnya. (21 Ketentuan lebih lanjut mengenai tugas untuk memastikan kepatuhan Bank syariah terhadap pelaksanaan ketentuan Bank Indonesia dan peraturan penrndang-undangan lainnya sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Bank Indonesia.
