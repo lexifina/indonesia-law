@@ -1,0 +1,2 @@
+# Pasal 68
+(1) Dalam hal Bank Umum Konvensional memiliki UUS yang nilai asetnya telah mencapai palirig sedikit 50% (lima puluh persen) dari total nilai aset bank,induknya atau 15 (iima belas) tahun sejak berlakunya Undang-Undang ini, maka Bank Umum Konvensional dimaksud wajib melakukan Pemisahan UUS tersebut menjadi Bank Umum Syariah. (21 Ketentuan lebih lanjut mengenai Pemisahan dan sanksi bagi Bank Umum Konvensional yang tidak melakukan Pemisahan sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Bank Indonesia.

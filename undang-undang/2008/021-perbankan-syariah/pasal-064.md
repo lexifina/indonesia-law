@@ -1,0 +1,2 @@
+# Pasal 64
+Pihak Terafiliasi yang dengan sengaja tidak melaksanakan langkah-langkah yang diperlukan unhrk memastikan ketaatan Bank Syariah atau Bank Umum Konvensional yang memiliki UUS terhadap ketentuan dalam Undang-Undang ini dipidana dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 8 (delapan) tahun dan pidana denda paling sedikit Rp5.000.000.000,00 (lima miliar rupiah) dan paling banyak Rp100.000.000.000,00 (seratus miliar n.piah).

@@ -1,0 +1,2 @@
+# Pasal 69
+Pada saat Undang-Undang ini mulai berlaku, segala ketentuan mengenai Perbankan Syariah yang diatur dalam Undang-Undang Nomor 7 Tahun L992 tentang Perbankan (Lembaran Negara Republik Indonesia Tahun 1992 Nomor 31, Tambahan Lembaran Negara Republik Indonesia Nomor 3472) sebagaimana telah diubah dengan Undang-Undang Nomor 10 Tahun 1998 (Lembaran Negara Republik Indonesia Tahun 1998 Nomor 182, Tambahan Lembaran Negara Republik Indonesia Nomor 3790) beserta peraturan pelaksanaannya dinyatakan tetap berlaku sepanjang tidak bertentangan dengan Undang-Undang ini.

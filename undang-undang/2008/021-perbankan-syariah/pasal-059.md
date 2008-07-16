@@ -1,0 +1,3 @@
+# Pasal 59
+(1) Setiap orang yang melakukan kegiatan usaha Bank Syariah, UUS, atau kegiatan penghimpunan dana dalam bentuk simpanan atau Investasi berdasarkan prinsip Syariah tanpa izin usaha dari Bank Indonesia sebagaimana dimaksud dalam Pasal 5 ayat (1) dan Pasal 22 dipidana dengan pidana ggnjara paling singkat S (lima) tahun dan paling lama tS -paling (lima belas) tahun dan pidana denda sedikit Rp10.000.000.000,00 (sepuluh miliar rupiah) dan paling banyak Rp200.000.000.000,00 (dua ratus miliar rupiahi.
+(2) D_alam hal kegiatan sebagaimana dimaksud pada ayat (1) dilakukan oleh badan hukum, penuntutan teihadap badan hukum dimaksud ditakukan terhadap mereka yang memberi perintah untuk melakukan perbuatan itu dan/atau yang bertindak sebagai pemimpin dalam perbuatan itu.

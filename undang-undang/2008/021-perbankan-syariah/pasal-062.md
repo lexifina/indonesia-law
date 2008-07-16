@@ -1,0 +1,5 @@
+# Pasal 62
+(1) Anggota dewan komisaris, direksi, atau pegawai Bank Syariah atau Bank Umum Konvensional yang memiliki UUS yang dengan sengaja:
+a. tidak menyampaikan laporan keuangan sebagaimana dimaksud dalam Pasal 35 ayat (2); dan/atau b, tidak memberikan keterangan atau tidak melaksanakan perintah yang wajib dipenuhi sebagaimana dimaksud dalam Pasal 52 dipidana dengan pidana penjara paling singkat 2 (dua) tahun dan paling lama 10 (sepuluh) tahun dan pidana denda paling sedikit Rp5.000.000.000,00 (lima miliar rupiah) dan paling banyak Rp 1 00.000.000.000,00 (seratus miliar rrpiah). (21 Anggota dewan komisaris, direksi, atau pegawai Bank Syariah atau Bank Umum Konvensional yang memiliki UUS yang lalai:
+a. tidak menyampaikan laporan keuangan sebagaimana dimaksud dalam Pasal 35 ayat (2); dan/atau
+b. tidak memberikan keterangan atau tidak melaksanakan perintah yang wajib dipenuhi sebagaimana dimaksud dalam Pasal 52 dipidana dengan pidana kurungan paling singkat 1 (satu) tahun dan paling lama 2 (dua) tahun dan pidana denda paling sedikit Rp1.000.000.000,00 (satu miliar rupiah) dan paling banyak Rp2.000.000.000,00 (dua miliar rupiah).
