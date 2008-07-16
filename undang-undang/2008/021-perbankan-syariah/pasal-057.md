@@ -1,0 +1,2 @@
+# Pasal 57
+(1) Bank Indonesia mengenakan sanksi administratif kepada Bank Syariah atau UUS, anggota dewan komisaris, anggota Dewan Pengawas Syariah, direksi, dan/atau pegawai Bank Syariah atau Bank umum Konvensional yang memiliki uus yang melanggar Pasal 41 dan Pasal 44. (21 Pengenaan sanksi administratif sebagaimana dimaksud pada ayat (1) tidak mengurangi ketentuan pidana sebagai akibat dari pelanggaran kerahasiaan bank.

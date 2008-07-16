@@ -1,0 +1,2 @@
+# Pasal 56
+Bank Indonesia menetapkan sanksi administratif kepada Bank Syariah atau UUS, anggota dewan komisaris, anggota Dewan Pengawas Syariah, direksi, dan/atau pegawai Bank Syariah atau Bank Umum Konvensional yang memiliki UUS, yang menghalangi dan/atau tidak melaksanakan Prinsip Syariah dalam menjalankan usaha atau tugasnya atau tidak memenuhi kewajibannya sebagaimana ditentukan dalam undang-Undang ini.

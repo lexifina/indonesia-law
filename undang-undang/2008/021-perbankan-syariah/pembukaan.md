@@ -1,0 +1,11 @@
+# Pembukaan
+Menimbang: a. batrwa sejalan dengan hrjuan pembangunan nasional Indonesia unhrk mencapai terciptanya masyarakat adil dan mal<rnur berdasarkan demokrasi ekonomi, dikembangkan sistem ekonomi yang berlandaskan pada nilai keadilan, kbbersarnaan, pemerataan, dan kemanfaatan yang sesuai dengan prinsip syariah;
+b. bahwa kebuhrhan masyarakat Indonesia akan jasa-jasa perbankan syariah semakin meningkat;
+c. batrwa perbankair syariah memiliki kekhususan dibandingkan dengan perbankan konvensional;
+d. bahwa pengahrran mengenai perbankan syariah di dalarn Undang-Undang Nomor 7 Tahun L992 tentang Perbankan sebagaimana telatr diubatr dengan Undang-Undang Nomor 10 Tahun 1998 belum spesifik sehingga perlu diatur secara khusus dalam suatu undang-undang tersendiri; e, batrwa berdasarkan pertimbangan sebagaimana dimaksud perlu dalam huruf a, hunrf b, huruf c, dan huruf d membentuk Undang-Undang tentang Perbankan Syariah;
+Mengingat: 1. Pasal 20 dan Pasal 33 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+z. Undang-Undang Nomor 7 Tahun L992 tentang Perbankan (Lembaran Negara Republik Indonesia Tahun 1992 Nomor 31, Tambahan Lcmbaran Negara Republik Indonesia Nomor 3472) sebagaimana telah diubah dengan Undang-Undarig Nomor 10 Tahun 1998 (lcmbaran Negara Republik Indonesia Tahun 199E Nomor L82, Tambahan Lembaran Negara Republik Indonesia Nomor 3790);
+3. Undang-Undang Nomor 23 Tahun L999 tentang Bank Indonesia (Lembaran Negara Republik Indonesia Tahun lggg Nomor 66, Tambahan Lembaran Negara Republik Indonesia Nomor 3843) sebagaimana telah diubah dengan Undang-Undang Nomor 3 Tahun 2OO4 (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor 7, Tambahan Lembaran Negara Republik Indonesia Nomor a3571;
+4. Undang-Undang Nomor 24 Tahun 2OO4 tentang Lembaga Penjamin Simpanan (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor 96, Tambahan Lembaran Negara Republik Indonesia Nomor aa2Q;
+5. Undang-Undang Nomor 40 Tahun 2OOT tentang Perseroan Terbatas (Lembaran Negara Republik Indonesia Tahun 2OOT Nomor 106, Tambahan Lembaran Negara Republik lndonesia Nomor a7561;
+Dengan Persetujuan Bersama DEWAN PERWAKILAN RAI(YAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA MEMUTUSI(AN:: UNDANG-UNDANG TENTANG PERBANKAN SYARIAH^enetapkan
