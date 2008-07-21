@@ -1,0 +1,3 @@
+# Pasal 6
+(1) Dengan terbentuknya Kabupaten Lombok Utara sebagaimana dimaksud dalam Pasal 2, pemerintah Kabupaten Lombok utara menetapkan Rencana Tata Ruang wilayah Kabupaten sesuai dengan peraturan penrndang-undangan, dalam waktu paling lama 3 (tiga) tahun sejak terbentukny. k"brpaten ini.
+(2) Penetapan Rencana Tata Ruang wilayah Kabupaten Lombok Ytuu sebagaimana dimaksud pada ayat (1) dilakukan sesuai dengan Rencana Tata Ruang wilayah Nasional dan Rencana Nusa Tenggara Barat serta T3t" lr*g wilayah provinsi dilakukan dengan memperhatikan rencana 6t^.,r.rrg wilayah kabupaten/ kota di sekitarnya.
