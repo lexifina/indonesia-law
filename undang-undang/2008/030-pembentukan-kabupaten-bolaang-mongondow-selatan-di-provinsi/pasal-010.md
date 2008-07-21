@@ -1,0 +1,7 @@
+# Pasal 10
+(1) untuk memimpin penyelenggaraan pemerintahan di Kabupaten Bolaang Mongondow selaian, dipilih dan disahkan seorang bupati dan wakil bupati...rli dengan peraturan perundang-undangan paring lrama 2 (dua) taliun sejak terbentuknya Kabupaten eoiaanit tongondow Selatan.
+(2) Sebelum bupati dan wakil bupati definitif sebagaimana dimaksud pada. ayat (1) terp,ih, pertama kalinya penjabat bupati sebagaimana dimaksud""i"t dalam pasar g diangkat dari pega*"i negeri sipil a;;;"" masa jabatan paling paling lama 1 (satu) tahun dan dilantik oleh Menteri Dalam Negeri atas nama presiden berd.asarkan usulan gubernur.
+(3) Pegawai negeri sipil sebagaimana dimaksud pada ayat (2) adalah pegawai yang memiliki kemampuan dan p"rrgil"*r., jabatan dalam bidang pemerintahan serta memenuhi persyaratan untuk menduduki jabatan itu sesuai dengan peraturan perundang_undangan.
+(4) Menteri Dalam Negeri dapat menunjuk Gubernur Sulawesi Utara untuk melantik penjabat Bupati Bolaang Mongondow Selatan.
+(5) Apabila dalam waktu 1 (satu) tahun sebagaimana dimaksud q.q. avat (2) terpilih dan betuir ditantik bupati P.1ry definitif, Menteri Dalam Negeri dapat mengangkat kemtali penjabat bupati untuk t (sail) kali'masa jaiatan berikutnya paling lama. I (satu) tahun atau *.rrgg"rrtinya dengin penjabat lain sesuai dengan peraturan perundang-undangan.
+(6) Gubernur melakukan pembinaan, pengawasan, evaruasi, dan fasilitasi terhadap kinerja penja6at bupati dalam melaksanakan tugas p.-eiirrtahan, dan pemilihan bupati/wakil bupati.
