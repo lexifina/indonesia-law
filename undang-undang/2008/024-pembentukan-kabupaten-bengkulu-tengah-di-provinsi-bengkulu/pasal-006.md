@@ -1,0 +1,3 @@
+# Pasal 6
+(1) Dengan terbentuknya Kabupaten Bengkulu Tengah sebagaimana dimaksud dalam Pasal 2, Pemerintah Kabupaten Bengkulu Tengalr menetapkan Rencana Tata Ruang wilayah Kabupaten sesuai dengan peraturan perundang-undangan, dalam waktu paling lama 3 (tiga) tahun sejak terbentulinya kabupaten ini.
+(2) Penetapan Rencana Tata Ruang wilayah Kabupaten Bengkulu Tengah sebagaimana dimaksud pada ayat (1) dilakukan sesuai dengan Rencana Tata Ruang wilayah Nasional dan Rencana Tata Ruang wilayah provinsi Bengkulu serta dilakukan dengan memperhatikan renczula tata ruang wilayah kabupaten/ kota di sekitarnya.
