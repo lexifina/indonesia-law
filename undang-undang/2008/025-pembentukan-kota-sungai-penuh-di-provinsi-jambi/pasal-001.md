@@ -1,0 +1,6 @@
+# Pasal 1
+Dalam Undang-Undang ini yang dimaksud dengan:
+1. Pemerintah pusat, selanjutnya disebut Pemerintah, adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan negara Republik Indonesia sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
+2. Daerah otonom, selanjutnya disebut daerah, adalah kesatuan masyarakat hukum yang mempunyai batas-batas wilayah yang berwenang mengatur dan mengurus urusan pemerintahan dan kepentingan masyarakat setempat menurut prakarsa sendiri berdasarkan aspirasi masyarakat dalam sistem Negara Kesatuan Republik Indonesia.
+3. Provinsi Jambi adalah provinsi sebagaimana dimaksud dalam Undang-Undang Nomor 61 Tahun 1958 tentang Penetapan Undang-Undang Darurat Nomor 19 Tahun 1957 tentang Pembentukan Daerah Tingkat I Sumatera Barat, Jambi dan Riau (Lembaran Negara Republik Indonesia Tahun 1957 Nomor 75) Sebagai Undang-Undang (Lembaran Negara Republik Indonesia Tahun 1958 Nomor 112, Tambahan Lembaran Negara Nomor 1646).
+4. Kabupaten Kerinci adalah kabupaten sebagaimana dimaksud dalam Undang-Undang Nomor 12 Tahun 1956 tentang Pembentukan Daerah Otonom Kabupaten Dalam Lingkungan Daerah Propinsi Sumatera Tengah (Lembaran Negara Republik Indonesia Tahun 1956 Nomor 25) yang merupakan kabupaten asal Kota Sungai Penuh.
