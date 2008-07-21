@@ -1,0 +1,3 @@
+# Pasal 6
+(1) Dengan terbentuknya Kabupaten Bolaang Mongondow Timur sebagaima'a dimaksud dalam pasar 2, pemerintah Kabupaten Bolaa,g Mongondow Timur menetapkan Rencana Tata Ruang wilayah Kabupaten sesuai denga' peraturan perundang-undangan, daram waktu paring lama 3 (tiga) tatrun sejak terbentuknya kabupaten ini.
+(2) Penetapan Rencana Tata Ruang wilayah Kabupaten Bolaang Mongondow Timur sebagaimana dimaksud pada ayat (1) dilakukan sesuai dengan Rencana Tata Ruang wilayah Nasional dan Rencana Tata Ruang wilayah provinsi sulawesi Utara serta dilak*ka' denga, memperhatikan rencana tata ruang wilayah kabupaten/ kota di sekitarnya.
