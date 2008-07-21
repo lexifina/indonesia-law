@@ -1,0 +1,3 @@
+# Pasal 6
+(1) Dengan terbentuknya Kabupaten La.buhanbatu selatan sebagaimana dimaksud dalam pasal 2, pemerintah K"b"p;a;; Labuhanbatu Selatan menetapkan Rencana Tata Ruano Wilayatr Kabupaten sesuai p"r"tur.r,;;;il;: undangan, dfl1p waktu paling-dingan..:Jf. -lama' 3 (tiga) t,jn"" terbentuknya kabupaten ini.
+(2) Penetapan Rencana Tata Ruang wilayah Kabupaten Labuhanbatu selatan sebagaimana dimaksud pada ayat (1) dilakukan sesuai dengan Rencana Tata Ruang wiiayah Nasional dan Rencana Tata Ruang wilayah provinsi sumatera Utara serta dilakukan dengan memperhatjkan rencana tata ruang wilayah kabupaten/ kota di sekitarnya.
