@@ -1,0 +1,8 @@
+# Pasal I
+Beberapa ketentuan dalam undang-undang Nomor 53 Tahun 1999 tentang Pembentukan Kabupaten peiilawan, Kabupaten Rokan Hulu, Kabupaten Rokan Hilir, Kabupaten siak, Kabupaten. Kabupaten Karimun, J(abupaten Natuna, Kabupaten Kuantan 'NLg... singingi, dan Kota- Batam (Lembara" Tahun rggg Nomor 181, Tambahan Lembaran Negara No*o, 3go2r yang telah beberapa kali diubah dengan Unding_Undang:
+a. Nomor 13 Tahun 2o0o tentang perubahan atas undang- Nomor s3 Tahun tdgg tentang pembentukan !{ndang Kabupaten Pelalawan, Kabupaten Rokan Hulu, Kabupaten Rokan Hilir, Kabupaten siak, Kabupaten Karimun, Kabupaten Natuna, Kabupaten Kuantan Singingi, dan Kota Batam (Lembaran Negara Tahun 2ooo Nomoi g0-, Tambahan Lembaran Negara Nomor 396g);
+b. Nomor 1l rahun 2oo3 tentang perubahan atas Undang- Undang Nomor s3 Tahun tggg tentang pembentukan Kabupaten Pelalawan, Kabupaten Rokan Hulu, Kabupaten Rokan Hilir, Kabupaten siak, Kabupaten Karimun, Kabupaten Natuna, Kabupaten Kuantan singingi, dan Kota Batam (Lembaran Negara Tahun 2oo3 Nomor 31, Tambahan Lembaran Negara Nomor a27al; diubah sebagai berikut: 1' Ketentuan Pasal ayat (3) diubah, sehingga pasal 16.16 berbunyi sebagai berikut: Pasal 16
+(1) Ibu Kota Kabupaten pelalawan berkedudukan di Pangkalan Kerinci. pasir (21 Ibu Kota Kabupaten Rokan Hulu berkedudukan di Pengaraian.
+(3) Ibu Kota Kabupaten Rokan Hilir yang semula berkedudukan di Ujung Tanjung dipindah ke Bagansiapiapi.
+(4) Ibu Kota Kabupaten siak berkedudukan di Siak Sri Indrapura. berkedudukan di Tanjung (s) Pl 5:J".Kabupaten Karimun Balai Karimun.
+(6) Ibu Kota Kabupaten Natuna berkedudukan di Ranai. berkedudukan di (71 Py 5qt. Kabupaten Kuantan singingi Teluk Kuantan. 2 Ketentuan Pasal 27, dihapus.
