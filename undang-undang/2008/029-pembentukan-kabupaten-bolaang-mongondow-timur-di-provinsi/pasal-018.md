@@ -1,0 +1,3 @@
+# Pasal 18
+(1) untuk mengefektifkan penyelenggaraan pemerintahan daerah, Pemerintah dan pemerintah provinsi sulawesi Utara melakukan pembinaan dan fasilitasi secara khusus terhadap Kabupaten Bolaang Mongondow Timur dalam waktu 3 (tiga) tahun sejak diresmikan. (21 Setelah 3 (tiga) tahun sejak diresmikan, pemerintah bersama Gubernur sulawesi Utara melakukan evaluasi terhadap penyelenggaraan pemerintahan Kabupaten Boraang Mongondow Timur.
+(3) Hasil evaluasi sebagaimana dimaksud pada ayat (2) dijadikan acuan kebijakan lebih lanjut oleh pemerintah dan Gubernur sulawesi utara sesuai dengan peraturan perundang-undangan.
