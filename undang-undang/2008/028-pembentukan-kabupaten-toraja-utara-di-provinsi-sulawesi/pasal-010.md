@@ -1,0 +1,7 @@
+# Pasal 10
+(1) Untuk memimpin penyerenggaraan pemerintahan di Kabupaten Toraja utara, dipilih dan disahkan seorang bupati dan wakil bupati sesuai dengan peraturan perundang-undangan paling lama 2 (dua) tahun sejak terbentuknya Kabupaten Toraja Utara.
+(2) sebelum bupati dan wakil bupati definitif sebagaimana dimaksud pada ayat (1) terp,ih, untuk pertama kalinya Penjabat Bupati sebagaimana dimaksud dalam pasar g diangkat dari pegawai negeri sipil dengan masa jabatan paling lama 1 (satu) tahun dan dilantik oreh Menteri Dalam Negeri atas nama presiden berdasarkan usulan gubernur.
+(3) Pegawai negeri sipil sebagaimana dimaksud pada ayat (2) adalah pegawai yang memiliki kemampuan dan pengalaman jabatan dalam bidang pemerintahan serta memenuhi persyaratan untuk menduduki jabatan itu sesuai dengan peraturan perundang_undangan.
+(4) Menteri Dalam Negeri dapat menunjuk Gubernur Surawesi selatan untuk merantik penjabat Bupati Toraja utara.
+(5) Apabila dalam waktu I (satu) tahun sebagaimana dimaksud pada ayat (2) berum terpilih dan belum dilantik bupati definitif, Menteri Daram Negeri dapat mengangkat kembali penjabat bupati untuk 1 (satu) kali masa jabatan berikutnya paling lama 1 (satu) tahun atau menggantinya dengan penjabat lain sesuai dengan peraturan perundang-undangan.
+(6) Gubernur melakukan pembinaan, pengawasan, fasilitasi terhadap kinerja pen3auat evaluasi, dan bupati daram melaksanakan tugas pemerintahan, dan pemilihan bupati/wakil bupati.

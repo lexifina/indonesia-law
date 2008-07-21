@@ -1,0 +1,10 @@
+# Pasal 14
+(1) Bupati Tana Toraja bersama penjabat Bupati Toraja utara menginventarisasi, mengatur, dan melaksanakan pemindahan personel, penyerahan aset, serta dokumen kepada Pemerintah Kabupaten Toraja Utara.
+(2) Pemindahan personel sebagaimana dimaksud pada ayat (l) dilakukan paling lambat 6 (enam) bulan sejak pelantikan penjabat bupati.
+(3) Penyerahan aset dan dokumen sebagaimana dimaksud pada ayat (1) dilakukan paling lambat 3 (tiga) tahun sejak pelantikan penjabat bupati. (41 Personel sebagaimana dimaksud pada ayat (1) dan ayat (2) meliputi pegawai negeri sipil yang karena tugas dan kemampuannya diperlukan oleh Kabupaten Toraja Utara.
+(5) Pemindahan personer serta penyerahan aset dan dokumen kepada Kabupaten Toraja utara difasilitasi dan dikoordinasikan oleh Gubernur sulawesi selatan. {6) Gaji dan tunjangan pegawai negeri sipil sebagaimana dimaksud pada ayat (41 serama berum ditetapkannya Anggaran Pendapatan dan Belanja Daerah Kabupaten Toraja utara dibebankan pada anggaran pendapatan dan belanja dari asal satuan kerja personer yang bersangkutan sesuai dengan peraturan perundang_undangan.
+(7) Aset dan dokumen sebagaimana dimaksud pada ayat (1) dan ayat (3) meliputi:
+a. barang milik/dikuasai yang bergerak dan tidak bergerak dan/atau dimanfaatkan oleh pemerintah Kabupaten Toraja Utara yang berada dalam wilayah Kabupaten Toraja Utara; b' Badan Usaha Milik Daerah (BUMD) Kabupaten Tana Toraja yang kedudukan, kegiatan, dan lokasinya berada di Kabupaten Toraja Utara; c' utang piutang Kabupaten Tana Toraja yang kegunaannya untuk Kabupaten Toraja Utara; dan
+d. dokumen dan arsip yang karena sifatnya diperlukan oreh Kabupaten Toraja Utara.
+(8) Apabila penyerahan dan pemindahan aset serta dokumen sebagaimana dimaksud pada ayat (Tl tidak dilaksanakan oleh Bupati Tana Toraja, Gubernur sulawesi Selatan selaku wakir Pemerintah waj ib menyelesaikannya.
+(9) Pelaksanaan pemindahan personel serta penyerahan aset dan dokumen sebagaimana dimaksud pada ayat (1) dilaporkan oleh Gubernur sulawesi selatan kepada Menteri Dalam Negeri.
