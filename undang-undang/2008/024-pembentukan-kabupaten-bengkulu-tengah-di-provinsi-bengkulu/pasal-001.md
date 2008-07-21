@@ -1,0 +1,6 @@
+# Pasal 1
+Dalam Undang-Undang ini yang dimaksud dengan:
+1. Pemerintah pusat, selanjutnya disebut pemerintah, adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan negara Repubrik Indonesia iebagaimana dimaksud dalam Undang-Undang Dasar Negara iepubrik Indonesia Tahun 194S.
+2. Daerah otonom, selanjutnya disebut daerah, adalah kesatuan masyarakat hukum yang mempunyai batas-batas wilayah yang berwenang mengatur dan mengurLls urusan pemerintahan dan kepentingan masyaraklt setempat menurut prakarsa sendiri berdasarkan aspirasi masyarakat dalam sistem Negara Kesatuan Republik Indonesia.
+3. Provinsi Bengkulu adarah provinsi sebagaimana dimaksud dalam undang-undang Nomor g rahun 196l tentang Pembentukan provinsi Bengkulu (Lembaran Negarf Republik Indonesia Tahun Lg6T Nomor 19, Tambihan Lembaran Negara Nomor 2g2g),
+4. Kabupaten Bengkulu Utara adalah kabupaten sebagaimana dimaksud dalam undang-undang Darurat Nomor 4 Tahun 1956 tentang pembentu-kan Daerah otonom Kabupaten-Kabupaten Dalam Lingkungan Daerah provinsi sumatera selatan (Lembaran Nelara Republik Indonesia Tahun 1956 Nomor 5s, Tambahan Lembaran N"g^ru, Republik Indonesia Nomor 109 r) yang merupakan kabupaten asal Kabupaten Bengkulu tenjJ.
