@@ -1,0 +1,8 @@
+# Pasal 16
+(1) Pemerintah Kabupaten Natuna sesuai kesanggupannya memberikan hibah berupa uang untuk menunjarr!"r.Lgi.t"" oenyelenggaraan pemerintahan Kabupaten K.prlru"r, Anambas sebesar Rps.000.ooo.0oo,oo (lima miliar rupiah) dalam jangka waktu 3 (tiga) tahun.
+(2) Pemerintah provinsi Kepulauan Riau memberikan bantuan dana untuk menunjang kegiatan penyelenggaraan __ pemerintahan Kabupaten Kepuliuan enambas i-.b"... RpS.000.000.000,00 (lima miliai rupiah) setiap tahun selama 3 (tiga) tahun berturut-turut.
+(3) Pemberian hibah sebagaimana dimaksud pada ayat (1) dan pemberian bantuan dana ^ dimaksud 'p"J" -sebagaim"rr.. Kepurauan Anambas.illtl?Llimulai sejak pelantikan Fenjabat Bupati (a) Apabila
+(4) Apabila Kabupaten Natuna tidak memenuhi kesanggupannya memberikan hibah sesuai dengan ketentuan sebagaimana dimaksud pada ayat (1), pemeriniah mengurangi penerimaan dana alokasi umum Kabupaten Natuna untuk diberikan kepada pemerintah Kabupaten Kepulauan Anambas.
+(5) Apabila Provinsi Kepulauan Riau tidak memenuhi kesanggupannya memberikan bantuan dana sesuai dengan ketentuan sebagaimana dimaksud pada ayat (21, pemerinlah provinsi mengurangi penerimaan dana alokasi umum Kepulauan Riau untuk diberikan kepada pemerintah Kabupaten Kepulauan Anambas.
+(6) Penjabat Bupati Kepulauan Anambas menyampaikan laporan realisasi penggunaan hibah sebagaimana dimaksud pada ayat (1) kepada Bupati Natuna.
+(7) Penjabat Bupati Kepulauan Anambas menyampaikan laporan pertanggungjawaban rearisasi penggunaan dana hibah dan dana bantuan sebagaimana dliaksud paaa ayat (1) dan ayat (2) kepada Gubernur Kepulauan Riau.

@@ -1,0 +1,7 @@
+# Pasal 10
+(1) untuk memimpin penyelenggaraan pemerintahan di Kabupaten Kepulauan err"*6i", Jip,ii dan disahkan seorang bupati dan wak, bupati-;;;;engan peraturan perundang-undangan paring lama c -ra"o tahun sejak terbentuknya Kabupaten Kepulauan Anambas.
+(2) sebelum bupati dan wakil bupati definitif-pertamasebagaimana dimaksud pada. ayat (1) terpilih,,.rtrt kalinya penjabat bupati sebagaimana dimaksud dalam pasar g diangkat dari negeri.ipii;."g"" masa jabatan,pegl*"i- paling lama 1 (satu) tahun?an diiantik ti.r, Menteri Dalam Negeri atas nama presiden berdasarkan,rri.r, gubernur.
+(3) Pegawai negeri sipil sebagaimana dimaksud pada ayat (2) adalah pegawai yang -..r,liki t.r"*p";;;"" pengalaman jabatan dalam- bilang pemerintahan serta memenuhi persyaratan untuk menduduki jabatan it" sesuai dengan peraturan perundang_undangan.
+(4) Menteri Dalam.Neg.eri dapat menunjuk Gubernur Kepurauan Riau untuk melantik penjabat Bupati Kepulauan Anambas.
+(5) Apabila daram waktu 1 (satu)_ tahun sebagaimana pada avat (2.) dimaksud p.1"y terpilih dan bJ;il' d,antik bupati definitil Menteri Dal.am rri.ge.i dapat kembali -.rrg..rgkat penjabat bupati untuk t 1sa[u[ r.^ri-r.#].f.,.r, berikutnya paling lama. 1 (satu) tahun atau *.rigg.rtinya dengan sesuai dengan peratriran perundang- ffi:fl#,.,. 't't
+(6) Gubernur melakukan pembinaan, pengawasan, dan fasilitasi terhadap evaluasi, ti.r.rj. - daram penjabat--a..,bupati melaksanakan tugas p._"iintafranr- - pemilihan bupati/wakil bupati]
