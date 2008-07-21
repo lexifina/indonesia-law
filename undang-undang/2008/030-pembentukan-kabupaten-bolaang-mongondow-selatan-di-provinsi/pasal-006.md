@@ -1,0 +1,3 @@
+# Pasal 6
+(1) Dengan terbentuknya {abupaten E}olaang Mongondow selatan sebagaimana dimaksud daram pasal 2, p;;;;ntah Kabupaten Bolaang.. Bolaang Mongondow selatan menetapka' Rencana Tata Ruang wilayatr Kabupaten sesuai dengan peraturan penrndang-undangan, dalam waktu paling larna 3 (tiga) tahun sejak terbentuknya kabupaten ini.
+(2) Penetapan Rencana Tata Ruang wilayah Kabupaten Bolaang Mongondow selatan sebagaimana dimaksud pada ayat (li dilakukan sesuai dengan Rencana Tata Ruang witayarr Nasional dan Rencana Tata Ruang wilayah provinsi sulawesi utara serta dilakukan dengan mEmperhatikan rencana tata ruang wilayah kabupaten/kota di sekita.rnya.
