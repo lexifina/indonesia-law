@@ -1,0 +1,2 @@
+# Pasal 1
+Peraturan Pemerintah pengganti Undang-Undang Nomor 1 Tahun 2008 tentang perubahan Atas undan[-undan[ provins-i Nomor 21 Tahun 2001 tentang otonomi Khusus Bagi Papua (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 57, Tambahan Lembaran Negara Republik Indonesia Nomor 48421 ditetapkan menjadi Undang-Undang dan melampirkannya sebagai bagian yang tidak terpisahkan dari Undang-Undang ini.
