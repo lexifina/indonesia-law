@@ -1,0 +1,2 @@
+# Pasal 2
+Hak Keuangan/Administratif bagi mantan Ketua, wakil Ketua, dan Anggota Dewan perwakilan Daerah beserta Janda/ Dudanya adalah sama dengan Hak Keuangan/Administratif mantan Ketua, wakil Ketua, dan Anggota Dewan perwakilan Ralryat beserta Janda/Dudanya sebagaimana diatur dalam undang-undang Nomor 12 Tahun 19go tentang Hak Keuangan/Administratif pimpinan dan Anggota Lembaga Tertinggi/Tinggi Negara serta Bekas pimpinan Lembaga Tertinggi/Tinggi Negara dan Bekas Anggota Lembaga Tinggi Negara.
