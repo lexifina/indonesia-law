@@ -1,0 +1,5 @@
+# Pasal 4
+Pasal 4
+(1) Hak Keuangan/Administratif Ketua, Wakil Ketua, dan Anggota Dewan Perwakilan Daerah, serta mantan Ketua, wakil Ketua, dan Anggota Dewan perwakilan Daerah sebagaimana dimaksud dalam pasal 1, pasal 2, d.an pasal 3 diberikan sejak yang bersangkutan dilantik atau ditetapkan sebagai Ketua, Wakil Ketua, dan Anggota Dewan Perwakilan Daerah.
+(2) Hak Keuangan/Administratif bagi Ketua, wakil Ketua, dan Anggota Dewan Perwakilan Daerah yang dilantik seberum Peraturan Pemerintah ini ditetapkan, diberikan sejak yang bersangkutan dilantik atau ditetapkan sebagai Ketua, wakil Ketua, dan Anggota Dewan Perwakilan Daerah. perwakilan(3) Bagi Ketua, Wakil Ketua, dan Anggota Dewan Daerah yang berhenti/diberhentikan dengan hormat sebelum Peraturan Pemerintah ini ditetapkan, diberikan hak pensiun sejak tanggal 1 bulan berikutnya yang bersangkutan berhenti/ diberhentikan.
+(4) Bagi Ketua, Wakil Ketua, dan Anggota Dewan perwakilan Daerah yang meninggal dunia/tewas sebelum peraturan Pemerintah ini ditetapkan, kepada Janda/Dudanya diberikan hak pensiun sejak tanggal 1 bulan berikutnya yang bersangkutan meninggal dunia/tewas.

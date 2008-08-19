@@ -1,0 +1,2 @@
+# Pasal 1
+-\)-c Pasal 1 Hak Keuangan/Administratif bagi Ketua, wakil Ketua, dan Anggota Dewan perwakilan Daerah adalah sama dengan Hak Keuangan/Administratif bagi Ketua, wakil Ketua, dan Anggota Dewan Perwakilan Ra1ryat sebagaimana diatur daram Undang-Undang Nomor L2 Tahun 19go tentang Hak Keuangan/ Administratif pimpinan dan Anggota Lembaga Tertinggi/Tinggi Negara serta Bekas pimpinan Lembaga Tertinggi/Tinggi Negara dan Bekas Anggota Lembaga Tinggi Negara.
