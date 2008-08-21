@@ -1,0 +1,10 @@
+# Pembukaan
+Menimbang: a. bahwa Kabupaten Selayar dibentuk dengan Undang-Undang Nomor 29 Tahun 1959 tentang Pembentukan Daerah-daerah Tingkat II di Sulawesi;
+b. bahwa dalam perkembangan penyelenggaraan pemerintahan di Kabupaten Selayar terdapat aspirasi masyarakat Kabupaten Selayar yang menginginkan perubahan nama Kabupaten Selayar menjadi Kabupaten Kepulauan Selayar; C. bahwa perubahan nama tersebut diusulkan oleh Bupati selayar kepada Dewan Perwakilan Ralcyat Daerah Kabupaten Selayar dengan surat Nomor 135.8/17 lll0slPemerintahan tanggal 22 Jarua,ri 2008 dan memperoleh persetujuan Dewan Perwakilan Rakyat Daerah Kabupaten Selayar sebagaimana tertuang dalam Keputusan Dewan Perwakilan Ralcyat Daerah Kabupaten Selayar Nomor 05 Tahun 2008 tanggal 12 April 2008 tentang Persetujuan DPRD Kabupaten selayar terhadap Perubahan Nama Kabupaten Selayar Menjadi Kabupaten Kepulauan Selayar;
+d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, serta sesuai dengan ketentuan Pasal 7 ayat (2) Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintalran Daerah, perlu meiretapkan Peraturan Pemerintah tentang perubahar, N**u Kabupaten selayar menjadi Kabupaten Kepulauan Selayar Provinsi Sulawesi Selatan;
+Mengingat: 1. Pasal 5 ayat (21 undang-undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 29 Tahun l9S9 tentang Pembentukan Daerah-daerah Tingkat II Di sulawes-i (Lembaran Negara Republik Indonesia Tahun 19s9 Nomor 74, Tambahan Lembaran Negara Republik lndonesia Nomor 1822\;
+3. Undang-Undang..
+3. Undang-Undang Nomor 32 Tahun 2OO4 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor 125, Tambahan Lembaran Negara Republik Indonesia Nomor 44321 sebagaimana telah diubah terakhir dengan Undang-Undang Nomor 12 Tahun 2008 tentang Perubahan Kedua atas Undang-Undang Nomor 32 Tahun 2oo4 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 59, Tambahan Lembaran Negara Republik Indonesia Nomor aB44);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PERUBAHAN NAMA KABUPATEN SELAYAR MENJADI KABUPATEN KEPULAUAN SELAYAR PROVINSI SULAWESI SELATAN.
