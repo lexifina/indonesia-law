@@ -1,0 +1,4 @@
+# Pasal 39
+(1) Pimpinan Instansi Pemerintatr wajib membatasi akses atas sumber daya dan pencatatannya sebagaimana dimaksud dalam pasal 18 ayat (3) huruf i dan menetapkan alnrntabilitas terhadap sumber daya dan pencatatannya sebagaimana dimaksud dalam Pasal 18 ayat (S) huruf j.
+(2) Dalam melaksanakan pembatasan akses atas sumber daya dan pencatatannya sebagaimana dimaksud pada ayat (1), pimpinan Instansi Pemerintah wajib memberikan akses hanya kepada pegawai yang berwenang dan melakukan reviu atas pembatasan tersebut secara berkala.
+(3) Dalam menetapkan akuntabilitas terhadap sumber daya dan pencatatannya sebagaimana dimaksud pada ayat (1), pimpinan Instansi pemerintah wajib menugaskan pegawai yang bertanggung jawab terhadap penyimpanan sumber daya dan pencatatannya serta melakukan reviu atas penugasan tersebut secara berkala.
