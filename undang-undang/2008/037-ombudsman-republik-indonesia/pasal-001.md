@@ -1,0 +1,9 @@
+# Pasal 1
+Dalam Undang-Undang ini yang dimaksud dengan:
+1. Ombudsman Republik Indonesia yang selanjutnya disebut Ombudsman adalah lembaga negara yang mempunyai kewenangan mengawasi penyelenggaraan pelayanan publik baik yang diselenggarakan oleh penyelenggara negara dan pemerintahan termasuk yang diselenggarakan oleh Badan Usaha Milik Negara, Badan Usaha Milik Daerah, dan Badan Hukum Milik Negara serta badan swasta atau perseorangan yang diberi tugas menyelenggarakan pelayanan publik tertentu yang sebagian atau seluruh dananya bersumber dari anggaran pendapatan dan belanja negara dan/atau anggaran pendapatan dan belanja daerah.
+2. Penyelenggara Negara adalah pejabat yang menjalankan fungsi pelayanan publik yang tugas pokoknya berkaitan dengan penyelenggaraan negara sesuai dengan ketentuan peraturan perundang-undangan.
+3. Maladministrasi adalah perilaku atau perbuatan melawan hukum, melampaui wewenang, menggunakan wewenang untuk tujuan lain dari yang menjadi tujuan wewenang tersebut, termasuk kelalaian atau pengabaian kewajiban hukum dalam penyelenggaraan pelayanan publik yang dilakukan oleh Penyelenggara Negara dan pemerintahan yang menimbulkan kerugian materiil dan/atau immateriil bagi masyarakat dan orang perseorangan.
+4. Laporan adalah pengaduan atau penyampaian fakta yang diselesaikan atau ditindaklanjuti oleh Ombudsman yang disampaikan secara tertulis atau lisan oleh setiap orang yang telah menjadi korban Maladministrasi.
+5. Pelapor adalah warga negara Indonesia atau penduduk yang memberikan Laporan kepada Ombudsman.
+6. Terlapor adalah Penyelenggara Negara dan pemerintahan yang melakukan Maladministrasi yang dilaporkan kepada Ombudsman.
+7. Rekomendasi adalah kesimpulan, pendapat, dan saran yang disusun berdasarkan hasil investigasi Ombudsman, kepada atasan Terlapor untuk dilaksanakan dan/atau ditindaklanjuti dalam rangka peningkatan mutu penyelenggaraan administrasi pemerintahan yang baik.
