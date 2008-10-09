@@ -1,0 +1,14 @@
+# Penutup
+Ditetapkan di Jakarta pada tanggal 9 Olrtober 2OO8
+PRESIDEN REPUBLIK INDONESIA,
+ttd
+DR. H. SUSILO BAMBANG YUDHOYONO
+Diundangkan di Jakarta pada tanggal 9 Oktober 2008
+MENTERI HUKUM DAI{ HAK ASASI MANUSIA
+REPUBLIK INDONESIA,
+ttd.
+ANDI MATTAI.ATTA
+LEMBARAN NEGARA REPUBLIK INDONESTA TAHUN 2OO8 NOMOR 141
+Salinan sesuai dengan aslinya
+SEKRETARIAT NEGARA zu
+Perundang-undangan
