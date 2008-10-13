@@ -1,0 +1,13 @@
+# Penutup
+Agar setiap orang mengetahui, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.
+Ditetapkan di Jakarta pada tanggal 13 Oktober 2008
+PRESIDEN REPUBLIK INDONESIA
+ttd
+DR. H. SUSILO BAMBANG YUDHOYONO
+Diundangkan
+pada tanggal 13 Oktober 2008
+MENTERI HUKUM DAN HAK ASASI MANUSIA
+REPUBLIK INDONESIA,
+ttd
+ANDI MATTALATTA
+LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN 2OO8 NOMOR 144
