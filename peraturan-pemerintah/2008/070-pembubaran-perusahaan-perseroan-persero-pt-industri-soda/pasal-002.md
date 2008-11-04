@@ -1,0 +1,2 @@
+# Pasal 2
+pembubaran Pelaksanaan likuidasi dalam rangka Perusahaan Perseroan (Persero) PT Industri Soda Indonesia sebagaimana dimaksud dalam Pasal 1 dilakukan oleh Menteri Negara Badan Usaha Milik Negara sesuai dengan lcetentuan Undang-Undang Nomor 19 Tahun 2003 tentang 40 Badan Usaha Milik Negara, Undang-Undang Nomor Tahun 2OO7 tentang Perseroan Terbatas, dan peraturan perundang-undangan lainnya.
