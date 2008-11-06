@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Republik Yunani tentang Kerja Sama Kebudayaan dan Pendidikan (Agreement between the Government of the Republic of Indonesia and the Government of the Hellenic Republic on Cultural and Educational Cooperation) yang telah ditandatangani pada tanggal 24 Juni 2004 di Athena, Yunani, yang naskah aslinya dalam Bahasa Indonesia, Bahasa Yunani, dan Bahasa Inggris sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
