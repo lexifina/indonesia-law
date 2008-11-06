@@ -1,0 +1,2 @@
+# Pasal 15
+Untuk menjamin sinergitas dan kesinambungan langkah-langkah pemberantasan tindak pidana perdagangan orang secara terpadu, Gugus Tugas Pusat, Gugus Tugas Provinsi, dan Gugus Tugas Kabupaten/Kota melakukan koordinasi dan hubungan secara langsung dengan instansi terkait dan pihak terkait lainnya untuk menyusun kebijakan, program, kegiatan dalam bentuk Rencana Aksi Nasional dan Rencana Aksi Daerah.
