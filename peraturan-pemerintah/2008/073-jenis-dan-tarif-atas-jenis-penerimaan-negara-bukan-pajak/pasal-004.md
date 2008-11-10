@@ -1,0 +1,3 @@
+# Pasal 4
+(1) Tarif atas Jenis Penerimaan Negara Bukan Pajak yang berasal dari penerimaan Jasa Sertifikasi, Jasa Pelatihan Kompetensi Personil, Jasa Inspeksi Teknis, Jasa Konsultasi Mutu/Pengujian Mutu, Jasa Pengujian dan Pengambilan Contoh, Jasa Pelayanan Pengujian dalam rangka persyaratan Izin Tanda Pabrik dan Izin Tipe Ukuran, Takaran, Timbangan dan Perlengkapannya, dan Jasa Kalibrasi dan Verifikasi, sebagaimana dimaksud dalam Lampiran Peraturan Pemerintah ini tidak termasuk biaya transportasi, akomodasi, dan konsumsi.
+(2) Biaya transportasi, akomodasi, dan konsumsi sebagaimana dimaksud pada ayat (1) dibebankan kepada wajib bayar.
