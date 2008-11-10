@@ -1,0 +1,2 @@
+# Pasal 19
+(1) Tindak pidana sebagaimana dimaksud dalam Pasal 16 dan Pasal 17 dianggap dilakukan oleh korporasi apabila tindak pidana tersebut dilakukan oleh orang-orang yang bertindak untuk dan/atau atas nama korporasi atau untuk kepentingan korporasi, baik berdasarkan hubungan kerja maupun hubungan lain, bertindak dalam lingkungan korporasi tersebut baik sendiri maupun bersama-sama. (21 Dalam hal tindak pidana sebagaimana dimaksud pada ayat (1) dilakukan oleh suatu korporasi, maka penyidikan, penuntutan, dan pemidanaan dilakukan terhadap korporasi dan/atau pengurLrsnya.

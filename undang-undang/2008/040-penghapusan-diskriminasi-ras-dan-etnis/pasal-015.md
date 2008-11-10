@@ -1,0 +1,2 @@
+# Pasal 15
+Setiap orang yang dengan sengaja melakukan pembedaan, pengecualian, pembatasan, atau pemilihan berdasarkan pada ras dan etnis yang mengakibatkan pencabutan atau pengurangan pengakuan, perolehan atau pelaksanaan hak asasi manusia dan kebebasan dasar dalam suatu kesetaraan di bidang sipil, politik, ekonomi, sosial, dan budaya sebagaimana dimaksud dalam Pasal 4 huruf a, dipidana dengan pidana penjara paling lama 1 (satu) tahun dan/atau denda paling banyak Rp100.000.000,00 (seratus juta rupiah).
