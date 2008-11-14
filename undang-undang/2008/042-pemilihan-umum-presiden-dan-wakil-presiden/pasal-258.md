@@ -1,0 +1,3 @@
+# Pasal 258
+Ketua dan anggota Bawaslu, Panwaslu provinsi, Panwaslu kabupaten/kota, Panwaslu kecamatan, Pengawas Pemilu
+Lapangan, atau Pengawas Pemilu Luar Negeri yang dengan sengaja tidak menindaklanjuti temuan dan/atau laporan pelanggaran Pemilu Presiden dan Wakil Presiden yang dilakukan oleh anggota KPU, KPU provinsi, KPU kabupaten/kota, PPK, PPS/PPLN, dan/atau KPPS/KPPSLN dalam setiap tahapan penyelenggaraan Pemilu Presiden dan Wakil Presiden, dipidana dengan pidana penjara paling singkat 3 (tiga) bulan dan paling lama 36 (tiga puluh enam) bulan dan denda paling sedikit Rp3.000.000,00 (tiga juta rupiah) dan paling banyak Rp36.000.000,00 (tiga puluh enam juta rupiah).

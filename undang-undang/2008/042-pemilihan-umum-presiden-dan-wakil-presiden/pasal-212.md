@@ -1,0 +1,2 @@
+# Pasal 212
+Setiap kepala desa atau sebutan lain yang dengan sengaja membuat keputusan dan/atau melakukan tindakan yang menguntungkan atau merugikan salah satu calon atau Pasangan Calon dalam masa Kampanye, dipidana dengan pidana penjara paling singkat 6 (enam) bulan dan paling lama 12 (dua belas) bulan dan denda paling sedikit Rp6.000.000,00 (enam juta rupiah) dan paling banyak Rp12.000.000,00 (dua belas juta rupiah).

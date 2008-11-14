@@ -1,0 +1,2 @@
+# Pasal 251
+Setiap KPPS/KPPSLN yang tidak menjaga, mengamankan keutuhan kotak suara, dan menyerahkan kotak suara tersegel yang berisi surat suara, berita acara pemungutan suara, dan sertifikat hasil penghitungan suara, kepada PPK melalui PPS atau kepada PPLN bagi KPPSLN pada hari yang sama sebagaimana dimaksud dalam Pasal 139 ayat (4) dan ayat (5), dipidana dengan pidana penjara paling singkat 6 (enam) bulan dan paling lama 18 (delapan belas) bulan dan denda paling sedikit Rp6.000.000,00 (enam juta rupiah) dan paling banyak Rp18.000.000,00 (delapan belas juta rupiah).

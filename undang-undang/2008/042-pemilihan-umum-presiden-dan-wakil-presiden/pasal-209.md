@@ -1,0 +1,2 @@
+# Pasal 209
+Setiap anggota KPU, KPU provinsi, KPU kabupaten/kota, PPK, PPS, dan PPLN yang dengan sengaja menambah atau mengurangi daftar pemilih dalam Pemilu Presiden dan Wakil Presiden setelah ditetapkannya Daftar Pemilih Tetap, dipidana dengan pidana penjara paling singkat 6 (enam) bulan dan paling lama 36 (tiga puluh enam) bulan dan denda paling sedikit Rp6.000.000,00 (enam juta rupiah) dan paling banyak Rp36.000.000,00 (tiga puluh enam juta rupiah).

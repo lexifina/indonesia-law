@@ -1,0 +1,2 @@
+# Pasal 210
+Setiap anggota KPU, KPU provinsi, KPU kabupaten/kota, PPK, PPS, dan PPLN yang dengan sengaja membuat keputusan dan/atau melakukan tindakan yang menguntungkan atau merugikan salah satu calon atau Pasangan Calon dalam masa Kampanye, dipidana dengan pidana penjara paling singkat 6 (enam) bulan dan paling lama 36 (tiga puluh enam) bulan dan denda paling sedikit Rp6.000.000,00 (enam juta rupiah) dan paling banyak Rp36.000.000,00 (tiga puluh enam juta rupiah).

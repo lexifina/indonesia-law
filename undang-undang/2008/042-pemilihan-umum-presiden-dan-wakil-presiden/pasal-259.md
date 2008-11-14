@@ -1,0 +1,2 @@
+# Pasal 259
+Dalam hal penyelenggara Pemilu Presiden dan Wakil Presiden melakukan pelanggaran pidana Pemilu Presiden dan Wakil Presiden sebagaimana dimaksud dalam Pasal 202, Pasal 203, Pasal 204, Pasal 208, Pasal 223, Pasal 224, Pasal 227, Pasal 232, Pasal 233, Pasal 234, Pasal 235, Pasal 236, Pasal 237, Pasal 239, Pasal 241, Pasal 243, Pasal 244, dan Pasal 248, pidana bagi yang bersangkutan ditambah 1/3 (satu pertiga) dari ketentuan pidana yang ditetapkan dalam pasal-pasal tersebut.

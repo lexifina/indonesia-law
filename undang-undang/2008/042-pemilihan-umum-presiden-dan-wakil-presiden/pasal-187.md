@@ -1,0 +1,3 @@
+# Pasal 187
+(1) Partisipasi masyarakat dalam sosialisasi Pemilu Presiden dan Wakil Presiden dan pendidikan politik bagi Pemilih sebagaimana dimaksud dalam Pasal 186 ayat (2), dapat dilakukan kepada Pemilih pemula dan warga masyarakat lainnya melalui seminar, lokakarya, pelatihan, dan simulasi serta bentuk kegiatan lainnya.
+(2) Pelaksana survei atau jajak pendapat dan pelaksana penghitungan cepat hasil Pemilu Presiden dan Wakil Presiden sebagaimana dimaksud dalam Pasal 186 ayat (2), melaporkan status badan hukum atau surat keterangan terdaftarnya, susunan kepengurusan, sumber dana, alat dan metodologi yang digunakan kepada KPU.

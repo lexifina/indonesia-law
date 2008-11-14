@@ -1,0 +1,2 @@
+# Pasal 238
+Seorang majikan/atasan yang tidak memberikan kesempatan kepada seorang pekerja untuk memberikan suaranya pada pemungutan suara, kecuali dengan alasan bahwa pekerjaan tersebut tidak bisa ditinggalkan, dipidana dengan pidana penjara paling singkat 6 (enam) bulan dan paling lama 12 (dua belas) bulan dan denda paling sedikit Rp6.000.000,00 (enam juta rupiah) dan paling banyak Rp12.000.000,00 (dua belas juta rupiah).

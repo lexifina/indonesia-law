@@ -1,0 +1,4 @@
+# Pasal 137
+(1) Pasangan Calon, saksi Pasangan Calon, Pengawas Pemilu Lapangan/Pengawas Pemilu Luar Negeri dan masyarakat dapat menyampaikan laporan atas dugaan adanya pelanggaran, penyimpangan, dan/atau kesalahan dalam pelaksanaan penghitungan suara kepada KPPS/KPPSLN.
+(2) Pasangan Calon dan warga masyarakat melalui saksi Pasangan Calon atau Pengawas Pemilu Lapangan/Pengawas Pemilu Luar Negeri yang hadir dapat mengajukan keberatan terhadap jalannya penghitungan suara oleh KPPS/KPPSLN apabila ternyata terdapat hal yang tidak sesuai dengan peraturan perundang-undangan.
+(3) Dalam hal keberatan yang diajukan melalui saksi Pasangan Calon atau Pengawas Pemilu Lapangan/Pengawas Pemilu Luar Negeri sebagaimana dimaksud pada ayat (2) dapat diterima, KPPS/KPPSLN seketika itu juga mengadakan pembetulan.

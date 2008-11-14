@@ -1,0 +1,5 @@
+# Pasal 24
+(1) Dalam hal salah satu calon atau Pasangan Calon berhalangan tetap pada saat dimulainya Kampanye sampai hari pemungutan suara dan masih terdapat dua Pasangan Calon atau lebih, tahapan pelaksanaan Pemilu Presiden dan Wakil Presiden dilanjutkan dan Pasangan Calon yang berhalangan tetap dinyatakan gugur dan tidak dapat diganti.
+(2) Dalam hal salah satu calon atau Pasangan Calon berhalangan tetap pada saat dimulainya Kampanye sampai hari pemungutan suara sehingga jumlah Pasangan Calon kurang dari dua pasangan, tahapan pelaksanaan Pemilu Presiden dan Wakil Presiden ditunda oleh KPU paling lama 30 (tiga puluh) hari, dan Partai Politik atau Gabungan Partai Politik yang Pasangan Calonnya berhalangan tetap mengusulkan Pasangan Calon pengganti paling lama 3 (tiga) hari sejak Pasangan Calon berhalangan tetap.
+(3) KPU melakukan verifikasi dan menetapkan Pasangan Calon pengganti paling lama 4 (empat) hari sejak Pasangan Calon pengganti didaftarkan.
+(4) Ketentuan lebih lanjut mengenai pelaksanaan tahapan Pemilu Presiden dan Wakil Presiden yang ditunda sebagaimana dimaksud pada ayat (2) diatur oleh KPU.

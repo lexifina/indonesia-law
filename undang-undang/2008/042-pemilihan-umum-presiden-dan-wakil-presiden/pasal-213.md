@@ -1,0 +1,2 @@
+# Pasal 213
+Setiap orang yang dengan sengaja melakukan Kampanye di luar jadwal waktu yang telah ditetapkan oleh KPU untuk masing-masing Pasangan Calon sebagaimana dimaksud dalam Pasal 40, dipidana dengan pidana penjara paling singkat 3 (tiga) bulan atau paling lama 12 (dua belas) bulan dan denda paling sedikit Rp3.000.000,00 (tiga juta rupiah) atau paling banyak Rp12.000.000,00 (dua belas juta rupiah).

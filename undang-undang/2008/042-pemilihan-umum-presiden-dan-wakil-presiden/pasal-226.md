@@ -1,0 +1,2 @@
+# Pasal 226
+Setiap pelaksana, peserta, atau petugas Kampanye yang terbukti dengan sengaja atau lalai yang mengakibatkan terganggunya tahapan penyelenggaraan Pemilu Presiden dan Wakil Presiden, dipidana dengan pidana penjara paling singkat 6 (enam) bulan dan paling lama 24 (dua puluh empat) bulan dan denda paling sedikit Rp6.000.000,00 (enam juta rupiah) dan paling banyak Rp24.000.000,00 (dua puluh empat juta rupiah).

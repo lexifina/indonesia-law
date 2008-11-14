@@ -1,0 +1,2 @@
+# Pasal 240
+Ketua dan anggota KPPS/KPPSLN yang dengan sengaja tidak memberikan surat suara pengganti hanya satu kali kepada Pemilih yang menerima surat suara yang rusak dan tidak mencatat surat suara yang rusak dalam berita acara sebagaimana dimaksud dalam Pasal 117 ayat (2), dipidana dengan pidana penjara paling singkat 3 (tiga) bulan dan paling lama 12 (dua belas) bulan dan denda paling sedikit Rp3.000.000,00 (tiga juta rupiah) dan paling banyak Rp12.000.000,00 (dua belas juta rupiah).

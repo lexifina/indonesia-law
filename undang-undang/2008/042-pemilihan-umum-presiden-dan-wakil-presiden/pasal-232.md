@@ -1,0 +1,2 @@
+# Pasal 232
+Setiap orang yang dengan sengaja pada saat pemungutan suara menjanjikan atau memberikan uang atau materi lainnya kepada Pemilih supaya tidak menggunakan hak pilihnya atau memilih Pasangan Calon tertentu atau menggunakan hak pilihnya dengan cara tertentu sehingga surat suaranya tidak sah, dipidana dengan pidana penjara paling singkat 12 (dua belas) bulan dan paling lama 36 (tiga puluh enam) bulan dan denda paling sedikit Rp6.000.000,00 (enam juta rupiah) dan paling banyak Rp36.000.000,00 (tiga puluh enam juta rupiah).

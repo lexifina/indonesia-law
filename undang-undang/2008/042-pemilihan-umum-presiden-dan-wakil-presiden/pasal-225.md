@@ -1,0 +1,3 @@
+# Pasal 225
+(1) Pelaksana Kampanye yang karena kelalaiannya mengakibatkan terganggunya tahapan penyelenggaraan Pemilu Presiden dan Wakil Presiden di tingkat desa/kelurahan sebagaimana dimaksud dalam Pasal 72, dipidana dengan pidana penjara paling singkat 3 (tiga) bulan dan paling lama 12 (dua belas) bulan dan denda paling sedikit Rp3.000.000,00 (tiga juta rupiah) dan paling banyak Rp12.000.000,00 (dua belas juta rupiah).
+(2) Dalam hal tindak pidana sebagaimana dimaksud pada ayat (1) dilakukan karena kesengajaan, dipidana dengan pidana penjara paling singkat 6 (enam) bulan dan paling lama 18 (delapan belas) bulan dan denda paling sedikit Rp6.000.000,00 (enam juta rupiah) dan paling banyak Rp18.000.000,00 (delapan belas juta rupiah).
