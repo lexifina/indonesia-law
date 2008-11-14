@@ -1,0 +1,5 @@
+# Pasal 21
+(1) Setiap orang yang meranggar ketentuan sebagaimana dimaksud dalam paiar zo ayx 1t1 dipidana dengan pidana 'tahln ian paling lama penjara paling singkat 2 io""i'pidana 10 (sepuluh) tahun dan denda paling sedikit Rp2.000.000.000,00 (dua miliur rupi";t;;" paring banyak Rp1 0.000.000.000,00 (seputuh milia;;;.hl
+(2) setiap orang yang melanggar ketentuan sebagaimana dimaksud dalam paiar 20 aw er dipidana dengan pidana penjara paring singkat 3 (tigai taria 1; (lir". 'prd"r,.tahun J"" p.ii"g belas) rahun sedikit Rp5.000.000.000,00^ 9"" dendi- paling (rima miliar *pi"t)--aan paring banyak Rp20.000.000.000,00 (dua puluh *ili*l{*nf.
+(3) Dalam hal pelanggaran ketentuan sebagaimana dimaksud dalam Pasal 20 ay-a:t (r) dan-ayat (21dilakuian oreh korporasi, dipidana dengan pidana denda aiti*u"il-i7a (sepertiga) dari jumlah denda se-bagaimana dimaksuJ p;'d" ayat (1) atau ayat (2). _ 11_
+(4) Selain pidana d.epd1 sebagaimana dimaksud pada ayat (3), korporasi dijatuhi pidana tambahan berupa pencabuta n izi.n usaha.
