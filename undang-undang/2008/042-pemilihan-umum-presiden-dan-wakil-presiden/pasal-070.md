@@ -1,0 +1,3 @@
+# Pasal 70
+(1) Dalam hal terdapat bukti permulaan yang cukup bahwa PPS dengan sengaja melakukan atau lalai dalam pelaksanaan Kampanye yang mengakibatkan terganggunya pelaksanaan Kampanye di tingkat desa/kelurahan, Pengawas Pemilu Lapangan menyampaikan laporan kepada Panwaslu kecamatan.
+(2) Dalam hal terdapat bukti permulaan yang cukup bahwa pelaksana Kampanye, tim Kampanye, peserta Kampanye, atau petugas Kampanye dengan sengaja melakukan atau lalai dalam pelaksanaan Kampanye yang mengakibatkan terganggunya pelaksanaan Kampanye di tingkat desa/kelurahan, Pengawas Pemilu Lapangan menyampaikan laporan kepada PPS.

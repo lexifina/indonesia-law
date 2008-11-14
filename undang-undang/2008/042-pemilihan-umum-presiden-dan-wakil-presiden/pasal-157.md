@@ -1,0 +1,5 @@
+# Pasal 157
+(1) Bawaslu, Panwaslu provinsi, Panwaslu kabupaten/kota, Panwaslu kecamatan, dan Pengawas Pemilu Lapangan/Pengawas Pemilu Luar Negeri melakukan pengawasan atas rekapitulasi penghitungan perolehan suara yang dilaksanakan oleh KPU, KPU provinsi, KPU kabupaten/kota, PPK, dan PPS/PPLN.
+(2) Pengawasan sebagaimana dimaksud pada ayat (1) dilakukan terhadap kemungkinan adanya pelanggaran, penyimpangan, dan/atau kesalahan oleh anggota KPU, KPU provinsi, KPU kabupaten/kota, PPK, PPS/PPLN, dan KPPS/KPPSLN dalam melakukan rekapitulasi penghitungan perolehan suara.
+(3) Dalam hal terdapat bukti permulaan yang cukup adanya pelanggaran, penyimpangan, dan/atau kesalahan dalam rekapitulasi penghitungan perolehan suara, Bawaslu, Panwaslu provinsi, Panwaslu kabupaten/kota, Panwaslu kecamatan, dan Pengawas Pemilu Lapangan/Pengawas Pemilu Luar Negeri melaporkan adanya pelanggaran, penyimpangan, dan/atau kesalahan kepada Kepolisian Negara Republik Indonesia.
+(4) Anggota KPU, KPU provinsi, KPU kabupaten/kota, PPK, PPS/PPLN, dan KPPS/KPPSLN yang melakukan pelanggaran, penyimpangan, dan/atau kesalahan dikenai tindakan hukum sesuai dengan ketentuan dalam Undang-Undang ini.

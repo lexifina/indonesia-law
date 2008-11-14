@@ -1,0 +1,2 @@
+# Pasal 208
+Setiap orang yang dengan sengaja membuat surat atau dokumen dengan maksud untuk memakai atau menyuruh orang memakai, atau setiap orang yang dengan sengaja menggunakan surat atau dokumen yang dipalsukan untuk menjadi Pasangan Calon, dipidana dengan pidana penjara paling singkat 36 (tiga puluh enam) bulan dan paling lama 72 (tujuh puluh dua) bulan dan denda paling sedikit Rp36.000.000,00 (tiga puluh enam juta rupiah) dan paling banyak Rp72.000.000,00 (tujuh puluh dua juta rupiah).

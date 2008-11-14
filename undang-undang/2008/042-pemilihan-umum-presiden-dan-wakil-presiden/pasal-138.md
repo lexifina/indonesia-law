@@ -1,0 +1,4 @@
+# Pasal 138
+(1) Hasil penghitungan suara di TPS/TPSLN dituangkan ke dalam berita acara pemungutan dan penghitungan suara serta ke dalam sertifikat hasil penghitungan suara Pemilu Presiden dan Wakil Presiden dengan menggunakan format yang ditetapkan dalam peraturan KPU.
+(2) Berita acara pemungutan dan penghitungan suara serta sertifikat hasil penghitungan suara sebagaimana dimaksud pada ayat (1) ditandatangani oleh seluruh anggota KPPS/KPPSLN dan saksi Pasangan Calon yang hadir.
+(3) Dalam hal terdapat anggota KPPS/KPPSLN dan saksi Pasangan Calon yang hadir tidak bersedia menandatangani sebagaimana dimaksud pada ayat (2), berita acara pemungutan dan penghitungan suara serta sertifikat hasil penghitungan suara ditandatangani oleh anggota KPPS/KPPSLN dan saksi Pasangan Calon yang hadir yang bersedia menandatangani.

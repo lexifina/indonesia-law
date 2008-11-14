@@ -1,0 +1,2 @@
+# Pasal 206
+Setiap anggota KPU, KPU provinsi, KPU kabupaten/kota, dan PPS yang dengan sengaja tidak mengumumkan dan/atau tidak memperbaiki Daftar Pemilih Sementara setelah mendapat masukan dari masyarakat dan Pasangan Calon sebagaimana dimaksud dalam Pasal 29 ayat (3) dan ayat (4), dipidana dengan pidana penjara paling singkat 3 (tiga) bulan dan paling lama 6 (enam) bulan dan denda paling sedikit Rp3.000.000,00 (tiga juta rupiah) dan paling banyak Rp6.000.000,00 (enam juta rupiah).

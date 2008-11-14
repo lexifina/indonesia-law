@@ -1,0 +1,2 @@
+# Pasal 218
+Setiap pegawai negeri sipil, anggota Tentara Nasional Indonesia dan Kepolisian Negara Republik Indonesia, kepala desa, dan perangkat desa, dan anggota badan permusyaratan desa yang melanggar larangan sebagaimana dimaksud dalam Pasal 41 ayat (3), dan ayat (5), dipidana dengan pidana penjara paling singkat 3 (tiga) bulan dan paling lama 12 (dua belas) bulan dan denda paling sedikit Rp3.000.000,00 (tiga juta rupiah) dan paling banyak Rp12.000.000,00 (dua belas juta rupiah).

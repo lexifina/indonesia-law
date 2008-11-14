@@ -1,0 +1,3 @@
+# Pasal 222
+(1) Pasangan Calon yang menerima sumbangan sebagaimana dimaksud dalam Pasal 103 ayat (1) dan tidak melaporkan kepada KPU dan/atau tidak menyetorkan ke kas negara, dipidana dengan pidana penjara paling singkat 12 (dua belas) bulan dan paling lama 48 (empat puluh delapan) bulan dan denda sebanyak tiga kali dari jumlah sumbangan yang diterima.
+(2) Pelaksana Kampanye yang menggunakan dana dari sumbangan yang dilarang dan/atau tidak melaporkan dan/atau tidak menyetorkan ke kas negara sesuai batas waktu yang ditentukan sebagaimana dimaksud dalam Pasal 103 ayat (2), dipidana dengan pidana penjara paling singkat 6 (enam) bulan dan paling lama 24 (dua puluh empat) bulan dan denda sebanyak tiga kali dari jumlah sumbangan yang diterima.

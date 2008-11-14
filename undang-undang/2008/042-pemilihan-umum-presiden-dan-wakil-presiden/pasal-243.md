@@ -1,0 +1,2 @@
+# Pasal 243
+Setiap orang yang karena kelalaiannya menyebabkan rusak atau hilangnya berita acara pemungutan dan penghitungan suara dan/atau sertifikat hasil penghitungan suara yang sudah disegel, dipidana dengan pidana penjara paling singkat 12 (dua belas) bulan dan paling lama 60 (enam puluh) bulan dan denda paling sedikit Rp500.000.000,00 (lima ratus juta rupiah) dan paling banyak Rp1.000.000.000,00 (satu miliar rupiah).

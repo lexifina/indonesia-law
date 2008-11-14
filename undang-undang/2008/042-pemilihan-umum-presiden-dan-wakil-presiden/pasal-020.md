@@ -1,0 +1,3 @@
+# Pasal 20
+(1) Dalam hal salah satu calon dari bakal Pasangan Calon atau kedua calon dari bakal Pasangan Calon berhalangan tetap sampai dengan 7 (tujuh) hari sebelum bakal Pasangan Calon ditetapkan sebagai calon Presiden dan Wakil Presiden, Partai Politik atau Gabungan Partai Politik yang bakal calon atau bakal Pasangan Calonnya berhalangan tetap, diberi kesempatan untuk mengusulkan bakal Pasangan Calon pengganti.
+(2) KPU melakukan verifikasi terhadap kelengkapan dan kebenaran dokumen persyaratan administratif bakal Pasangan Calon pengganti sebagaimana dimaksud pada ayat (1) paling lama 4 (empat) hari sejak bakal Pasangan Calon tersebut didaftarkan.

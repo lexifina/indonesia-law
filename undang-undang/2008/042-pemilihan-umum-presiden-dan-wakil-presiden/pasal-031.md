@@ -1,0 +1,3 @@
+# Pasal 31
+(1) Bawaslu, Panwaslu provinsi, Panwaslu kabupaten/kota, Panwaslu kecamatan melakukan pengawasan atas pelaksanaan penyusunan Daftar Pemilih Sementara, pemutakhiran Daftar Pemilih Sementara, penyusunan Daftar Pemilih Tetap, Daftar Pemilih Tambahan, dan rekapitulasi Daftar Pemilih Tetap yang dilaksanakan oleh KPU, KPU provinsi, KPU kabupaten/kota.
+(2) Pengawas Pemilu Luar Negeri melakukan pengawasan atas pelaksanaan penyusunan Daftar Pemilih Sementara, pemutakhiran Daftar Pemilih Sementara, penyusunan Daftar Pemilih Tetap, Daftar Pemilih Tambahan, dan rekapitulasi Daftar Pemilih Tetap luar negeri yang dilaksanakan oleh PPLN.

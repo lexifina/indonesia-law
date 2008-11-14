@@ -1,0 +1,3 @@
+# Pasal 221
+(1) Pelaksana Kampanye yang menerima dan tidak mencatatkan dana Kampanye berupa uang dalam pembukuan khusus dana Kampanye dan/atau tidak menempatkannya pada rekening khusus dana Kampanye Pasangan Calon sebagaimana dimaksud dalam Pasal 97, dipidana dengan pidana penjara paling singkat 12 (dua belas) bulan dan paling lama 48 (empat puluh delapan) bulan dan denda sebanyak tiga kali dari jumlah sumbangan yang diterima.
+(2) Pelaksana Kampanye yang menerima dan tidak mencatatkan berupa barang atau jasa dalam pembukuan khusus dana Kampanye sebagaimana dimaksud dalam Pasal 97, dipidana dengan pidana penjara paling singkat 12 (dua belas) bulan dan paling lama 48 (empat puluh delapan) bulan dan denda sebanyak tiga kali dari jumlah sumbangan yang diterima.

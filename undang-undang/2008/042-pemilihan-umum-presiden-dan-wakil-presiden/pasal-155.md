@@ -1,0 +1,4 @@
+# Pasal 155
+(1) Rekapitulasi hasil penghitungan perolehan suara di KPU dituangkan ke dalam berita acara rekapitulasi hasil penghitungan perolehan suara dan sertifikat rekapitulasi hasil penghitungan perolehan suara Pasangan Calon dengan menggunakan format yang ditetapkan dalam peraturan KPU.
+(2) Berita acara rekapitulasi hasil penghitungan perolehan suara dan sertifikat rekapitulasi hasil penghitungan perolehan suara Pasangan Calon sebagaimana dimaksud pada ayat (1) ditandatangani oleh seluruh anggota KPU dan saksi Pasangan Calon yang hadir.
+(3) Dalam hal terdapat anggota KPU dan saksi Pasangan Calon yang hadir tetapi tidak bersedia menandatangani sebagaimana dimaksud pada ayat (2), berita acara rekapitulasi hasil penghitungan perolehan suara dan sertifikat rekapitulasi hasil penghitungan perolehan suara Pasangan Calon ditandatangani oleh anggota KPU dan saksi Pasangan Calon yang hadir yang bersedia menandatangani.

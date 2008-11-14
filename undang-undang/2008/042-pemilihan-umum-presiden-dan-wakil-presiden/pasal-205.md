@@ -1,0 +1,2 @@
+# Pasal 205
+Setiap anggota KPU yang tidak menindaklanjuti temuan Bawaslu dalam melaksanakan verifikasi kebenaran dan kelengkapan administrasi Pasangan Calon sebagaimana dimaksud dalam Pasal 26 ayat (3), dipidana dengan pidana penjara paling singkat 6 (enam) bulan dan paling lama 36 (tiga puluh enam) bulan dan denda paling sedikit Rp6.000.000,00 (enam juta rupiah) dan paling banyak Rp36.000.000,00 (tiga puluh enam juta rupiah).

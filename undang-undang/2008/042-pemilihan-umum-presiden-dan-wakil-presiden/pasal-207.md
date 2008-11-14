@@ -1,0 +1,3 @@
+# Pasal 207
+Setiap anggota KPU, KPU provinsi, KPU kabupaten/kota, PPK, PPS, dan PPLN yang tidak menindaklanjuti temuan Bawaslu, Panwaslu provinsi, Panwaslu kabupaten/kota, Panwaslu kecamatan, Pengawas Pemilu Lapangan, dan Pengawas Pemilu Luar Negeri dalam melakukan penyusunan dan pengumuman Daftar Pemilih Sementara, perbaikan Daftar Pemilih Sementara, penetapan Daftar Pemilih Tetap, yang merugikan Warga Negara Indonesia yang memiliki hak pilih sebagaimana dimaksud dalam Pasal 32 ayat (2), dipidana dengan pidana penjara paling singkat 6
+(enam) bulan dan paling lama 36 (tiga puluh enam) bulan dan denda paling sedikit Rp6.000.000,00 (enam juta rupiah) dan paling banyak Rp36.000.000,00 (tiga puluh enam juta rupiah).

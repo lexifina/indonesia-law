@@ -1,0 +1,2 @@
+# Pasal 254
+Dalam hal KPU tidak menetapkan perolehan hasil Pemilu Presiden dan Wakil Presiden secara nasional sebagaimana diatur dalam Undang-Undang ini, anggota KPU dipidana dengan pidana penjara paling singkat 24 (dua puluh empat) bulan dan paling lama 60 (enam puluh) bulan dan denda paling sedikit Rp240.000.000,00 (dua ratus empat puluh juta rupiah) dan paling banyak Rp600.000.000,00 (enam ratus juta rupiah).

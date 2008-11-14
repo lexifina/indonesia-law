@@ -1,0 +1,2 @@
+# Pasal 229
+Ketua KPU yang dengan sengaja menetapkan jumlah surat suara yang dicetak melebihi jumlah yang ditentukan sebagaimana dimaksud dalam Pasal 108 ayat (2), ayat (3), dan ayat (4), dipidana dengan pidana penjara paling singkat 12 (dua belas) bulan dan paling lama 24 (dua puluh empat) bulan dan denda paling sedikit Rp120.000.000,00 (seratus dua puluh juta rupiah) dan paling banyak Rp240.000.000,00 (dua ratus empat puluh juta rupiah).
