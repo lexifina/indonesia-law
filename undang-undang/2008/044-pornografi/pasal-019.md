@@ -1,0 +1,3 @@
+# Pasal 19
+Untuk melakukan pencegahan sebagaimana dimaksud dalam Pasal 17, Pemerintah Daerah berwenang: dan a. melakukan pemutusan jaringan pembuatan penyebarluasan produk pornografi atau jasa pornografi, termasuk pemblokiran pornografi melalui internet di wilayahnya;
+b. melakukan b melakukan pengawasan terhadap pembuatan, penyebarluasan, dan penggunaan pornografi di wilayahnya; c melakukan kerja sama dan koordinasi dengan berbagai pihak dalam pencegahan pembuatan, penyebarluasan, dan penggunaan pornografi di wilayahnya; dan d mengembangkan sistem komunikasi, informasi, dan edukasi dalam rangka pencegahan pornografi di wilayahnya.
