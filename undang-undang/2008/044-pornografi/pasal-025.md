@@ -1,0 +1,3 @@
+# Pasal 25
+(1) Untuk kepentingan penyidikan, penyidik berwenang membuka akses, memeriksa, dan memll.rat salinan data elektronik yang tersimpan dalam fail komputer, jaringan internet, media optik, serta bentuk penyimpanan data elektronik lainnya. (21 Untuk kepentingan penyidikan, pemilik data, penyimpan data, atau penyedia jasa layanan elektronik berkewajiban menyerahkan dan/atau membuka data elektronik yang diminta penyidik.
+(3) Pemilik data, penyimpan data, atau penyedia jasa layanan elektronik setelah menyerahkan dan/atau membuka data elektronik sebagaimana dimaksud pada ayat (2) berhak menerima tanda terima penyerahan atau berita acara pembukaan data elektronik dari penyidik.
