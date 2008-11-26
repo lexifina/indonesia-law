@@ -1,0 +1,2 @@
+# Pasal 38
+Pasal 38 Setiap orang yang mengajak, membujuk, memanfaatkan, membiarkan, menyalahgunakan kekuasaan, atau memaksa anak dalam menggunakan produk atau jasa pornografi sebagaimana dimaksud dalam Pasal 12 dipidana dengan pidana penjara paling singkat 6 (enam) bulan dan paling lama 6 (enam) tahun dan/atau pidana denda paling sedikit Rp250.000.000,00 (dua ratus lima puluh juta rupiah) dan paling banyak Rp3.000.000.O00,00 (tiga miliar rupiah).

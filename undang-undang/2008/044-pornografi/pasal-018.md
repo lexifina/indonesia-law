@@ -1,0 +1,2 @@
+# Pasal 18
+Untuk melakukan pencegahan sebagaimana dimaksud dalam Pasal 17, Pemerintah berwenang: dar-ta. melakukan pemutusan jaringan pembuatan penyebarluasan produk pornografi atau jasa pornografi, termasuk pemblokiran pornografi melalui internet; pembuatan,b. melakukan pengawasan terhadap penyebarluasan, dan penggunaan pornografi; dan koordinasr dengan berbagaic. melakukan kerja sama dan pihak, baik dari dalam maupun dari luar negeri, dalam dan pencegahan pembuatan, penyebarluasan, penggunaan pornografi.
