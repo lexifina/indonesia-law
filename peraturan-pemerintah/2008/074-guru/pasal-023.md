@@ -1,0 +1,2 @@
+# Pasal 23
+dan(1) T\rnjangan profesi, subsidi tunjangan fungsional, tunjangan khusus bagi Guru Tetap yang bukan dengan pegawai negeri sipil diberikan sesuai kesetaraan tingkat, masa kerja, dan kualifikasi yang berlaku bagi Guru pegawai negeri sipil. kesetaraan(2) Ketentuan lebih lanjut mengenai sebagaimana dimaksud pada ayat (1) diatur oleh Menteri setelah mendapat pertimbangan dari menteri yang menangani urusan pemerintahan di bidang pendayagunaan aparatur negara.
