@@ -1,0 +1,3 @@
+# Pasal 58
+(1) Pengangkatan dan penempatan Guru yang diangkat oleh Pemerintah dan/atau pemerintah Daerah dilakukan sesuai dengan ketentuan peraturan pertrndang-undangan. (21 Departemen melakukan koordinasi perencanaan kebutuhan Guru secara nasional daiam rangka pengangkatan dan penempatan Guru sebagaimana dimaksud pada ayat (l).
+(3) Perencanaan kebutuhan Guru secara nasional sebagaimana dimaksud pada ayat (2) dilakukan dengan mempertimbangkan pemerataan Guru antar satuan pendidikan yang diselenggarakan pemerintah Daerah dan/atau Masyarakat, antarkabupaten atau antarkota, dan antarprovinsi, termasuk kebutuhan Guru di Daerah Khusus.
