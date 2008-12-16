@@ -1,0 +1,2 @@
+# Pasal 17
+(1) Rencana Tahunan Rehabilitasi Hutan dan Lahan sebagaimana dimaksud dalam Pasal 12 huruf c disusun berdasarkan RPRHL. (21 Rencana Tahunan Rehabilitasi Hutan dan Lahan sebagaimana dimaksud pada ayat (1) memuat rancangan kegiatan rehabilitasi hutan dan lahan, detil lokasi dan volume kegiatan fisik, kebutuhan biaya, tata waktu, kelembagaan, pembinaan, pelatihan, pendampingan, penyuluhan, pemantauan, dan evaluasi.

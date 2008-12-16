@@ -1,0 +1,3 @@
+# Pasal 49
+(1) Untuk menjamin keberhasilan pelaksanaan reklamasi sebagaimana dimaksud dalam Pasal 48, pemegang izin penggunaan kawasan hutan wajib membayar dana jaminan reklamasi. (21 Besarnya dana jaminan reklamasi diusulkan oleh pemegang izin dan ditetapkan oleh menteri teknis, gubernur, atau bupati/walikota sesuai dengan keivenangannya setelah mendapat pertimbangan dari Menteri.
+(3) Bentuk jaminan sebagaimana dimaksud pada ayat (1) diusulkan oleh pemegang izin penggunaan kawasan hutan, harus mendapat persetujuan dari menteri teknis, gubernur, atau bupati/walikota sesuai dengan kewenangannya. (41 Ketentuan mengenai besaran, bentuk, tata cara penempatan, dan pencairan atau pelepasan dana jaminan reklamasi, dilakukan sesuai dengan ketentuan peraturan perundang-undangan.
