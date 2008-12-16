@@ -1,0 +1,2 @@
+# Pasal 39
+(1) Pemegang hak atau pemegang izin dalam melaksanakan rehabilitasi hutan dan/atau lahan sebagaimana dimaksud Pasal 36, Pasal 37, dan pasal 38 ayat (2), dapat meminta pendampingan, pelayanan dan dukungan dari Pemerintah, pemerintah provinsi, pemerintah kabupaten/kota, dan atau lembaga swadaya masyarakat. pemerintah,(2) Pendampingan, pelayanan dan dukungan pemerintah provinsi atau pemerintah kabupatenfkota sebagaimana dimaksud dalam ayat (1) diberikan untuk kegiatan rehabilitasi hutan dan lahan dengan tujuan perlindungan dan konservasi.
