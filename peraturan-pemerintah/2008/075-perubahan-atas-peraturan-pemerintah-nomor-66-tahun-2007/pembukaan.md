@@ -1,0 +1,13 @@
+# Pembukaan
+Menimbang a. bahwa penyertaan modal negara untuk pendirian Perusahaan Perseroan (Persero) di bidang pembiayaan infrastruktur telah ditetapkan dengan Peraturan Pemerintah Nomor 66 Tahun 2OO7 tentang Penyertaan Modal Negara Republik Indonesia untuk Pendirian Perusahaan Perseroan (Persero) di Bidang Pembiayaan Infrastn:ktur;
+b. bahwa dalam rangka penyertaan modal negara untuk pendirian Perusahaan Perseroan (Persero) tersebut pada huntf a, telah dilakukan perubatran alokasi sumber dana penyertaan modal negara yang semula berasal dari Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 20OT menjadi berasal dari Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2OeB; c bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam hunrf a dan huruf b perlu menetapkan Peraturan Pemerintah tentang Perubahan atas peraturan Pemerintah Nomor 66 Tahun 2oor tentang penyertaan Modal Negara Republik Indonesia untuk pendirian pembiayaan Penrsahaan Perseroan (Persero) di Bidang Infrastruktur;
+Mengingat
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 19 Tahun 2003 tentang Badan Usaha Milik Negara (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 70, Tambahan Lembaran Negara Republik Indonesia Nomor a2971;
+3. Undang-Undang Nomor 1 Tahun 2OO4 tentang Perbendaharaan Negara (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor 5, Tambahan Lembaran Negara Republik Indonesia Nomor a355);
+4. Undang-Undang Nomor 45 Tahun 2OO7 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2008 (Lembaran Negara Republik Indonesia Tahun 2OO7 Nomor 133, Tambahan Lembaran Negara Republik Indonesia Nomor 47781 sebagaimana telah diubah dengan Undang-Undang Nomor 16 Tahun 2008 tentang Perubahan atas Undang-Undang Nomor 45 Tahun 2OO7 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2008 (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 63, Tambahan Lembaran Negara Republik Indonesia Nomor a8a$;
+5. Peraturan Pemerintah Nomor 44 Tahun 2005 tentang Tata Cara Penyertaan dan Penatausahaan Modal Negara pada Badan Usaha Milik Negara dan Perseroan Terbatas (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 116, Tambahan Lembaran Negara Republik Indonesia Nomor a555);
+6. Peraturan Pemerintah Nomor 66 Tahun 2OO7 tentang Penyertaan Modal Negara Republik Indonesia untuk Pendirian Perusahaan Perseroan (Persero) di Bidang Pembiayaan Infrastruktur (Lembaran Negara Republik Indonesia Tahun 2OO7 Nomor 150);
+MEMUTUSKAN
+MEMUTUSKAN:
+Menetapkan PERATURAN PEMERINTAH TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 66 TAHUN 2OO7 TENTANG PENYERTAAN MODAL NEGARA REPUBLIK INDONESIA UNTUK PENDIRIAN PERUSAHAAN PERSEROAN (PERSERO) DI BIDANG PEMBIAYAAN INFRASTRUKTUR,
