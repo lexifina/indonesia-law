@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penjualan saham sebagaimana dimaksud dalam Pasal 1 ayat (1) dilakukan atas keseluruhan sisa saham milik negara Republik Indonesia pada PT Intirub, yaitu sebanyak 4.129 (empat ribu seratus dua puluh sembiian) lembar saham atau sebesar 9,9o/o (sembilan koma sembilan persen).
+(2) Harga saham yang akan dijual sebagaimana dimaksud pada ayat (1) ditetapkan oleh Menteri Negara Badan Usaha Milik Negara. Negara(3) Setelah pelaksanaan penjualan saham, Menteri Badan Usaha Milik Negara memberitahukan secara tertulis banyaknya saham dan besarnya nilai saham yang dSual tersebut kepada Menteri Keuangan,
