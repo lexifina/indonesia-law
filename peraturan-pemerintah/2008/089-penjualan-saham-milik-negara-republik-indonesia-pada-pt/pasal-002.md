@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penjualan saham sebagaimana dimaksud dalam Pasal 1 ayat (1) dilakukan atas keseluruhan sisa saham milik Negara Republik Indonesia pada PT Kertas Basuki Rachmat, yaitu sebanyak 2,925 (dua ribu sembilan ratus dua puluh lima) lembar saham atau sebesar O,4o/o (nol koma empat persen). (21 Harga saham yang akan dijual sebagaimana dimaksud pada ayat (1) ditetapkan oleh Menteri Negara Badan Usaha Milik Negara.
+(3) Setelah pelaksanaan penjualan saham, Menteri Negara Badan Usaha Milik Negara memberitahukan secara tertulis banyaknya saham dan besarnya nilai saham yang dr.lual tersebut kepada Menteri Keuangan.
