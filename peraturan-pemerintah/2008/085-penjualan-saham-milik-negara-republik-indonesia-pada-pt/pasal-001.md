@@ -1,0 +1,2 @@
+# Pasal 1
+(1) Negara Republik Indonesia melakukan penjualan seluruh saham yang dimiliki pada PT Intirub melalui penjualan saham secara langsung sesuai dengan ketentuan peraturan perundangan-undangan di bidang perseroan terbatas. (1)(2) Penjualan saham sebagaimana dimaksud pada ayat dilakukan berdasarkan prinsip-prinsip transparansi, pertanggungjawaban, kemandirian, akuntabilitas, kewajaran, dan prinsip harga terbaik dengan memperhatikan kondisi pasar.
