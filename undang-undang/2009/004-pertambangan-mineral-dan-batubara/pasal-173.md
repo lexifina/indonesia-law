@@ -1,0 +1,3 @@
+# Pasal 173
+(1) Pada saat Undang-Undang ini mulai berlaku, Undang-Undang Nomor 11 Tahun 1967 tentang Ketentuan-Ketentuan Pokok Pertambangan (Lembaran Negara Republik Indonesia Tahun 1967 Nomor 22, Tambahan Lembaran Negara Republik Indonesia Nomor 2831) dicabut dan dinyatakan tidak berlaku.
+(2) Pada saat Undang-Undang ini mulai berlaku, semua Peraturan Perundang-undangan yang merupakan peraturan pelaksanaan dari Undang-Undang Nomor 11 Tahun 1967 tentang Ketentuan-Ketentuan Pokok Pertambangan (Lembaran Negara Republik Indonesia Tahun 1967 Nomor 22, Tambahan Lembaran Negara Republik Indonesia Nomor 2831) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Undang-Undang ini.
