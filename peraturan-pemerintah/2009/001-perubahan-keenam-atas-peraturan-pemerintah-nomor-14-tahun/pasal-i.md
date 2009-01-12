@@ -1,0 +1,9 @@
+# Pasal I
+Beberapa ketentuan dalam Peraturan Pemerintah Nornor Program 14 Tahun 1993 tentang Penyelenggaraan Jaminan Sosial Tenaga Kerja (Lembaran Negara Republik Indonesia Tahun 1993 Nomor 20, Tambahan Lembaran Negara Republik Indonesia Nomor 3520) sebagaimana telah 5 (lima) kaii diubah dengan Peraturan Pemerintah: (Lembaran Negara Republik a. Nomor 79 Tahun 1998 Indonesia Tahun 1998 Nomor 184, Tambahan Lembaran Negara Republik Indonesia Nomor 3792); (Lembaran Negara Republik b. Nomor 83 Tahun 2000 Indonesia Tahun 2OOO Nomor 164, Tarnbahan Lembaran Negara Republik Indonesia Nomor 4003);
+c. Nomor 28 Tahun 2OO2 (Lembaran Negara Republik Indonesia Tahun 2OO2 Nomor 53, Tarnbahan Lembaran Negara Republik Indonesia Nomor aO23);
+d. Nomor d Nomor 64 Tahun 2005 (Lembaran Negara Republik Indonesia Tahun 2005 Nomor l4T, Tamtahan Lembaran Negara Republik Indonesia Nomor a1g2); dan
+e. Nomor 76 Tahun 2OO7 (Lembaran Negara Republik Indonesia Tahun 2OO7 Nomor 160, Tambahan Lembaran Negara Republik Indonesia Nomor a7g9); diubah sebagai berikut: Ketentuan Pasal 32 ayat (2) diubah dan ditambah 1 (satu) ayat, yakni ayat (4), sehingga keseluruhan pasal 32 menjadi berbunyi sebagai berikut: Pasal 32
+(1) Dalam hal tenaca kerja berhenti bekerja sebelum mencapai usia 55 (lima puluh lima) tahun dan mempunyai masa kepesertaan serendah-rendahnya 5 (iima) tahun dapat menerima Jaminan Hari Tua secara sekaligus.
+(2) Jaminan Hari Tua sebagaimana dimaksud pada ayat (1) dibayarkan setelah melewati masa tunggu I (satu) bulan terhitung sejak saat tenaga kerja yang bersangkutan berhenti bekerja.
+(3) Dalam hal tenaga kerja dalam masa tunggu sebagaimana dimaksud pada ayat (2) bekerja kembali, jumlah Jaminan Hari Tua yang menjadi haknya diperhitungkan dengan Jaminan Hari Ttra berikutnya.
+(4) Ketentuan mengenai tata cara pembayaran Jaminan Hari T\-ra sebagaimana dimaksud pada ayat (2) diatur lebih lanjut dengan Peraturan Menteri.
