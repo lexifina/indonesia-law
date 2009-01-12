@@ -1,0 +1,2 @@
+# Pasal 41
+LPEI memberikan bantuan hukum kepada anggota Dewan Direktur, Direktur Eksekutif, Direktur Pelaksana, pegawai, mantan Dewan Direktur, mantan Direktur Eksekutif, mantan Direktur Pelaksana, dan mantan pegawai atas tuntutan pidana dan/atau gugatan yang dapat menimbulkan kewajiban dan/atau akibat hukum, sepanjang keputusan dan/atau kebijakan yang diambil dilakukan dengan iktikad baik dan sesuai dengan tugas dan wewenangnya.
