@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang a, batrwa kekuasaan kehakiman adalah kekuasaan yang merdeka untuk menyelenggarakan peradilan guna menegakkan hukum dan keadilan yang dilakukan oleh sebuah Mahkamah Agung dan badan peradilan yang berada di bawahnya dalam lingkungan peradilan umum, Iingkungan peradilan agama, lingkungan peradilan militer, dan lingkungan peradilan tata usaha negara, dan oleh sebuah Mahkamah Konstitusi; gg5 b. balrwa Undang-Undang Nomor 14 Tatrun I tentang Mahkamah Agung sebagaimana telah diubah dengan Undang-Undang Nomor S Tahun 2004, sudatr tidak sesuai lagi dengan perkembangan kebutuhan hukum masyarakat dan ketatanegaraan menurut Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+c. batrwa berdasarkan pertimbangan sebagaimana dimaksud dalarn huruf a dan huruf b, perlu membentuk Undang-Undang tentang perubahan Kedua atas Undang-Undang Nomor 14 Tahun lgg5 tentang Mahkamatr Agung;
+Mengingat
+Mengingat 1. Pasal 20, Pasal 2L, Pasal 24A, Pasal 248, dan Pasal 25 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor L4 Tahun 1985 tentang Mahkamah Agung (Lembaran Negara Republik Indonesia Tahun 1985 Nomor 73, Tambahan Lembaran Negara Republik Indonesia Nomor 3316) sebagaimana telah diubah dengan Undang-Undang Nomor 5 Tahun 2OO4 tentang Perubahan atas Undang-Undang Nomor L4 Tahun 1985 tentang Mahkamah Agung (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor 9, Tambahan Lembaran Negara Republik Indonesia Nomor a359);
+3. Undang-Undang Nomor 4 Tahun 2OO4 tentang Kekuasaan Kehakiman (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor 8, Tambahan l,embaran Negara Republik Indonesia Nomor a358);
+Dengan Persetujuan Bersama DEWAN PERWAKILAN RAIryAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA MEMUTUSI(AN:
+Menetapkan UNDANG.UNDANG TENTANG PERUBAHAN KEDUA ATAS UNDANG-UNDANG NOMOR L4 TAHUN 1985 TENTANG MAHKAMAH AGUNG.
