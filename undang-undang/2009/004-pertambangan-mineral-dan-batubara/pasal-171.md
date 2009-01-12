@@ -1,0 +1,3 @@
+# Pasal 171
+(1) Pemegang kontrak karya dan perjanjian karya pengusahaan pertambangan batubara sebagaimana dimaksud dalam Pasal 169 yang telah melakukan tahapan kegiatan eksplorasi, studi kelayakan, konstruksi, atau operasi produksi paling lambat 1 (satu) tahun sejak berlakunya Undang-Undang ini harus menyampaikan rencana kegiatan pada seluruh wilayah kontrak/perjanjian sampai dengan jangka waktu berakhirnya kontrak/perjanjian untuk mendapatkan persetujuan pemerintah.
+(2) Dalam hal ketentuan sebagaimana dimaksud pada ayat (1) tidak terpenuhi, luas wilayah pertambangan yang telah diberikan kepada pemegang kontrak karya dan perjanjian karya pengusahaan pertambangan batubara disesuaikan dengan Undang-Undang ini.
