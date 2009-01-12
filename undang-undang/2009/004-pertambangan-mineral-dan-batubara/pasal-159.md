@@ -1,0 +1,2 @@
+# Pasal 159
+Pemegang IUP, IPR, atau IUPK yang dengan sengaja menyampaikan laporan sebagaimana dimaksud dalam Pasal 43 ayat (1), Pasal 70 huruf e, Pasal 81 ayat (1), Pasal 105 ayat (4), Pasal 110, atau Pasal 111 ayat (1) dengan tidak benar atau menyampaikan keterangan palsu dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun dan denda paling banyak Rp10.000.000.000,00 (sepuluh miliar rupiah).
