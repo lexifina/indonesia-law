@@ -1,0 +1,10 @@
+# Pembukaan
+Menimbang: a. bahwa Keputusan Presiden Nomor 87 Tahun 2004 tentang Penggabungan Sekolah Tinggi Pemerintahan Dalam Negeri Ke Dalam Institut Ilmu Pemerintahan dalam rangka penyelenggaraan pendidikan tinggi kepamongprajaan perlu disesuaikan dengan dinamika perubahan, kebutuhan, dan tuntutan penyelenggaraan pemerintahan;
+b. bahwa berdasarkan rekomendasi Tim Evaluasi Penyelenggaraan Pendidikan di Institut Pemerintahan Dalam Negeri yang dibentuk berdasarkan Keputusan Presiden Nomor 8 Tahun 2007, penyelenggaraan pendidikan tinggi kepamongprajaan perlu diadakan penataan kembali secara menyeluruh;
+c. bahwa sehubungan dengan dasar menimbang sebagaimana dimaksud dalam butir a dan butir b di atas, dipandang perlu menetapkan Peraturan Presiden tentang Perubahan Atas Keputusan Presiden Nomor 87 Tahun 2004 tentang Penggabungan Sekolah Tinggi Pemerintahan Dalam Negeri Ke Dalam Institut Ilmu Pemerintahan;
+Mengingat: 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 8 Tahun 1974 tentang Pokok-pokok Kepegawaian (Lembaran Negara Republik Indonesia Tahun 1974 Nomor 55, Tambahan Lembaran Negara Republik Indonesia Nomor 3041), sebagaimana telah diubah dengan Undang-Undang Nomor 43 Tahun 1999 (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 169, Tambahan Lembaran Negara Republik Indonesia Nomor 3890);
+3. Undang-Undang Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 78, Tambahan Lembaran Negara Republik Indonesia Nomor 4301);
+4. Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 125, Tambahan Lembaran Negara Republik Indonesia Nomor 4437), sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 12 Tahun 2008 (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 59, Tambahan Lembaran Negara Republik Indonesia Nomor 4844);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG PERUBAHAN ATAS KEPUTUSAN PRESIDEN NOMOR 87 TAHUN 2004 TENTANG PENGGABUNGAN SEKOLAH TINGGI PEMERINTAHAN DALAM NEGERI KE DALAM INSTITUT ILMU PEMERINTAHAN.
