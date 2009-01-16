@@ -1,0 +1,2 @@
+# Pasal 50
+Ketentuan lebih lanjut mengenai tata cara. pendaftaran bagi lembaga yang menyelenggarakan kesejahteraan sosial sebagaimana dimaksud dalam Pasal 46, dan pemberian izin penyelenggaraan kesejahteraan sosial bagi Iembaga kesejahteraan sosial asing sebagaimana dimaksud dalam pasar 4g, serta mekanisme pengenaan sanksi administratif sebagaimana dimaksud dalam pasal peraturan pemerintah.49 diatur dengan
