@@ -1,0 +1,5 @@
+# Pasal 2
+(1) Penambahan penyertaan modal negara sebagaimana dimaksud dalam Pasal 1 berasal dari pengalihan proyek pengembangan !**g milik negara eks Induk sungai citamm untuk peningkatan kapa.i-t.. lvillvah 2 (dua) unit turbin pembangkit Listrik Tenaga Air Ir.H.Juanda yang dananya berasal d.ari protocol Loan Tatrun L992 dari pemerintah perancis yang dicantumkan dalam Anggaran pendapatan dan Belanja Negara Tahun Anggaran rgg4irggs serta rupiah murni dari Anggaran pendapatan dan Beranja Negara mulai Tahun Anggaran Se+1199S.u*pli dengan Tahun Anggaran lgg7 /1999.
+(2) Nilai penambahan penyertaan modal negara sebesar seb_a_gaimana dimalcsud pada ayat- (1) Rp39.820.3oo.ooo,oo (tiga puluh sembiian miliar delapan ratus. dua puluh juta tiga ratus ribu rupiah) dengan perincian sebagai berikut:
+a. turbin unit I dengan nilai Rp19.9O3.3O0.O0O,O0 (sembilan belas miliar sembiian ratus tiga juta tiga ratus ribu rupiah); dan
+b. turbin uni-t I-r dengan nilai Rp19.917.000.000,00 (sembilan belas miliar sembilan ratus tujuh beras juta rupiah).
