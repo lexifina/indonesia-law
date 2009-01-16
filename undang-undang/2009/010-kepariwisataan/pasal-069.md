@@ -1,0 +1,2 @@
+# Pasal 69
+Pada saat Undang-Undang ini mulai berlaku semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Undang-Undang Nomor g Tahun 1990 tentang Kepariwisataan (Lembaran Negara Republik Indonesia Tahun 1990 Nomor 7g, Tambahan Lembaran Negara Republik Indonesia Tahun 1990 Nomor 34271, dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Undang-Undang ini.
