@@ -1,0 +1,3 @@
+# Pasal 3
+(1) Pengangkutan Barang Tertentu dalam Daerah Pabean yang dilakukan melalui laut, harus menggunakan Sarana Pengangkut yang dioperasikan oleh perusahaan angkutan laut nasional yang memiliki Surat Izin Usaha Perusahaan Angkutan Laut atau memiliki Surat lzin Operasi Perusahaan Angkutan Laut Khusus atau Pelayaran Ralryat. (2i Sebelum melakukan pemuatan ke atas Sarana Pengangkut, orang yang akan melakukan pengangkutan Barang Tertentu harus memberitahukan kepada pejabat bea dan cukai di Kantor Pabean pemuatan, dengan menggunakan Pemberitahuan Pabean.
+(3) Pemberitahuan Pabean sebagaimana dimaksud pada ayat (2) harr-s dilampiri dengan dokumen yang dipersyaratkan dari instansi teknis terkait.
