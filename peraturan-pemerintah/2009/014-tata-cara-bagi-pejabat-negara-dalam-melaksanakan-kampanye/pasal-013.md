@@ -1,0 +1,4 @@
+# Pasal 13
+(1) Gubernur, Gubernur, Bupati, wakil Bupati, walikota Y-"Et dan wakil walikota yang berasal dari partai'poritk, J^p"t meminta dan memperoreh cuti Kampanye pemilu n.,ggftu DPR, DPD, dan DpRD.
+(2) Gubernur, Ylll] Gubernur, Bupati, Wakil Bupati, watikota dan wakil walikota yang bukan dari partai potiiit<, aapat meminta dry memperoleh cuti Kampanye pemilu nnggtt" DPR, DPD, dan DpRD dalam status sebagaim^"a ai-rr.lua dalam Pasal 2 ayat (2) huruf a. REpuSLTI'lRS!*.r,o
+(3) Apabila Gubernur dan wakil Gubernur, Bupati dan wakil Bupati, atau walikota dan wakil walikota masing-masing melaksanakan cuti kampanye dalam waktu yang beisamaa,r, pelaksanaan tugas pemerintahan sehari-hari ai.it.r.,ggaral<a n oleh Sekretaris Daerah. Darcrer h(4) Pelaksanaan tugas pemerintahan oleh sekretaris sebagaimana_ dimaksud pada ayat (g) ditetapkan dengar-r preiiden. Kepuhrsan Menteri Daram Negeri itas nama

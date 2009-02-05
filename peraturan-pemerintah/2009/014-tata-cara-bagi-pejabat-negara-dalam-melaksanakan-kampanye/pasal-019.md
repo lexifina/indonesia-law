@@ -1,0 +1,6 @@
+# Pasal 19
+(1) Gubernur atau wakil Gubernur, Bupati atau wakil Bupati, walikota atau wakil walikota yang dicalonkan oleh partai politik atau gabungan partai potitit sebagai calon presiden atau calon wakil presiden harus mengajikan p..rnoho.,"., izin kepada Presiden.
+(2) Gubernur atau wakil Gubernur, Bupati atau wakil Bupati, walikota atau wakil warikota sebagaimana dimaksud f^J^ ayat (1) haru.s menyampaikan surat permohonan izin kepada Presiden paling lambat 7 (tujuh) hari sebelum didaftarkan oleh partai politik atau gabungan partai politik di I(omisi Pemilihan Umum,
+(3) Gubernur atau wakil Gubernur, Bupati atau wakil Bupati, walikota atau wakil walikota sebagaimana dimaksud pada ayat (1) dinyatakan non aktif dengan Keputusan presiden bagi Gubernur/wakil Gubernur, dan dengan Keputusan Menteii presiden bagi Bupati/wakil Bupati Dalam atas nama \egeri atau Walikota/Wakil Walikota. (a) Apabila Gubernur dan wakil Gubernur, Bupati dan wakil sebagaimarra Bupati, atau walikota dan wakil walikota sccarzl dimaksud pada ayat (1) ditetapkan non aktil" cji bersamaan, pelaksanaan tugas pemerintahan sehari-har.i daerah yang bersangkutan dilaksanakan oleh Sekrctaris Daerah.
+(5) Pelaksanaarl
+(5) Pelaksanaan tugas pemerintahan oleh sekretaris Daerah sebagaimana dimaksud pada ayat (3) diietapkan dengan Keputusan Menteri Dalam Negeri atas nama presiden
