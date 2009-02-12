@@ -1,0 +1,2 @@
+# Pasal 5
+Sebelum berakhirnya masa tugas Badan Rehabilitasi dan Rekonstruksi sebagaimana dimaksud dalam Pasal 2, Badan Rehabilitasi dan Rekonstruksi telah menyelesaikan penyerahan seluruh Barang Milik Negara kepada Kementerian/Lembaga, Pemerintah Daerah, Lembaga/Yayasan Keagamaan/Sosial/ Kemanusiaan, Anggota/Kelompok Masyarakat dan/atau pihak lainnya, dalam rangka penetapan status dan pemindahtanganan sesuai ketentuan peraturan perundang-undangan.
