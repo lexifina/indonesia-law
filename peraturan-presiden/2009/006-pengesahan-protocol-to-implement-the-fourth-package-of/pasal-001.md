@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Protocol to Implement the Fourth Package of Commitments on Financial Services under the ASEAN Framework Agreement on Services (Protokol untuk Melaksanakan Paket Komitmen Keempat di Bidang Jasa Keuangan dalam Persetujuan I(erangka Kerja ASEAN di Bidang Jasa) yang telah ditandatangani oleh Pemerintah Republik Indonesia pada tanggal 4 April 2008 di Da Nang, Vietnam yang naskah aslinya dalam Bahasa Inggris dan tedemaharurya dalam Bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
