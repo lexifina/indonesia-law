@@ -1,0 +1,3 @@
+# Pasal 3
+(1) Untuk penyelerrggaraan pelayanan kesehatan paripurna sebagaimana dirnaksud dalam Pasal 2, kepada penyelenggara Prognun Jaminan Perneliharaan Kesehatan bagi Menteri dan Pejabat Tertentu.,diberikan biaya atau tambahan biaya. Biaya dan tambahan biaya layanan kesehatan paripurna@ sebagaimana dimaksud pada ayat (1) bagi Menteri dart Pejabat Tertentu di lingkungarr Pemerintatr Pusat dibebankan kepada Anggaran Pendapatan dan Belanja Negara.
+(3) Tambatran biaya layanan kesehatan paripurna sebagaimana dimaksud pada ayat (1) bagi Pejabat Tenentu cli lingkungan Pemerintah Daerah dibebankan kcpada Anggaran Pcndapatan dan Belanja Daerah.
