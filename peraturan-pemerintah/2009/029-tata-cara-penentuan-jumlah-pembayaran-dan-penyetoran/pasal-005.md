@@ -1,0 +1,3 @@
+# Pasal 5
+(1) Wajib Bayar wajib membayar seluruh penerimaan Negara Bukan Pajak yang Terutang secara tunai paling lambat pada saat jatuh tempo pembayaran sesuai ketentuan peraturan perundang-undangan. (21 hal pembayaran penerimaan Negara Bukan P.t1* tempo Pajaf yang Terutang melampaui:utlrf, pembayaran yang ditetapkan, Wajib Bayar dikenakan sanksi administrasi berupa denda sebesar 2% (dua persen) per bulan dari bagian yang terutang dan bagian dari bulan dihitung i (satu) bulan p..rrh.
+(3) Sanksi administrasi berupa denda sebagaimana dimaksud pada ayat (2) dikenakan untuk paling larna 24 (dua puluh empat) bulan.

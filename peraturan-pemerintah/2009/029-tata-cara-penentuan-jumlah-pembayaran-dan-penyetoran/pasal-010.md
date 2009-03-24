@@ -1,0 +1,4 @@
+# Pasal 10
+( 1) Wajib Bayar yang menghitung sendiri jumlah Penerimaan Negara Bukan pajak yang Terutang sebagaimana dimaksud daram pasal 3 ayat (1) huruf b, dapat dilakukan pemeriksaan oleh instansi yang berwenang sesuai dengan ketentuan peraturan perundang-undangan.
+(2) Dalam hal berdasarkan hasil pemeriksaan terhadap Wajib Bayar sebagaimana dimaksud pada ayat (1) terdapat kekurangan pembayaran penerimaan pimpinan Negara Bukan pajak yang Terutang, Instansi Pemerintah menerbitkan penetapan atas kekurangan tersebut.
+(3) Kekurangan pembayaran penerimaan Negara Bukan Pajak yang Terutang sebagaimana dimaksud pada ayat (2) wajib dilunasi oleh Wajib Bayar dengan ditambah sanksi administrasi berupa denda sebesar 2o/o (dua persen) per bulan dari kekurangan tersebut untuk waktu paling lama 24 (dua puluh empat) bulan terhitung sejak penerimaan Negara Bukan Pajak yang Terutang.
