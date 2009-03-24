@@ -1,0 +1,3 @@
+# Pasal 3
+(1) Dalam hal persyaratan sebagaimana dimaksud dalam Pasal 1 ayat (2) tidak terpenuhi, Pajak Pertambahan Nilai atas penyerahan jasa kebandarudaraan tertentu kepada perusahaan angkutan udara niaga yang melakukan kegiatan penerbangan luar negeri yang dibebaskan, wajib dibayar dalam waktu paling lambat 1 (satu) bulan terhitung sejak tanggal persyaratan tersebut tidak terpenuhi.
+(2) Apabila Pajak Pertambahan Nilai yang dibebaskan tidak dibayar dalam jangka waktu 1 (satu) bulan sebagaimana dimaksud pada ayat (1), Direktur Jenderal Pajak menerbitkan Surat Ketetapan Pajak Kurang Bayar ditambah dengan sanksi sesuai dengan ketentuan peraturan perundang-undangan di bidang perpajakan.
