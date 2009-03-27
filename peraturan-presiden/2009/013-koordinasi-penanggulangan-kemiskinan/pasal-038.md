@@ -1,0 +1,3 @@
+# Pasal 38
+(1) Peraturan pelaksanaan dari Peraturan Presiden Nomor 54 Tahun 2005 tentang Tim Koordinasi Penanggulangan Kemiskinan, masih tetap berlaku sepanjang belum diubah dan/atau diganti dengan peraturan baru berdasarkan Peraturan Presiden ini.
+(2) Pada saat mulai berlakunya Peraturan Presiden ini, seluruh jabatan beserta pejabat yang memangku jabatan di lingkungan Sekretariat Tim Koordinasi Penanggulangan Kemiskinan berdasarkan Peraturan Presiden Nomor 54 Tahun 2005 tentang Tim Koordinasi Penanggulangan Kemiskinan, tetap melaksanakan tugas dan fungsinya sampai dengan diatur kembali berdasarkan Peraturan Presiden ini.

@@ -1,0 +1,2 @@
+# Pasal 8
+Koordinasi penanggulangan kemiskinan meliputi sinkronisasi, harmonisasi, dan integrasi kebijakan dan program penanggulangan kemiskinan, serta koordinasi pengendalian pelaksanaan program penanggulangan kemiskinan yang dilaksanakan oleh Tim Koordinasi Penanggulangan Kemiskinan Nasional, Tim Koordinasi Penanggulangan Kemiskinan Provinsi, dan Tim Koordinasi Penanggulangan Kemiskinan Kabupaten/Kota sebagai satu kesatuan yang tidak terpisahkan.

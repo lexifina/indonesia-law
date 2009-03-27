@@ -1,0 +1,2 @@
+# Pasal 35
+Hasil koordinasi Tim Koordinasi Penanggulangan Kemiskinan Nasional, Tim Koordinasi Penanggulangan Kemiskinan Provinsi, dan Tim Koordinasi Penanggulangan Kemiskinan Kabupaten/Kota yang pelaksanaannya menjadi tanggung jawab masing-masing instansi baik Pusat maupun Daerah, pendanaannya dibebankan kepada anggaran dari masing-masing instansi yang bersangkutan sesuai dengan ketentuan peraturan perundang-undangan.
