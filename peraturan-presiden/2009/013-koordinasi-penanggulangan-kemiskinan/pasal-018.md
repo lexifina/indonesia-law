@@ -1,0 +1,2 @@
+# Pasal 18
+Ketentuan lebih lanjut mengenai tugas, susunan keanggotaan, kelompok kerja, sekretariat, dan pendanaan Tim Koordinasi Penanggulangan Kemiskinan Provinsi dan Tim Koordinasi Penanggulangan Kemiskinan Kabupaten/Kota diatur oleh Menteri Dalam Negeri dengan memperhatikan ketentuan mengenai tugas, susunan keanggotaan, kelompok kerja, sekretariat, dan pendanaan Tim Koordinasi Penanggulangan Kemiskinan Nasional yang diatur dalam Peraturan Presiden ini.

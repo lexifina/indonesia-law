@@ -1,0 +1,2 @@
+# Pasal 37
+Tim pelaksana program-program penanggulangan kemiskinan pada kementerian/lembaga terkait dan satuan tugas lain di Provinsi dan Kabupaten/Kota yang memiliki tugas dalam rangka penanggulangan kemiskinan yang sudah terbentuk sebelum Peraturan Presiden ini berlaku, sepanjang tidak bertentangan dengan Peraturan Presiden ini dinyatakan tetap berlaku dengan ketentuan dalam waktu paling lama 6 (enam) bulan wajib menyesuaikan dengan Peraturan Presiden ini.
