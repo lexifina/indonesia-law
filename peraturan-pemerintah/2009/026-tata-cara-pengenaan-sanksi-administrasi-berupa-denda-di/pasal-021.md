@@ -1,0 +1,7 @@
+# Pasal 21
+Pengusaha Pabrik, Importir Barang Kena Cukai, Penyalur, atau Pengusaha Tempat Penjualan Eceran, yang pelunasan cukainya dengan cara pelekatan pita cukai atau pembubuhan tanda pelunasan cukai lainnya yang melakukan pelanggaran dan dikenai sanksi administrasi berupa denda paling sedikit 2 (dua) kali nilai cukai dan paling banyak 10 (sepuluh) kali niiar cukai sebagaimana dimaksud dalam Pasal 32 ayat (2) Undang-Undang, pengenaan sanksi administrasi berupa denda ditetapkan dengan ketentuan apabila dalam 5 (lima) tahun terakhir:
+a. pelanggaran dilakukan pertama kali, dikenai sanksi administrasi berupa denda sebesar 2 (dua) kali nilai cukai dari pita cukai atau tanda pelunasan cukai lainnya yang didapati telah dipakai;
+b. pelanggaran dilakukan kedua kali, dikenai sanksi administrasi berupa denda sebesar 4 (empat) kali nilai cukai dari pita cukai atau tanda pelunasan cukai lainnya yang didapati telah dipakai;
+c. pelanggaran dilakukan ketiga kali, dikenai sanksi administrasi berupa denda sebesar 6 (enam) kali nilai cukai dari pita cukai atau tanda pelunasan cukai lainnya yang didapati telah dipakai;
+d. pelanggaran dilakukan keempat kali, dikenai sanksi administrasi benrpa denda sebesar 8 (derapan) kali nilai cukai dari pita cukai atau tanda pelunasan cukai rainnya yang didapati telah dipakai; atau
+e. pelanggaran dila}rrkan kelima kali atau lebih, dikenai sankei adminietrasi berupa denda sebesar 10 (sepuluh) kati nilai cukai dari pita cukai atau tanda pelunasan cukai lainnya yang didapati telah dipakai.
