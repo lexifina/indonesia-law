@@ -1,0 +1,2 @@
+# Pasal 4
+Pelimpahan kedudukan, tugas, dan kewenarrgan Merrerr Keuangan selaku Pemegang saham atau Rapar Umun: perseroanPemegang saham (RUps) pada perusahaarr (Persero) kepada Menteri Negara Badan Usaha Milik Negara sebagaimana diatur dalam peraturan pemerintah Nomor 4l Tahun 2003 tentang perimpahan Kedudukan, Tugas, dari Kewenangan Menteri Keuangarr pada perusahaan perseroar, (Persero), Perusahaan umum (perum) dan perusahaan Jawatan (Perjan) kepada Menteri Negara Badan usaha Milik Negara, tidak berlaku bagi persero yang didirikan berdasarkan Peraturan Pemerintatr ini.
