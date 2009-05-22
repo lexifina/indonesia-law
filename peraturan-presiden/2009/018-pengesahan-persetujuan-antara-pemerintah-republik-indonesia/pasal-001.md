@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Persetujuan anlara Pemerintah Republik Indonesia dan Pemerintah Republik l'unisia tcntang Pernbebasan Visa Bagi Paspor' Diplomatik dan Dinas (Agre,:rnettt between the Government cf the Republir-' o/'Indonesia and the Gove"nrnent of the Republic of Tunisia on i/Lvct Exemption for Diplomatic ond Service Passports) yang telah ditandatangani pada tanggal 23 November 2006 di Bali, yang naskah aslinya dalam Bahasa Indonesia, Bahasa Arab, dan Bahasa Inggris sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
