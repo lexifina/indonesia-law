@@ -1,0 +1,4 @@
+# Pasal 9
+(1) Pemberian izin pengusaha Gudang Berikat untuk jangka waktu tertentu ditetapkan dengan Keputusan Menteri,
+(2) Untuk mendapatkan tzin pengusaha Gudang Berikat sebagaimana dimaksud pada ayat (1), pihak yang akan menjadi pengusaha Gudang Berikat harus memenuhi persyaratan sebagai berikut:
+a. memiliki bukti kepemilikan atau penguasaan suatu tempat, atau bangunan yang mempunyai batas-batas yang jelas berikut peta lokasi/tempat dan rencana tata Ietak/denah; W trRE-':;ll)[N R EPUt3LIil INDONL.'-I.\ Dokumen b. memitiki Surat lzin Usaha Perdagangan, Lingkungan Hidup, dan izin lainnya yang diperlukan dari instansi teknis terkait; dan sebagai c. telah melaporkan usahanya untuk dikukuhkan Pengusaha Kena Pajak dan telah menyampaikan Surat Pemberitahuan Tahunan Pajak Penghasilan tahun pajak terakhir bagi yang sudah wajib menyampaikan Surat Pemberitahuan Tahunan.

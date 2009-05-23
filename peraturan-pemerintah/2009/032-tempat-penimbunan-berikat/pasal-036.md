@@ -1,0 +1,5 @@
+# Pasal 36
+(1) Penetapan tempat sebagai Tempat Lelang Berikat dan pemberian izin penyelenggara Tempat ielang Berikat sekaligus pengu-saha Tempat Lerang Eierikat,r,t.rk jangka waktu tertentu ditetapkan dengan Keputusan Menteri. (21 untuk mendapatkan penetapan dan izin sebagaimana -menjadi dimaksud padg ayat (1), pif,* yang akan penyelenggara Tempat Lelang Berikai mirangkap sebagai pengusaha Tempat Lelang Berikat harus memenuhi persyaratan sebagai berikut:
+a. memiliki bukti kepemilikan atau penguasaan suatu tempat atau bangunan yang mempunyai batas-batas yang jelas berikut peta lokasi/tempat dan rencana tata letak/denah yang akan dijadikan Tempat Lelang Berikat;
+b. memiliki surat rzin Tempat Usaha, Dokumen Lingkungan Hidup, Surat Izin Usaha Lelang, dan izin Iainnya dari instansi teknis terkait; dan
+c. telah melaporkan usahanya untuk dikukuhkan sebagai Pengusaha Kena pajak dan telah menyampaikan suiat Pemberitahuan Tahunan pajak penghasilan tahun pajak terakhir bagi yang sudah wajib *..ryu*paikan sr.ri"t Pemberitahuan Tahunan.

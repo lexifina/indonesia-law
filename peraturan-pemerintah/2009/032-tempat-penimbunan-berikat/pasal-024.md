@@ -1,0 +1,13 @@
+# Pasal 24
+(1) Barang yang dimasukkan dari luar Daerah pabean ke Tempat Penyelenggaraan pameran Berikat:
+a. diberikan penangguhan Bea Masuk; d,anlatau
+b. tidak dipungut pajak Dalam Rangka Impor.
+(2) Barang yang dimasukkan dari Tempat penimbunan Berikat pameran Berikat: ke Tempat Penyelenggaraan
+a. diberikan penangguhan Bea Masuk; dan/atau
+b. tidak dipungut pajak Dalam Rangka Impor.
+(3) Terhadap pemasukan barang dari Tempat penimbunan Berikat ke Tempat penyelenggaraan pameran Berikat, pengusaha Tempat penimbunan Berikat wajib membuat faktur pajak yang dibubuhi cap pajak pertambahan Nilai atau Pajak Pertambahan Nilai dan pajak penjualan atas Barang Mewah tidak dipungut.
+(4) Barang kena pajak berupa barang pameran yang dimasukkan dari tempat lain dalam daeiah pabean k; Tempat Penyelenggaraan pameran Berikat tidai dipungut Pajak Pertambahan Nilai atau pajak pertambahan Nilai d.-an Pajak Penjualan atas Barang Mewah.
+(5) Terhadap pemasukan barang dari tempat lain dalam daerah pabean ke Tempat penyelenggaraan pameran Berikat, pengusaha qi tempat lain dalam daerah pabean wajib membuat faktur pajak yang dibubuhi cap eallt Pertambahan Nilai atau pajak pertambahan Nilai dan pajak Penjualan atas Barang Mewah tidak dipungut.
+(6) Dalam hal barang sebagaimana dimaksud pada ayat (4) dikeluarkan kembali kepada pengusaha di tempat lain penyele.rggrr^^., dalam daerah pabean, pengusaha Tempat Pameran Berikat atau p..,g.r.ihu ai fempat Penyelenggaraan pameran Berikat wajib membuat faktur pajak dan atas penyerahan barang tersebut dikenakan Pajak Pertambahan Nilai atau pajak pirtambahan Nilai dan Pajak Penjualan atas Barang Mewah sesuai dengan ketentuan peraturan perunding-undangan di bidlng perpajakan.
+(7) Dalam hal barang sebagaimana dimaksuc pada ayat (I) dan 'dalam ayat (21 asal impor dikeluarkan ke tempat liin daerah pab_ean dengan tujuan diimpor untuk dipakai, pengusaha Tempat penyelenggaraan pimeran Berikai atau pengusaha di. Tempat penyelenggaraan pameran Berikat, wajib melunasi Bea Masuk dan pajak Dalam Rangka Impor.
+(8) Atas penyerahan barang dari Tempat penyelenggaraan Pameran Berikat ke tempat lain dalam daerah ["^u.^.r, pengusaha Tempat Penyelenggaraan pameran Berikat atau pengusaha di Tempat penyelenggaraan pameran Berikat wajib membuat faktur pajak--dan memungut pajak Pertambahan Nilai sesuai dengan ketentuan peraturan perundang-undangan di bidang perpajakan.,|, -\ ',| A IJRESIDEN REPUBLIK INDONESIA -t7-(e) Barang se-bagaimana dimaksud pada ayat (1), ayat (2), dan ayat (4), bukan merupakan barang untuk dikonsumsi di Tempat Penyelenggaraan pameran Berikat yang - bersangkutan.

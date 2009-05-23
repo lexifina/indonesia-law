@@ -1,0 +1,12 @@
+# Pasal 19
+(1) Pengusaha Kawasan Berikat dan pengusaha di Kawasan Berikat dapat mensubkontrakkan d"an/atau menerima pekerjaan subkontrak sebagian dari kegiatan,atas pengolahan kepada dan/atau d;r;;;;gusaha Kawasan Berikat dan pengusaha di Ka*asan Berikat lainnya dan/atau perusahain industri di tempat lain dalam daerah pabean.
+(2) Pekerjaan subkontrak sebagaimana dimaksud pada ayat (1) tidak dapat dilakukan untuk pekerjaan yang hanya merupakan pekerjaan pemeriksaan awal, penyortiran, pemeriksaan akhir, atau pengepakan.
+(3) Pekerjaan subkontrak sebagaimana dimaksud pada ayat (1) harus dilakukan berdasarkan perjanjian subkontrak.
+(4) Dalam har pengusaha Kawasan Berikat dan pengusaha di Kawasan Berikat melakukan p.rry..rfrur-, pekeryaan subkontrak kepada perusahaan i"a"tiJ ai rempat lain dalam daerah. pabean, pengusaha Kawasan Berikat dan pengusaha di Kawasan Birikat h^ru. menyampaikan dokumen kepabeanan dan menyerahkan jaminan sesuai dengan ketentuan peraturan perundang-undangan di bidang Kepabeanan.
+(5) Pengeluaran barang dari Kawasan Berikat ke Kawasan Berikat rainnya atau tempat rain dalam daerah pabean subkontrak'diberikan jangka waktu [1r?T,J:ngka ""i"r.
+(6) Pengeluaran barang sebagaimana dimaksud pada ayat (5) mendapat penangguhan Bea lvtasuk i..r7atau tidak dipungut pajak peitimbahan Nilai. 'r-* i t \.Y: PRESIDEN RfPUELIK INDONfSt:r
+(7) Atas pemasukan kembali barang dalam rangka subkontrak dari Kawasan Berikat lainnya atau tempat lain dalam daerah pabean ke Kawasan Berikat sebagaimana dimaksud q1d" ayat (4) diberikan penangguhan Bea Masuk dan/atau tidak dipungut Pajak Pertambahan Nilai.
+(8) Dalam hal barang sebagaimana dimaksud pada ayat (5) tidak dimasukkan kembali ke dalam Kawasan Berikat tempat pengeluaran barang, maka:
+a. untuk barang asal impor, pengusaha Kawasan Berikat atau pengusaha di Kawasan Berikat wajib melunasi Bea Masuk dan Pajak Dalam Rangka Impor dan dikenai sanksi sesuai dengan ketentuan peraturan perundang-undangan; dan
+b. atas barang yang tidak dimasukkan kembali ke dalam Kawasan Berikat tempat pengeluaran barang, pengusaha Kawasan Berikat atau pengusaha ai Kawasan Berikat wajib membuat faktur pajak dan memungut Pajak Pertambahan Nilai sesuai dengan ketentuan peraturan perundang-undangan di bidang perpajakan.
+(9) Ketentuan_lebih lanjut mengenai jangka waktu pengeluaran barang dalam rangka subkontrak sibagaimanl dlmaksud pada ayat (5) diatur dengan peraturan Menteri.

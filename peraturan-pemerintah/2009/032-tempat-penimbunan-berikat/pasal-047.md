@@ -1,0 +1,4 @@
+# Pasal 47
+Pada saat Peraturan pemerintah ini mulai berlaku:
+1. Izin sebagai Kawasan Berikat, Gudang Berikat, Toko Bebas Bea, dan Entrepot Tujuan pameran yu.rg tidal ditetapkan jangka waktunya, masih tetap berlaku 3 (tiga) tahun ".L*. sejak berlakunya peraturan pemerintah ini.
+2. Izin sebagai Kawasan Berikat, Gudang Berikat, Toko Bebas Bea, dan Entrepot Tujuan pameran iurrg terah ditetapkan jangka waktu izinnya, berlaku.u.-p^i dJngan berakhirnya izin tersebut. 3 Entrepot Tujuan Pameran sebagaimana dimaksud dalam Peraturan Pemerintah Nomor 33 Tahun 1996 tentang Tempat Penimbunan Berikat sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 43 Tahun 1997 tentang Perubahan atas Peraturan Pemerintah Nomor 33 Tahun 1996 tentang Tempat Penimbunan Berikat, dalam Peraturan Pemerintah ini disebut dengan Tempat Penyelenggaraaan Pameran Berikat.
