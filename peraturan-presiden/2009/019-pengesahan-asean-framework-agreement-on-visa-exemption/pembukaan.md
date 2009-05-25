@@ -1,0 +1,5 @@
+# Pembukaan
+Menimbang a. bahwa di Kuala Lunrpur, Nlalaysia, pada tanggal 25 Juli 20Oc Pemerintah Republik Indonesia telah menandatangani ASEAh' Frantework Agreement on Yisa Exemption (Persetujuan Kerangka Kcr.iir ASEAN mengenai Pernbebasan Visa); sebagai hasil perundingan para delegasi Negara-negara Anggota Perhimpunan Bangsa-Bangsa Asia Tenggara; a, b. bahwa berdasarkan pertirnbangan sebagaimana dimaksud dalam huruf perlu rnengesahkan Persctujuan tersebut dengan Peraturan Presiden; Dasar Negara RepubtikMengingat l. Pasal 4 ayal (1) dan Pasal I I Undang-Undang Indonesia f'ahun 1945;
+2. Undang-Undang Nomor 24'lahun 2000 tentang Perjanjian Internasit''ttal (Lembaran Negara Republik Indonesia Tahun 2000 Nontor 185, Tambahan Lembaran }.lcgara Republik Indonesia Nomor a)D,);
+MEMUTUSKAN* i-i<{:<'.il-.!:.:; R ?:i) i-i L:. r...: r<-, i, [,'-' t:., i.:f) I lt 2 MEMU'|USKAN
+Menetapkan PERATURAN PRESIDEN TENTANC PENGESAHAN ASEAI,I FRAMEWORK AGREEMEI'IT ON VISA EXEMPTION (?ERSETUJUAN KERANGI(A KERJA ASEAN MENGENAI PEI\4BEBASAN VISA).
