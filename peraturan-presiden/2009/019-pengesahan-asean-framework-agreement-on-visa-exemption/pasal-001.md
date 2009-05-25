@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan ASEA^I Frantework Agreement on Visa Exemption (Persetujuan Kerangka Kerja ASEAN mengenai Pembebasan Visa) vang telah ditandatangani oleh Pemerintah Republik lndonesia pada tanggal 2.i Juli 2006 di Kuala Lumpur, Malaysia yang naskah aslinya dalam Bahasa Inggris dan terjemahanny'a dalarn Bahasa Indonesia sebagairnana terlaurpir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden rrri.
