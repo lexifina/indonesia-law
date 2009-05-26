@@ -1,0 +1,4 @@
+# Pasal 23
+(1) Dosen berhak mendapatkan perlindungan hukum dari tindak kekerasan, ancaman, perlakuan diskriminatif, intimidasi, atau perlakuan tidak adil dari pimpinan perguruan tinggi, mahasiswa, orang tua mahasiswa, masyarakat, birokrasi, dan/atau pihak lain.
+(2) Dosen berhak mendapatkan perlindungan profesi terhadap pemutusan hubungan kerja yang tidak sesuai dengan peraturan perundang-undangan, pemberian imbalan yang tidak wajar, pembatasan dalam menyampaikan pandangan, pelecehan terhadap profesi, dan pembatasan atau pelarangan lain yang dapat menghambat dosen dalam melaksanakan tugas keprofesionalannya.
+(3) Dosen berhak mendapatkan perlindungan keselamatan dan kesehatan kerja dari penyelenggara pendidikan tinggi atau satuan pendidikan tinggi terhadap risiko gangguan keamanan kerja, kecelakaan kerja, kebakaran pada waktu kerja, bencana alam, kesehatan lingkungan kerja, dan/atau risiko lain.

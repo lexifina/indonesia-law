@@ -1,0 +1,5 @@
+# Pasal 28
+(1) Dosen memiliki kebebasan akademik, kebebasan mimbar akademik, dan otonomi keilmuan.
+(2) Kebebasan akademik sebagaimana dimaksud pada ayat (1) merupakan kebebasan yang dimiliki dosen untuk melaksanakan kegiatan akademik yang terkait dengan pendidikan dan pengembangan ilmu pengetahuan, teknologi, seni, budaya, dan/atau olahraga secara mandiri dan bertanggung jawab.
+(3) Kebebasan mimbar akademik sebagaimana dimaksud pada ayat (1) berlaku sebagai bagian dari kebebasan akademik yang memungkinkan dosen menyampaikan pikiran dan pendapat akademik dalam forum akademik yang diselenggarakan oleh satuan pendidikan tinggi, sesuai dengan kaidah keilmuan, norma, dan nilai, serta dilakukan sesuai dengan ketentuan peraturan perundang-undangan.
+(4) Otonomi keilmuan sebagaimana dimaksud pada ayat (1) merupakan kemandirian dan kebebasan suatu cabang ilmu pengetahuan, teknologi, seni, budaya, dan/atau olahraga yang melekat pada kekhasan atau keunikan cabang ilmu pengetahuan, teknologi, seni, budaya, dan/atau olahraga dalam mengungkap, menemukan, dan/atau mempertahankan kebenaran menurut paradigma keilmuannya untuk menjamin pertumbuhan ilmu secara berkelanjutan.
