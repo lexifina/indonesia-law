@@ -1,0 +1,8 @@
+# Pasal 46
+(1) Menteri menyatakan dan mengumumkan kepada masyarakat luas kejadian wabah penyakit hewan menular di suatu wilayah berdasarkan laporan gubernur dan/atau bupati/walikota setelah memperoleh hasil investigasi laboratorium veteriner dari pejabat otoritas veteriner di wilayah setempat.
+(2) Dalam hal suatu wilayah dinyatakan sebagai daerah wabah, pemerintah daerah provinsi atau pemerintah daerah kabupaten atau kota wajib menutup daerah tertular, melakukan pengamanan, pemberantasan, dan pengobatan hewan, serta pengalokasian dana yang memadai di samping dana Pemerintah.
+(3) Dalam hal wabah penyakit hewan menular sebagaimana dimaksud pada ayat (1) merupakan penyakit hewan menular eksotik, tindakan pemusnahan harus dilakukan terhadap seluruh hewan yang tertular dengan memerhatikan status konservasi hewan yang bersangkutan.
+(4) Tindakan pemusnahan hewan langka dan/atau yang dilindungi dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan di bidang konservasi sumber daya alam hayati dan ekosistemnya.
+(5) Setiap orang dilarang mengeluarkan dan/atau memasukkan hewan, produk hewan, dan/atau media yang dimungkinkan membawa penyakit hewan lainnya dari daerah tertular dan/atau terduga ke daerah bebas.
+(6) Ketentuan pemberantasan sebagaimana dimaksud pada ayat (2) dan pemusnaan hewan sebagaimana dimaksud pada ayat (3) dikecualikan bagi bibit ternak yang diproduksi oleh perusahaan peternakan di bidang pembibitan yang dinyatakan bebas oleh otoritas veteriner.
+(7) Pernyataan bebas penyakit menular pada perusahaan peternakan di bidang pembibitan oleh otoritas veteriner sebagaimana dimaksud pada ayat (6) ditetapkan dengan Peraturan Menteri.

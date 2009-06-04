@@ -1,0 +1,8 @@
+# Pasal 59
+(1) Setiap orang yang akan memasukkan produk hewan ke dalam wilayah Negara Kesatuan Republik Indonesia wajib memperoleh izin pemasukan dari menteri yang terkait di bidang perdagangan setelah memperoleh rekomendasi:
+a. untuk produk hewan segar dari Menteri; atau
+b. untuk produk hewan olahan dari pimpinan instansi yang bertanggung jawab di bidang pengawasan obat dan makanan dan/atau Menteri.
+(2) Produk hewan segar yang dimasukkan ke dalam wilayah Negara Kesatuan Republik Indonesia sebagaimana dimaksud pada ayat (1) huruf a harus berasal dari unit usaha produk hewan pada suatu negara atau zona dalam suatu negara yang telah memenuhi persyaratan dan tata cara pemasukan produk hewan.
+(3) Produk hewan olahan yang akan dimasukkan ke dalam wilayah Negara Kesatuan Republik Indonesia sebagaimana dimaksud pada ayat (1) huruf b, yang masih mempunyai risiko penyebaran zoonosis yang dapat mengancam kesehatan manusia, hewan, dan lingkungan budi daya, harus mendapatkan rekomendasi dari Menteri sebelum dikeluarkannya rekomendasi dari pimpinan instansi yang bertanggung jawab di bidang pengawasan obat dan makanan.
+(4) Persyaratan dan tata cara pemasukan produk hewan dari luar negeri ke dalam wilayah Negara Kesatuan Republik Indonesia sebagaimana dimaksud pada ayat (2) dan ayat (3) mengacu pada ketentuan atau kaidah internasional yang berbasis analisis risiko di bidang kesehatan hewan dan kesehatan masyarakat veteriner serta mengutamakan kepentingan nasional.
+(5) Ketentuan lebih lanjut mengenai persyaratan dan tata cara pemasukan produk hewan kedalam wilayah Negara Kesatuan Republik Indonesia sebagaimana dimaksud pada ayat (1) sampai dengan ayat (4) diatur dengan Peraturan Menteri.

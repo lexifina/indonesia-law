@@ -1,0 +1,4 @@
+# Pasal 39
+(1) Pengendalian dan penanggulangan penyakit hewan merupakan penyelenggaraan kesehatan hewan dan kesehatan lingkungan dalam bentuk pengamatan dan pengidentifikasian, pencegahan, pengamanan, pemberantasan, dan/atau pengobatan.
+(2) Urusan kesehatan hewan dilakukan dengan pendekatan pemeliharaan, peningkatan kesehatan (promotif), pencegahan penyakit (preventif), penyembuhan penyakit (kuratif), dan pemulihan kesehatan (rehabilitatif) yang dilaksanakan secara menyeluruh, terpadu, dan berkesinambungan.
+(3) Dalam rangka mengefektifkan pengendalian dan penanggulangan penyakit hewan sebagaimana dimaksud pada ayat (1), melalui berbagai pendekatan dalam urusan kesehatan hewan sebagaimana dimaksud pada ayat (2), Pemerintah mengembangkan kebijakan kesehatan hewan nasional untuk menjamin keterpaduan dan kesinambungan penyelenggaraan kesehatan hewan di berbagai lingkungan ekosistem.
