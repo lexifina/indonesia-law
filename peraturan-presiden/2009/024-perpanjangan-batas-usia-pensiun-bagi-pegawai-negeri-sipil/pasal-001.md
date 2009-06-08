@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan Dokter Pendidik Klinis adalah Pegawai Negeri Sipil yang diberi tugas, tanggung jawab, wewenang dan hak secara penuh oleh pejabat yang berwenang untuk melakukan kegiatan pelayanan kesehatan, pengabdian masyarakat, pendidikan dan pengajaran bagi Dokter dan Dokter Spesialis, serta melakukan penelitian guna pengembangan ilmu kedokteran pada rumah sakit pendidikan.
