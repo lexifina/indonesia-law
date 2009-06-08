@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang a. balhwa untuk melaksanakan ketentuan Pasal 18, Pasal 53, Pasal 55, dan Pasal 56 Undang-Undang Nomor 14 Tahun 2005 tentang Guru dan Dosen, guru dan dosen yang telah memiliki sertifikat pendidik dan/atau memiliki jabatan akademik profesor dan memenuhi persyaratan sesuai dengan ketentuan peraturan perundang-undangan perlu dib,eri tunjangan profesi, tunjangan khusus, dan/ atau tunjangan kehormataDi
+b. bahwa besaran dan waktu pemberian tunjangan profesi guru dan dosen, tunjangan khusus guru dan dotien, serta tunjangan kehormatan profesor perlu diatur; 'sebagaimana c. bahwa berdasarkan pertimbangan perlu dinraksud dalam huruf a dan huruf b, menetapkan Peraturan Pemerintah tentang T[njangan Profesi Guru dan Dosen, Tunjangan Khusus Guru dan Dosen, serta Tunjangan Kehormatan Profesor;
+Mengingat 1. Pasral 5 ayat (21 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Un,Cang-Undang Nomor 14 Tahun 2005 tentang Gu.ru dan Dosen (Lembaran Negara Republik Indonesia Tahun 20OS Nomor 157, Tambahan Lenrbaran Negara Republik Indonesia Nomor a586);
+3. Peraturan
+3. Peraturan Pemerintah Nomor 7 Tahun 1977 tentang Peraturan Gaji Pegawai Negeri Sipil sebagaimana telah sebelas kali diubah terakhir dengan Peraturan Pe:merintah Nomor 8 Tahun 2009 (Lembaran Negara Republik Indonesia Tahun 2OO9 Nomor 21); +. Pe:raturan Pemerintah Nomor 74 Tahun 2008 tentang Guru (Lembaran Negara Republik Indonesia Ta.hun 2OO8 Nomor lg4, Tambahan Lembaran Negara Republik Indonesia Nomor 49aLl;
+5. Peraturan Pemerintah Nomor 37 Tahun 2009 tentang Dosen (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 76, Tambahan Lembaran Negara Re'publik Indonesia Nomor 5007); MEMUTUSI(AN:
+Menetapkan PERATURAN PEMERINTAH TENTANG TUNJANGAN PROFBSI GURU DAN DOSEN, TUNJANGAN KHUSUS GURU DAN DOSEN, SERTA TUNJANGAN KEHOIIMATAN PROFESOR.

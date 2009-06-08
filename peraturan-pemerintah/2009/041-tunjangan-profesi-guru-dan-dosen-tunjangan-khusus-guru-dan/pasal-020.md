@@ -1,0 +1,2 @@
+# Pasal 20
+(1) Tunjangan profesi dan tunjangan khusus bagi guru baik pegawai negeri sipil maupun bukan pegawai negeri sipil, dianggarkan dalam anggaran Pemerintah dan/atau anggaran pemerintah daerah sesuai dengan ketentuan peraturan perundang-undangan. (21 Ttrnjangan profesi dan tunjangan khusus bagi dosen serta tunjangan kehormatan bagi dosen baik pegawai negeri sipil maupun bukan pegawai negeri sipil dianggarkan dalam anggaran Pemerintah sesuai dengan ketentuan peraturan perundang-undangan.
