@@ -1,0 +1,2 @@
+# Pasal 23
+(1) Tunjangan khusus atau bantuan kesejahteraan bagi guru dan dosen di daerah khusus yang dibebankan pada anggaran Pemerintah yang telah dibayarkan sebelum berlakunya Peraturan Pemerintah ini bersifat final. (21 Dengan berlakunya Peraturan Pemerintah ini, pembayaran tunjangan khusus atau bantuan kesejahteraan bagi guru dan dosen di daerah khusus sebagaimana dimaksud pada ayat (1) dihentikan.

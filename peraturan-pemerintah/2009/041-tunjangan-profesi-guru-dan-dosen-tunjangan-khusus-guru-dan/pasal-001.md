@@ -1,0 +1,8 @@
+# Pasal 1
+Dalam Peraturan Pemerintah ini yang dimaksud dengan:
+1. Guru adalah pendidik profesional dengan tugas utarna mendidik, mengajar, membimbing, mengarahkan, melatih, menilai, dan mengevaluasi peserta didik pada pendidikan anak usia dini jalur penrdidikan formal, pendidikan dasar dan pendidikan menengah.. 2. Dosen. ilmuwan2. Dosen adalah pendidik profesional dan mentransformasikan, de:ngan tugas utama me:ngembangkan, dan menyebarluaskan ilmu pe:rgetahuan, teknologi, dan seni melalui pendidikan, penelitian, dan pengabdian kepada masyarakat. dosen3. Profesor adalah jabatan fungsional tertinggi satuan yang masih mengajar di lingkungan pe:rdidikan tinggi.
+4. Tunjangan profesi adalah tunjangan yang diberikan kepada guru dan dosen yang memiliki sertifikat atas pe:rdidik sebagai penghargaan profesionalitasnya. diberikan5. Tunjangan khusus adalah tunjangan yang oleh kepada guru dan dosen yang ditugaskan sebagai Pernerintah atau pemerintah daerah kornpensasi atas kesulitan hidup yang dihadapi dal.am melaksanakan tugas di daerah khusus. atau6. Daerah khusus adalah daerah yang terpencil terbelakang, daerah dengan kondisi masyarakat adat yang terpencil, daerah perbatasan dengan negara lairr, daerah yang mengalami bencana alam, bencana sosiial, atau daerah yang berada dalam keadaan da:r.rrat lain.
+7. T\r:njangan Kehormatan adalah tunjangan yang diberikan kepada dosen yang memiliki jabatan akademik profesor.
+8. Departemen adalah departemen yang menangani unlsan pemerintahan dalam bidang pendidikan nasional.
+9. Me.nteri adalah menteri yang menangani urusan pernerintahan dalam bidang pendidikan nasional.
+10. Per:nerintah adalah Pemerintah Pusat.
