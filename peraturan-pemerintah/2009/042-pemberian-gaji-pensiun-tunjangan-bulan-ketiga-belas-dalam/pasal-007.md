@@ -1,0 +1,2 @@
+# Pasal 7
+(1) Penerima pensiun terusan dari pensiunan pegawai Negeri/Pejabat Negara yang meninggal dunia diberikan pensiun bulan ketiga belas sebesar penghasilan pensiun terusan yang diterima pada bulan Juni 2009. pegawai(2) Penerima pensiun dari pensiuhan Negeri/Pejabat Negara yang dinyatakan hilang diberikan pensiun bulan ketiga belas sebesar penghasilan pensiun yang diterima pada bulan Juni 2009.
