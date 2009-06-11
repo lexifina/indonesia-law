@@ -1,0 +1,4 @@
+# Pasal 2
+Pasal 2
+(1) Penambatran Penyertaan Modal Negara sebagaimana dimal<sud dalam Pasal 1 berasal dari pengalihan barang milik Negara pada Departemen Pekerjaan Umum dalam bentuk: Sewa a. tanah dan bangunan Rumah Susun Sederhana Pasar Jumat Jakarta yang pengadaannya berasal dari Negara dana Anggaran Pendapatan dan Belanja Tahun Anggaran L9981 1999 dan Tahun Anggaran L999l2OO0; dan
+b. tanah dan bangunan di Jalan Ki Mangunsarkoro Buku Nomor 36 Semarang yang tercatat dalam Inventaris Barang Milik Negara Departemen Pekerjaan Umum sejak tahun 1952. (21 Nilai penambahan Penyertaan Modal Negara sebagaimana dimaksud dalam Pasal 1 sebesar Rp39.227.709.700,00 (tiga puluh sembilan miliar dua ratus dua puluh tujuh juta tujuh ratus sembilan ribu tujuh ratus rupiah) dengan rincian sebagaimana tercantum dalam Lampiran Peraturan Pemerintah ini.
