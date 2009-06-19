@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Untuk keperluan penerapan KTP berbasis NIK secara nasional' Pemerintah menyediakan perangkat keras' perangkat lunak' dan blangko KTP berbasis NIK yang dilengkapi kode keamanan dan rekaman elektronik, serta pemberian bimbingan tekris pelayanan KTP berbasis NIK. Standar dan spesifikasi perangkat keras' perangkat lunak' dan@ blangko KTP berbasis NIK sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Menteri'
+(3) Bimbingan teknis pelayarnn KTP berbasis NIK sebagaimana dimaksud pada ayat (1) diselenggarakan oleh Pemerintah dengan peserta dari Pemerintah Provinsi dan Pemerintah Kabupaten/Kota.
