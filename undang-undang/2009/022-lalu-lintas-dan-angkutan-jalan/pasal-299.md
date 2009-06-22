@@ -1,0 +1,2 @@
+# Pasal 299
+Setiap orang yang mengendarai Kendaraan Tidak Bermotor yang dengan sengaja berpegang pada Kendaraan Bermotor untuk ditarik, menarik benda-benda yang dapat membahayakan Pengguna Jalan lain, dan/atau menggunakan jalur jalan kendaraan sebagaimana dimaksud dalam Pasal 122 huruf a, huruf b, atau huruf c dipidana dengan pidana kurungan paling lama 15 (lima belas) hari atau denda paling banyak Rp100.000,00 (seratus ribu rupiah).

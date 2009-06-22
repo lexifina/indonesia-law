@@ -1,0 +1,3 @@
+# Pasal 235
+(1) Jika korban meninggal dunia akibat Kecelakaan Lalu Lintas sebagaimana dimaksud dalam Pasal 229 ayat (1) huruf c, Pengemudi, pemilik, dan/atau Perusahaan Angkutan Umum wajib memberikan bantuan kepada ahli waris korban berupa biaya pengobatan dan/atau biaya pemakaman dengan tidak menggugurkan tuntutan perkara pidana.
+(2) Jika terjadi cedera terhadap badan atau kesehatan korban akibat Kecelakaan Lalu Lintas sebagaimana dimaksud dalam Pasal 229 ayat (1) huruf b dan huruf c, pengemudi, pemilik, dan/atau Perusahaan Angkutan Umum wajib memberikan bantuan kepada korban berupa biaya pengobatan dengan tidak menggugurkan tuntutan perkara pidana.
