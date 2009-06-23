@@ -1,0 +1,9 @@
+# Pasal 23
+(1) Kementerian Teknis/LPND yang memiliki kewenangan Perizinan dan Nonperizinan yang merupakan urusan Pemerintah di bidang Penanaman Modal membuka akses sistem informasi Penanaman Modal yang dikelolanya dan secara bertahap mengintegrasikan dengan SPIPISE.
+(2) Kementerian Teknis/LPND yang memiliki kewenangan Perizinan dan Nonperizinan yang merupakan urusan Pemerintah di bidang Penanaman Modal yang belum memberikan Pendelegasian Wewenang atau Pelimpahan Wewenang kepada Kepala BKPM:
+a. menetapkan tingkat layanan (Service Level Arrangement, yang selanjutnya disingkat SLA); dan
+b. menggunakan standar data referensi yang ditetapkan SPIPISE.
+(3) Kementerian Teknis/LPND yang memiliki kewenangan Perizinan dan Nonperizinan yang merupakan urusan Pemerintah di bidang Penanaman Modal menyampaikan dan membuka akses informasi Perizinan dan Nonperizinan terkait dengan Penanaman Modal meliputi jenis, persyaratan teknis, mekanisme, biaya, dan SLA serta informasi potensi Penanaman Modal kepada BKPM.
+(4) PDPPM dan PDKPM yang menyelenggarakan PTSP di bidang Penanaman Modal menggunakan standar data referensi yang ditetapkan SPIPISE serta menyampaikan dan membuka akses informasi Perizinan dan Nonperizinan terkait dengan Penanaman Modal yang meliputi jenis, persyaratan teknis, mekanisme, biaya dan SLA serta informasi potensi Penanaman Modal daerah kepada BKPM.
+(5) Kementerian Teknis/LPND, PDPPM, dan PDKPM menyediakan perangkat pendukung untuk pengolahan data, jaringan, dan keterhubungan (interkoneksi) SPIPISE di lingkungan masing-masing.
+(6) Dalam rangka menerima permohonan untuk mendapatkan Perizinan dan Nonperizinan di bidang Penanaman Modal sebagaimana dimaksud dalam Pasal 14, PDPPM dan PDKPM menggunakan aplikasi otomasi proses kerja (business process) pelayanan Perizinan dan Nonperizinan SPIPISE.
