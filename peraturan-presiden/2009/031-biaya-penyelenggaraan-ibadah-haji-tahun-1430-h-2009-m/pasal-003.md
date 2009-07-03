@@ -1,0 +1,2 @@
+# Pasal 3
+Biaya ibadah haji bagijemaah haji yang diselenggarakan oleh penyelenggara ibadah haji khusus adalah minimal sebesar USD. 6,000.00 per orang yans dipergunakan untuk biaya penerbangan, akomodasi, katering, transporrasi lokal, dan operasional pelayanan oleh Penyelenggara Ibadah tlaji Khusus di Arab Saudi, serta ditambah biaya dalam rupiah sebesar Rp 400.000,00 yang dipergunakan untuk biaya operasional dalam negeri, dan asuransi haji.
