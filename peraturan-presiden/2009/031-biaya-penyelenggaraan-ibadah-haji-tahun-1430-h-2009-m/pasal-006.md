@@ -1,0 +1,3 @@
+# Pasal 6
+(1) Calon jemaah haji yang telah membayar peluuasan biaya penyelenggaraan ibadah haji, yang karena. sesuatu hal tidak <iapat berangkat menunaikan ibadah haji, dikembalikan dengan dikenakan biaya administrasi sebesar I % (satu persen).
+(2) Pengembalian Biaya Penyelenggaraan Ibadah Haji bagi calon jemaah haji yang batal sebagaimana dimaksud pada ayat (l), untuk hiaya penerbangan haji dan biaya operasional di Arab Saudi dapat dibayarkan dengan US. Dollar atau dengan mata uang rupiah sesuai dengan kurs transaksi Bank Indonesia yang berlaku pada hari dan tanggal pengembalian Biaya Penyelen g5ataan Ibadah Haji.
