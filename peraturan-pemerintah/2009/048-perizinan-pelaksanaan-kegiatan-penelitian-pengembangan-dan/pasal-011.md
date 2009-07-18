@@ -1,0 +1,4 @@
+# Pasal 11
+(1) Dalam jangka waktu paling lama 30 (riga puluh) hari kalender sejak diterimanya permohonan izin Kegiatan Litbangrap Iptek yang Berisiko Tinggi dan Berbahaya secara lengkap, Instansi pemerintah yang Berwenang atau Menteri harus menjawab permohon an izin yang bersangkutan.
+(2) Dalam hal dokumen permohonan izin sebagaimana dimaksud pada ayat (1) belum memenuhi persyaratan perizinan, pemohon harus melengkapi dan/atau memperbaiki dan menyampaikannya kepada Instansi Pemerintah yang Berwenang atau Menteri dalam jangka waktu paling lama 30 (tiga puluh) hari kalender sejak dokumen dikembalikan kepada pemohon.
+(3) Dalam jangka waktu t4 (empat belas) hari kerja sejak diterimanya dokumen perbaikan permohonan izin sebagaimana dimaksud pada ayat (2), Instansi Pemerintah yang Berwenang atau Menteri harus menjawab permohonan izin yang bersangkutan.
