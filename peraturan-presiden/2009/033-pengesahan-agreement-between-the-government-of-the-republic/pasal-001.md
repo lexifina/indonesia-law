@@ -1,0 +1,2 @@
+# Pasal 1
+It{engesahkan Agreement betweerr the Governmert of the Republic of Indonesia and the Government of the Kingdom of Denmark concerning the Promotion and Protection of Investmenrs (Persetuiuan antara Pemerintah Republik Indonesia dan Pemerintah Kerajaan Denmark mengenai Peningkatan dan Perlindungan Penanaman Modal) yang telah ditandatangani pada tanggal 22 Janriari 2007 di Jakarta, yang naskatr aslinya dalam Batrasa. Inggris dan terjemahannya dalam Batrasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
