@@ -1,0 +1,7 @@
+# Pembukaan
+Menimbang a. bahwa di Jakarta, pada tanggal 22 Januari 2007 Pemerintah Republik Indonesia telah menandatangani Agreement between the Government of the Republic of Indonesia and the Governynent of the Kingdom oJ" Denmark concerning the Promotion and Protection qf Investments (Persetujuan antara Pernerintah Repuhlik Indonesia dan Pemerintah Kerajaan Denmark mengenai Peningkatan dan Perlindungan Penanaman Modal),: sebagai hasil perundingan antara Delegasi-delegasi Pemerintah Republik Indonesia dan Pemerintah Kerajaan Denmark; a, b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf perlu mengesahkan Persetujuan tersebut dengan Peraturan Presiden;
+Mengingat 1. Pasal l ayat (l) dan Pasal 11 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 24 Tahrn 2000 tentang Perjanjiatr Internasional (Lembaran Negara Republik Indonesia Ta.hun 2OOO Nomor 185, Tambahan Lembaran Negara Republik Indonesia Nontor 4012);
+3. Undang-Undang Nomor 25 Tahun 2007 tentang Penanaman Modal (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 67, Tambahan Lembaran Negara Republik Indonesia Nomor 4724);
+MEMUTUSKAN:
+Menetapkan PERATURAN PRESIDEN TENTANG PENGESAI{AN AGREEMENT BETWEEN T'HE GOI/ERNMENT OF THE REPUBLIC OF INDONESIA AND THE GOT.ERNMENT OI,' THE KINGDOfuI OF DENAARK CONCERNING THE PROMOTION AND PROTECTION OF INVESTMENTS (PERSETUruAN ANTARA PEMERINTAH REPUBLIK INDONESIA DAN PEMERINTAH KERAJAAN DENIVIARK MENGENAI PENINGKATAN DAN PERLI}TDUNGA}.I PENANAIvIAN MODAL).
