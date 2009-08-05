@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Amendments to the Ag,eement Establishing the ASEAI| Promotion Centre on Trade, Investmenr and Tourism (Perubatran terhadap Persetujuan mengenai Pendirian Pusat Promosi ASEAN dibidang Perdagangan, Penanaman Modal dan Pariwisata) yarrg disetujui oleh Pemerintah Republik Indonesia pada tanggal 20 November 2007 yang naskah aslinya dalam Bahasa Inggris dan terjemahannya dalam Bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
