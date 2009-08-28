@@ -1,0 +1,16 @@
+# Penutup
+Ditetapkan di Jakarta
+padatanggal 28 Agustus 2009
+P RESIDEN REPUBLIK INDONESIA,
+ttd
+DR. H. SUSLO BAMBANG YLIDHOYONO
+Salinan sesuai dengan aslinya
+ris Kabinet
+t[,
+a ntoso
+PR ESIif EI\I
+REPI.JBLIK INDONESIA
+LAMPIRAN
+PERATURAN PRESIDEN REPUBLIK INDONESIA
+NOMOR : 39 TAHUN 2009
+TANGGAL : 28 Agustus 2009
