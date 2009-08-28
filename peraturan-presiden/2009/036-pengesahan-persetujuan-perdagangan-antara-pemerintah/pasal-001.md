@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Persetujuan Perdagangan arfiara Pemerintah Republik Indonesia dan Pemerintah Republik Uzbekistan (Trade Agreement between the Government of the Republic of Indonesia and the Government of the Republic of Uzbekistan) yang telah ditandatangani pada tanggal 13 Mei 2008 di Tashkent, Uzbekistan, yang naskah aslinya dalam Bahasa Indonesia, Bahasa Uzbekistan, dan Bahasa Inggris sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
