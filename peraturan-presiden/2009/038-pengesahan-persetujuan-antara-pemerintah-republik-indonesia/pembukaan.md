@@ -1,0 +1,7 @@
+# Pembukaan
+Menimbang a. batrwa di Baku, Azerbaijan, pada tanggal 12 Mei 2008 Pemerintah Republik Indonesia telah menandatangani Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Republik Azerbaijan mengenai Pembebasan Visa Bagi Pemegang Paspor Diplomatik dan Paspor Dinas (Agreement between the Got'ernment of the Republic of Indonesia and the Government of the Republic of Azerbaijan on Visa Exemption for Diplomatlc and Service Passports), sebagai hasil perundingan antara Delegasi-delegasi Pemerintah Republik Indonesia dan Pemerintah Republik Azerbaijan;
+b. batrwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu mengesahkan Persetujuan tersebut dengan Peraturan Presiden; Ivlengingat 1. Pasal 4 ayat (l) dan Pasal 11 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945:
+2. Undang-Undang Nomor 24 Tahun 2000 tentang Perjanjian Internasional (L,embaran Negara Republik Indonesia Tahun 2000 Nomor 185, Tambahan Lembaran Negara Republik Indonesia Nomor 4012\;
+MEMUTUSKAN,)
+MEMUTUSKAN:
+Menetapkan PERATURAN PRESIDEN TENTANG PENGESAHAN PERSETUJUAN ANTARA PEMERINTAH REPUBLIK INDONESIA DAN PEME-RINTAH REPUBLIK AZERBAIJAN MENGENAI PEMBEBASAN VISA BAGI PEMEGANG PASPOR DIPLOMATIK DAN PASPOR DINAS (AGKEEMENT BETWEEN THE GOVERNMENT OF THE REPUBLIC OF INDONESI.4 AND TI.IE GOVERNMENT OF THE REPUBLIC OF AZERI]AIJAA OAI VISA EXEMPTION FOR DIPLOMATIC AND SERVICE PASSPORTS.
