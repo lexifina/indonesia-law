@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Pei'atlrran Presicien ini yang dimaksud dengan Tunjangan.labatan Irungsional Pengarvas Mutu Hasil Pertanian, yang selanjutnya disebut dengan funjangan Pengawas Mutu Hasil Perlanian adalah tunjangan jabatan fungsional yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Pengawa,s Mutu Hasil Pertanian sesuai dengan ketentuan peraturan perundang-undangan.
