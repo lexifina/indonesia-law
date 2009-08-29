@@ -1,0 +1,9 @@
+# Pasal 388
+(1) Pimpinan DPRD kabupaten/kota menyampaikan nama anggota DPRD kabupaten/kota yang diberhentikan antarwaktu dan meminta nama calon pengganti antarwaktu kepada KPU kabupaten/kota.
+(2) KPU kabupaten/kota menyampaikan nama calon pengganti antarwaktu berdasarkan ketentuan sebagaimana dimaksud dalam Pasal 387 ayat (1) dan ayat (2) kepada pimpinan DPRD kabupaten/kota paling lambat 5 (lima) hari sejak diterimanya surat pimpinan DPRD kabupaten/kota.
+(3) Paling lambat 7 (tujuh) hari sejak menerima nama calon pengganti antarwaktu dari KPU kabupaten/kota sebagaimana dimaksud pada ayat (2), Pimpinan DPRD kabupaten/kota menyampaikan nama anggota DPRD kabupaten/kota yang diberhentikan dan nama calon pengganti antarwaktu kepada gubernur melalui bupati/walikota.
+(4) Paling lambat 7 (tujuh) hari sejak menerima nama anggota DPRD kabupaten/kota yang diberhentikan dan nama calon pengganti antarwaktu sebagaimana dimaksud pada ayat (3), bupati/walikota menyampaikan nama anggota DPRD kabupaten/kota yang diberhentikan dan nama calon pengganti antarwaktu kepada gubernur.
+(5) Paling lambat 14 (empat belas) hari sejak menerima nama anggota DPRD kabupaten/kota yang diberhentikan dan nama calon pengganti antarwaktu dari bupati/walikota sebagaimana dimaksud pada ayat (4), gubernur meresmikan pemberhentian dan pengangkatannya dengan keputusan gubernur.
+(6) Sebelum memangku jabatannya, anggota DPRD
+kabupaten/kota pengganti antarwaktu sebagaimana dimaksud pada ayat (3) mengucapkan sumpah/janji yang pengucapannya dipandu oleh pimpinan DPRD kabupaten/kota, dengan tata cara dan teks sumpah/janji sebagaimana diatur dalam Pasal 346 dan Pasal 347.
+(7) Penggantian antarwaktu anggota DPRD kabupaten/kota tidak dilaksanakan apabila sisa masa jabatan anggota DPRD kabupaten/kota yang digantikan kurang dari 6 (enam) bulan.

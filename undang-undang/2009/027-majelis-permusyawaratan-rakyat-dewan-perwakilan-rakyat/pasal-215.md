@@ -1,0 +1,7 @@
+# Pasal 215
+(1) Pemberhentian anggota DPR sebagaimana dimaksud dalam Pasal 213 ayat (2) huruf a, huruf b, huruf d, huruf f, dan huruf g, dilakukan setelah adanya hasil penyelidikan dan verifikasi yang dituangkan dalam keputusan Badan Kehormatan DPR atas pengaduan dari pimpinan DPR, masyarakat, dan/atau pemilih.
+(2) Keputusan Badan Kehormatan DPR mengenai pemberhentian anggota DPR sebagaimana dimaksud pada ayat (1) dilaporkan oleh Badan Kehormatan kepada rapat paripurna.
+(3) Paling lama 7 (tujuh) hari sejak keputusan Badan Kehormatan DPR yang telah dilaporkan dalam rapat paripurna sebagaimana dimaksud pada ayat (2), pimpinan DPR menyampaikan keputusan Badan Kehormatan DPR kepada pimpinan partai politik yang bersangkutan.
+(4) Pimpinan partai politik yang bersangkutan menyampaikan keputusan tentang pemberhentian anggotanya kepada pimpinan DPR, paling lambat 30 (tiga puluh) hari sejak diterimanya keputusan Badan Kehormatan DPR sebagaimana dimaksud pada ayat (2) dari pimpinan DPR.
+(5) Dalam hal pimpinan partai politik sebagaimana dimaksud pada ayat (3) tidak memberikan keputusan pemberhentian sebagaimana dimaksud pada ayat (4), pimpinan DPR meneruskan keputusan Badan Kehormatan DPR sebagaimana dimaksud pada ayat (2) kepada Presiden untuk memperoleh peresmian pemberhentian.
+(6) Presiden meresmikan pemberhentian sebagaimana dimaksud pada ayat (5) paling lama 14 (empat belas) hari sejak diterimanya keputusan Badan Kehormatan DPR atau keputusan pimpinan partai politik tentang pemberhentian anggotanya dari pimpinan DPR.
