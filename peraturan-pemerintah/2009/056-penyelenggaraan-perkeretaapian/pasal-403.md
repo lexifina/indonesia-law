@@ -1,0 +1,3 @@
+# Pasal 403
+(1) Semua aset negara yang terkait dengan penyelenggaraan perkeretaapian yang telah menjadi kekayaan negara yang dipisahkan hanya dapat digunakan, dikerjasamakan dengan pihak ketiga, atau dialihfungsikan dengan berdasarkan pada ketentuan yang berlaku bagi korporasi dan ketentuan di bidang penyelenggaraan perkeretaapian sebagaimana dimaksud dalam Peraturan Pemerintah ini.
+(2) Penggunaan, kerjasama dengan pihak ketiga, atau pengalihfungsian kekayaan negara yang dipisahkan sebagaimana dimaksud pada ayat (1) harus mendapat persetujuan dari Menteri dan/atau Menteri yang membidangi urusan badan usaha milik negara sesuai dengan kewenangannya.

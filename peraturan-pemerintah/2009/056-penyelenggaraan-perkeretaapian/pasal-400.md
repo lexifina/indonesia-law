@@ -1,0 +1,3 @@
+# Pasal 400
+(1) Dalam hal badan hukum, lembaga penguji, atau lembaga pendidikan dan pelatihan yang melakukan kegiatan yang membahayakan keamanan negara atau persyaratan yang diajukan dalam memperoleh izin dikemudian hari diketahui palsu, dikenai sanksi pencabutan sertifikat akreditasi tanpa melalui tahapan peringatan tertulis atau pembekuan sertifikat.
+(2) Dalam hal penyelenggara prasarana dan/atau penyelenggara sarana perkeretaapian yang melakukan kegiatan yang membahayakan keamanan negara atau persyaratan yang diajukan dalam memperoleh izin dikemudian hari diketahui palsu, dikenai sanksi pencabutan izin tanpa melalui tahapan peringatan tertulis atau pembekuan izin.
