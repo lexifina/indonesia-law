@@ -1,0 +1,10 @@
+# Pasal I
+Ketentuan dalam undang-Undang Nomor 30 Tahun 2oo2 tentang Komisi Pemberantasan Tindak pidana Korupsi (Lembaran Negara Republik Indonesia Tahun 2oo2 Nomor 137, Tambahan Lembaran Negara Republik Indonesia Nomor 4250), diubah dengan menambahkan 2 (dua) pasal pasal di antara Pasal 33 dan pasar 34 yakni pasal 33A dan 33B, yang berbunyi sebagai berikut: " Pasal 33A "Pasal 33A
+(1) Dalam hal terjadi kekosongan keanggotaan pimpinan Komisi Pemberantasan Korupsi yang menyebabkan Pimpinan Komisi Pemberantasan Korupsi berjumlah kurang dari 3 (tiga) orang, presiden mengangkat anggota sementara Pimpinan Komisi pemberantasan Korupsi sejumlah jabatan yang kosong.
+(2) Anggota sementara Pimpinan Komisi pemberantasan Korupsi sebagaimana dimaksud pada ayat (1) mempunyai tugas, wewenang, kewajiban, dan hak yang sama dengan Pimpinan Komisi pemberantasan Korupsi.
+(3) Calon anggota sementara pimpinan Komisi Pemberantasan Korupsi harus memenuhi persyaratan sebagaimana dimaksud dalam pasal 29. (41 Pengangkatan dan pemberhentian anggota sementara Pimpinan Komisi Pemberantasan Korupsi ditetapkan oleh Presiden.
+(5) Dalam hal kekosongan keanggotaan pimpinan Komisi Pemberantasan Korupsi menyangkut Ketua, maka Ketua dipilih dari dan oleh anggota pimpinan Komisi Pemberantasan Korupsi.
+(6) Ketua dan wakil ketua Komisi pemberantasan Korupsi ditetapkan dengan Keputusan presiden.
+(7) Sebelum
+(7) Sebelum memangku jabatan, Ketua dan wakil ketua Komisi Pemberantasan Korupsi yang baru wajib mengucapkan sumpah/janji sebagaimana dimaksud dalam Pasal 35." "Pasal 338 Masa jabatan anggota sementara pimpinan Komisi Pemberantasan Korupsi sebagaimana dimaksud dalam Pasal 33A ayat (1) berakhir pada saat: a anggota Pimpinan Komisi Pemberantasan Korupsi yang digantikan karena diberhentikan sementara sebagaimana dimaksud dalam pasal 32 ayat (2) diaktifkan kembali karena pemberhentian sementara tidak berlanjut menjadi pemberhentian tetap; atau
+b. pengucapan sumpah/janji anggota pimpinan Komisi Pemberantasan Korupsi yang baru setelah dipilih melalui proses sebagaimana dimaksud dalam pasal 33 ayat (21."
