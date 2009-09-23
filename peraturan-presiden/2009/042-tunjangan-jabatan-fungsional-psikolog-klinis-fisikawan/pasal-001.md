@@ -1,0 +1,5 @@
+# Pasal 1
+'3 Pasal I Dalam Peraturan Presiden ini -rang dimaksud dengan
+1. Tunjangan Jabatan Fungsional Psikolog Klinis, yang selanjutnya disebut de;igan Tunjangan Psikolog Klinis adalah tunjangan jabatan fungsional yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Psikolog Klinis sesuai dengan ketentuan p eraturan p erundang-undangan.
+2. Tunjangan Jabatan Fungsional Eisikawan Medis, yurg selanjutnya disebut dengan Tunjangan Fisikawan Medis adalah tunjangan jabatan fungsional yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara Denuh dalam Jabatan Fungsional Fisikawan Medis sesuai dengan ketentuan Deraturan perundang-undangan.
+3. Tunjangan Jabatan Fungsional Dokter Pendidik Klinis, yang selanjutnya disebut dengan Trrnjangan Dokter Pendidik Kiinis adalah tunjangan jabatan fungsiona! yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Dokter Pentl i d ik KI in i s s esuai dengan ketentuan peraturan perundang-undangan.
