@@ -1,0 +1,3 @@
+# Pasal 20
+(1) Sekretaris Daerah Aceh dan sekretaris daerah kabupaten/kota sebagaimana dimaksud dalam Pasal 19 ayat (1) dan ayat (2) diberhentikan dari jabatannya, apabila telah ditetapkan sebagai terdakwa karena melakukan tindak pidana yang ada kaitannya dengan jabatan atau melakukan tindak pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih.
+(2) Apabila tindak pidana sebagaimana dimaksud pada ayat (1) tidak terbukti, Sekretaris Daerah Aceh/sekretaris daerah kabupaten/ kota direhabilitasi oleh Gubernur/ bupati/wali kota dan dapat dipertimbangkan kembali untuk menduduki jabatan yang setara sepanjang masih tersedia formasi.
