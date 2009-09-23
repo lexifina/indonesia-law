@@ -1,0 +1,7 @@
+# Pasal 30
+(1) Penggunaan tanah oleh pemegang izin usaha penyediaan tenaga listrik untuk melakJanakan hakrrya sebagaimana dimaksud dalam pasal 2T dilakukan dengan memberikan ganti rugi hak atas tanah at.au kompensasi kepada pemegang hak atas tanah, bangunan, dan- tanaman sesuli dengan ketentuan peraturan perundang-undangan.
+(2) Ganti rugi hak atas tanah sebagaimana dimaksud pa.da ayat (1) diberikan untuk tanah yang dipergun^t*."r, -penyediaan secara langsung oleh pemegang izin usaha tenaga listrik dan bangunan serta tanaman di atas tanah.
+(3) Kompensasi sebagaimana dimaksud pada ayat (1) diberil<an untuk penggunaan tanah secara tidak langsung oleh pemegang izin usaha penyediaan tena.ga li^s11iL yang rnengakibatkan beikuiangnya niLi ekonomis atas tanah, bangunan, dan tanaman yang dilintasi transmisi tenaga listrik.
+(4) Ketentuan lebih ranjut mengenai perhitungan kompensasi sebagaimana dimaksudpada ayat (3) dia-t.ur dengan Peraturan pemerintah.
+(5) Dalam hal tanah yang digunakan pemegan g izin usaha penyediaan tenaga listrik terdapat bagian-blgian tanah yang dikuasai oleh pemegang hak atas tanah atau pemakai tanah negara, sebeium memulai kegiatan, pemegang izin usaha penyediaan tenaga listrif wa.iib menyelesaikan masalah tanah tersebut sesuai dengan ketentuan peraturan perundang-undangan di biding pertanahan.
+(6) Dalam hal tanah yang digunakan pemegang izin usaha penyediaan tenaga listrik terdapat tanlh ulay:rt, penyelesaiannya dilakukan berdasarkan peraturan perundang-undangan di bidang pertanahan deng^n memperhatikan ketentuan hukum adat setempat.

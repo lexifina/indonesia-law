@@ -1,0 +1,3 @@
+# Pasal 54
+(1) Setiap orang yang mengoperasikan instalasi tenarga listrik tanpa sertifikat laik operasi sebagaimana dimaksud dalam Pasal 44 ayat (41 dipidana dengan pidana penjara paling lama 5 (lima) tahun dan denda paling banyak Rp500.000.000,00 (lima ratus jrrta rupiah).
+(2) Setiap orang yang memproduksi, mengedarkan, atau memperjualbelikan peralatan dan pemanfaat tenaga listrik yang tidak sesuai dengan standar nasional Indonesia sebagaimana dimaksud dalam pasal 44 ayat (5) dipidana dengan pidana penjara paling lama 5 (lima) tahun dan denda paling banyak Rp5.0O0.OOO.OOO,OO (lima miliar rupiah),

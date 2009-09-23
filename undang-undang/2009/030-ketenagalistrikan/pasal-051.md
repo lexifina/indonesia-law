@@ -1,0 +1,4 @@
+# Pasal 51
+(1) Setiap orang yang tidak memenuhi keselamatan ketenagalistrikan sebagaimana dimaksud dalam pasal 44 ayat (1) sehingga mempengaruhi kelangsungan penyediaan tenaga listrik dipidana dengan pidana penjara paling lama 3 (tiga) rahun dan denda paling banyak Rp500.000.000,00 (lima ratus juta rupiah).
+(2) Apabila perbuatan sebagaimana dimaksud pada ayat (1) mengakibatkan terputusnya aliran listrik sehingga merugikan masyarakat, dipidana dengan pidana penjara paling lama 5 (lima) tahun dan denda paling banyak Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah).
+(3) Setiap orang yang menggunakan tenaga listrik yang bukan haknya secara melawan hukum dipidana dengan pidana penjara paling lama 7 (tujuh) tahun dan denda paling banyak Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah).
