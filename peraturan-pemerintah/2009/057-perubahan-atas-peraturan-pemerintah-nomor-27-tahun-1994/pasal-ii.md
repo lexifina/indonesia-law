@@ -1,0 +1,2 @@
+# Pasal II
+4. Di antara BAB IX dan Pasal 26 disisipkan 1 (satu) pasal, yakni Pasal 25A yang berbunyi sebagai berikut: Pasal 25A Dengan berlakunya Peraturan Pemerintah ini, semua peraturan perundang-undangan yang berkaitan dengan Pengarahan Mobilitas Penduduk tetap berlaku sepanjang belum diatur dan tidak bertentangan dengan Peraturan Pemerintah ini. Pasal 26 Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan.

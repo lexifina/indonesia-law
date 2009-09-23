@@ -1,0 +1,11 @@
+# Pembukaan
+Menimbang: a. bahwa kebijakan pengarahan mobilitas dan/atau persebaran penduduk dimaksudkan untuk mewujudkan keseimbangan antara jumlah penduduk dengan daya dukung alam, daya tampung lingkungan binaan dan daya tampung lingkungan sosial secara optimal;
+b. bahwa kebijakan pengarahan mobilitas dan/atau persebaran penduduk sebagaimana diatur dalam Peraturan Pemerintah Nomor 27 Tahun 1994 tentang Pengelolaan Perkembangan Kependudukan, belum menampung perkembangan mobilitas penduduk yang semakin tinggi pada era otonomi daerah sehubungan dengan kemajuan teknologi informasi dan transportasi;
+c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Pemerintah tentang Perubahan Atas Peraturan Pemerintah Nomor 27 Tahun 1994 tentang Pengelolaan Perkembangan Kependudukan;
+Mengingat: 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 10 Tahun 1992 tentang Perkembangan Kependudukan dan Pembangunan Keluarga Sejahtera (Lembaran Negara Republik Indonesia Tahun 1992 Nomor 35, Tambahan Lembaran Negara Republik Indonesia Nomor 3475);
+3. Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 125, Tambahan Lembaran Negara Republik Indonesia Nomor 4437) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-Undang Nomor 12 Tahun 2008 tentang Perubahan Kedua Atas Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 59, Tambahan Lembaran Negara Republik Indonesia Nomor 4844);
+4. Peraturan Pemerintah Nomor 27 Tahun 1994 tentang Pengelolaan Perkembangan Kependudukan (Lembaran Negara Republik Indonesia Tahun 1994 Nomor 49, Tambahan Lembaran Negara Republik Indonesia Nomor 3559);
+5. Peraturan Pemerintah Nomor 38 Tahun 2007 tentang Pembagian Urusan Pemerintahan Antara Pemerintah, Pemerintahan Daerah Provinsi, dan Pemerintahan Daerah Kabupaten/Kota (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 82, Tambahan Lembaran Negara Republik Indonesia Nomor 4737);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 27 TAHUN 1994 TENTANG PENGELOLAAN PERKEMBANGAN KEPENDUDUKAN.
