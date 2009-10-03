@@ -1,0 +1,2 @@
+# Pasal 101
+Setiap orang yang melepaskan dan/atau mengedarkan produk rekayasa genetik ke media lingkungan hidup yang bertentangan dengan peraturan perundang-undangan atau izin lingkungan sebagaimana dimaksud dalam Pasal 69 ayat (1) huruf g, dipidana dengan pidana penjara paling singkat 1 (satu) tahun dan paling lama 3 (tiga) tahun dan denda paling sedikit Rp1.000.000.000,00 (satu miliar rupiah) dan paling banyak Rp3.000.000.000,00 (tiga miliar rupiah).
