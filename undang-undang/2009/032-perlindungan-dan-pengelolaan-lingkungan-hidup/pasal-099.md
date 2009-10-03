@@ -1,0 +1,5 @@
+# Pasal 99
+(1) Setiap orang yang karena kelalaiannya mengakibatkan dilampauinya baku mutu udara ambien, baku mutu air, baku mutu air laut, atau kriteria baku kerusakan lingkungan hidup, dipidana dengan pidana penjara paling singkat 1 (satu) tahun dan paling lama 3 (tiga) tahun dan denda paling sedikit Rp1.000.000.000,00 (satu miliar rupiah) dan paling banyak Rp3.000.000.000,00 (tiga miliar rupiah).
+(2) Apabila perbuatan sebagaimana dimaksud pada ayat (1) mengakibatkan orang luka dan/atau bahaya kesehatan manusia, dipidana dengan pidana penjara paling singkat 2 (dua) tahun dan paling lama 6
+(enam) tahun dan denda paling sedikit Rp2.000.000.000,00 (dua miliar rupiah) dan paling banyak Rp6.000.000.000,00 (enam miliar rupiah).
+(3) Apabila perbuatan sebagaimana dimaksud pada ayat (1) mengakibatkan orang luka berat atau mati, dipidana dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 9 (sembilan) tahun dan denda paling sedikit Rp3.000.000.000,00 (tiga miliar rupiah) dan paling banyak Rp9.000.000.000,00 (sembilan miliar rupiah).
