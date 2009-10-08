@@ -1,0 +1,2 @@
+# Pasal 78
+Pelanggaran terhadap ketentuan sebagaimana dimaksud dalam Pasal 6, Pasal 7, Pasal 10 ayat (i) dan ayat (2), Pasal 11 ayat (1), Pasal 14 ayat (1) dan ayat (21, Pasal 15, Pasal 17 ayat (1), Pasal 20 ayat (1), (2lr,Pasal 2t ayat (2), Pasal 22 ayat (1) dan ayat Pasal 26 ayat (1), Pasal 27 ayat (1), Pasal 31, Pasal 33 ayat (1), Pasal 39 ayat (1), Pasal 43, dan Pasal 57 ayat (1) dikenai sanksi administratif.
