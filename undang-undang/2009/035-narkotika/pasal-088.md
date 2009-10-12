@@ -1,0 +1,3 @@
+# Pasal 88
+(1) Penyidik pegawai negeri sipil tertentu yang melakukan penyitaan terhadap Narkotika dan Prekursor Narkotika wajib membuat berita acara penyitaan dan menyerahkan barang sitaan tersebut beserta berita acaranya kepada penyidik BNN atau penyidik Kepolisian Negara Republik Indonesia setempat dalam waktu paling lama 3 x 24 (tiga kali dua puluh empat) jam sejak dilakukan penyitaan dan tembusan berita acaranya disampaikan kepada kepala kejaksaan negeri setempat, ketua pengadilan negeri setempat, Menteri, dan Kepala Badan Pengawas Obat dan Makanan.
+(2) Penyerahan barang sitaan sebagaimana dimaksud pada ayat (1) dapat dilakukan dalam waktu paling lama 14 (empat belas) hari jika berkaitan dengan daerah yang sulit terjangkau karena faktor geografis atau transportasi.

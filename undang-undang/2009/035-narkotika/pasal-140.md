@@ -1,0 +1,3 @@
+# Pasal 140
+(1) Penyidik pegawai negeri sipil yang secara melawan hukum tidak melaksanakan ketentuan sebagaimana dimaksud dalam Pasal 88 dan Pasal 89 dipidana dengan pidana penjara paling singkat 1 (satu) tahun dan paling lama 10 (sepuluh) tahun dan pidana denda paling sedikit Rp100.000.000,00 (seratus juta rupiah) dan paling banyak Rp1.000.000.000,00 (satu miliar rupiah).
+(2) Penyidik Kepolisian Negara Republik Indonesia dan penyidik BNN yang tidak melaksanakan ketentuan sebagaimana dimaksud dalam Pasal 87, Pasal 89, Pasal 90, Pasal 91 ayat (2) dan ayat (3), dan Pasal 92 ayat (1), ayat (2), ayat (3), dan ayat (4) dikenai pidana sebagaimana dimaksud pada ayat (1).

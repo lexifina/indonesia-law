@@ -1,0 +1,4 @@
+# Pasal 55
+(1) Orang tua atau wali dari Pecandu Narkotika yang belum cukup umur wajib melaporkan kepada pusat kesehatan masyarakat, rumah sakit, dan/atau lembaga rehabilitasi medis dan rehabilitasi sosial yang ditunjuk oleh Pemerintah untuk mendapatkan pengobatan dan/atau perawatan melalui rehabilitasi medis dan rehabilitasi sosial.
+(2) Pecandu Narkotika yang sudah cukup umur wajib melaporkan diri atau dilaporkan oleh keluarganya kepada pusat kesehatan masyarakat, rumah sakit, dan/atau lembaga rehabilitasi medis dan rehabilitasi sosial yang ditunjuk oleh Pemerintah untuk mendapatkan pengobatan dan/atau perawatan melalui rehabilitasi medis dan rehabilitasi sosial.
+(3) Ketentuan mengenai pelaksanaan wajib lapor sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur dengan Peraturan Pemerintah.

@@ -1,0 +1,2 @@
+# Pasal 152
+Semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Undang-Undang Nomor 22 Tahun 1997 tentang Narkotika (Lembaran Negara Republik Indonesia Tahun 1997 Nomor 67, Tambahan Lembaran Negara Republik Indonesia Nomor 3698) pada saat Undang-Undang ini diundangkan, masih tetap berlaku sepanjang tidak bertentangan dan/atau belum diganti dengan peraturan baru berdasarkan Undang-Undang ini.

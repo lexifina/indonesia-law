@@ -1,0 +1,4 @@
+# Pasal 116
+(1) Setiap orang yang tanpa hak atau melawan hukum menggunakan Narkotika Golongan I terhadap orang lain atau memberikan Narkotika Golongan I untuk digunakan orang lain, dipidana dengan pidana penjara paling singkat 5
+(lima) tahun dan paling lama 15 (lima belas) tahun dan pidana denda paling sedikit Rp1.000.000.000,00 (satu miliar rupiah) dan paling banyak Rp10.000.000.000,00 (sepuluh miliar rupiah).
+(2) Dalam hal penggunaan narkotika terhadap orang lain atau pemberian Narkotika Golongan I untuk digunakan orang lain sebagaimana dimaksud pada ayat (1) mengakibatkan orang lain mati atau cacat permanen, pelaku dipidana dengan pidana mati, pidana penjara seumur hidup, atau pidana penjara paling singkat 5 (lima) tahun dan paling lama 20 (dua puluh) tahun dan pidana denda maksimum sebagaimana dimaksud pada ayat (1) ditambah 1/3 (sepertiga).
