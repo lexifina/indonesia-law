@@ -1,0 +1,2 @@
+# Pasal 93
+Selain untuk kepentingan sebagaimana dimaksud dalam Pasal 90, Pasal 91, dan Pasal 92 sebagian kecil Narkotika atau tanaman Narkotika yang disita dapat dikirimkan ke negara lain yang diduga sebagai asal Narkotika atau tanaman Narkotika tersebut untuk pemeriksaan laboratorium guna pengungkapan asal Narkotika atau tanaman Narkotika dan jaringan peredarannya berdasarkan perjanjian antarnegara atau berdasarkan asas timbal balik.

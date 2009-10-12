@@ -1,0 +1,3 @@
+# Pasal 144
+(1) Setiap orang yang dalam jangka waktu 3 (tiga) tahun melakukan pengulangan tindak pidana sebagaimana dimaksud dalam Pasal 111, Pasal 112, Pasal 113, Pasal 114, Pasal 115, Pasal 116, Pasal 117, Pasal 118, Pasal 119, Pasal 120, Pasal 121, Pasal 122, Pasal 123, Pasal 124, Pasal 125, Pasal 126, Pasal 127 ayat (1), Pasal 128 ayat (1), dan Pasal 129 pidana maksimumnya ditambah dengan 1/3 (sepertiga).
+(2) Ancaman dengan tambahan 1/3 (sepertiga) sebagaimana dimaksud pada ayat (1) tidak berlaku bagi pelaku tindak pidana yang dijatuhi dengan pidana mati, pidana penjara seumur hidup, atau pidana penjara 20 (dua puluh) tahun.
