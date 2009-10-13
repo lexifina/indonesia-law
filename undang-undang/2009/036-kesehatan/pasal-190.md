@@ -1,0 +1,3 @@
+# Pasal 190
+(1) Pimpinan fasilitas pelayanan kesehatan dan/atau tenaga kesehatan yang melakukan praktik atau pekerjaan pada fasilitas pelayanan kesehatan yang dengan sengaja tidak memberikan pertolongan pertama terhadap pasien yang dalam keadaan gawat darurat sebagaimana dimaksud dalam Pasal 32 ayat (2) atau Pasal 85 ayat (2) dipidana dengan pidana penjara paling lama 2 (dua) tahun dan denda paling banyak Rp200.000.000,00 (dua ratus juta rupiah).
+(2) Dalam hal perbuatan sebagaimana dimaksud pada ayat (1) mengakibatkan terjadinya kecacatan atau kematian, pimpinan fasilitas pelayanan kesehatan dan/atau tenaga kesehatan tersebut dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun dan denda paling banyak Rp1.000.000.000,00 (satu miliar rupiah).
