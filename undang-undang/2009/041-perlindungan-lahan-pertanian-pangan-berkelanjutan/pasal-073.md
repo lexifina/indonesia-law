@@ -1,0 +1,2 @@
+# Pasal 73
+Setiap pejabat pemerintah yang berwenang menerbitkan izin pengalihfungsian Lahan Pertanian Pangan Berkelanjutan tidak sesuai dengan ketentuan sebagaimana dimaksud dalam Pasal 44 ayat (1), dipidana dengan pidana penjara paling singkat 1 (satu) tahun dan paling lama 5 (lima) tahun dan/atau denda paling sedikit Rp1.000.000.000,00 (satu miliar rupiah) dan paling banyak Rp5.000.000.000,00 (lima miliar rupiah).

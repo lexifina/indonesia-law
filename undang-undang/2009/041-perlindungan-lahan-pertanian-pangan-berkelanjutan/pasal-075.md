@@ -1,0 +1,3 @@
+# Pasal 75
+(1) Rencana Tata Ruang Wilayah Kabupaten/Kota yang belum menetapkan Kawasan Pertanian Pangan Berkelanjutan, Lahan Pertanian Pangan Berkelanjutan dan Lahan Cadangan Pertanian Pangan Berkelanjutan sebagaimana dimaksud dalam Pasal 18 disesuaikan paling lama dalam waktu 2 (dua) tahun terhitung sejak Undang-Undang ini diundangkan.
+(2) Pada saat Undang-Undang ini berlaku, sedangkan Rencana Tata Ruang Wilayah Kabupaten/Kota sudah ditetapkan, penetapan Kawasan Pertanian Pangan Berkelanjutan, Lahan Pertanian Pangan Berkelanjutan dan Lahan Cadangan Pertanian Pangan Berkelanjutan sebagaimana dimaksud pada Pasal 18 dilakukan oleh bupati/walikota sampai diadakan perubahan atas Peraturan Daerah Rencana Tata Ruang Wilayah Kabupaten/Kota.
