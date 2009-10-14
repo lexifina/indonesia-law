@@ -1,0 +1,2 @@
+# Pasal 3
+Pembangunan kepemudaan bertujuan untuk terwujudnya pemuda yang beriman dan bertalnua kepada T\rhan yang Maha Esa, berakh.lak mulia, seha,t, cerdas, kreatif, inovatif, mandiri, demokratis, bertanggungiawab, berdaya saing, serta memiliki jiwa kepemimpinan, kewirausahaan, kepeloporan, dan kebangsaan berdasarkan pancasila dan unda,g-undang Dasar Negara Repubrik Indonesia Tahun 1945 daram kerangka Negara Kesatuan Republik Indonesia.
