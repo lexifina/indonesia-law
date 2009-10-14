@@ -1,0 +1,2 @@
+# Pasal 22
+(1) Penyadaran kepemudaan berupa gerakan pemuda dalam aspek ideologi, politik, hukum, ekonomi, sosial budaya, pertahanan, dan kearnanan dalam memahami dan menyikapi perubahan lingkungan strategis, baik domestik maupun global serta mencegah dan menangani risiko. -L2-(1)(2) Penyadaran sebagaimana dimaksud pada ayat difasilitasi oleh pemerintah, pemerintah daerah, masyarakat, dan organisasi kepemudaan.
