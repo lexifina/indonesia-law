@@ -1,0 +1,2 @@
+# Pasal 2
+Peraturan Pemerintah ini mengatur mengenai Tatanan Kepelabuhanan Nasional, Rencana Induk Pelabuhan serta Daerah Lingkungan Kerja dan Daerah Lingkungan Kepentingan pelabuhan, penyelenggaraan kegiatan di pelabuhan, pembangunan dan pengoperasian pelabuhan, terminal khusus dan terminal untuk kepentingan sendiri, penarifan, pelabuhan dan terminal khusus yang terbuka bagi perdagangan luar negeri, dan sistem informasi pelabuhan.
