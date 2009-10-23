@@ -1,0 +1,2 @@
+# Pasal 23
+Sampai dengan ditetapkannya Keputusan Presiden mengenai honorarium Tim Dokter Kepresidenan sebagaimana dimaksud dalam Pasal 18, kepada Ketua, Wakil Ketua, Sekretaris, Koordinator, Anggota, Dokter Pribadi Presiden, dan Dokter Pribadi Wakil Presiden Tim Dokter Kepresidenan diberikan honorarium berdasarkan ketentuan mengenai honorarium Tim Dokter Kepresidenan sebagaimana dimaksud dalam Peraturan Presiden Nomor 25 Tahun 2005 tentang Tim Dokter Kepresidenan.
