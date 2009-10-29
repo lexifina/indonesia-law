@@ -1,0 +1,4 @@
+# Pasal 10
+(1) Dalam memeriksa, mengadili, dan memutus perkara tindak pidana korupsi, pengadilan Tindak pidana *orupsi, tinggi, dan Mahkamah Agung terdiri 9_e1qad!lan Hakim Karier dan Hakirn ad lwc. ^tu., (21 Hakim Karier sebagaimana dimaksud pada ayat (r) ditetapkan berdasarkan keputusan Ketua Mahkamah Agung.
+(3) Hakim Karier yang ditetapkan sebagaimana dimaksud pada ayat (1) selama menangani perkara tindak pidana korupsi dibebaskan dari tugasnya untuk memeriksa, mengadili, dan memutus perkara lain. (41 Hakim ad hoc pada Pengadilan Tindak pidana Korupsi, pengadilan tinggi, dan pada Mahkamah Agung sebagaimana dimaksud pada ayat (1) diangkat dan diberhentikan oleh Presiden atas usul Ketua Mahkamah Agung.
+(5) Hakim ad lwc sebagaimana dimaksud pada ayat (4) diangkat untuk masa jabatan selama 5 (lima) tahun dan dapat diangkat kembali untuk 1 (satu) kali masa jabatan.
