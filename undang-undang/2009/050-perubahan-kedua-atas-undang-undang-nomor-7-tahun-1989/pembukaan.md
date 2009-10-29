@@ -1,0 +1,11 @@
+# Pembukaan
+Menimbang a. bahwa kekuasaan kehakiman adalah kekuasaan yang merdeka untuk menyelenggarakan peradilan guna menegakkan hukum dan keadilan sehingga perlu diwujudkan adanya lembaga peradilan yang bersih dan berwibawa dalam memenuhi rasa keadilan dalam masyarakat;
+b. bahwa Undang-Undang Nomor 7 Tahun 1989 tentang Peradilan Agama sebagaimana telah diubah dengan Undang-Undang Nomor 3 Tahun 2006 tentang Perubahan Atas Undang-Undang Nomor 7 Tahun 1989 tentang Peradilan Agama sudah tidak sesuai lagi dengan perkembangan kebutuhan hukum masyarakat dan ketatanegaraan menurut Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+c. bahwa berdasarkan pertimbangan sebagaimana drmaksud pada huruf a dan huruf b perlu membenhrk Undang-Undang tentang Perubahan Kedua Atas Undang-Undang Nomor 7 Tahun 1989 tentang Peradilan Agama;
+Mengingat 1. Pasal 20, Pasal 21, Pasal 24, dan Pasal 25 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 14 Tahun 1985 tentang Mahkamah Agung (l,embaran Negara Republik Indonesia Tahun 1985 Nomor 73, Tambahan Lembaran Negara Republik Indonesia Nomor 3316) sebagairnana diubatr terakhir dengan Undang-Undang Nomor 3 Tahun 2OO9 tentang Perubahan Kedua Atas Undang-Undang Nomor 14 Tahun 1985 tentant Mahkamah Agung (Lembaran Negara Republik Indonesia Tahun 2OO9 Nomor 3, Tambahan Lembaran Negara Repulik Indonesia Nomor a958);
+3. Undang-Undang Nomor 7 Tahun 1989 tentang Peradilan Agama (Lembaran Negara Republik Indonesia Tahun 1989 Nomor 49, Tambahan Lembaran Negara Republik Indonesia Nomor 3400) sebagaimana telah diubah dengan Undang-Undang Nomor 3 Tahun 2006 tentang Perubahan Atas Undang-Undang Nomor 7 Tahun 1989 tentang Peradilan Agama (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 22, Tambahan Lembaran Negara Republik Indonesia Nomor 46lll;
+4. Undang-Undang Nomor 48 Tahun 2OO9 tentang Kekuasaan Kehakiman (Lembaran Negara Republik Indonesia Tahun 2OO9 Nomor 157, Tambahan Lembaran Negara Republik Indonesia Nomor 5076);
+Dengan Persetujuan Bersama DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA
+MEMUTUSKAN
+Menetapkan UNDANG-UNDANG TENTANG PERUBAHAN KEDUA ATAS UNDANG-UNDANG NOMOR 7 TAHUN 1989 TENTANG PERADILAN AGAMA.
