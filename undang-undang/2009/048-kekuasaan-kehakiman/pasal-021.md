@@ -1,0 +1,2 @@
+# Pasal 21
+(1) organisasi, administrasi, dan finansial Matrkarnah A,gung dan badan peradilan yang berada di bawahnya berada di bawah kekuasaan Mahkamah Agung. (21 Ketentuan mengenai organisasi, administrasi, dan finansial badan peradilan sebagaimana dimaksud pada ayat (1) untuk masing-masing lingkungan peradilan diatur dalam undang-undang sesuai dengan kekhususan lingkungan peradilan masing-masing,
