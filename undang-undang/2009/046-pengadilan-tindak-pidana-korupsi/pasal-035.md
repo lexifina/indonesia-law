@@ -1,0 +1,3 @@
+# Pasal 35
+(1) Dengan Undang-Undang ini untuk pertama kali Pengadilan Tindak Pidana Korupsi dibentuk pada setiap pengadilan negeri di ibu kota provinsi. (2t Daerah hukum Pengadilan Tindak pidana Korupsi sebagaimana dimaksud pada ayat (l) meliputi daerah hukum provinsi yang bersangkutan.
+(3) Khusus untuk Daerah Khusus Ibu kota Jakarta, Pengadilan Tindak pidana Korupsi dibentuk pada pusat yang daerah hukumnya Pengadilan Negeri Jakarta meliputi daerah hukum provinsi Daerah Khusus Ibu Koia Jakarta. (41 Pengadilan Tindak pidana Korupsi sebagaimana dimaksud pada ayat (1) dan ayat (3) dibentuk pitirrg rama 2 (dua) tahun terhitung sejak undang-undang ini diundangkan.

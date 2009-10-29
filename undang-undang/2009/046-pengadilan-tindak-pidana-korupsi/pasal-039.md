@@ -1,0 +1,2 @@
+# Pasal 39
+Pada saat Undang-Undang ini mulai berlaku, ketentuan pasal 53 sampai dengan Pasal 62 dari Bab vII mengenai pemeriksaan pengadilan sidang undang-undang dalam yang diatur9i pemberantasanNomor 2oo2 tentang 30 Tahun Komisi Tindak Pidana Korupsi (l,embaran Negara Republik Indonesia Tahun 2oo2 Nomor lsr, Tambahan Lembaran Negara Republik Indonesia Nomor +2sol dicabut dan dinyatakan tIa.t berLku.
