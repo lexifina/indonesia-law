@@ -1,0 +1,2 @@
+# Pasal 1
+Pasal I Negara Republik Indonesia melakukan penambahan penyertaan modal Negara ke dalam modal perusahaan umum (Perum) Jaminan Kredit Indonesia yang didirikan berdasarkan Peraturan Pemerintah Nomor s1 Tahun r9g1 tentang Pendirian Perusahaan umum pengembangan Keuangan Koperasi yang selanjutnya diatur kembali dengan peraturan Pemerintah Nomor 95 Tahun 20o0 tentang perusahaan umum (Perum) sarana Pengembangan Usaha dan terakhir dengan Peraturan Pemerintah Nomor 41, Tahun 2oog tentang Perusahaan Umum (Perum) Jaminan Kredit Indonesia.
