@@ -1,0 +1,2 @@
+# Pasal 1
+Hak Keuangan/Administratif bagi Ketua, Wakil Ketua, dan Anggota Komisi Yudisial adalah sama dengan Hak Keuangan/Administratif bagi Ketua, Wakil Ketua, dan Hakim Anggota pada Mahkamah Agung sebagaimana diatur dalam Undang-Undang Nomor 12 Tahun 1980 tentang Hak Keuangan/Administratif Pimpinan dan Anggota Lembaga Tertinggi/Tinggi Negara, serta Bekas Pimpinan Lembaga Tertinggi lTinggi Negara dan Bekas Anggota Lembaga Tinggi Negara. ^rir{K.\r WF!:IISIDF_N REPLJBLi.( INDCI IE.SIA -J- o
