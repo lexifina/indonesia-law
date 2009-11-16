@@ -1,0 +1,2 @@
+# Pasal 11
+Pada saat Peraturan pemerintah ini mulai berlaku, pengenaan Pajak Penghasilan pasal 21 atas uang pesangon, uang tebusan pensiun atau uang manfaat pensiun, tunjan[an hari 1ua, atau jaminan hari tua yang diperoleh pegawal se-belunr berlai<unya Peraturan Pemerintah ini dan pembayarannya dilakukan setelah Peraturan Pemerintah ini berlaku, berlaku i<etentuan peraturan Pemerintah Nornor 149 Tahun 2000 tentang pemotongan pajak Penghasiian Pas-al 2.1 atas penghasilan Berupa Uang F".r.rrglrr, Uang Tebusan Pensiun, dan T\rnjangan Hari T\ra atau Jaminan I{ari T\ra.
