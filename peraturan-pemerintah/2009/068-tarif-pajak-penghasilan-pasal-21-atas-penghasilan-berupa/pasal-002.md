@@ -1,0 +1,2 @@
+# Pasal 2
+(1) Atas penghasilan yang diterima atau diperoleh pegawai berupa Uang Pesangon, Uang Manfaat pensiun, Ttrnjangan Hari T\ra, atau -Iaminan Hari T\ra yang dibayarka' sekaligus dikenai pemotongan pajak penghasilan pasal 21 yang bersifat final, (21 Penghasilan berupa Uang pesangon, Uang Manfaat Pensiun, T\rnjangan Hari TUa, atau Jamirran hari Ttra sebagaimana dimaksud dalam pasal 2 ayat (1) clianggap dibayarkan sekaligus dalam hal sebagian atau seluruh pembayarannya dilakukan dalam jangka waktu paling lama 2 (dua) tahun kalender.

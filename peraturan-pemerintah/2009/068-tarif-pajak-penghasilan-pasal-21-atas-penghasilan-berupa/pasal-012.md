@@ -1,0 +1,2 @@
+# Pasal 12
+Pada saat Peraturan pemerintah ini mulai berlaku, peraturan Pemerintah Nomor r49 Tahun 2o0o tentang pemotongan pajak penghasilan berripa Uang p."u.rgt.r,Penghasilan Pasal 2.1 atas Uang Tebusan Pensiun, dan Tunjangan Hari T\ra atau Jaminan Hari T\ra (Lembaran Negara Republik Indonesia Tahun 2ooo Nomor 266, Tambahan Lembarin Negara Republik Indonesia Nomor 4067), dicabut dan dinyatakan tidak berLku.

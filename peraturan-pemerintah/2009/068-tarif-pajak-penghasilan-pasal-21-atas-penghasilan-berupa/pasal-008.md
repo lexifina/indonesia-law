@@ -1,0 +1,4 @@
+# Pasal 8
+(1) Dalam hal pembayaran uang pesangon dialihkan oleh e_emberi kerja kepada pengelola Dana pesangon Tenaga {..tj" dengan pembayaran secara sekaligus sEbagainraio dimaksud dalam_ pasal 3 ayat (2.,, pe-motongan pajak Penghasilan Pasal 21 dilakukan oleh pernberi kerja p^a. saat pengalihan Uang pesangon.
+(2) Dalam hal pembayaran Uang pesangon dialihkan oleh pemberi kerja kepada pengelola Dana pesangon Tenaga Ke-rja dengan pembayaran secara bertahap,.iu, berkala sebagaimana dimaksud dalam pasal 3 ayat (3), pemberi kerja tidak melakukan pemotongan pajak plnghasilan pasal 21 atas pengalihan Uang pesangon tersebut.
+(3) Pemotongan Pajak penghasilan pasal 2L aras Uang Pesangon sebagaimana dimaksud pada ayat (2) dilakukan saat oleh Pengelola Dana pesangon Tenaga Kerja- pada pembayaran Uang pesangon kepada pegawai.
