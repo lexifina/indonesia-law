@@ -1,0 +1,3 @@
+# Pasal 1
+(1) Dalam rangka meningkatkan kinerja, nilai tambah Perusahaan Perseroan (Persero) PT Bank Tabungan Negara, dan pcran serta masyarakat dalam kepemilikan saham Perusahaan Perseroan (Persero) PT Bank Tabungan Negara, dilakukan penjualan saham pada Perusahaan Perseroan (Persero) PT Bank Tabungan Negara dengan cara menerbitkan saham baru yang tidak diambil bagian oleh Negara, untuk dijual berdasarkan ketentuan pasar modal.
+(1) (2) Penjualan saham sebagaimana dimaksud pada ayat dilakukan berdasarkan prinsip transparansi, kemandirian, akuntabilitas, pertanggungjawaban, kewajaran, dan harga terbaik dengan memperhatikan kondisi pasar.. Pasal 2,
