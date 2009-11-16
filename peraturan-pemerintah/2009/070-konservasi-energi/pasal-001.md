@@ -1,0 +1,14 @@
+# Pasal 1
+Dalam Peratura'pemerintah ini yang dimaksud dengan: 1' Konservasi energi adalah upaya sistematis, -dayaterencana, 9"1 terpadu guna melestarikan sumU., energi dalam negeri serta meningkatkan efisiensi pemanfaatannya. 2' Energi adalah kemampuan untuk melakukan ker;a yang d.agat berupa.- panas, cahaya, mekanika, kimia, dan elektromagnetika. 3' sumber energi adarah sesuatu yang dapat menghasilkan energi, baik secara langsung maupun mehlli proses konversi atau transformasi.
+4. Sumber. yang4. Sumber daya energi adalah sumber daya alam dapat dimanfaatkan, baik sebagai sumber energi maupun sebagai energi.
+5. Badan usaha adalah perusahaan berbentuk badan hukum yang menjalankan jenis usaha bersifat tetap, terus-menerus, dan didirikan sesuai dengan peraturan perundang-undangan, serta bekerja dan berkedudukan dalam wilayah Negara Kesatuan Republik Indonesia.
+6. Bentuk usaha tetap adalah badan usaha yang didirikan dan berbadan hukum di luar wilayah Negara Kesatuan Republik Indonesia yang melakukan kegiatan dan berkedudukan di wilayah Negara Kesatuan Republik Indonesia dan wajib mematuhi peraturan perundang-undangan yang berlaku di Republik Indonesia.
+7. Pengusaha adalah perseorangan, badan usaha, bentuk usaha tetap yang melakukan pengusahaan energi termasuk produsen peralatan pemanfaat energi. 8' Pemanfaatan energi adalah kegiatan menggunakan energi, baik langsung maupun tidak langsung, dari sumber energi.
+9. Produsen peralatan hemat energi adalah perseorangan atau badan usaha yang mempunyai kegiatan usaha yang memproduksi dan/atau melakukan pengadaan peralatan yang hemat energi.
+10. Pengguna energi adalah perseorangan, badan usaha, bentuk usaha tetap, lembaga pemerintah, dan lembaga non pemerintah, yang memanfaatkan energi untuk menghasilkan produk dan/atau jasa. 1 1. Pengguna sumher energi adalah perseorangan, badan usaha, bentuk usaha tetap, lembaga p.*.iirrtah, dan lembaga non pemerintah, yang menggunakan sumber energi. L2.Peral,atan hemat energi adalah piranti atau perangkat atau fasilitas yang dalam p"rrgop"iasiannya memanfaatkan energi secara hemat sesuai dengan benchmark hemat energi yang ditetapkan.
+13. Peralatan
+13. Peralatan pemanfaat energi adalah piranti atau perangkat atau fasilitas yang dalam pengoperasiannya memanfaatkan sumber energi atau energi.
+14. Audit energi adalah proses evaluasi pemanfaatan energi dan identifikasi peluang penghematan energi serta rekomendasi peningkatan efisiensi pada pengguna energi dan pengguna sumber energi dalam rangka konservasi energi.
+15. Pemerintah Pusat, selanjutnya disebut pemerintah, adalah Presiderr Republik Indonesia yang memegang kekuasaan pemerintahan negara Republik Indonesia sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
+16. Pemerintah daerah adalah gubernur, bupati, atau walikota dan perangkat daerah sebagai unsur penyelenggara pemerintahan daerah.
+17. Menteri adalah menteri yang membidangi urusan energi
