@@ -1,0 +1,2 @@
+# Pasal 3
+Dalam hal Badan Pendidikan dan Pelatihan sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf d menyelenggarakan pendidikan dan pelatihan Kepemimpinan Tingkat III, Kepemimpinan Tingkat IV, dan prajabatan bagi aparatur di luar Departemen Dalam Negeri berdasarkan ketentuan peraturan perundang-undangan, besaran tarifnya mengacu pada Peraturan Pemerintah mengenai jenis dan tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Lembaga Administrasi Negara.
