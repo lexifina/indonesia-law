@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Agreement on Comprehensive Economic Partnership among Member States of the Association of Southeast Asian Nations and Japan (Persetujuan Kemitraan Ekonomi Menyeluruh antar Negara-negara Anggota Perhimpunan Bangsa-bangsa Asia Tenggara dan Jepang) yang telah ditandatangani oleh Pemerintah Indonesia di Jakarta, pada tanggal 31 Maret 2008 yang naskah aslinya dalam Bahasa Inggris dan terjemahannya dalam Bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
