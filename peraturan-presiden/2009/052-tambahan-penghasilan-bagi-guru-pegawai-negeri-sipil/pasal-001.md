@@ -1,0 +1,4 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan:
+l. Guru Pegawai Negeri Sipil yang selanjutnya disebut Guru adalah Pegawai Negeri Sipil yang diangkat dan ditugaskan dalam jabatan Guru sesuai dengan ketentuan peraturan perundang-undangan, yang mempunyai satuan administrasi pangkal pada Taman Kanak-kanak/Taman Kanak-kanak Luar Biasa,/Raudlatul Athfal/Bustanul Athfal, Sekolah Dasar/ Sekolah Dasal I-uar Biasa/Madrasah Ibtidaiyah, Sekolah Menengah Pertamtr/Sekolah Menengah Pertama Luar Biasa/ 'fsanawiyah, Madrasah dan Sekolah Menengah Atas/Sekolah Menengah Atas Luar Biasa/Sekolah Menengah Kejuruan/ Madrasah Alivah/Madrasah Aliyah Kejuruan atau bentuk lain yang sederajat.
+2. Tambahan penghasilan adalah sejumlah uang yang diterimakan kepada Guru yang belum menerima tunjangan profesi sesuai dengan ketentuan peraturan perundang-undangan.
