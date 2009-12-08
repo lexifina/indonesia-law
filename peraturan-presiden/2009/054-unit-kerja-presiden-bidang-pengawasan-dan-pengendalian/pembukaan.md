@@ -1,0 +1,5 @@
+# Pembukaan
+Menimbang a bahwa Presiden sebagai Kepala Pemerintahan bertanggung jawab untuk keberhasilan penyel enggar aan dan pencapaian sepenuhnya sasaran kebijakan nasional, program dan rencana kerja Pemerintah, maka perlu dipersiapkan program prioritas nasional guna dapat mencapai sasaran-sasaran tersebut; b bahwa konsistensi dan sinkronisasi kebijakan, dan pelaksanaan program seluruh Kementerian Negara dan lembaganegaru lainnya perlu senantiasa dijaga; c bahwa pengawasan dan pengendalian pembangunan secara menyeluruh merupakan upaya mengefektifkan pencapaian sasaran kebijakan nasional di semua bidang; d bahwa sehubungan dengan hal tersebut pada hurufa, hurufb, dan huruf c, dipandang perlu membentuk Unit Kerja Presiden Bidang Pengawasan dan Pengendalian Pembangunan dengan Peraturan Presiden;
+Mengingat Pasal 4 ayat (1) Undang-tJndang Dasar Negara Republik Indonesia Tahun 1945;
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG UNIT KERJA PRESIDEN BIDANG PENGAWASAN DAN PENGENDALIAN PEMBANGUNAN.
