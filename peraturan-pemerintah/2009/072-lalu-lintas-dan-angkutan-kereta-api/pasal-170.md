@@ -1,0 +1,4 @@
+# Pasal 170
+(1) Dalam hal penumpang yang mengalami kerugian, luka-luka, dan keluarga dari penumpang yang meninggal dunia sebagaimana dimaksud dalam Pasal 169 ayat (1) tidak dapat memberitahukan kepada penyelenggara sarana perkeretaapian, penyelenggara sarana perkeretaapian wajib memberitahukan kepada keluarga dari penumpang yang mengalami kerugian, luka-luka, atau meninggal dunia sebagai akibat pengoperasian angkutan kereta api.
+(2) Penyelenggara sarana perkeretaapian segera memberikan ganti kerugian dan biaya pengobatan bagi penumpang yang luka-luka atau santunan penumpang yang meninggal dunia.
+(3) Ganti kerugian dan biaya pengobatan bagi penumpang yang luka-luka atau santunan penumpang yang meninggal dunia sebagaimana dimaksud pada ayat (2) wajib dipenuhi oleh penyelenggara sarana perkeretaapian paling lama 30 (tiga puluh) hari sejak kejadian.
