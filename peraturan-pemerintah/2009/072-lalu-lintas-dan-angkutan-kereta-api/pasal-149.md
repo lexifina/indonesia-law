@@ -1,0 +1,6 @@
+# Pasal 149
+(1) Menteri, gubernur, atau bupati/walikota dapat menetapkan tarif angkutan apabila:
+a. masyarakat belum mampu membayar tarif yang ditetapkan oleh Penyelenggara Sarana Perkeretaapian untuk angkutan pelayanan kelas ekonomi; atau
+b. dalam rangka pertumbuhan daerah baru atau dalam rangka pemerataan, pertumbuhan, dan stabilitas pembangunan nasional yang secara ekonomis belum menguntungkan untuk angkutan perintis.
+(2) Dalam hal tarif yang ditetapkan oleh Menteri, gubernur, atau bupati/walikota sebagaimana dimaksud pada ayat (1) huruf a lebih rendah dari tarif yang ditetapkan penyelenggara sarana perkeretaapian, selisih tarif menjadi tanggung jawab Menteri, gubernur, atau bupati/walikota dalam bentuk kewajiban pelayanan publik .
+(3) Dalam hal Menteri, gubernur, atau bupati/walikota menugaskan kepada penyelenggara sarana perkeretaapian untuk menyelenggarakan angkutan perintis sebagaimana dimaksud pada ayat (1) huruf b, dan biaya yang dikeluarkan oleh penyelenggara sarana perkeretaapian lebih tinggi dari pendapatan yang diperoleh berdasarkan tarif yang ditetapkan oleh Menteri, gubernur, atau bupati/walikota, maka selisihnya menjadi tanggung jawab Menteri, gubernur, atau bupati/walikota, dalam bentuk subsidi angkutan perintis.
