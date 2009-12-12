@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Finol Acts of the Plcnipotentiary Conference, Antab,q, 2006 (Akta-akta Akhir Konferensi yang Berkuasa Penuh, Antalya, 2006) yang telah ditandatangani pada saar diselenggarakan Konferensi Tingkat Tinggi Perhimpunan Telekomunikasi Dunia pada tanggal 6 sampai dengan 24 November 2006, di Antalya, Iurki yang naskah aslinya dalam Bahasa Inggris dan terjemahannya dalam Bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
