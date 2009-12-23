@@ -1,0 +1,2 @@
+# Pasal 7
+Formasi kepegawaian Kedutaan Besar Republik Indonesia untuk Negara Republik Kazakhstarr, Negara Republik Azerbaijan, Negara Kerajaan Bahrain, Negara Kesultanan Oman, Negara Republik Mozambique, Negara Republik Panama, Negara Republik Ekuador, Negara Bosnia dan Herzego'vina, Negara Republik Kroasia dan Konsulat Republik Indonesia di Tawau, Malaysia ditetapkan oleh Menteri L,uar Negeri sesuai dengan ketentuan peraturan perundang-undangan. - -t
