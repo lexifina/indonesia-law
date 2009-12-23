@@ -1,0 +1,2 @@
+# Pasal 8
+Segala biaya yang diperlukan untuk Kedutaan Besar Republik Indonesia untuk Negara Republik Kazakhstan, Negara Republik Azerbaijan, I.legara I(erajaan Bahrain, Negara Kesultanan Oman, Negara Republik Mozambique, Negara Republik Panama, Negara Republik Ekuador, Negara Bosnia dan Herzegovina, Negara Republik Kroasia dan Konsulat R-epublik Indonesia di Tawau, Malaysia dibcbankan pada Anggaran Pendapatan dan Belanja Negara cq. anggaran Kementerian Luar Negeri.
