@@ -1,0 +1,2 @@
+# Pasal 2
+(1) Penambahan penyertaan modal negara sebagaimana dimaksud dalam Pasal 1 berasal dari konversi piutang (Persero) Negara pada Perusahaan Perseroan PT Pertamina berupa setoran Penerimaan Negara Bukan Pajak yang ditetapkan dalam Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2OO9. negara(2) Nilai penambahan penyertaan modal sebagaimana dimaksud pada ayat (1) sebesar Rp9.136.361.945.966,00 (sembilan triliun seratus tiga puluh enam miliar tiga ratus enam puluh satu juta sembilan ratus empat puluh lima ribu sembilan ratus enam puluh enam ruPiah).
