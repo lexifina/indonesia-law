@@ -1,0 +1,2 @@
+# Pasal 2
+(1) Penjualan satrarn sebagaimana dimaksud dalam Pasal 1 ayat (1) dilalcukan dengan ketentuan kepemilikan Negara paling sedikit 51% (lima puluh satu persen) dari selunrh saham Perusahaan Perseroan (Persero) PT Pembangunan Perumahran yang telah ditempatkan dan disetor penuh setelah penjualan saham. (21 Banyalcnya saham dan besarnya nilai saham yang akan diterbitkan dan dijual sebagaimana dimaksud ayat (1) ditetapkan oleh Menteri Negara Badan Usaha Milik Negara dalam Rapat Umum Pemegang Saham.
