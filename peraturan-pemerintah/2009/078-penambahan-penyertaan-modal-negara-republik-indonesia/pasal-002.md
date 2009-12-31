@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penambahan penyertaan modal Negara sebagaimana dimaksud dalam Pasal 1 berasal dari konversi utang pokok Perusahaan Perseroan (Persero) PT Perkebunan Nusantara II kepada Negara Republik Indonesia yang berupa pendapatan bagian Pemerintah atas laba Badan Usaha Milik Negara Tahun Buku 1999 yang berasal dari Anggaran Pendapatan dan Belanja Negara Perubahan Tahun Anggaran 2009.
+(2) Nilai penambahan penyertaan modal Negara sebagaimana dimaksud pada ayat (1) sebesar Rp37.605.130.291,00 (tiga puluh tujuh miliar enam ratus lima juta seratus tiga puluh ribu dua ratus sembilan puluh satu rupiah).
