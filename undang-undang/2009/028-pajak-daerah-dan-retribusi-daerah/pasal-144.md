@@ -1,0 +1,3 @@
+# Pasal 144
+(1) Objek Retribusi Izin Gangguan sebagaimana dimaksud dalam Pasal 141 huruf c adalah pemberian izin tempat usaha/kegiatan kepada orang pribadi atau Badan yang dapat menimbulkan ancaman bahaya, kerugian dan/atau gangguan, termasuk pengawasan dan pengendalian kegiatan usaha secara terus-menerus untuk mencegah terjadinya gangguan ketertiban, keselamatan, atau kesehatan umum, memelihara ketertiban lingkungan, dan memenuhi norma keselamatan dan kesehatan kerja.
+(2) Tidak termasuk objek Retribusi sebagaimana dimaksud pada ayat (1) adalah tempat usaha/kegiatan yang telah ditentukan oleh Pemerintah atau Pemerintah Daerah.
