@@ -1,0 +1,3 @@
+# Pasal 12
+(1) Untuk kelancaran upaya penanggulangan lumpur Sidoarjo, alokasi dana pada Badan Penanggulangan Lumpur Sidoarjo (BPLS) Tahun Anggaran 2010, dapat digunakan untuk melunasi kekurangan pembayaran pembelian tanah, bantuan kontrak rumah, tunjangan hidup dan biaya evakuasi di luar peta terdampak pada tiga desa (Desa Besuki, Desa Kedung Cangkring, dan Desa Pejarakan), serta untuk bantuan kontrak rumah, tunjangan hidup, biaya evakuasi dan relokasi pada sembilan rukun tetangga di tiga desa (Desa Siring Barat, Desa Jatirejo, dan Desa Mindi).
+(2) Kekurangan pembayaran pembelian tanah di luar peta area terdampak pada tiga desa (Desa Besuki, Desa Kedung Cangkring, dan Desa Pejarakan) disesuaikan dengan tahapan pelunasan yang dilakukan oleh PT Lapindo Brantas.

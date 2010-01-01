@@ -1,0 +1,3 @@
+# Pasal 21
+(1) Anggaran pendidikan adalah sebesar Rp209.537.587.275.000,00 (dua ratus sembilan triliun lima ratus tiga puluh tujuh miliar lima ratus delapan puluh tujuh juta dua ratus tujuh puluh lima ribu rupiah).
+(2) Persentase anggaran pendidikan adalah sebesar 20,0% (dua puluh koma nol persen), yang merupakan perbandingan alokasi anggaran pendidikan sebagaimana dimaksud pada ayat (1) terhadap total anggaran belanja negara sebesar Rp1.047.666.042.990.000,00 (satu kuadriliun empat puluh tujuh triliun enam ratus enam puluh enam miliar empat puluh dua juta sembilan ratus sembilan puluh ribu rupiah).
