@@ -1,0 +1,2 @@
+# Pasal 183
+Pada saat Undang-Undang ini mulai berlaku, Undang-Undang Nomor 18 Tahun 1997 tentang Pajak Daerah dan Retribusi Daerah (Lembaran Negara Republik Indonesia Tahun 1997 Nomor 41, Tambahan Lembaran Negara Republik Indonesia Nomor 3685) sebagaimana telah diubah dengan Undang-Undang Nomor 34 Tahun 2000 tentang Perubahan atas Undang-Undang Nomor 18 Tahun 1997 tentang Pajak Daerah dan Retribusi Daerah (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 246, Tambahan Lembaran Negara Republik Indonesia Nomor 4048) dicabut dan dinyatakan tidak berlaku.
