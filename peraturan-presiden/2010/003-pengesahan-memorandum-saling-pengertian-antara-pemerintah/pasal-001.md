@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Memorandum Saling Pengertian antara Pemerintah Republik Indonesia dan Pemerintah Federasi Rusia tentang Kerja Sama di Bidang Pemberantasan Terorisme (Memorandum of Understanding between the Government of the Republic of Indonesia and the Government of the Russian Federation on Cooperation in Combating Terrorism) yang telah ditandatangani pada tanggal 6 September 2007 di Jakarta, yang naskah aslinya dalam Bahasa Indonesia, Bahasa Rusia, dan Bahasa Inggris sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
