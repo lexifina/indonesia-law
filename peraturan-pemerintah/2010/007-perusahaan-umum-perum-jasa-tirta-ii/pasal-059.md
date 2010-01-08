@@ -1,0 +1,2 @@
+# Pasal 59
+Dewan Pengawas bertugas melakukan Pengawasan terhadap kebijakan Pengurusan, jalannya Pengurusan pada umumnya baik mengenai Perusahaan maupun usaha Perusahaan yang dilakukan oleh Direksi, memberikan nasihat kepada Direksi termasuk Pengawasan terhadap pelaksanaan Rencana Jangka Panjang Perusahaan, Rencana Kerja dan Anggaran Perusahaan, ketentuan Anggaran Dasar dan Keputusan Menteri, dan peraturan perundang-undangan, untuk kepentingan Perusahaan sesuai dengan maksud dan tujuan Perusahaan.

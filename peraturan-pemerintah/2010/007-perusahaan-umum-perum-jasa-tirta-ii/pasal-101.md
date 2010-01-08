@@ -1,0 +1,3 @@
+# Pasal 101
+(1) Karyawan Perusahaan dilarang menjadi pengurus partai politik, calon anggota legislatif, anggota legislatif, calon Kepala Daerah, calon Wakil Kepala Daerah, Kepala Daerah, dan/atau Wakil Kepala Daerah.
+(2) Dalam hal karyawan Perusahaan menjadi pengurus partai politik, calon anggota legislatif, anggota legislatif, calon Kepala Daerah, calon Wakil Kepala Daerah, Kepala Daerah, dan/atau Wakil Kepala Daerah, yang bersangkutan berhenti dengan sendirinya dari jabatannya sebagai karyawan terhitung sejak tanggal ditetapkan menjadi pengurus partai politik, calon anggota legislatif, anggota legislatif, calon Kepala Daerah, calon Wakil Kepala Daerah, Kepala Daerah, dan/atau Wakil Kepala Daerah.
