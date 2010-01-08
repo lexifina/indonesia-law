@@ -1,0 +1,4 @@
+# Pasal 56
+(1) Anggota Dewan Pengawas dilarang menjadi pengurus partai politik, calon anggota legislatif, anggota legislatif, calon Kepala Daerah, calon Wakil Kepala Daerah, Kepala Daerah, dan/atau Wakil Kepala Daerah.
+(2) Pengurus partai politik, calon anggota legislatif, anggota legislatif, calon Kepala Daerah, calon Wakil Kepala Daerah, Kepala Daerah, dan/atau Wakil Kepala Daerah dilarang untuk diangkat menjadi anggota Dewan Pengawas.
+(3) Dalam hal anggota Dewan Pengawas menjadi pengurus partai politik, calon anggota legislatif, anggota legislatif, calon Kepala Daerah, calon Wakil Kepala Daerah, Kepala Daerah, dan/atau Wakil Kepala Daerah, yang bersangkutan berhenti dari jabatannya sebagai anggota Dewan Pengawas terhitung sejak ditetapkan menjadi pengurus partai politik, calon anggota legislatif, anggota legislatif, calon Kepala Daerah, calon Wakil Kepala Daerah, Kepala Daerah, dan/atau Wakil Kepala Daerah.
