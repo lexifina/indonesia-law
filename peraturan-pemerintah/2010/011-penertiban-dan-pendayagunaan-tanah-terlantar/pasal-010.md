@@ -1,0 +1,4 @@
+# Pasal 10
+(1) Tanah yang ditetapkan sebagai tanah terlantar sebagaimana dimaksud dalam pasar g ayat (1), apabila meirpakan keseluruhan hamparan, maka hak atas tanahnya dihapuskan, diputuskan hubungan hukumnya, dan ditegaskan menjadi tanah yang dikuasai langslng oleh Negara.
+(2) Tanah yang ditetapkan sebagai tanah terlantar sebagaimana dimaksud dalam pasar 9 ayat (1), apabila meirpakan sebagian hamparan yang diterlantarkan, maka hak atas tanahnya dihapuskan, diputuskan hubungan hukumnya dan ditegaskan menjadi tanah yang dikuasai langsun[ oleh Negara dan selanjutnya kepada bekas RemJganf Hak diberikan kembali atas bagian tanah yang bJnai-bena. diusahakan, dipergunakan, dan dimanfaattan-sesuai dengan keputusan pemberian haknya.
+(3) untuk memperoleh hak atas tanah atas bagian tanah sebagaimana dimaksud pada ayat (21, bekas periegang Hak dapat mengajukan permohonan Lrak atas tanah s=esuai dengan ketentuan peraturan perundang-undangan.
