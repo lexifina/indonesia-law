@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Protocol to Implement the Fifth Package of Commitments under the ASEAN Framework Agreement on Services (Protokol untuk Melaksanakan Paket Komitmen Kelima dalam Persetujuan Kerangka Kerja ASEAN di Bidang Jasa), yang telah ditandatangani di Cebu, Filipina, pada tanggal 8 Desember 2006 yang naskah aslinya dalam Bahasa Inggris dan terjemahannya dalam Bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
