@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Intergovernmental Agreement on the Asian Highway Network (Persetujuan antar Negara tentang Jaringan Jalan Asia) yang telah ditandatangani oleh Pemerintah Republik Indonesia di Shanghai, China, pada tanggal 26 April 2004 yang naskah aslinya dalam Bahasa China, Bahasa Inggris, dan Bahasa Rusia dan terjemahannya dalam Bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
