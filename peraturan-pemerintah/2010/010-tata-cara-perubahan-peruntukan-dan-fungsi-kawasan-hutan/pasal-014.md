@@ -1,0 +1,2 @@
+# Pasal 14
+Dalam hal berdasarkan hasil penelitian dan rekomendasi Tim Terpadu sebagaimana dimaksud dalam Pasal 13 ayat (3), rencana kegiatan perubahan peruntukan kawasan hutan yang berdampak penting dan cakupan yang luas serta bernilai strategis, Menteri sebelum menerbitkan persetujuan prinsip tukar menukar kawasan hutan, harus meminta persetujuan terlebih dahulu dari Dewan Perwakilan Rakyat Republik Indonesia.
