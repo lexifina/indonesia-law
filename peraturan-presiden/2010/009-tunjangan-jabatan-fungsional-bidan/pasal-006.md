@@ -1,0 +1,2 @@
+# Pasal 6
+Dengan berlakunya Peraturan Presiden ini, maka Peraturan Presiden Nomor 54 Tahun 2007 tentang Tunjangan Jabatan Fungsional Dokter, Dokter Gigi, Apoteker, Asisten Apoteker, Pranata Laboratorium Kesehatan, Epidemiolog Kesehatan, Entomolog Kesehatan, Sanitarian, Administrator Kesehatan, Penyuluh Kesehatan Masyarakat, Perawat Gigi, Nutrisionis, Bidan, Perawat, Radiografer, Perekam Medis, dan Teknisi Elektromedis sepanjang mengatur mengenai ketentuan tunjangan Bidan, dicabut dan dinyatakan tidak berlaku.
