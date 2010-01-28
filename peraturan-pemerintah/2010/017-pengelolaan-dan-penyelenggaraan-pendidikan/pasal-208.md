@@ -1,0 +1,6 @@
+# Pasal 208
+(1) Perseorangan atau kelompok anggota civitas akademika perguruan tinggi yang melaksanakan kebebasan akademik dan/atau otonomi keilmuan yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 91 dan Pasal 92, dikenai sanksi administratif oleh pemimpin perguruan tinggi yang bersangkutan sesuai dengan ketentuan peraturan perundang-undangan.
+(2) Dalam hal pemimpin perguruan tinggi tidak mengenakan sanksi sebagaimana dimaksud pada ayat (1), Menteri dapat mengenakan sanksi kepada pelanggar dan kepada pejabat yang tidak mengenakan sanksi sebagaimana dimaksud pada ayat (1), sesuai dengan ketentuan peraturan perundang-undangan.
+(3) Perguruan... DISTRIBUSI II
+(3) Perguruan tinggi atau unit dari perguruan tinggi yang melaksanakan kebebasan akademik dan/atau otonomi keilmuan, baik disengaja maupun tidak disengaja, yang melanggar ketentuan yang diatur dalam Pasal 91 dan Pasal 92, dikenai sanksi administratif oleh Pemerintah berupa teguran tertulis, penggabungan, pembekuan, penutupan, dan/atau dicabut izin penyelenggaraannya.
+(4) Pemerintah dapat memberikan sanksi administratif berupa teguran tertulis, penggabungan, pembekuan, dan/atau penutupan perguruan tinggi yang melaksanakan dharma perguruan tinggi yang tidak sesuai dengan ketentuan sebagaimana diatur dalam Peraturan Pemerintah ini.

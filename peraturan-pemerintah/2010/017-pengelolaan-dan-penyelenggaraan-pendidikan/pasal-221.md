@@ -1,0 +1,13 @@
+# Pasal 221
+Pada saat Peraturan Pemerintah ini mulai berlaku:
+a. Peraturan Pemerintah Nomor 27 Tahun 1990 tentang Pendidikan Prasekolah (Lembaran Negara Republik Indonesia Tahun 1990 Nomor 35, Tambahan Lembaran Negara Republik Indonesia Nomor 3411);
+b. Peraturan... DISTRIBUSI II
+b. Peraturan Pemerintah Nomor 28 Tahun 1990 tentang Pendidikan Dasar (Lembaran Negara Republik Indonesia Tahun 1990 Nomor 36, Tambahan Lembaran Negara Republik Indonesia Nomor 3412); sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 55 Tahun 1998 tentang Perubahan atas Peraturan Pemerintah Nomor 28 Tahun 1990 (Lembaran Negara Republik Indonesia Tahun 1998 Nomor 90, Tambahan Lembaran Negara Republik Indonesia Nomor 3763);
+c. Peraturan Pemerintah Nomor 29 Tahun 1990 tentang Pendidikan Menengah (Lembaran Negara Republik Indonesia Tahun 1990 Nomor 37, Tambahan Lembaran Negara Republik Indonesia Nomor 3413); sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 56 Tahun 1998 tentang Perubahan atas Peraturan Pemerintah Nomor 29 Tahun 1990 (Lembaran Negara Republik Indonesia Tahun 1998 Nomor 91, Tambahan Lembaran Negara Republik Indonesia Nomor 3764);
+d. Peraturan Pemerintah Nomor 72 Tahun 1991 tentang Pendidikan Luar Biasa (Lembaran Negara Republik Indonesia Tahun 1991 Nomor 94, Tambahan Lembaran Negara Republik Indonesia Nomor 3460);
+e. Peraturan Pemerintah Nomor 73 Tahun 1991 tentang Pendidikan Luar Sekolah (Lembaran Negara Republik Indonesia Tahun 1991 Nomor 95, Tambahan Lembaran Negara Republik Indonesia Nomor 3461);
+f. Peraturan... DISTRIBUSI II
+f. Peraturan Pemerintah Nomor 38 Tahun 1992 tentang Tenaga Kependidikan (Lembaran Negara Republik Indonesia Tahun 1992 Nomor 68, Tambahan Lembaran Negara Republik Indonesia Nomor 3484) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 39 Tahun 2000 tentang Perubahan atas Peraturan Pemerintah Nomor 38 Tahun 1992 (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 91, Tambahan Lembaran Negara Republik Indonesia Nomor 3974);
+g. Peraturan Pemerintah Nomor 39 Tahun 1992 tentang Peranserta Masyarakat dalam Pendidikan Nasional (Lembaran Negara Republik Indonesia Tahun 1992 Nomor 69, Tambahan Lembaran Negara Republik Indonesia Nomor 3485);
+h. Peraturan Pemerintah Nomor 60 Tahun 1999 tentang Pendidikan Tinggi (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 115, Tambahan Lembaran Negara Republik Indonesia Nomor 3859);
+i. Peraturan Pemerintah Nomor 61 Tahun 1999 tentang Penetapan Perguruan Tinggi Negeri sebagai Badan Hukum (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 116, Tambahan Lembaran Negara Republik Indonesia Nomor 3860); dicabut dan dinyatakan tidak berlaku.
