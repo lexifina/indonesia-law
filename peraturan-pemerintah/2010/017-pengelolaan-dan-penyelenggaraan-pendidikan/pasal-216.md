@@ -1,0 +1,3 @@
+# Pasal 216
+(1) Anggota dewan pendidikan atau komite sekolah/madrasah yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 198 dikenai sanksi administratif berupa teguran tertulis oleh Pemerintah atau oleh pemerintah daerah sesuai dengan kewenangannya.
+(2) Anggota dewan pendidikan atau komite sekolah/madrasah yang dalam menjalankan tugasnya melampaui fungsi dan tugas dewan pendidikan sebagaimana dimaksud dalam Pasal 192 ayat (2) dan ayat (4) serta fungsi komite sekolah/madrasah sebagaimana dimaksud dalam Pasal 196 ayat (1) dikenai sanksi administratif berupa teguran tertulis oleh Pemerintah atau pemerintah daerah sesuai dengan kewenangannya. BAB XVII... DISTRIBUSI II
