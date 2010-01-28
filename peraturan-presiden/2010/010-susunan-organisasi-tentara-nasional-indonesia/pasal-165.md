@@ -1,0 +1,3 @@
+# Pasal 165
+(1) Lembaga Kesehatan Penerbangan dan Ruang Angkasa “Saryanto” disingkat Lakespra “Saryanto” bertugas melaksanakan pembinaan kesehatan penerbangan awak pesawat terbang TNI Angkatan Udara, pembinaan kesehatan khusus bagi anggota Korpaskhas, Radar, dan Rudal TNI Angkatan Udara, pembinaan umum berupa pusat rujukan diagnostik bagi rumah sakit dan instansi kesehatan TNI Angkatan Udara, pembinaan kesehatan jiwa serta pemeliharaan kesamaptaan jasmani.
+(2) Lakespra “Saryanto” dipimpin oleh Kepala Lembaga Kesehatan Penerbangan dan Ruang Angkasa “Saryanto” disingkat Kalakespra “Saryanto” yang berkedudukan di bawah dan bertanggung jawab kepada Kasau, dalam pelaksanaan tugas sehari-hari dikoordinasikan oleh Wakasau.
