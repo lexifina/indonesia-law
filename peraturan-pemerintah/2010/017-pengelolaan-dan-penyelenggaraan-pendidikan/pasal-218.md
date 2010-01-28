@@ -1,0 +1,4 @@
+# Pasal 218
+(1) Satuan pendidikan yang diselenggarakan oleh lembaga pendidikan asing atau badan hukum asing yang ada sebelum berlakunya Peraturan Pemerintah ini wajib menyesuaikan menjadi satuan pendidikan yang diselenggarakan atas dasar kerja sama satuan pendidikan asing dengan satuan pendidikan negara Indonesia sesuai dengan Peraturan Pemerintah ini, paling lambat 3 (tiga) tahun sejak Peraturan Pemerintah ini berlaku.
+(2) Satuan... DISTRIBUSI II
+(2) Satuan pendidikan yang diselenggarakan atas dasar kerja sama lembaga pendidikan asing atau badan hukum asing dengan lembaga pendidikan atau badan hukum di Indonesia yang ada sebelum berlakunya Peraturan Pemerintah ini, wajib menyesuaikan menjadi satuan pendidikan yang diselenggarakan atas dasar kerja sama satuan pendidikan asing dengan satuan pendidikan negara Indonesia sesuai dengan Peraturan Pemerintah ini, paling lambat 3 (tiga) tahun sejak Peraturan Pemerintah ini berlaku.
