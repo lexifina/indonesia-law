@@ -1,0 +1,4 @@
+# Pasal 105
+(1) Anggota DPRD yang berhenti antarwaktu sebagaimana dimaksud dalam Pasal 102 ayat (1) digantikan oleh calon anggota DPRD yang memperoleh suara terbanyak urutan berikutnya dalam daftar peringkat perolehan suara dari partai politik yang sama pada daerah pemilihan yang sama.
+(2) Dalam hal calon anggota DPRD yang memperoleh suara terbanyak urutan berikutnya sebagaimana dimaksud pada ayat (1) mengundurkan diri, meninggal dunia, atau tidak lagi memenuhi syarat sebagai calon anggota DPRD, anggota DPRD sebagaimana dimaksud pada ayat (1) digantikan oleh calon anggota DPRD yang memperoleh suara terbanyak urutan berikutnya dari partai politik yang sama pada daerah pemilihan yang sama.
+(3) Masa jabatan anggota DPRD pengganti antarwaktu melanjutkan sisa masa jabatan anggota DPRD yang digantikannya.
