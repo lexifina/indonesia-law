@@ -1,0 +1,2 @@
+# Pasal 2
+Peraturan Pemerintah ini mengatur mengenai kegiatan angkutan laut, angkutan sungai dan danau, angkutan penyeberangan, angkutan di perairan untuk daerah masih tertinggal dan/atau wilayah terpencil, kegiatan jasa terkait dengan angkutan di perairan, perizinan, penarifan, kewajiban dan tanggung jawab pengangkut, pengangkutan barang khusus dan barang berbahaya, pemberdayaan industri angkutan di perairan, sistem informasi angkutan di perairan, dan sanksi administratif.
