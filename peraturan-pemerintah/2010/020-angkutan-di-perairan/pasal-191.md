@@ -1,0 +1,3 @@
+# Pasal 191
+(1) Pengembangan dan pengadaan armada angkutan perairan nasional dilakukan dalam rangka memberdayakan angkutan perairan nasional dan memperkuat industri perkapalan nasional yang dilakukan secara terpadu dengan dukungan semua sektor terkait.
+(2) Pengembangan dan pengadaan armada angkutan perairan nasional sebagaimana dimaksud pada ayat (1) ditujukan agar tersedia armada nasional yang memadai sebagai infrastruktur dalam rangka pelaksanaan asas cabotage untuk angkutan di perairan dalam negeri dan agar perusahaan angkutan laut nasional memperoleh pangsa muatan yang wajar untuk angkutan di perairan luar negeri.
