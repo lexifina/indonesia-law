@@ -1,0 +1,5 @@
+# Pasal 38
+Setiap Badan Usaha Pelabuhan, badan usaha yang melakukan kegiatan di pelabuhan, pengelola terminal khusus, atau pengelola terminal untuk kepentingan sendiri yang tidak melaksanakan kewajibannya sebagaimana dimaksud dalam Pasal 17 ayat (1) atau Pasal 18 ayat (1) dikenai sanksi administratif berupa:
+a. peringatan tertulis sebanyak 3 (tiga) kali berturut-turut, untuk jangka waktu masing-masing 10 (sepuluh) hari;
+b. apabila sampai pada peringatan tertulis ketiga sebagaimana dimaksud pada huruf a berakhir tidak melaksanakan kewajibannya, dikenai sanksi berupa penghentian sementara kegiatan usaha Badan Usaha Pelabuhan, badan usaha yang melakukan kegiatan di pelabuhan, kegiatan pengoperasian terminal khusus, atau pengelolaan terminal untuk kepentingan sendiri; dan
+c. apabila dalam jangka waktu paling lama 30 (tiga puluh) hari sejak dikenai sanksi penghentian sementara kegiatan sebagaimana dimaksud pada huruf b belum memenuhi kewajibannya, dikenai sanksi berupa pencabutan izin usaha Badan Usaha Pelabuhan, izin badan usaha yang melakukan kegiatan di pelabuhan, izin operasi terminal khusus, atau persetujuan pengelolaan terminal untuk kepentingan sendiri.
