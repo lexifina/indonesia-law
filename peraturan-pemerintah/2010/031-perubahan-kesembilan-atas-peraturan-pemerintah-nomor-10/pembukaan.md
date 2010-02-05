@@ -1,0 +1,7 @@
+# Pembukaan
+Menimbang: a. bahwa besaran tunjangan kehormatan yang diberikan kepada Bekas Anggota Komite Nasional Indonesia Pusat dan Janda/Dudanya sebagaimana ditetapkan dalam Peraturan Pemerintah Nomor 10 Tahun 1980 tentang Pemberian Tunjangan Kehormatan kepada Bekas Anggota Komite Nasional Indonesia Pusat dan Janda/Dudanya, sebagaimana telah delapan kali diubah terakhir dengan Peraturan Pemerintah Nomor 10 Tahun 2009, tidak sesuai lagi dengan perkembangan keadaan;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Pemerintah tentang Perubahan Kesembilan Atas Peraturan Pemerintah Nomor 10 Tahun 1980 tentang Pemberian Tunjangan Kehormatan kepada Bekas Anggota Komite Nasional Indonesia Pusat dan Janda/Dudanya;
+Mengingat: 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Peraturan Pemerintah Nomor 10 Tahun 1980 tentang Pemberian Tunjangan Kehormatan kepada Bekas Anggota Komite Nasional Indonesia Pusat dan Janda/Dudanya (Lembaran Negara Republik Indonesia Tahun 1980 Nomor 17) sebagaimana telah delapan kali diubah terakhir dengan Peraturan Pemerintah Nomor 10 Tahun 2009 (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 23);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PERUBAHAN KESEMBILAN ATAS PERATURAN PEMERINTAH NOMOR 10 TAHUN 1980 TENTANG PEMBERIAN TUNJANGAN KEHORMATAN KEPADA BEKAS ANGGOTA KOMITE NASIONAL INDONESIA PUSAT DAN JANDA/DUDANYA.
