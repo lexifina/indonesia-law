@@ -1,0 +1,2 @@
+# Pasal 16
+Syarat khusus Tanda Kehormatan berupa Satyalancana Perintis Kemerdekaan adalah menjadi pendiri atau pemimpin pergerakan yang mengakibatkan kesadaran kebangsaan dan/atau giat dan aktif bekerja ke arah itu dan karenanya mendapatkan hukuman dari pemerintah kolonial atau terus-menerus menentang secara aktif penjajahan kolonial satu sama lain dengan syarat bahwa mereka kemudian tidak menentang Republik Indonesia.
