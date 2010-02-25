@@ -1,0 +1,17 @@
+# Pembukaan
+Menimbang: a. bahwa kemiskinan merupakan permasalahan bangsa yang mendesak dan memerlukan langkah-langkah penanganan dan pendekatan yang sistematik, terpadu dan menyeluruh, dalam rangka mengurangi beban dan memenuhi hak-hak dasar warga negara secara layak melalui pembangunan inklusif, berkeadilan, dan berkelanjutan untuk mewujudkan kehidupan yang bermartabat;
+b. bahwa dalam upaya percepatan penanggulangan kemiskinan perlu dilakukan langkah-langkah koordinasi secara terpadu lintas pelaku dalam penyiapan perumusan dan penyelenggaraan kebijakan penanggulangan kemiskinan;
+c. bahwa untuk melakukan percepatan penanggulangan kemiskinan diperlukan upaya penajaman yang meliputi penetapan sasaran, perancangan dan keterpaduan program, monitoring dan evaluasi, serta efektifitas anggaran, perlu dilakukan penguatan kelembagaan di tingkat nasional yang menangani penanggulangan kemiskinan;
+d. bahwa sehubungan dengan hal-hal tersebut pada huruf a, huruf b, dan huruf c, dipandang perlu menetapkan Peraturan Presiden tentang Percepatan Penanggulangan Kemiskinan;
+Mengingat: 1. Pasal 4 ayat (1), Pasal 28 C ayat (1), dan Pasal 34 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 17 Tahun 2003 tentang Keuangan Negara (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 47, Tambahan Lembaran Negara Republik Indonesia Nomor 4286);
+3. Undang-Undang Nomor 25 Tahun 2004 tentang Sistem Perencanaan Pembangunan Nasional (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 104, Tambahan Lembaran Negara Republik Indonesia Nomor 4421);
+4. Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 125, Tambahan Lembaran Negara Republik Indonesia Nomor 4437) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-Undang Nomor 12 Tahun 2008 (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 59, Tambahan Lembaran Negara Republik Indonesia Nomor 4844);
+5. Undang-Undang Nomor 33 Tahun 2004 tentang Perimbangan Keuangan Antara Pemerintah Pusat dan Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 126, Tambahan Lembaran Negara Republik Indonesia Nomor 4438);
+6. Undang-Undang Nomor 11 Tahun 2005 tentang Pengesahan International Covenant On Economic, Social and Cultural Rights (Kovenan Internasional tentang Hak-hak Ekonomi, Sosial dan Budaya) (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 118, Tambahan Lembaran Negara Republik Indonesia Nomor 4557);
+7. Undang-Undang Nomor 12 Tahun 2005 tentang Pengesahan International Convenant On Civil and Politic Right (Konvenan Internasional tentang Hak-Hak Sipil dan Politik (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 119, Tambahan Lembaran Negara Republik Indonesia Nomor 4558);
+8. Undang-Undang Nomor 17 Tahun 2007 tentang Rencana Pembangunan Jangka Panjang Nasional 2005-2025 (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 33, Tambahan Lembaran Negara Republik Indonesia Nomor 4700);
+9. Undang-Undang Nomor 11 Tahun 2009 tentang Kesejahteraan Sosial (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 12, Tambahan Lembaran Negara Republik Indonesia Nomor 4967);
+10. Undang-Undang Nomor 25 Tahun 2009 tentang Pelayanan Publik (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 112, Tambahan Lembaran Negara Republik Indonesia Nomor 5038);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG PERCEPATAN PENANGGULANGAN KEMISKINAN.
