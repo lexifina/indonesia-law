@@ -1,0 +1,3 @@
+# Pasal 24
+(1) Peraturan pelaksanaan dari Peraturan Presiden Nomor 13 Tahun 2009 tentang Koordinasi Penanggulangan Kemiskinan, masih tetap berlaku sepanjang belum diubah dan/atau diganti dengan peraturan baru berdasarkan Peraturan Presiden ini.
+(2) Pada saat mulai berlakunya Peraturan Presiden ini, seluruh jabatan beserta pejabat yang memangku jabatan di lingkungan Tim Koordinasi Penanggulangan Kemiskinan Nasional, TKPK Provinsi, dan TKPK Kabupaten/Kota berdasarkan Peraturan Presiden Nomor 13 Tahun 2009 tentang Koordinasi Penanggulangan Kemiskinan, tetap melaksanakan tugas dan fungsinya sampai dengan diatur kembali berdasarkan Peraturan Presiden ini.

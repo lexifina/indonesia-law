@@ -1,0 +1,2 @@
+# Pasal 26
+Pada saat berlakunya Peraturan Presiden ini segala kegiatan penanggulangan kemiskinan yang menjadi tugas Tim Koordinasi Penanggulangan Kemiskinan Nasional, TKPK Provinsi, dan TKPK Kabupaten/Kota yang dibentuk berdasarkan Peraturan Presiden Nomor 13 Tahun 2009 tentang Koordinasi Penanggulangan Kemiskinan dilanjutkan oleh Tim Nasional Percepatan Penanggulangan Kemiskinan, TKPK Provinsi, dan TKPK Kabupaten/Kota yang dibentuk berdasarkan Peraturan Presiden ini.
