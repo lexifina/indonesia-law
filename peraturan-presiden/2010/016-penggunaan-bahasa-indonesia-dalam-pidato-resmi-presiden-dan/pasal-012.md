@@ -1,0 +1,3 @@
+# Pasal 12
+(1) Pidato Presiden dan/atau Wakil Presiden selain yang dimaksud dalam Pasal 11 ayat (3) bukan termasuk pidato resmi Presiden dan/atau Wakil Presiden.
+(2) Termasuk dalam pengertian sebagaimana dimaksud pada ayat (1), Pidato Presiden dan/atau Wakil Presiden dalam kegiatan pendampingan Kepala Negara/Kepala Pemerintahan, Wakil Kepala Negara/Wakil Kepala Pemerintahan, Sekretaris Jenderal PBB/pimpinan tertinggi organisasi internasional pada forum ilmiah, sosial, budaya, ekonomi, dan forum lain sejenis yang penyelenggaranya adalah lembaga akademi, ilmu pengetahuan dan teknologi, lembaga swadaya masyarakat, dan kelompok atau perorangan yang termasuk dalam kategori masyarakat sipil.
