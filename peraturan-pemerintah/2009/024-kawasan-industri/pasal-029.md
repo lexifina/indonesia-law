@@ -1,0 +1,2 @@
+# Pasal 29
+Sanksi administratif berupa pencabutan Izin Usaha Industri atau Tanda Daftar Industri dikenakan kepada Perusahaan Industri, atau pencabutan Izin Usaha Kawasan Industri dikenakan kepada Perusahaan Kawasan Industri apabila dalam jangka waktu 3 (tiga) bulan terhitung sejak tanggal pembekuan izin sebagaimana dimaksud dalam Pasal 28 ayat (1) dan ayat (2), Perusahaan Industri atau Perusahaan Kawasan Industri tetap tidak memperbaiki kesalahannya atau permohonan pembatalan pembekuan izinnya sebagaimana dimaksud dalam Pasal 28 ayat (3) ditolak.
