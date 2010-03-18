@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Negara Kuwait mengenai Kerja Sama Ekonomi dan Teknik (Agreement between the Government of the Republic of Indonesia and the Government of the State of Kuwait on Economic and Technical Co-operation) yang telah ditandatangani pada tanggal 30 Mei 2007 di Jakarta, yang naskah aslinya dalam Bahasa Indonesia, Bahasa Arab, dan Bahasa Inggris sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
