@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Instrument for the Amendment of the Constitution of the International Labour Organisation, 1997 (Instrumen Perubahan Konstitusi Organisasi Ketenagakerjaan Internasional, 1997) yang telah diterima pada Konferensi Ketenagakerjaan Internasional (International Labour Conference) ke-85 di Jenewa, Swiss pada tanggal 19 Juni 1997 yang naskah aslinya dalam Bahasa Inggris dan Bahasa Perancis serta terjemahannya dalam Bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
