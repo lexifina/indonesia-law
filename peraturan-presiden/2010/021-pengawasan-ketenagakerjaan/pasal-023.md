@@ -1,0 +1,3 @@
+# Pasal 23
+(1) Dalam hal terjadi permasalahan atas pelaksanaan pengawasan ketenagakerjaan di Provinsi dan/atau Kabupaten/Kota yang berdampak nasional atau internasional, maka unit kerja pengawasan ketenagakerjaan pada instansi yang lingkup tugas dan tanggung jawabnya di bidang ketenagakerjaan pada Pemerintah Pusat melakukan langkah-langkah yang diperlukan untuk menyelesaikan permasalahan pengawasan ketenagakerjaan.
+(2) Pelaksanaan ketentuan sebagaimana dimaksud pada ayat (1) dilakukan secara berkoordinasi dengan instansi yang lingkup tugas dan tanggung jawabnya di bidang ketenagakerjaan pada Pemerintah Provinsi dan/atau Pemerintah Kabupaten/Kota dimana permasalahan tersebut terjadi.

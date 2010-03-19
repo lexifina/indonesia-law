@@ -1,0 +1,3 @@
+# Pasal 6
+(1) Unit kerja pengawasan ketenagakerjaan pada instansi yang lingkup tugas dan tanggung jawabnya di bidang ketenaga-kerjaan pada Pemerintah Pusat menyelenggarakan rapat Koordinasi Tingkat Nasional yang dihadiri oleh seluruh unit kerja pengawasan ketenagakerjaan pada instansi yang lingkup tugas dan tanggung jawabnya di bidang ketenagakerjaan pada Pemerintah Provinsi dan Pemerintah Kabupaten/Kota, sekurang-kurangnya 1 (satu) kali dalam 1 (satu) tahun.
+(2) Dalam rapat Koordinasi Tingkat Nasional sebagaimana dimaksud pada ayat (1), unit kerja pengawasan ketenagakerjaan pada instansi yang lingkup tugas dan tanggung jawabnya di bidang ketenagakerjaan pada Pemerintah Pusat, dapat mengikutsertakan instansi pemerintah terkait dan/atau pihak lain yang dipandang perlu.
