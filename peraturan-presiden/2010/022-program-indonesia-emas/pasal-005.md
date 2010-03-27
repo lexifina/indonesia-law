@@ -1,0 +1,2 @@
+# Pasal 5
+Pengembangan bakat Calon Atlet Andalan Nasional dilakukan pada Pusat Pendidikan dan Latihan Pelajar (PPLP), Pusat Pembinaan dan Latihan Mahasiswa (PPLM), Sekolah Khusus Olahragawan, Klub-Klub Olahraga Sekolah/Remaja atau atlet usia dini yang telah dibina oleh Induk Organisasi Cabang Olahraga yang telah tergabung di induk organisasi olahraga, klub-klub olahraga, dan melalui kompetisi olahraga tingkat pemula atau yunior di dalam dan luar negeri.
