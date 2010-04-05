@@ -1,0 +1,3 @@
+# Pasal 6
+(1) Persyaratan teknis sebagaimana dimaksud dalam Pasal 4 terhadap usulan yang disampaikan oleh menteri dan/atau pimpinan lembaga pemerintah nonkementerian, gubernur, bupati/walikota meliputi faktor kemampuan ekonomi dan potensi daerah, sosial budaya, sosial politik, luas kawasan, kemampuan keuangan, dan tingkat kesejahteraan masyarakat.
+(2) Penilaian terhadap faktor sebagaimana dimaksud pada ayat (1) dilakukan berdasarkan indikator masing-masing faktor yang disusun oleh kementerian dan/atau lembaga pemerintah nonkementerian, gubernur, bupati/walikota sesuai bidang tugas masing-masing.
