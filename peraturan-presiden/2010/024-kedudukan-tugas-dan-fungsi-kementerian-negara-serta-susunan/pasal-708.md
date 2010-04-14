@@ -1,0 +1,2 @@
+# Pasal 708
+Peraturan Menteri yang merupakan pelaksanaan dari Peraturan Presiden Nomor 10 Tahun 2005 tentang Unit Organisasi dan Tugas Eselon I Kementerian Negara Republik Indonesia sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Presiden Nomor 50 Tahun 2008 yang tidak bertentangan dengan Peraturan Presiden ini dinyatakan tetap berlaku sepanjang tidak bertentangan dan/atau belum diubah atau diganti dengan peraturan yang baru berdasarkan Peraturan Presiden ini.

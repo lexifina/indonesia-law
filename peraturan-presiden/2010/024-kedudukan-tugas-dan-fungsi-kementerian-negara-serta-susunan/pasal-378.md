@@ -1,0 +1,7 @@
+# Pasal 378
+Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 377, Direktorat Jenderal Pembinaan Hubungan Industrial dan Jaminan Sosial Tenaga Kerja menyelenggarakan fungsi:
+a. perumusan kebijakan di bidang pembinaan hubungan industrial dan jaminan sosial tenaga kerja meliputi persyaratan kerja, kelembagaan dan pemasyarakatan hubungan industrial, pengupahan dan jaminan sosial tenaga kerja, serta pencegahan dan penyelesaian perselisihan hubungan industrial;
+b. pelaksanaan kebijakan di bidang pembinaan hubungan industrial dan jaminan sosial tenaga kerja meliputi persyaratan kerja, kelembagaan dan pemasyarakatan hubungan industrial, pengupahan dan jaminan sosial tenaga kerja, serta pencegahan dan penyelesaian perselisihan hubungan industrial;
+c. penyusunan norma, standar, prosedur dan kriteria di bidang pembinaan hubungan industrial dan jaminan sosial tenaga kerja meliputi persyaratan kerja, kelembagaan dan pemasyarakatan hubungan industrial, pengupahan dan jaminan sosial tenaga kerja, serta pencegahan dan penyelesaian perselisihan hubungan industrial;
+d. pemberian bimbingan teknis dan evaluasi di bidang pembinaan hubungan industrial dan jaminan sosial tenaga kerja meliputi persyaratan kerja, kelembagaan dan pemasyarakatan hubungan industrial, pengupahan dan jaminan sosial tenaga kerja, serta pencegahan dan penyelesaian perselisihan hubungan industrial; dan
+e. pelaksanaan administrasi Direktorat Jenderal Pembinaan Hubungan Industrial dan Jaminan Sosial Tenaga Kerja.

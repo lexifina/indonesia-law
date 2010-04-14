@@ -1,0 +1,2 @@
+# Pasal 706
+Perubahan kedudukan, tugas, dan fungsi Kementerian Negara serta susunan organisasi, tugas, dan fungsi eselon I Kementerian Negara ditetapkan dengan Peraturan Presiden setelah diusulkan oleh Menteri yang membidangi urusan pendayagunaan aparatur negara dan reformasi birokrasi kepada Presiden berdasarkan usul dari masing-masing Menteri Koordinator/Menteri/Menteri Negara yang bersangkutan.
