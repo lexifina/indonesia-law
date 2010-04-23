@@ -1,0 +1,17 @@
+# Pembukaan
+Menimbang: a. bahwa pemanfaatan sumber daya alam ekstraktif, sebagai salah satu sumber daya alam yang tidak terbarukan, harus dilakukan secara efisien dan efektif untuk peningkatan kesejahteraan umum;
+b. bahwa pemanfaatan sumber daya alam ekstraktif melalui pengelolaan industri ekstraktif harus dilakukan sesuai dengan prinsip-prinsip tata kelola pemerintahan yang baik (good governance), prinsip transparansi yang meliputi: keterlibatan pemangku kepentingan; keterbukaan, dan prinsip pembangunan yang berkelanjutan (sustainable development), serta untuk peningkatan daya saing iklim investasi di bidang Industri Ekstraktif;
+c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, dan huruf b, perlu menetapkan Peraturan Presiden tentang Transparansi Pendapatan Negara dan Pendapatan Daerah yang diperoleh dari Industri Ekstraktif;
+Mengingat: 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 22 Tahun 2001 tentang Minyak dan Gas Bumi (Lembaran Negara Republik Indonesia Tahun 2001 Nomor 136, Tambahan Lembaran Negara Republik Indonesia Nomor 4152) sebagaimana telah berubah dengan putusan Mahkamah Konstitusi Nomor 002/PUU-I/2003 pada tanggal 21 Desember 2004 (Berita Negara Republik Indonesia Nomor 1 Tahun 2005);
+3. Undang-Undang Nomor 17 Tahun 2003 tentang Keuangan Negara (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 47, Tambahan Lembaran Negara Republik Indonesia Nomor 4286);
+4. Undang-Undang Nomor 1 Tahun 2004 tentang Perbendaharaan Negara (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 5, Tambahan Lembaran Negara Republik Indonesia Nomor 4355);
+5. Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 125, Tambahan Lembaran Negara Republik Indonesia Nomor 4437) sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 12 Tahun 2008 (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 59, Tambahan Lembaran Negara Republik Indonesia Nomor 4844);
+6. Undang-Undang Nomor 33 Tahun 2004 tentang Perimbangan Keuangan Antara Pemerintah Pusat dan Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 126, Tambahan Lembaran Negara Republik Indonesia Nomor 4438);
+7. Undang-Undang Nomor 14 Tahun 2008 tentang Keterbukaan Informasi Publik (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 61, Tambahan Lembaran Negara Republik Indonesia Nomor 4846);
+8. Undang-Undang Nomor 4 Tahun 2009 tentang Pertambangan Mineral dan Batubara (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 4, Tambahan Lembaran Negara Republik Indonesia Nomor 4959);
+9. Peraturan …
+9. Peraturan Pemerintah Nomor 35 Tahun 2004 tentang Kegiatan Usaha Hulu dan Gas Bumi (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 123, Tambahan Lembaran Negara Republik Indonesia Nomor 4435) sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Pemerintah Nomor 55 Tahun 2009 (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 128, Tambahan Lembaran Negara Republik Indonesia Nomor 5047);
+10. Peraturan Pemerintah Nomor 8 Tahun 2006 tentang Pelaporan Keuangan dan Kinerja Instansi Pemerintah (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 25, Tambahan Lembaran Negara Republik Indonesia Nomor 4614);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG TRANSPARANSI PENDAPATAN NEGARA DAN PENDAPATAN DAERAH YANG DIPEROLEH DARI INDUSTRI EKSTRAKTIF.
