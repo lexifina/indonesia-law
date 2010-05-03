@@ -1,0 +1,2 @@
+# Pasal 101
+Dalam hal karyawan Perusahaan diangkat menjadi anggota Direksi Perusahaan, anggota Direksi pada Badan Usaha Milik Negara lain, atau anggota Direksi anak perusahaan yang dahulunya berstatus Badan Usaha Milik Negara, yang bersangkutan pensiun sebagai karyawan Perusahaan dengan pangkat tertinggi dalam Perusahaan, terhitung sejak tanggal diangkat menjadi anggota Direksi, dan berhak atas hak pensiun tertinggi dalam Perusahaan.
