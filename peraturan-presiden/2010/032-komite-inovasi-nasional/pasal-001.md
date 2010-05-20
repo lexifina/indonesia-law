@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan Sistem Inovasi Nasional adalah suatu jaringan rantai antara institusi publik, lembaga riset dan teknologi, universitas serta sektor swasta dalam suatu pengaturan kelembagaan yang secara sistemik dan berjangka panjang dapat mendorong, mendukung, dan menyinergikan kegiatan untuk menghasilkan, mendayagunakan, merekayasa inovasi-inovasi di berbagai sektor, dan menerapkan serta mendiseminasikan hasilnya dalam skala nasional agar manfaat nyata temuan dan produk inovatif dapat dirasakan masyarakat.
