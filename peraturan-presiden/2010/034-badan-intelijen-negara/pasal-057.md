@@ -1,0 +1,2 @@
+# Pasal 57
+Pada saat mulai berlakunya Peraturan Presiden ini, Pos Wilayah BIN yang dibentuk berdasarkan Keputusan Presiden Nomor 103 Tahun 2001 tentang Kedudukan, Tugas, Fungsi, Kewenangan, Susunan Organisasi dan Tata Kerja Lembaga Pemerintah Non Departemen sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Presiden Nomor 64 Tahun 2005, menjadi Unit Intelijen Wilayah BIN dan tetap menjalankan tugas dan fungsinya sesuai dengan ketentuan peraturan perundang-undangan sampai dengan diatur kembali berdasarkan Peraturan Presiden ini.
