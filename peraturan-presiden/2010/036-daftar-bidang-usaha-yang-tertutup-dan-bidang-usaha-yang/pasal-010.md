@@ -1,0 +1,2 @@
+# Pasal 10
+Pada saat Peraturan Presiden ini mulai berlaku, peraturan pelaksanaan dari Peraturan Presiden Nomor 77 Tahun 2007 tentang Daftar Bidang Usaha yang Tertutup dan Bidang Usaha yang Terbuka dengan Persyaratan di Bidang Penanaman Modal sebagaimana telah diubah dengan Peraturan Presiden Nomor 111 Tahun 2007, dinyatakan tetap berlaku sepanjang tidak bertentangan dan belum diatur dengan yang baru berdasarkan Peraturan Presiden ini.
