@@ -1,0 +1,3 @@
+# Pasal 45
+pejabat(1) Hukuman disiptin yang dijatuhkan oreh Pembina Kepegawaian atau Gubernur selaku wakil pemerintah untuk jenis hukuman disiplin sebagaimana dimaksud daram pasar 7 ayat (4) huruf d dan huruf e, apabila tidak diajukan banding administratif maka mulai berlaku pada hari ke 15 (lima belas) seterah keputusan hukuman disiprin diterima.
+(2) Hukuman disiplin yang dijatuhkan oleh Pejabat Pembina Kepegawaian atau Gubernur selaku wakil pemerintah untuk jenis hukuman disipiin sebagaimana dimaksud dalam Pasal 7 ayat (4) huruf d dan huruf e, apabila diajukan banding administratif maka mulai berlaku pada tanggal ditetapkannya keputusan banding administratif,

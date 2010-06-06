@@ -1,0 +1,4 @@
+# Pasal 30
+(1) PNS yang berdasarkan hasil pemeriksaan ternyata melakukan beberapa pelanggaran disiplin, terhadapnya hanya dapat dijatuhi satu jenis hukuman disiplin yang terberat setelah mempertimbangkan pelanggaran yang ditakukan. (21 PNS yang pernah dijatuhi hukuman disiplin kemudian melakukan pelanggaran disiplin yang sifatnya sama, kepadanya dijatuhi jenis hukuman disiplin yang lebih berat dari hukuman disiplin terakhir yang pernah dijatuhkan.
+(3) PNS tidak dapat dijatuhi hukuman disiptin dua kali atau lebih untuk satu pelanggaran disiplin.
+(4) Dalam hal pNS yang dipekerjakan atau diperbantukan di ringkungannya akan dijatuhi hukuman disiplin yang bukan menjadi kewenangannya, pimpinan instansi atau Kepala Perwakilan mengusulkan penjatuhan hukuman disiplin kepada pejabat pembina kepegawaian instansi induknya disertai berita acara pemeriksaan.

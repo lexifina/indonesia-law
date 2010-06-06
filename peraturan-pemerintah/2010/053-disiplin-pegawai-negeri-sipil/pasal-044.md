@@ -1,0 +1,2 @@
+# Pasal 44
+(1) Hukuman disiplin yang dijatuhkan oleh pejabat selain sebagaimana dirnaksud dalam pasal 43, apabila tidak diajukan keberatan maka mulai berlaku pada hari ke 1S (lima belas) setelah keputusan hukuman disiplin diterima. (21 Hukuman disiplin yang dijatuhkan oleh pejabat selain sebagaimana dimaksud dalam pasal 43, apabila diajukan keberatan maka mulai berlaku pada tanggal ditetapkannya keputusan atas keberatan.

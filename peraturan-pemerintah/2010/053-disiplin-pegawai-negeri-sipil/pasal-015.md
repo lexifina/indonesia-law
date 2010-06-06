@@ -1,0 +1,2 @@
+# Pasal 15
+(1) Presiden menetapkan penjatuhan hukuman disiplin bagi PNS yang menduduki jabatan stmktural eseron dan I dan jabatan lain yang pengangkatan pemberhentiannya menjadi wewenang presiden untuk jenis hukuman disiplin sebagaimana dimaksud dalam pasal 7 ayat (a) huruf b, huruf c, huruf d, dan hur-uf e. (21 Penjatuhan hukuman disiplin sebagaimana dimaksud pada ayat (l) ditetapkan berdasarkan usul dari pejabat pembina Kepegawaian.
