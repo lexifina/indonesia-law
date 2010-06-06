@@ -1,0 +1,2 @@
+# Pasal 4
+Perusahaan Penerbit SBSN Indonesia II berkedudukan di wilayah hukum Negara Republik Indonesia dan berkantor di Jakarta.
