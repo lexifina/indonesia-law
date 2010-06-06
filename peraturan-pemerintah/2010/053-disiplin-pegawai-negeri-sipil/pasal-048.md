@@ -1,0 +1,4 @@
+# Pasal 48
+sebelum(1) Hukuman disiplin yang telah dijatuhkan berlakunya Peraturan Pemerintah ini dan sedang dijalani oleh PNS yang bersangkutan dinyatakan tetap berlaku. (21 Keberatan yang diajukan kepada atasan pejabat yang berwenang menghukum atau banding administratif kepada Badan Pertimbangan Kepegawaian sebelum berlakunya peraturan Pemerintah ini diselesaikan sesuai dengan Peraturan Pemerintah Nomor 30 Tahun 1980 tentang Peraturan Disiplin pNS beserta peraturan pelaksanaannya.
+(3) Apabila terjadi pelanggaran disiplin d.an telah dilakukan pemeriksaan sebelum berlakunya Peraturan Pemerintah ini maka hasil pemeriksaan tetap berlaku dan proses selanjutnya berlaku ketentuan dalam Peraturan pemerintah ini.
+(4) Apabila terjadi pelanggaran disiplin sebelum berlakunya Peraturan pemerintah ini dan belum dilakukan pemeriksaan maka berlaku ketentuan dalam Peraturan pemerintah ini.
