@@ -1,0 +1,3 @@
+# Pasal 21
+(1) Pada saat Peraturan Presiden mulai berlaku, permohonan pencatatan pengalihan Paten yang diterima sebelum ditetapkannya Peraturan Presiden ini, wajib menyesuaikan dengan Peraturan Presiden ini.
+(2) Dalam hal permohonan sebagaimana dimaksud pada ayat (1) belum sesuai dengan persyaratan sebagaimana dimaksud dalam Peraturan Presiden ini, dalam jangka waktu paling lama 60 (enam puluh) hari sejak Peraturan Presiden ini ditetapkan, Direktorat Jenderal memberitahukan kepada Pemohon untuk melengkapi persyaratan dimaksud paling lama 90 (sembilan puluh) hari sejak tanggal pemberitahuan dari Direktorat Jenderal.
