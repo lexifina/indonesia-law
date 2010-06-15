@@ -1,0 +1,10 @@
+# Pembukaan
+Menimbang a. bahwa ketentuan Pasal 22 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 menyatakan dalam hal peranrran pemerintah pengganti undang-undang yang diajukan oleh Presiden tidak mendapat persetujuan oleh pemerintah Dewan Perwakilan Ralqyat, peraturan pengganti undang-undang tersebut harus dicabut;
+b. bahwa Peraturan Pemerintah Pengganti Undang-Undang Nomor 4 Tahun 2009 tentang Perubahan Atas Undang-l(omisi Undang Nomor 30 Tahun 2002 tentang Pemberantasan Tindak Pidana Korupsi yang diajukan oleh Presiden tidak mendapat persetujuan Dewan Perwakilan Rakyat dalam Rapat Paripurna tanggal 4 Maret 2010;
+c. bahwa berdasarkan ketentuan Undang-Undang Nomor 10 Tahun 2OO4 tentang Pembentukan Peraturan Perundang-undangan, dalam hal peraturan pemerintah pengganti undang-undang ditolak Dewan Perwakilan Rakyat, Presiden mengajukan rancangan undang-undang tentang pencabutan peraturan pemerintah pengganti undang-undang yang dapat mengatur pula segala akibat dari penolakan tersebut;
+d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu rnembentuk Undang-Undang tentang Pencabutan Peraturan Pemerintah Pengganti Undang-Undang Nomor 4 Tahun 2009 tentang Perubahan Atas Undang-Undang Nomor 30 Tahun 2OO2 tentang Komisi Pemberantasan Tindak Pidana Korupsi;
+Mengingat 1. Pasal 5 ayat (1), Pasal 20, Pasal 22 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun L945;
+2. Undang-Undang *."rJrTE'i,3o'5*E s rA
+2. Undang-Undang Nomor 10 Tahun 2OO4 tentang Pembentukan Peraturan Perundang-undangan (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor 53, Tambahan Lembaran Negara Republik Indonesia Nomor a38e);
+Dengan Persetujuan Bersama DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA MEMUTUSI(AN:
+Menetapkan UNDANG-UNDANG TENTANG PENCABUTAN PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG NOMOR 4 TAHUN 2OO9 TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 30 TAHUN 2OO2 TENTANG KOMISI PEMBERANTASAN TINDAK PIDANA KORUPSI.
