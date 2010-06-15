@@ -1,0 +1,3 @@
+# Pasal 24
+(1) Jaksa Agung Muda Bidang Perdata dan Tata Usaha Negara mempunyai tugas dan wewenang melaksanakan tugas dan wewenang kejaksaan di bidang perdata dan tata usaha negara.
+(2) Lingkup bidang perdata dan tata usaha negara sebagaimana dimaksud pada ayat (1) meliputi penegakan hukum, bantuan hukum, pertimbangan hukum dan tindakan hukum lain kepada negara atau pemerintah, meliputi lembaga/badan negara, lembaga/instansi pemerintah pusat dan daerah, Badan Usaha Milik Negara/Daerah di bidang perdata dan tata usaha negara untuk menyelamatkan, memulihkan kekayaan negara, menegakkan kewibawaan pemerintah dan negara serta memberikan pelayanan hukum kepada masyarakat.
