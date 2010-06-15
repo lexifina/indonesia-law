@@ -1,0 +1,3 @@
+# Pasal 15
+(1) Jaksa Agung Muda Bidang Intelijen mempunyai tugas dan wewenang melaksanakan tugas dan wewenang Kejaksaan di bidang intelijen Kejaksaan.
+(2) Lingkup bidang intelijen Kejaksaan sebagaimana dimaksud pada ayat (1) meliputi kegiatan intelijen penyelidikan, pengamanan dan penggalangan untuk melakukan pencegahan tindak pidana untuk mendukung penegakan hukum baik preventif maupun represif di bidang ideologi, politik, ekonomi, keuangan, sosial budaya, pertahanan dan keamanan, melaksanakan cegah tangkal terhadap orang-orang tertentu dan/atau turut menyelenggarakan ketertiban dan ketenteraman umum.

@@ -1,0 +1,3 @@
+# Pasal 74
+(1) Pada saat mulai berlakunya Peraturan Presiden ini, seluruh organisasi di lingkungan Kejaksaan sebagaimana dimaksud dalam Keputusan Presiden Nomor 86 Tahun 1999 tentang Susunan Organisasi dan Tata Kerja Kejaksaan Republik Indonesia tetap menjalankan tugas dan fungsinya sampai dengan terbentuknya organisasi Kejaksaan secara terinci berdasarkan Peraturan Presiden ini.
+(2) Pada saat mulai berlakunya Peraturan Presiden ini, seluruh jabatan yang ada beserta pejabat yang memangku jabatan di lingkungan Kejaksaan berdasarkan Keputusan Presiden Nomor 86 Tahun 1999 tentang Susunan Organisasi dan Tata Kerja Kejaksaan Republik Indonesia tetap melaksanakan tugas dan fungsi Kejaksaan sampai dengan diatur kembali berdasarkan Peraturan Presiden ini.
