@@ -1,0 +1,3 @@
+# Pasal 7
+(1) Komite Kebijakan Industri Pertahanan melakukan rapat koordinasi secara berkala sekurang-kurangnya 1 (satu) kali dalam 3 (tiga) bulan atau sewaktu-waktu apabila diperlukan.
+(2) Komite Kebijakan Industri Pertahanan dapat mengundang pimpinan instansi di luar keanggotaan Komite Kebijakan Industri Pertahanan dan pihak lain yang dipandang perlu pada rapat koordinasi Komite Kebijakan Industri Pertahanan. Pasal...
