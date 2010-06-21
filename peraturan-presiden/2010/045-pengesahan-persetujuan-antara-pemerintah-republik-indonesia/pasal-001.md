@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Republik Bulgaria mengenai Kerja Sama Ekonomi (Agreement between the Government of the Republic of Indonesia and the Government of the Republic of Bulgaria on Economic Cooperation) yang telah ditandatangani pada tanggal 19 November 2009 di Lombok, yang naskah aslinya dalam Bahasa Indonesia, Bahasa Bulgaria, dan Bahasa Inggris sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
