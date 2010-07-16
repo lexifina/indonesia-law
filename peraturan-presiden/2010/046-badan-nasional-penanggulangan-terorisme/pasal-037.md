@@ -1,0 +1,2 @@
+# Pasal 37
+Kepala BNPT melaporkan pelaksanaan tugas dan fungsinya kepada Presiden secara berkala atau sewaktu-waktu jika dipandang perlu.
