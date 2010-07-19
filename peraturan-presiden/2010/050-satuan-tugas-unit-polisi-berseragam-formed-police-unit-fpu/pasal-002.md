@@ -1,0 +1,2 @@
+# Pasal 2
+Pembentukan Pasukan FPU Indonesia berdasarkan Peraturan Presiden ini merupakan tindak lanjut dan merupakan satu kesatuan dengan Pasukan FPU Indonesia yang dibentuk berdasarkan Keputusan Presiden Nomor 4 Tahun 2008 tentang Satuan Tugas Unit Polisi Berseragam (Formed Police Unit/FPU) Indonesia Dalam Misi Pemeliharaan Perdamaian di Darfur, Sudan dan Keputusan Presiden Nomor 23 Tahun 2008 tentang Penambahan Pasukan Satuan Tugas Unit Polisi Berseragam (Formed Police Unit/FPU) Indonesia dalam Misi Pemeliharaan Perdamaian di Darfur, Sudan.
