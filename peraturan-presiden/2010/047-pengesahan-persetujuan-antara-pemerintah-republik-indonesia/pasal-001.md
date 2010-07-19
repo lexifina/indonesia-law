@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Republik Peru mengenai Kerja Sama Ekonomi dan Teknik (Agreement between the Government of the Republic of Indonesia and the Government of the Republic of Peru on Technical and Economic Cooperation) yang telah ditandatangani pada tanggal 9 April 2010 di Lima, Peru, yang naskah aslinya dalam Bahasa Indonesia, Bahasa Spanyol, dan Bahasa Inggris sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
