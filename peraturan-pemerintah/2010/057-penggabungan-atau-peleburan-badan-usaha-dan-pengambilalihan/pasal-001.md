@@ -1,0 +1,11 @@
+# Pasal 1
+Dalam Peraturan Pemerintah ini yang dimaksud dengan:
+1. Penggabungan adalah perbuatan hukum yang dilakukan oleh satu Badan Usaha atau lebih untuk menggabungkan diri dengan Badan Usaha lain yang telah ada yang mengakibatkan aktiva dan pasiva dari Badan Usaha yang menggabungkan diri beralih karena hukum kepada Badan Usaha yang menerima penggabungan dan selanjutnya status Badan Usaha yang menggabungkan diri berakhir karena hukum.
+2. Peleburan adalah perbuatan hukum yang dilakukan oleh dua Badan Usaha atau lebih untuk meleburkan diri dengan cara mendirikan satu Badan Usaha baru yang karena hukum memperoleh aktiva dan pasiva dari Badan Usaha yang meleburkan diri dan status Badan Usaha yang meleburkan diri berakhir karena hukum.
+3. Pengambilalihan adalah perbuatan hukum yang dilakukan oleh Pelaku Usaha untuk mengambilalih saham Badan Usaha yang mengakibatkan beralihnya pengendalian atas Badan Usaha tersebut.
+4. Praktik Monopoli adalah pemusatan kekuatan ekonomi oleh satu atau lebih Pelaku Usaha yang mengakibatkan dikuasainya produksi dan/atau pemasaran atas barang dan/atau jasa tertentu sehingga menimbulkan persaingan usaha tidak sehat dan dapat merugikan kepentingan umum.
+5. Persaingan Usaha Tidak Sehat adalah persaingan antar Pelaku Usaha dalam menjalankan kegiatan produksi dan/atau pemasaran barang atau jasa yang dilakukan dengan cara tidak jujur atau melawan hukum atau menghambat persaingan usaha.
+6. Badan Usaha adalah perusahaan atau bentuk usaha, baik yang berbentuk badan hukum maupun bukan badan hukum, yang menjalankan suatu jenis usaha yang bersifat tetap dan terus-menerus dengan tujuan untuk memperoleh laba.
+7. Komisi adalah Komisi Pengawas Persaingan Usaha sebagaimana dimaksud dalam Undang-Undang Nomor 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat.
+8. Pelaku Usaha adalah setiap orang perorangan atau Badan Usaha baik yang berbentuk badan hukum maupun bukan badan hukum yang didirikan dan berkedudukan atau melakukan kegiatan dalam wilayah hukum negara Republik Indonesia, baik sendiri maupun bersama-sama melalui perjanjian menyelenggarakan berbagai kegiatan usaha dalam bidang ekonomi.
+9. Undang-Undang adalah Undang-Undang Nomor 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat.
