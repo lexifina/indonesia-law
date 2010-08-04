@@ -1,0 +1,3 @@
+# Pasal 59
+(1) Pada saat mulai berlakunya Peraturan Presiden ini seluruh organisasi di lingkungan Polri sebagaimana dimaksud dalam Keputusan Presiden Nomor 70 Tahun 2002 tentang Organisasi dan Tata Kerja Kepolisian Negara Republik Indonesia, tetap menjalankan tugas dan fungsinya sampai dengan terbentuknya organisasi Polri secara rinci berdasarkan Peraturan Presiden ini.
+(2) Pada saat mulai berlakunya Peraturan Presiden ini seluruh jabatan yang ada beserta pejabat yang memangku jabatan di lingkungan Polri sebagaimana dimaksud dalam Keputusan Presiden Nomor 70 Tahun 2002 tentang Organisasi dan Tata Kerja Kepolisian Negara Republik Indonesia, tetap melaksanakan tugas dan fungsinya sampai dengan terbentuknya organisasi Polri secara rinci berdasarkan Peraturan Presiden ini.
