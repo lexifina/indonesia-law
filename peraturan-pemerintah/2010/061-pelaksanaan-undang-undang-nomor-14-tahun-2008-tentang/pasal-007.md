@@ -1,0 +1,6 @@
+# Pasal 7
+(1) Jangka Waktu Pengecualian Informasi Publik yang apabila dibuka dan diberikan kepada Pemohon Informasi Publik dapat membahayakan pertahanan dan keamanan negara ditetapkan selama jangka waktu yang dibutuhkan untuk perlindungan pertahanan dan keamanan negara.
+(2) Jangka Waktu Pengecualian Informasi Publik yang apabila dibuka dan diberikan kepada Pemohon Informasi Publik dapat mengungkapkan kekayaan alam Indonesia ditetapkan selama jangka waktu yang dibutuhkan untuk perlindungan kekayaan alam Indonesia.
+(3) Jangka Waktu Pengecualian Informasi Publik yang apabila dibuka dan diberikan kepada Pemohon Informasi Publik dapat merugikan ketahanan ekonomi nasional ditetapkan selama jangka waktu yang dibutuhkan untuk perlindungan ketahanan ekonomi nasional.
+(4) Jangka Waktu Pengecualian Informasi Publik yang apabila dibuka dan diberikan kepada Pemohon Informasi Publik dapat merugikan kepentingan hubungan luar negeri ditetapkan selama jangka waktu yang dibutuhkan untuk perlindungan kepentingan hubungan luar negeri.
+(5) Penentuan jangka waktu tertentu yang dibutuhkan sebagaimana dimaksud pada ayat (1), ayat (2), ayat (3) dan ayat (4) ditetapkan oleh pimpinan tertinggi Badan Publik yang bersangkutan.
