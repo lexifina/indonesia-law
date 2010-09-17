@@ -1,0 +1,2 @@
+# Pasal 59
+Deputi Bidang Hubungan Kelembagaan dan Kemasyarakatan mempunyai tugas membantu Menteri Sekretaris Negara dalam pemberian dukungan teknis dan administrasi serta analisis kepada Presiden/Wakil Presiden dalam rangka menyelenggarakan hubungan dengan lembaga-lembaga negara, lembaga daerah, lembaga non struktural, organisasi politik, lembaga swadaya masyarakat, dan organisasi kemasyarakatan, serta penanganan pengaduan masyarakat.
