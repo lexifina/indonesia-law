@@ -1,0 +1,2 @@
+# Pasal 47
+Sekretariat Kementerian mempunyai tugas membantu Menteri Sekretaris Negara dalam menyelenggarakan pemberian dukungan teknis dan administrasi di bidang perencanaan program dan anggaran, administrasi keuangan, perlengkapan, pengelolaan barang milik/kekayaan negara, ketatausahaan, hubungan masyarakat, koordinasi kerja sama teknik luar negeri, dan urusan kerumahtanggaan di lingkungan Kementerian Sekretariat Negara.

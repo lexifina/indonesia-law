@@ -1,0 +1,2 @@
+# Pasal 92
+Pengaturan lebih lanjut mengenai susunan organisasi berikut perincian tugas, fungsi, dan tata kerja satuan organisasi di lingkungan Kementerian Sekretariat Negara yang diperlukan dalam rangka penjabaran Peraturan Presiden ditetapkan oleh Menteri Sekretaris Negara setelah terlebih dahulu mendapat persetujuan tertulis dari Menteri yang bertanggung jawab di bidang pendayagunaan aparatur negara dan reformasi birokrasi.
