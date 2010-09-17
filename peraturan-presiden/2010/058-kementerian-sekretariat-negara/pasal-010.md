@@ -1,0 +1,2 @@
+# Pasal 10
+Deputi Kepala Rumah Tangga Kepresidenan Bidang Administrasi dan Pengelolaan Istana mempunyai tugas membantu Kepala Rumah Tangga Kepresidenan dalam menyelenggarakan pelayanan kerumahtanggaan Presiden dan/atau Istri/Suami Presiden serta Tamu Negara, pengelolaan Istana-istana Kepresidenan, museum, koleksi benda-benda seni, perencanaan program dan anggaran, pengelolaan keuangan, serta pelayanan administrasi umum dan kegiatan penting lainnya di lingkungan Rumah Tangga Kepresidenan.
