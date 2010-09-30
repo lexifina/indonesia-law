@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Protocol to Implement the Fifth Package of Commitments on Air Transport Services under the ASEAN Framework Agreement on Services (Protokol untuk Melaksanakan Paket Kelima Komitmen Jasa Angkutan Udara dalam Persetujuan Kerangka Kerja ASEAN di Bidang Jasa), yang telah ditandatangani di Bangkok, Thailand, pada tanggal 8 Februari 2007 yang naskah aslinya dalam Bahasa Inggris dan terjemahannya dalam Bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
