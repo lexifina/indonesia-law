@@ -1,0 +1,3 @@
+# Pasal 1
+(1) Dalam rangka meningkatkan kinerja, nilai tambah Perusahaan Perseroan (Persero) PT Krakatau Steel, dan peran serta masyarakat dalam kepemilikan saham Perusahaan Perseroan (Persero) PT Krakatau Steel, perusahaan dilakukan penjualan saham pada Perseroan (Persero) m Krakatau Steel dengan cara menerbitkan saham baru yang tidak diambil bagian oleh Negara, untuk dijual berdasarkan ketentuan pasar modal,
+(2) Penjualan saham sebagaimana dimaksud pada ayat (l) dilakukan berdasarkan prinsip transparansi, kemandirian, akuntahilitas, pertanggungjawaban, kewajaran, dan harga terbaik dengan memperhatikan kondisi pasar,
