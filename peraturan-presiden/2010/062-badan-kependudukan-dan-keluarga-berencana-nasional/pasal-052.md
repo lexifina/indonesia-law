@@ -1,0 +1,2 @@
+# Pasal 52
+Pada saat mulai berlakunya Peraturan Presiden ini, seluruh jabatan beserta pejabat yang memangku jabatan di lingkungan Badan Koordinasi Keluarga Berencana Nasional sebagaimana dimaksud dalam Keputusan Presiden Nomor 110 Tahun 2001 tentang Unit Organisasi dan Tugas Eselon I Lembaga Pemerintah Non Departemen sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Presiden Nomor 52 Tahun 2005, tetap melaksanakan tugas dan fungsinya sampai dengan diatur kembali berdasarkan Peraturan Presiden ini.
