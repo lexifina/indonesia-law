@@ -1,0 +1,7 @@
+# Pasal 59
+Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 57, Dewan Pengawas u,ajib untuk: melaksanakana. memberi nasihat kepada Direksi dalam Pengurusan Perusahaan; Rencanab. meneliti dan menelaah serta menandatangani Jangka Panjang Perusahaan serta Rencana Kerja dan Anggaran Perusahaan yang disiapkan Direksi sesuai dengan ketentuan dalam Peraturan Pemerintah ini; Menteric. memberikan pendapat dan saran kepada mengenai Rencana Jangka Panjang Perusahaan serta Rencana Kerja dan Anggaran Perusahaan; Perusahaan,d. mengikuti perkembangan kegiatan Menteri memberikan pendapat dan saran kepada mengenai setiap masalah yang dianggap penting bagi kepengurusan Perusahaan;
+e. melaporkan dengan segera kepada Menteri apabila terjadi gejala menurunnya kinerja Perusahaan;
+f. meneliti dan menelaah laporan berkala dan laporan tahunan yang disiapkan Direksi serta menandatangani Iaporan tahunan; kepadag. memberikan penjelasan, pendapat, dan saran Menteri mengenai laporan tahunan, apabila diminta;
+h. men5rusun program kerja tahunan dan dimasukkan dalam Rencana Kerja dan Anggaran Perusahaan;
+i. membentuk komite audit;
+j. mengusulkan auditor eksternal kepada Menteri; dank. membuat risalah rapat Dewan Komisaris menyimpan salinannya; Pengawasan yangL memberikan laporan tentang tugas telah dilakukan selama tahun buku yang baru lampau kepada Menteri; dan tugasm. melaksanakan kewajiban lainnya dalam rangka Pengawasan dan pemberian nasihat, sepanjang tidak bertentangan dengan ketentuan peraturan perundang-undangan, Anggaran Dasar, danlatau keputusan Menteri.

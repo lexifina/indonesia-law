@@ -1,0 +1,5 @@
+# Pasal 21
+(1) Setiap anggota Direksi berhak mengundurkan diri dari jabatannya dengan memberitahukan secara tertulis kepada Menteri dan tembusan kepada Dewan Pengawas dan anggota Direksi lainnYa' (21 Pengunduran diri sebagaimana dimaksud pada ayat (1) sudifr harus diterima oleh Menteri paling lama 30 (tiga puluh) hari sebelum tanggal efektif pengunduran diri.
+(3) Dalam hal pengunduran diri sebagaimana dimaksud pad.a ayat (i) diiebutkan tanggal efektif kurang dari 30 'hari tanggal itig. prtuhr) dari tanggal surat diterima, if.f.tii pengunduran diri dihitung 30 (tiga puluh) hari sejak tanggal surat diterima Menteri'
+(4) Dalam hal pengunduran diri sebagaimana dimaksud padaayat(2)tidakmenyebutkantanggalefektif p.rrgrrrduran' diri, anggota Direksi tersebut berhenti a"''g"'sendirinyaterhitung30(tigapu.luh)harisejak tanggal diterimanya surat pengunduran diri'
+(5) Apabila Menteri tidak memberikan keputusan sampai dengan30(tigapuluh)hariatausampaidengantanggal yang efemif yang diminta, anggota Direksi mengundurkan diri tersebut berhenti dengan sendirinya pada- hari ke 30 (tiga putuh) terhitung sejak tanggal surat pengunduran diri diterima oleh Menteri'
