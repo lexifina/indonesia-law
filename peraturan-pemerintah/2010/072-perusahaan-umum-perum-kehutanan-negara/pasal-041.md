@@ -1,0 +1,2 @@
+# Pasal 41
+(1) Seorang anggota Direksi dapat diwakili dalam rapat hanya oleh anggota Direksi lainnya berdasarkan kuasa tertulis yang diberikan khusus untuk keperluan itu. seorang(2) Seorang anggota Direksi hanya dapat mewakili anggota Direksi lainnYa.

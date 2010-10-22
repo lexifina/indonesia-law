@@ -1,0 +1,6 @@
+# Pasal 67
+(1) panggiian rapat Dewan Pengawas dilakukan secara tertulis oleh Ketua Dewan Pengawas atau oleh anggota Dewan Pengawas yang ditunjuk oleh Ketua Dewan Pengawas dan disampaikan dalam waktu paling lama 3 (tiga) hari sebelum rapat diadakan atau dalam waktu yang tebih singkat jika dalam keadaan mendesak, tidak termasuk tanggal panggilan dan tanggal rapat.
+(2) Dalam surat panggilan rapat harus mencantumkan acara, tanggal, waktu, dan tempat rapat.
+(3) Panggilan rapat sebagaimana dimaksud pada ayat (i) tidak disyaratkan apabila semua anggota Dewan Pengawas hadir dalam raPat.
+(4) Rapat Dewan Pengawas adalah sah dan berhak mengambil keputusan yang mengikat, apabila dihadiri anggota oleh lebih dari I 12 (satu per dua) jumlah Dewan Pengawas atau wakilnYa. (s) Dalam hal rapat Dewan Pengawas dilaksanakan tanpa panggilan rapat secara tertulis, rapat tersebut adalah iakr-dan berhak mengambil keputusan yang mengikat apabila dihadiri oleh seluruh anggota Dewan Pengawas atau wakilnya.
+(6) Dalam mata acara lain-lain, rapat Dewan Pengawas tidak berhak mengambil keputusan kecuali semua anggota Dewan Pengawas atau wakilnya yang sah hadir dan menyetujui agenda rapat yang menjadi mata acara lain-lain.

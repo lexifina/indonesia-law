@@ -1,0 +1,3 @@
+# Pasal 42
+(1) Rapat Direksi dipimpin oleh Direktur Utama. atau(21 Dalam hal Direktur Utama tidak hadir seorang berhalangan, rapat Direksi dipimpin oleh Direktur yang khusus ditunjuk oleh Direktur Utama' melakukan (3) Dalam hal Direktur Utama tidak penunjukkan, salah seorang Direktur yang ditunjuk oleh dan di antara anggota Direksi yang ada berwenang untuk memimpin raPat Direksi.
+(4) Dalam hal penunjukkan sebagaimana dimaksud pada ayat (3) tidak dilakukan, anggota Direksi yang paling Iama menjabat sebagai anggota Direksi yang memimpin rapat Direksi. (s) Dalam hal anggota Direksi yang paling lama menjabat sebagai anggota Direksi lebih dari 1 (satu) orang, salah seorang dari anggota Direksi tersebut yang tertua dalam usia berwenang memimpin rapat Direksi.

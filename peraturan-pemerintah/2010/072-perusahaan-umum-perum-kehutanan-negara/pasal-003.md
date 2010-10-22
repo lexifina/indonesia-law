@@ -1,0 +1,8 @@
+# Pasal 3
+Pasal 3
+(1) Dengan Peraturan Pemerintah ini, Pemerintah melanjutkan penugasan kepada Perusahaan untuk melakukan Pengelolaan Hutan di Hutan Negara yang berada di Provinsi Jawa Tengah, Provinsi Jawa Timur, Provinsi Jawa Barat, dan Provinsi Banten, kecuali hutan konservasi, berdasarkan prinsip pengelolaan hutan lestari dan prinsip tata kelola perusahaan yang baik. Negara(2) Pengurangan wilayah Pengelolaan Hutan di Hutan sebagaimana dimaksud pada ayat (1) ditetapkan dengan Peraturan Pemerintah. sebagaimana(3) Pengelolaan Hutan di Hutan Negara dimaksud pada ayat (1) meliputi kegiatan: Pengelolaan a. tata hutan dan penyusunan rencana Hutan;
+b. pemanfaatan hutan; dan c. rehabilitasi dan reklamasi hutan; konservasi alam. d. perlindungan hutan dan Perusahaan(41 Pengelolaan Hutan di Hutan Negara oleh sebagaimana dimaksud pada ayat (1) tidak termasuk kegiatan yang merupakan kewenangan publik paling sedikit meliputi: penetapan kawasan hutan; a. penunjukan dan b. pengukuhan kawasan hutan;
+c. pinjam pakai kawasan hutan;
+d. tukar menukar kawasan hutan; kawasan hutan; e. perubahan status dan fungsi
+f. pemberian rzin pemanfaatan hutan kepada pihak ketiga atas Pengelolaan Hutan yang ada di wilayah kerja Perusahaan; dan Pegawai g. kegiatan yang berkaitan dengan Penyidik Negeri Sipil Kehutanan; (s) Pengelolaan Hutan di Hutan Negara sebagaimana dimaksud pada ayat (3) huruf b, huruf c, dan huruf d dapat dikerjasamakan dengan pihak lain.
+(6) Dalam hal kegiatan pinjam pakai kawasan hutan atau tukar menukar kawasan hutan sebagaimana dimaksud pada ayat (4) huruf c dan huruf d diperuntukan bagi kegiatan pembangunan di luar kegiatan kehutanan, Perusahaan memberikan pertimbangan teknis.

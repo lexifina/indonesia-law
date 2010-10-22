@@ -1,0 +1,4 @@
+# Pasal 54
+(1) Anggota Dewan Pengawas dilarang menjadi pengurus partai politik, calon anggota legislatif, anggota legislatif, calon kepala daerah, calon wakil kepala daerah, kepala daerah, danlatau wakil kepala daerah.
+(2) Pengurus partai politik, calon anggota legislatif, anggota kepala legislatif, calon kepala daerah, calon wakil daerah, kepala daerah, danlatau wakil kepala daerah Dewan dilarang untuk diangkat menjadi anggota Pengawas.
+(3) Dalam hal anggota Dewan Pengawas menjadi pengurus partai politik, calon anggota legislatif, anggota legislatif, calon kepala daerah, calon wakil kepala daerah, kepala yang daerah, danlatau wakil kepala daerah, bersangkutan berhenti dari jabatannya sebagai anggota Dewan Pengawas terhitung sejak ditetapkan menjadi pengurus partai politik, calon anggota legislatif, anggota legislatif, calon kepala daerah, calon wakil kepala daerah, kepala daerah, dan/atau wakil kepala daerah.

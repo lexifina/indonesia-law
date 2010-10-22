@@ -1,0 +1,2 @@
+# Pasal 28
+Direksi bertugas menjalankan segala tindakan yang berkaitan dengan Pengurusan Perusahaan untuk kepentingan Perusahaan dan sesuai dengan maksud dan tujuan Perusahaan serta mewakili Perusahaan baik di daiam segalamaupun di luar Pengadilan tentang segala hal dan kejadian, dengan pembatasan sebagaimana diatur dalam ketentuan peraturan perundang-undangan, Anggaran Dasar, dan I atau peraturan Menteri.
