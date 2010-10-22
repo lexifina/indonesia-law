@@ -1,0 +1,2 @@
+# Pasal 99
+Pada saat Undang-Undang ini mulai berlaku, Undang-Undang Nomor 15 Tahun 2002 tentang Tindak Pidana Pencucian Uang (Lembaran Negara Republik Indonesia Tahun 2002 Nomor 30, Tambahan Lembaran Negara Republik Indonesia Nomor 4191) sebagaimana telah diubah dengan Undang-Undang Nomor 25 Tahun 2003 tentang Perubahan atas Undang-Undang Nomor 15 Tahun 2002 tentang Tindak Pidana Pencucian Uang (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 108, Tambahan Lembaran Negara Republik Indonesia Nomor 4324) dicabut dan dinyatakan tidak berlaku.
