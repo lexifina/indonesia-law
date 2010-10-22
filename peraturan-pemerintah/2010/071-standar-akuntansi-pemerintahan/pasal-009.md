@@ -1,0 +1,2 @@
+# Pasal 9
+Pada saat Peraturan Pemerintah ini muiai berlaku: I Peraturan Pemerintah Nomor 24' Tahun 2005 tentang Standar Akuntansi Pemerintahan (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 49, Tambahan Lembaran Negara Republik Indonesia Nomor 4503) dicabut dan dinyatakan tidak berlaku; dan 2 Peraturan perundang-undangan yang mengatur mengenai penyelenggaraan akuntansi pemerintahan sepanjang belum diubah dan tidak bertentangan dengan Peraturan Pemerintah ini, dinyatakan tetap berlaku.
