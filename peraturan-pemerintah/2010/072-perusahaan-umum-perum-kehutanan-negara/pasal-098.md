@@ -1,0 +1,2 @@
+# Pasal 98
+Pasal 98 Dalam hal karyawan Perusahaan diangkat menjadi anggota Direksi Perusahaan, Direksi pada badan usaha milik negara lain, atau Direksi anak Perusahaan yang dahulunya berstatus badan usaha milik negara, yang bersangkutan pensiun sebagai karyawan Perusahaan dengan pangkat tertinggi dalam Perusahaan, terhitung sejak tanggal diangkat menjadi anggota Direksi, dan berhak atas hak pensiun tertinggi dalam Perusahaan.
