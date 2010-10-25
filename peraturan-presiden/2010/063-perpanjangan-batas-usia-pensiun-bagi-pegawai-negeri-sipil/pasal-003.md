@@ -1,0 +1,2 @@
+# Pasal 3
+Ketentuan lebih lanjut yang diperlukan bagi pelaksanaan Peraturan Presiden ini diatur oleh Kepala Badan Kepegawaian Negara.
