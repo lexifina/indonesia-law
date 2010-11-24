@@ -1,0 +1,2 @@
+# Pasal 118
+Pada saat Undang-Undang ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Undang-Undang Nomor 5 Tahun 1992 tentang Benda Cagar Budaya (Lembaran Negara Republik Indonesia Tahun 1992 Nomor 27, Tambahan Lembaran Negara Republik Indonesia Nomor 3470) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Undang-Undang ini.

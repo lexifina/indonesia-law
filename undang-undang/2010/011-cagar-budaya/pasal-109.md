@@ -1,0 +1,3 @@
+# Pasal 109
+(1) Setiap orang yang tanpa izin Menteri, membawa Cagar Budaya ke luar wilayah Negara Kesatuan Republik Indonesia sebagaimana dimaksud dalam Pasal 68 ayat (2) dipidana dengan pidana penjara paling singkat 6 (enam) bulan dan paling lama 10 (sepuluh) tahun dan/atau denda paling sedikit Rp200.000.000,00 (dua ratus juta rupiah) dan paling banyak Rp1.500.000.000,00 (satu miliar lima ratus juta rupiah).
+(2) Setiap orang yang tanpa izin gubernur atau izin bupati/wali kota, membawa Cagar Budaya ke luar wilayah provinsi atau kabupaten/kota sebagaimana dimaksud dalam Pasal 69 ayat (2) dipidana dengan pidana penjara paling lama 5 (lima) tahun dan/atau denda paling sedikit Rp1.000.000,00 (satu juta rupiah) dan paling banyak Rp100.000.000,00 (seratus juta rupiah).
