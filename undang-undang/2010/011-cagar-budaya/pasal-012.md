@@ -1,0 +1,5 @@
+# Pasal 12
+(1) Setiap orang dapat memiliki dan/atau menguasai Benda Cagar Budaya, Bangunan Cagar Budaya, Struktur Cagar Budaya, dan/atau Situs Cagar Budaya dengan tetap memperhatikan fungsi sosialnya sepanjang tidak bertentangan dengan ketentuan Undang-Undang ini.
+(2) Setiap orang dapat memiliki dan/atau menguasai Cagar Budaya apabila jumlah dan jenis Benda Cagar Budaya, Bangunan Cagar Budaya, Struktur Cagar Budaya, dan/atau Situs Cagar Budaya tersebut telah memenuhi kebutuhan negara.
+(3) Kepemilikan sebagaimana dimaksud pada ayat (1) dan ayat (2) dapat diperoleh melalui pewarisan, hibah, tukar-menukar, hadiah, pembelian, dan/atau putusan atau penetapan pengadilan, kecuali yang dikuasai oleh Negara.
+(4) Pemilik Benda Cagar Budaya, Bangunan Cagar Budaya, Struktur Cagar Budaya, dan/atau Situs Cagar Budaya yang tidak ada ahli warisnya atau tidak menyerahkannya kepada orang lain berdasarkan wasiat, hibah, atau hadiah setelah pemiliknya meninggal, kepemilikannya diambil alih oleh negara sesuai dengan ketentuan peraturan perundang-undangan.

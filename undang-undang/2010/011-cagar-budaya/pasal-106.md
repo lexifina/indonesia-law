@@ -1,0 +1,3 @@
+# Pasal 106
+(1) Setiap orang yang mencuri Cagar Budaya sebagaimana dimaksud dalam Pasal 66 ayat (2), dipidana dengan pidana penjara paling singkat 6 (enam) bulan dan paling lama 10 (sepuluh) tahun dan/atau denda paling sedikit Rp250.000.000,00 (dua ratus lima puluh juta rupiah) dan paling banyak Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah).
+(2) Setiap orang yang menadah hasil pencurian Cagar Budaya sebagaimana dimaksud pada ayat (1), dipidana dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 15 (lima belas) tahun dan/atau denda paling sedikit Rp1.000.000.000,00 (satu miliar rupiah) dan paling banyak Rp10.000.000.000,00 (sepuluh miliar rupiah).

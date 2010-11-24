@@ -1,0 +1,3 @@
+# Pasal 19
+(1) Setiap orang yang memiliki dan/atau menguasai Cagar Budaya paling lama 30 (tiga puluh) hari sejak diketahuinya Cagar Budaya yang dimiliki dan/atau dikuasainya rusak, hilang, atau musnah wajib melaporkannya kepada instansi yang berwenang di bidang kebudayaan, Kepolisian Negara Republik Indonesia, dan/atau instansi terkait.
+(2) Setiap orang yang tidak melapor rusaknya Cagar Budaya yang dimiliki dan/atau dikuasainya kepada instansi yang berwenang di bidang kebudayaan, Kepolisian Negara Republik Indonesia, dan/atau instansi terkait paling lama 30 (tiga puluh) hari sejak diketahuinya Cagar Budaya yang dimiliki dan/atau dikuasainya tersebut rusak dapat diambil alih pengelolaannya oleh Pemerintah dan/atau Pemerintah Daerah.
