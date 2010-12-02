@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Protocol to Implement the Sixth Package of Commitments on Air Transport Services under the ASEAN Framework Agreement on Services (Protokol untuk Melaksanakan Paket Keenam Komitmen Jasa Angkutan Udara dalam Persetujuan Kerangka Kerja ASEAN di Bidang Jasa), yang telah ditandatangani di Hanoi, Vietnam, pada tanggal 10 Desember 2009 yang naskah aslinya dalam Bahasa Inggris dan terjemahannya dalam Bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
