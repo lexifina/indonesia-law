@@ -1,0 +1,5 @@
+# Pasal 1
+Dalam Peraturan Pemeri'tah ini yang dimaksud dengan
+1. Pertambangan trRESIDEI! REPUBLII( INDONESIA
+1. Pertambangan, Mineral, Batubara, Pertambangan Mineral, Pertambangan Batubara, Usaha Pertambangan, lzin Usaha Pertambangan yang selanjutnya disebut IUP, Izin Usaha Pertambangan Khusus yang selanjutnya disebut IUPK, Izin Usaha Pertambangan Eksplorasi yang selanjutnya disebut IUP Eksplorasi, lzin Usaha Pertambangan Operasi Produksi yang selanjutnya disebut IUP Operasi Produksi, lzin Usaha Pertambangan Khusus Eksplorasi yang selanjutnya disebut IUPK Eksplorasi, Izin Usaha Pertambangan Khusus Operasi Produksi yang selanjutnya disebut IUPK Operasi Produksi, Ekspiorasi, Studi Kelayakan, Operasi Produksi, Penambangan, Pengolahan dan Pemurnian, Reklamasi, Kegiatan Pascatambang yang selanjutnya disebut Pascatambang, adalah sebagaimana dimaksud dalam Undang-Undang Nomor 4 Tahun 2OO9 tentang Pertambangan Mineral dan Batubara.
+2. Menteri adalah menteri yang menyelenggarakan urusan pemerintahan di bidang pertambangan mineral dan batubara.

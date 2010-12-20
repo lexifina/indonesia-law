@@ -1,0 +1,2 @@
+# Pasal 52
+Rencana reklamasi dan/atau rencana pascatambang yang disampaikan oleh pemegang Kontrak Karya, perjanjian Karya Pengusahaan Pertambangan Batubara, dan pemegang IUp yang telah memperoleh persetujuan dari Menteri, guuei.rur, atau bupati/walikota sesuai dengan kewenangannya sebelum berlakunya Peraturan Pemerintah ini, dinyatakan tetap berlaku dan *ujiu menyesuaikan rencana reklamasi dan/atau rencana pascatambang sesuai dengan ketentuan Peraturan pemerintah ini dalam jangka waktu paling lambat 3 (tiga) bulan sejak berlakunya peraturan Pemerintah ini.
