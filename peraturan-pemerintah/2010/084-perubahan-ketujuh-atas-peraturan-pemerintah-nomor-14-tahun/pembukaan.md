@@ -1,0 +1,8 @@
+# Pembukaan
+Menimbang a. bahwa besarnya pcnggantian biaya perrgangkutan, biaya pemcriksaan, pengobatan, dan/atau perawatan untuk suatu pcristiwa kecelakaan kerja sebagai bentuk dari penyelenggaraan program jaminan sosial tenaga kerja sudah tidak sesuai lagi dengan kondisi saat irri sehingga perlu ditingkatkan nilainya dan diperluas cakupannya;
+b. bahwa bcrdasarkan pertimbarrgarr sehagairnana dimakstrd daiam huruf a, perlu rnenetapkan Perarturan Pcmerintah tcntang Perubahan Ketujuh Atas Peratrrran i,cntang Pemerintatr Nomor L4 Tahun 1993 Penyelenggaraan Program Jaminan Sosial Tenaga Kerja;
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indoncsia'l'erhun 1 945:
+2. Undang-Urrdang Nomor 3 Tahun 1992 tentang Jaminan Sosial Tcnaga I..cr.;a (Lcmbaran Negara Reot-rblik Indoncsia Tahun 1992 Nom.rr 14, Tambahan Lemlraran Negara Rc6rublik Indor-rcsia Nomor 3a68);
+3. Peraturarr
+3. Peraturan Pemerintah Nomor L4 Tahun 1993 tentang Penyelenggaraan program Jaminan sosiar Tenaga Kerja (Lembaran Negara Repubrik Indonesia Tahun 1993 Nomor 20, Tambahan l,embaran Negara Republik Indonesia Nomor 3s20) sebagaimana telah beberapa kali peraturan pemerintah Nomor 1 diubah, terakhir dengan Tahun 2oo9 tentang perubaha, Keenam Atas peraturan Pemerintah Nomor L4 Tahun 1993 tentang Penyelenggaraan program Jaminan Sosiar renaga Kerja (Lembaran Negara Republik Indonesia Tahun 2oog Nomor 6, Tambahan Lembaran Negara Republik Indonesia Nomor a96\; MEMUTUSI(AN:
+Menetapkan PERATURAN PEMERINTAH TENTANG PERUBAHAN KETUJUH ATAS PERATURAN PEMEzuNTAH NOMOR 14 TAHUN 1993 TENTANG PENYELENGGARAAN PROGRAM JAMINAN SOSIAL TENAGA KERJA.
