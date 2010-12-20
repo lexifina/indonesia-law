@@ -1,0 +1,2 @@
+# Pasal 2
+Dalam kawasan Sabang ditetapkan kawasan pengusahaan yang meliputi Daerah Lingkungan Kepentingan Pelabuhan (DLKp), kawasan bandar udara, jalan penghubung antarkawasan, Daerah Lingkungan Kerja (DLKr) Pelabuhan, kawasan bisnis utama/niaga, kawasan industri, kawasan pertambangan dan energi, kawasan pergudangan, kawasan pariwisata, dan kawasan perikanan sesuai dengan rencana tata ruang yang ditetapkan.
