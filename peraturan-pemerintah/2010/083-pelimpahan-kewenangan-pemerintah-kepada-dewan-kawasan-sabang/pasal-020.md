@@ -1,0 +1,2 @@
+# Pasal 20
+Kontrak, perjanjian, perjanjian kerja sama operasional atau perizinan dalam rangka pengusahaan dan pengembangan kawasan Sabang yang telah ada yang dilakukan oleh Pemerintah, Pemerintah Aceh, Pemerintah Kabupaten Aceh Besar, dan Pemerintah Kota Sabang, atau BPKS, dengan pihak lain sebelum berlakunya Peraturan Pemerintah ini, dinyatakan tetap berlaku sampai dengan berakhirnya batas waktu kontrak, perjanjian, perjanjian kerja sama operasional atau perizinan tersebut.
