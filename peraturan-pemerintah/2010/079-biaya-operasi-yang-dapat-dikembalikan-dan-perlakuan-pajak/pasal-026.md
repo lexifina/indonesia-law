@@ -1,0 +1,6 @@
+# Pasal 26
+(1) Penghasilan kena pajak untuk 1 (satu) tahun pajak bagi kontraktor dalam rangka kontrak jasa, berdasarkan penghasilan sebagaimana dimaksud dalam Pasal 9 ayat (3) dikurangi biaya bukan modal tahun berjalan dikurangi penyusutan biaya modal tahun berjalan dikurangi seluruh biaya operasi sebagaimana dimaksud dalam pasal 12 yang belum dikembalikan.
+(2) Ketentuan mengenai jumlah maksimum pengurang sebagaimana dimaksud pada ayat (1) ditambah imbalan yang diberikan oleh Pemerintah kepada kontraktor diatur dengan Peraturan Menteri.
+(3) Dalam hal jumlah pengurang sebagaimana dimaksud pada ayat (1) lebih besar dari penghasilan sebagaimana dimaksud dalam Pasal 9 ayat (3), sisa kurangnya diperhitungkan pada tahun pajak berikutnya sampai dengan berakhirnya kontrak.
+(4) Besarnya pajak penghasilan yang terutang bagi kontraktor berdasarkan penghasilan kena pajak sebagaimana dimaksud pada ayat (1) dikalikan dengan tarif sesuai dengan ketentuan peraturan perundang-undangan di bidang pajak penghasilan.
+(5) Atas penghasilan kena pajak sebagaimana dimaksud pada ayat (1) setelah dikurangi pajak penghasilan sebagaimana dimaksud pada ayat (4) diperlakukan sebagai deviden yang disediakan untuk dibayarkan dan terutang pajak penghasilan sesuai ketentuan peraturan perundang-undangan.
