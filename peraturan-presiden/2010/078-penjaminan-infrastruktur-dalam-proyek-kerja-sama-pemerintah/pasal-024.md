@@ -1,0 +1,2 @@
+# Pasal 24
+Terhadap Usulan Penjaminan dari Penanggung Jawab Proyek Kerja Sama yang telah disampaikan kepada Menteri Keuangan untuk Proyek Kerja Sama yang telah dimulai pengadaannya sebelum diterbitkannya Peraturan Presiden ini, Usulan Penjaminan dimaksud dapat dialihkan prosesnya oleh Menteri Keuangan kepada Badan Usaha Penjaminan Infrastruktur agar dapat ditindaklanjuti dan diupayakan pelaksanaannya oleh Badan Usaha Penjaminan Infrastruktur sesuai dengan tugasnya berdasarkan Peraturan Presiden ini.
