@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Agreement on the ASEAN Harmonized Electrical and Electronic Equipment Regulatory Regime (Persetujuan ASEAN mengenai Harmonisasi Tata Cara Pengaturan Peralatan Listrik dan Elektronika), yang telah ditandatangani di Kuala Lumpur, Malaysia, pada tanggal 9 Desember 2005 yang naskah aslinya dalam Bahasa Inggris dan terjemahannya dalam Bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
