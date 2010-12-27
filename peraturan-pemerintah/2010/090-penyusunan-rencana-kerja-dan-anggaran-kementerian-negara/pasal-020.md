@@ -1,0 +1,2 @@
+# Pasal 20
+(1) Kementerian Keuangan dan Kementerian perencanaan sesuai dengan tugas dan kewenangan masing-masing melakukan pemantauan atas pencapaian Kinerja Kementerian/ Lembaga. (21 Hasil pemantauan sebagaimana dimaksud pada ayat (1) dan evaluasi sebagaimana dimaksud dalam pasal 19 ayat (1) dapat digunakan sebagai bahan pertimbangan penerapan ganjaran dan sanksi dalam penetapan pagu Anggaran Kementerian / Lembaga.
