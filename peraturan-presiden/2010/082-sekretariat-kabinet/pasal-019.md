@@ -1,0 +1,2 @@
+# Pasal 19
+Deputi Bidang Persidangan Kabinet mempunyai tugas membantu Sekretaris Kabinet dalam penyelenggaraan, pengadministrasian dan pengelolaan sidang-sidang kabinet maupun rapat atau pertemuan yang dipimpin atau dihadiri oleh Presiden dan/atau Wakil Presiden serta penyampaian publikasi dan pengoordinasian tindak lanjut hasil sidang, rapat atau pertemuan tersebut, dan pengumpulan, pengolahan dan pelayanan informasi dan hubungan kemasyarakatan serta kelembagaan dan protokol yang terkait dengan kegiatan kabinet.
