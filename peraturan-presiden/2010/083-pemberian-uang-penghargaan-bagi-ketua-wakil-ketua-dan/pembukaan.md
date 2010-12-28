@@ -1,0 +1,11 @@
+# Pembukaan
+Menimbang: a. bahwa penyelenggaraan Pemilihan Umum baik untuk pemilihan umum Anggota Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Rakyat Daerah, maupun pemilihan umum Presiden dan Wakil Presiden Tahun 2004 telah berhasil terselenggara dengan lancar;
+b. bahwa berdasarkan Peraturan Pemerintah Nomor 62 Tahun 2003 tentang Hak Keuangan Pimpinan dan Anggota Komisi Pemilihan Umum beserta Perangkat Penyelenggara Pemilihan Umum serta Pimpinan dan Anggota Panitia Pengawas Pemilihan Umum, kepada Ketua, Wakil Ketua, dan Anggota Komisi Pemilihan Umum, Ketua dan Anggota Komisi Pemilihan Umum Provinsi, dan Ketua dan Anggota Komisi Pemilihan Umum Kabupaten/Kota diberikan uang penghargaan pada akhir masa jabatannya;
+c. bahwa sehubungan dengan pertimbangan tersebut pada huruf a dan huruf b di atas, dipandang perlu menetapkan pemberian uang penghargaan bagi Ketua, Wakil Ketua, dan Anggota Komisi Pemilihan Umum; Ketua dan Anggota Komisi Pemilihan Umum Provinsi; dan Ketua dan Anggota Komisi Pemilihan Umum Kabupaten/Kota sebagai penyelenggara Pemilihan Umum Tahun 2004 dengan Peraturan Presiden;
+Mengingat: 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 12 Tahun 2003 tentang Pemilihan Umum Anggota Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Rakyat Daerah (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 37);
+3. Undang-Undang Nomor 23 Tahun 2003 tentang Pemilihan Umum Presiden dan Wakil Presiden (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 93);
+4. Undang-Undang Nomor 22 Tahun 2007 tentang Penyelenggaraan Pemilihan Umum (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 59, Tambahan Lembaran Negara Republik Indonesia Nomor 4721);
+5. Peraturan Pemerintah Nomor 62 Tahun 2003 tentang Hak Keuangan Pimpinan dan Anggota Komisi Pemilihan Umum Beserta Perangkat Penyelenggara Pemilihan Umum Serta Pimpinan dan Anggota Panitia Pengawas Pemilihan Umum (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 143);
+MEMUTUSKAN:
+Menetapkan: PEMBERIAN UANG PENGHARGAAN BAGI KETUA, WAKIL KETUA, DAN ANGGOTA KOMISI PEMILIHAN UMUM; KETUA DAN ANGGOTA KOMISI PEMILIHAN UMUM PROVINSI; DAN KETUA DAN ANGGOTA KOMISI PEMILIHAN UMUM KABUPATEN/KOTA SEBAGAI PENYELENGGARA PEMILIHAN UMUM TAHUN 2004.
