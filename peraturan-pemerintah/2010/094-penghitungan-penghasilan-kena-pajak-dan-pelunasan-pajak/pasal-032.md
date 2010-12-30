@@ -1,0 +1,2 @@
+# Pasal 32
+penghitungan pajak dalam tahun berjalan sampai dengan Desember 2008, untuk tahun pajak 2OO9, bagi Wajib Pajak yang tahun bukunya berakhir setelah tanggal 30 Juni 2oo9, dilakukan berdasarkan ketentuan dalam Undang-Undang Nomor 7 Tahun 1983 tentang Pajak Penghasilan sebagaimana telah telah beberapa kali diubah terakhir dengan Undang-Undang AtasNomor 17 Tahun 2000 tentang Perubahan Ketiga PajakUndang-Undang Nomor 7 Tahun 1983 tentang Penghasilan.

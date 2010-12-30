@@ -1,0 +1,3 @@
+# Pasal 26
+(1) Dalam hal terdapat ketentuan perpajakan yang diatur d.alam perjanjian internasional yang berbeda dengan ketentuan perpajakan yang diatur dalam Undang-Undang pajak penghaiilan, perlakuan perpajakannya didasarkan p.h" ketentuan dalam perjanjian tersebut sampai dengan terakhirnya perjanjian dimaksud, dengan syarat perjanjian tersebut telah sesuai dengan Undang-Undang tentang Perj anj ian Internasional. sebagaimana (2\ Pelaksanaan perlakuan perpajakan dimaksud pada ayat (1) dilakukan setelah mendapat persetujuan Menteri Keuangan.
+(3) Ketentuan lebih lanjut mengenai pelaksanaan perlakuan perpajakan sebagaimana dimaksud pada ayat (2\ diatur dengan Peraturan Menteri Keuangan.
