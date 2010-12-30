@@ -1,0 +1,3 @@
+# Pasal 23
+-t2-Pasal 23
+(1) Pajak Penghasilan yang terutang dari Penghasilan Kena Pajak sesudah dikurangi pajak dari suatu bentuk usaha tetap di Indonesia sebagaimana dimaksud dalam Pasal 26 ayat (4) Undang-Undang Pajak Penghasilan harus dibayar Iunas sebelum Surat Pemberitahuan Tahunan Pajak Penghasilan disampaikan. tetap (21 Dalam hal Wajib Pajak bentuk usaha memperpanjang jangka waktu penyampaian Surat Pemberitahuan Tahunan Pajak Penghasilan sebagaimana dimaksud pada ayat (1), Pajak Penghasilan yang terutang berdasarkan penghitungan sementara harus dibayar lunas sebelum penyampaian pemberitahuan perpanjangan jangka waktu penyampaian Surat Pemberitahuan Tahunan Pajak Penghasilan.
