@@ -1,0 +1,3 @@
+# Pasal 12
+yang(1) Pinjaman tanpa bunga dari pemegang saham diterima oleh Wajib Pajak berbentuk perseroan terbatas diperkenankan apabila: pemegang a. pinjaman tersebut berasal dari dana milik saham itu sendiri dan bukan berasal dari pihak lain; pemegang b. modal yang seharusnya disetor oleh saham pemberi pinjaman telah disetor seluruhnya; dalam c. pemegang saham pemberi pinjaman tidak keadaan merugi; dan sedang d. perseroan terbatas penerima pinjaman mengalami kesulitan keuangan untuk kelangsungan usahanya.
+(2) Apabiia pinjaman yang diterima oleh Wajib Pajak berbentuk perseroan terbatas dari pemegang sahamnya tidak memenuhi ketentuan sebagaimana dimaksud pada ayat (1), atas pinjaman tersebut terutang bunga dengan tingkat suku bunga wajar.
