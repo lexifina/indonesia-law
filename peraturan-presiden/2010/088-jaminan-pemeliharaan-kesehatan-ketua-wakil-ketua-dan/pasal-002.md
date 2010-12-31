@@ -1,0 +1,4 @@
+# Pasal 2
+(1) Ketua, Wakil Ketua, dan Anggota Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, Badan Pemeriksa Keuangan, Komisi Yudisial, Hakim Mahkamah Konstitusi, dan Hakim Agung Mahkamah Agung diberikan layanan kesehatan paripurna melalui mekanisme asuransi kesehatan.
+(2) Bagi Ketua, Wakil Ketua, dan Anggota Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, Badan Pemeriksa Keuangan, Komisi Yudisial, Hakim Mahkamah Konstitusi, dan Hakim Agung Mahkamah Agung yang telah mendapat manfaat jaminan pemeliharaan kesehatan yang berlaku bagi Pegawai Negeri Sipil, layanan kesehatan paripurna sebagaimana dimaksud pada ayat (1), merupakan peningkatan manfaat pelayanan kesehatan dimaksud.
+(3) Layanan kesehatan paripurna sebagaimana dimaksud pada ayat (1), juga diberikan kepada keluarga Ketua, Wakil Ketua, dan Anggota Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, Badan Pemeriksa Keuangan, Komisi Yudisial, Hakim Mahkamah Konstitusi, dan Hakim Agung Mahkamah Agung.
