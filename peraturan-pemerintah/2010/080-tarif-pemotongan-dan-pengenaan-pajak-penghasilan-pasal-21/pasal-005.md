@@ -1,0 +1,2 @@
+# Pasal 5
+Dalam hal PNS, Anggota TNI, Anggota POLRI, dan Pensiunannya diangkat sebagai pimpinan dan/atau anggota pada lembaga yang tidak termasuk sebagai Pejabat Negara, atas penghasilan yang menjadi beban APBN atau APBD terkait dengan kedudukannya sebagai pimpinan dan/atau anggota pada lembaga tersebut dikenai pemotongan Pajak Penghasilan Pasal 21 sesuai dengan Undang-Undang Pajak Penghasilan dan tidak ditanggung oleh Pemerintah.
