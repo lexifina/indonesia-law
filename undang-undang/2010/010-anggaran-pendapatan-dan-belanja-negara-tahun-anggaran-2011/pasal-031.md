@@ -1,0 +1,4 @@
+# Pasal 31
+(1) Barang Milik Negara (BMN) yang berasal dari Daftar Isian Kegiatan (DIK)/Daftar Isian Proyek (DIP)/Daftar Isian Pelaksanaan Anggaran (DIPA) Kementerian Negara/Lembaga yang dipergunakan dan/atau dioperasikan oleh BUMN dan telah tercatat pada Neraca BUMN sebagai BPYBDS atau akun yang sejenis, ditetapkan untuk dijadikan Penyertaan Modal Negara pada BUMN tersebut.
+(2) Persetujuan DIPA Kementerian Negara/Lembaga Tahun Anggaran 2011 atas pengadaan BMN yang akan dipergunakan dan/atau dioperasikan oleh BUMN, sekaligus menjadi persetujuan untuk pengalihan BMN tersebut sebagai Penyertaan Modal Negara pada BUMN yang mempergunakan/mengoperasikan BMN tersebut.
+(3) Ketentuan lebih lanjut mengenai pelaksanaan penyertaan modal negara pada BUMN sebagaimana dimaksud pada ayat (1) ditetapkan oleh Pemerintah.
