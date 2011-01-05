@@ -1,0 +1,6 @@
+# Pasal 26
+(1) Usulan penetapan lahan sebagaimana dimaksud dalam Pasal 25 disampaikan oleh Kepala Dinas kabupaten/kota kepada kepala SKPD yang menyelenggarakan urusan pemerintahan di bidang penataan ruang wilayah kabupaten/kota untuk dikoordinasikan dengan kepala kantor pertanahan dan instansi terkait lainnya.
+(2) Usulan penetapan lahan yang telah dikoordinasikan sebagaimana dimaksud pada ayat (1) disampaikan kembali oleh kepala SKPD yang menyelenggarakan urusan pemerintahan di bidang penataan ruang wilayah kabupaten/kota kepada Kepala Dinas kabupaten/kota.
+(3) Usulan penetapan lahan sebagaimana dimaksud pada ayat (2) diusulkan oleh Kepala Dinas kabupaten/kota kepada bupati/walikota untuk ditetapkan menjadi Lahan Pertanian Pangan Berkelanjutan kabupaten/kota dalam rencana rinci tata ruang wilayah kabupaten/kota.
+(4) Dalam hal rencana rinci tata ruang sebagaimana dimaksud pada ayat (3) belum ada, Lahan Pertanian Pangan Berkelanjutan ditetapkan dalam rencana tata ruang wilayah kabupaten/kota.
+(5) Penetapan Lahan Pertanian Pangan Berkelanjutan dalam rencana rinci tata ruang dan rencana tata ruang wilayah kabupaten/kota sebagaimana dimaksud pada ayat (3) dan ayat (4) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.
