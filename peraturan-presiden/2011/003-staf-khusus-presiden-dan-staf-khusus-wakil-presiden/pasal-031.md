@@ -1,0 +1,3 @@
+# Pasal 31
+(1) Asisten diangkat dan diberhentikan oleh Sekretaris Kabinet.
+(2) Masa tugas Asisten sebagaimana dimaksud pada ayat (1) berakhir bersamaan dengan berakhirnya masa tugas Staf Khusus Wakil Presiden.
