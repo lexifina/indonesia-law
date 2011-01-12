@@ -1,0 +1,2 @@
+# Pasal 159
+Setiap orang yang dengan sengaja menolak atau menghalang-halangi kegiatan pemukiman kembali rumah, perumahan, atau permukiman yang telah ditetapkan oleh Pemerintah atau pemerintah daerah setelah terjadi kesepakatan dengan masyarakat setempat sebagaimana dimaksud dalam Pasal 142, dipidana dengan pidana kurungan paling lama 1 (satu) tahun atau denda paling banyak Rp100.000.000,00 (seratus juta rupiah).
