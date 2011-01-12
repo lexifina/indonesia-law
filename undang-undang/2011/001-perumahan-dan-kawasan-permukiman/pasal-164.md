@@ -1,0 +1,2 @@
+# Pasal 164
+Semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Undang-Undang Nomor 4 Tahun 1992 tentang Perumahan dan Permukiman (Lembaran Negara Republik Indonesia Tahun 1992 Nomor 23, Tambahan Lembaran Negara Republik Indonesia Nomor 3469), dan peraturan perundang-undangan lainnya mengenai perumahan dan permukiman, dinyatakan tetap berlaku sepanjang tidak bertentangan atau belum diganti dengan peraturan pelaksanaan yang baru berdasarkan Undang-Undang ini.
