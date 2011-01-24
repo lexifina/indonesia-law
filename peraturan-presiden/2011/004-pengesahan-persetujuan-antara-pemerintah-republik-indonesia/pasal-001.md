@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Amerika Serikat tentang Kerja Sama Ilmiah dan Teknologi (Agreement between the Government of the Republic of Indonesia and the Government of the United States of America on Scientific and Technological Cooperation) yang telah ditandatangani pada tanggal 29 Maret 2010 di Jakarta, yang naskah aslinya dalam Bahasa Indonesia dan Bahasa Inggris sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
