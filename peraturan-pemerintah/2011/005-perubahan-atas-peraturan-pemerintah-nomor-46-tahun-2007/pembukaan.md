@@ -1,0 +1,12 @@
+# Pembukaan
+Menimbang : a. bahwa dalam melaksanakan tugas pengelolaan, pengembangan, dan pembangunan Kawasan Perdagangan Bebas dan Pelabuhan Bebas Batam yang ditetapkan dengan Peraturan Pemerintah Nomor 46 Tahun 2007 tentang Kawasan Perdagangan Bebas dan Pelabuhan Bebas Batam, Badan Pengusahaan Kawasan Perdagangan Bebas dan Pelabuhan Bebas Batam mengalami kendala dalam pengalihan aset dan pegawai dari Otorita Pengembangan Daerah Industri Pulau Batam kepada Badan Pengusahaan Kawasan Perdagangan Bebas dan Pelabuhan Bebas Batam serta pengelolaan keuangan Badan Pengusahaan Kawasan Perdagangan Bebas dan Pelabuhan Bebas Batam;
+b. bahwa dengan semakin meningkatnya kegiatan usaha dan dengan memperhatikan terbatasnya kemampuan serta daya dukung yang tersedia di Kawasan Perdagangan Bebas dan Pelabuhan Bebas Batam, perlu memperluas penetapan Kawasan Perdagangan Bebas dan Pelabuhan Bebas yang meliputi pula Pulau Janda Berias dan gugusannya;
+c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Pemerintah tentang Perubahan atas Peraturan Pemerintah Nomor 46 Tahun 2007 tentang Kawasan Perdagangan Bebas dan Pelabuhan Bebas Batam;
+Mengingat : 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 36 Tahun 2000 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2000 tentang Kawasan Perdagangan Bebas dan Pelabuhan Bebas menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 251, Tambahan Lembaran Negara Republik Indonesia Nomor 4053) sebagaimana telah diubah dengan Undang-Undang Nomor 44 Tahun 2007 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2007 tentang Perubahan atas Undang-Undang Nomor 36 Tahun 2000 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2000 tentang Kawasan Perdagangan Bebas dan Pelabuhan Bebas menjadi Undang-Undang menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 130, Tambahan Lembaran Negara Republik Indonesia Nomor 4775);
+3. Peraturan Pemerintah Nomor 46 Tahun 2007 tentang Kawasan Perdagangan Bebas dan Pelabuhan Bebas Batam (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 107, Tambahan Lembaran Negara Republik Indonesia Nomor 4757);
+MEMUTUSKAN :
+Menetapkan : PERATURAN PEMERINTAH TENTANG PERUBAHAN ATAS
+PERATURAN PEMERINTAH NOMOR 46 TAHUN 2007 TENTANG
+KAWASAN PERDAGANGAN BEBAS DAN PELABUHAN BEBAS
+BATAM.
