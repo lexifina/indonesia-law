@@ -1,0 +1,4 @@
+# Pasal 3
+(1) Direksi Perusahaan Perseroan (Persero) PT Perusahaan Listrik Negara wajib meningkatkan dan mengumumkan tingkat mutu pelayanan untuk masing-masing unit pelayanan pada setiap awal triwulan.
+(2) Apabila tingkat mutu pelayanan pada masing-masing unit pelayanan sebagaimana dimaksud pada ayat (1) yang berkaitan dengan lama gangguan, jumlah gangguan, kecepatan pelayanan perubahan daya tegangan rendah, kesalahan pembacaan meter, dan/atau waktu koreksi kesalahan rekening tidak dapat dipenuhi, maka Perusahaan Perseroan (Persero) PT Perusahaan Listrik Negara wajib memberikan pengurangan tagihan listrik kepada konsumen yang bersangkutan, yang diperhitungkan dalam tagihan listrik pada bulan berikutnya.
+(3) Ketentuan mengenai tingkat mutu pelayanan dan pengurangan tagihan listrik sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur lebih lanjut dengan Peraturan Menteri Energi dan Sumber Daya Mineral.
