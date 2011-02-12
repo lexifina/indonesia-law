@@ -1,0 +1,4 @@
+# Pasal 86
+Pada saat Peraturan Pemerintah ini mulai berlaku:
+1. Peraturan Pemerintah Nomor 2 Tahun 2006 tentang Tata Cara Pengadaan Pinjaman dan/atau Penerimaan Hibah Serta Penerusan Pinjaman dan/atau Hibah Luar Negeri (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 3, Tambahan Lembaran Negara Republik Indonesia Nomor 4597) dicabut dan dinyatakan tidak berlaku;
+2. Semua peraturan pelaksanaan dari Peraturan Pemerintah Nomor 2 Tahun 2006 tentang Tata Cara Pengadaan Pinjaman dan/atau Penerimaan Hibah Serta Penerusan Pinjaman dan/atau Hibah Luar Negeri (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 3, Tambahan Lembaran Negara Republik Indonesia Nomor 4597), dinyatakan tetap berlaku sepanjang tidak bertentangan dengan Peraturan Pemerintah ini dan belum diganti dengan peraturan yang baru berdasarkan Peraturan Pemerintah ini.
