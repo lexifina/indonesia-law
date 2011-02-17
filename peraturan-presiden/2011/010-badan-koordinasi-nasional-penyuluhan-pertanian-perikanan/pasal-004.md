@@ -1,0 +1,4 @@
+# Pasal 4
+(1) Badan Koordinasi Nasional Penyuluhan Pertanian, Perikanan, dan Kehutanan dalam melaksanakan tugas dibantu oleh Sekretariat Badan Koordinasi Nasional Penyuluhan Pertanian, Perikanan, dan Kehutanan.
+(2) Sekretariat Badan Koordinasi Nasional Penyuluhan Pertanian, Perikanan, dan Kehutanan sebagaimana dimaksud pada ayat (1) secara ex-officio dilaksanakan secara bergantian setiap 2 (dua) tahun oleh Badan Penyuluhan dan Pengembangan Sumber Daya Manusia Pertanian, Kementerian Pertanian; Badan Pengembangan Sumber Daya Manusia Kelautan dan Perikanan, Kementerian Kelautan dan Perikanan; Badan Penyuluhan dan Pengembangan Sumber Daya Manusia Kehutanan, Kementerian Kehutanan.
+(3) Untuk pertama kali sejak ditetapkannya Peraturan Presiden ini, Kesekretariatan Badan Koordinasi Nasional Penyuluhan Pertanian, Perikanan, dan Kehutanan dilaksanakan secara ex-officio oleh Badan Penyuluhan dan Pengembangan Sumber Daya Manusia Pertanian, Kementerian Pertanian.
