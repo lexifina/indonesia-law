@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penambahan penyertaan modal negara sebagaimana dimaksud dalam Pasal 1 sebanyak 21.674 (dua puluh satu ribu enam ratus tujuh puluh empat) saham yang telah ditempatkan dan disetor penuh yang seluruhnya berdasarkan nilai wajar sebesar Rp90.225.861.000,00 (sembilan puluh miliar dua ratus dua puluh lima juta delapan ratus enam puluh satu ribu rupiah).
+(2) Penambahan penyertaan modal negara sebagaimana dimaksud pada ayat (1) mengakibatkan jumlah modal ditempatkan dan disetor oleh Negara Republik Indonesia pada Perusahaan Perseroan (Persero) PT Perusahaan Listrik Negara menjadi sebesar Rp46.197.379.861.000,00 (empat puluh enam triliun seratus sembilan puluh tujuh miliar tiga ratus tujuh puluh sembilan juta delapan ratus enam puluh satu ribu rupiah).
