@@ -1,0 +1,5 @@
+# Pasal 44
+Pada saat Peraturan Presiden ini mulai berlaku, maka:
+a. Sekretariat Komisi Kejaksaan sebagaimana dimaksud dalam Peraturan Presiden Nomor 18 Tahun 2005 tentang Komisi Kejaksaan Republik Indonesia tetap melaksanakan tugasnya sampai dikeluarkannya ketentuan yang baru berdasarkan Peraturan Presiden ini;
+b. Sekretariat Komisi Kejaksaan sebagaimana dimaksud dalam Peraturan Presiden Nomor 18 Tahun 2005 tentang Komisi Kejaksaan Republik Indonesia dalam jangka waktu paling lama 1 (satu) tahun terhitung sejak ditetapkannya Peraturan Presiden ini menyerahkan seluruh arsip, dokumen, barang inventaris dan peralatan kantor lainnya yang berkaitan dengan tugasnya kepada Sekretariat Komisi Kejaksaan;
+c. Biaya pelaksanaan tugas dan wewenang Komisi Kejaksaan dibebankan kepada anggaran belanja Kejaksaan Republik Indonesia sampai dengan Komisi Kejaksaan dan Sekretariat Komisi Kejaksaan memiliki anggaran sendiri yang merupakan bagian anggaran Menteri Koordinator Bidang Politik, Hukum dan Keamanan sesuai dengan ketentuan peraturan perundang-undangan.
