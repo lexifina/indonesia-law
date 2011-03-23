@@ -1,0 +1,4 @@
+# Pasal 19
+(1) Penyelenggara Pengirim Asal dapat menolak melakukan Pengaksepan berdasarkan alasan yang wajar dan dilakukan paling lambat pada Hari Kerja berikutnya setelah tanggal diterimanya Perintah Transfer Dana dari Pengirim Asal, kecuali diperjanjikan lain.
+(2) Dalam hal Penyelenggara Pengirim Asal menolak melakukan Pengaksepan sebagaimana dimaksud pada ayat (1), Penyelenggara Pengirim Asal wajib memberitahukan penolakan tersebut beserta alasannya kepada Pengirim Asal pada tanggal yang sama dengan tanggal penolakan Pengaksepan.
+(3) Apabila Penyelenggara Pengirim Asal tidak melaksanakan Perintah Transfer Dana setelah melakukan Pengaksepan, Penyelenggara Pengirim Asal wajib membayar jasa, bunga, atau kompensasi kepada Pengirim Asal yang dihitung sejak tanggal Pengaksepan sampai dengan tanggal pengembalian Dana.
