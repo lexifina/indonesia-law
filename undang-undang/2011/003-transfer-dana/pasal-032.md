@@ -1,0 +1,2 @@
+# Pasal 32
+Kecuali diatur secara khusus dalam Bagian ini, pelaksanaan Perintah Transfer Dana dan pelaksanaan atau penolakan Pengaksepan Perintah Transfer Dana oleh Penyelenggara Penerima Akhir dilakukan sesuai dengan pelaksanaan Perintah Transfer Dana dan pelaksanaan atau penolakan Pengaksepan Perintah Transfer Dana oleh Penyelenggara Pengirim Asal sebagaimana dimaksud dalam Pasal 14 sampai dengan Pasal 27 dengan penyesuaian penyebutan Pengirim Asal menjadi Penyelenggara Pengirim Asal atau Penyelenggara Penerus.
