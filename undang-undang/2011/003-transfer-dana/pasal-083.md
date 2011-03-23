@@ -1,0 +1,3 @@
+# Pasal 83
+(1) Setiap orang yang secara melawan hukum mengubah, menghilangkan, atau menghapus sebagian atau seluruh informasi yang tercantum dalam Perintah Transfer Dana dengan maksud menguntungkan diri sendiri atau orang lain dipidana dengan pidana penjara paling lama 2 (dua) tahun atau denda paling banyak Rp1.000.000.000,00 (satu miliar rupiah).
+(2) Dalam hal tindak pidana sebagaimana dimaksud pada ayat (1) mengakibatkan kerugian Pengirim dan/atau Penerima yang berhak dan/atau pihak lain, pelaku dipidana dengan pidana penjara paling lama 4 (empat) tahun atau denda paling banyak Rp2.000.000.000,00 (dua miliar rupiah).

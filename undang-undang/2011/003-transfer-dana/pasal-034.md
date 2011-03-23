@@ -1,0 +1,3 @@
+# Pasal 34
+(1) Dalam hal Penyelenggara Penerima Akhir menerima Perintah Transfer Dana tidak pada tanggal yang sama dengan tanggal diterimanya Dana pada Rekening sebagaimana dimaksud dalam Pasal 33, dengan memperhatikan ketentuan Pasal 16 dan Pasal 17, Pengaksepan Perintah Transfer Dana dilaksanakan oleh Penyelenggara Penerima Akhir pada tanggal yang lebih akhir di antara kedua tanggal tersebut.
+(2) Dalam hal Perintah Transfer Dana mencantumkan Tanggal Pembayaran dan Tanggal Pembayaran tersebut lebih akhir dari tanggal Pengaksepan, nilai Dana yang dibayarkan dihitung sesuai dengan tanggal valuta pada saat Pengaksepan.
