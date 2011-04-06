@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang: a. bahwa dalam upaya meningkatkan peran gubernur sebagai wakil Pemerintah khususnya dalam rangka memantapkan sinergitas pusat dan daerah, perlu adanya pengaturan mengenai peran gubernur dalam pelaksanaan koordinasi penyelenggaraan pemerintahan;
+b. bahwa Peraturan Pemerintah Nomor 19 Tahun 2010 tentang Tata Cara Pelaksanaan Tugas dan Wewenang serta Kedudukan Keuangan Gubernur sebagai Wakil Pemerintah di Wilayah Provinsi belum mengatur secara tegas ketentuan mengenai peran gubernur sebagaimana dimaksud dalam huruf a, sehingga perlu diubah;
+c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Pemerintah tentang Perubahan atas Peraturan Pemerintah Nomor 19 Tahun 2010 tentang Tata Cara Pelaksanaan Tugas dan Wewenang serta Kedudukan Keuangan Gubernur sebagai Wakil Pemerintah di Wilayah Provinsi;
+Mengingat: 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 125, Tambahan Lembaran Negara Republik Indonesia Nomor 4437) sebagaimana telah diubah beberapa kali, terakhir dengan Undang-Undang Nomor 12 Tahun 2008 tentang Perubahan Kedua atas Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 59, Tambahan Lembaran Negara Republik Indonesia Nomor 4844);
+3. Peraturan Pemerintah Nomor 19 Tahun 2010 tentang Tata Cara Pelaksanaan Tugas dan Wewenang serta Kedudukan Keuangan Gubernur sebagai Wakil Pemerintah di Wilayah Provinsi (Lembaran Negara Republik Indonesia Tahun 2010 Nomor 25, Tambahan Lembaran Negara Republik Indonesia Nomor 5107);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 19 TAHUN 2010 TENTANG TATA CARA PELAKSANAAN TUGAS DAN WEWENANG SERTA KEDUDUKAN KEUANGAN GUBERNUR SEBAGAI WAKIL PEMERINTAH DI WILAYAH PROVINSI.
