@@ -1,0 +1,10 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan:
+1. Hutan lindung adalah kawasan hutan yang mempunyai fungsi pokok sebagai perlindungan sistem penyangga kehidupan untuk mengatur tata air, mencegah banjir, mengendalikan erosi, mencegah intrusi air laut, dan memelihara kesuburan tanah.
+2. Penambangan bawah tanah di hutan lindung adalah penambangan yang kegiatannya dilakukan di bawah tanah (tidak langsung berhubungan dengan udara luar) dengan cara terlebih dahulu membuat jalan masuk berupa sumuran (shaft) atau terowongan (tunnel) atau terowongan buntu (adit) termasuk sarana dan prasarana yang menunjang kegiatan produksi di hutan lindung.
+3. Perlindungan hutan adalah usaha untuk mencegah dan membatasi kerusakan hutan, kawasan hutan dan hasil hutan, yang disebabkan oleh perbuatan manusia, ternak, kebakaran, daya-daya alam, hama dan penyakit serta mempertahankan dan menjaga hak-hak negara, masyarakat dan perorangan atas hutan, kawasan hutan, hasil hutan, investasi serta perangkat yang berhubungan dengan pengelolaan hutan.
+4. Reklamasi areal bekas penambangan bawah tanah adalah usaha untuk memulihkan kembali fungsi pokok hutan lindung yang terganggu akibat penambangan bawah tanah.
+5. Analisis mengenai dampak lingkungan hidup selanjutnya disebut AMDAL adalah kajian mengenai dampak besar dan penting suatu usaha dan/atau kegiatan yang direncanakan pada lingkungan hidup yang diperlukan bagi proses pengambilan keputusan tentang penyelenggaraan usaha dan/atau kegiatan.
+6. Penerimaan Negara Bukan Pajak Penggunaan Kawasan Hutan yang selanjutnya disebut PNBP Penggunaan Kawasan Hutan adalah Penerimaan Negara Bukan Pajak yang berasal dari penggunaan kawasan hutan untuk kepentingan pembangunan di luar kegiatan kehutanan yang berlaku pada Kementerian Kehutanan sebagai pengganti lahan kompensasi sesuai dengan ketentuan peraturan perundang-undangan.
+7. Menteri adalah menteri yang diserahi tugas dan bertanggung jawab di bidang kehutanan.
+8. Lembaga REDD+ (Reducing Emission from Deforestration and Forest Degradation) adalah lembaga yang dibentuk oleh Presiden untuk mengoordinasikan perencanaan, pelaksanaan, dan pemantauan REDD+.
