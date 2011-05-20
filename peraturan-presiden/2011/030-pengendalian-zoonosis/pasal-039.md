@@ -1,0 +1,4 @@
+# Pasal 39
+(1) Segala biaya yang diperlukan bagi pelaksanaan tugas Komisi Nasional Pengendalian Zoonosis dibebankan kepada Anggaran Pendapatan dan Belanja Negara dan sumber dana lainnya yang sifatnya tidak mengikat sesuai dengan ketentuan Peraturan Perundang-undangan cq. Anggaran Kementerian Koordinator Bidang Kesejahteraan Rakyat.
+(2) Segala biaya yang diperlukan bagi pelaksanaan tugas Komisi Provinsi Pengendalian Zoonosis dibebankan kepada Anggaran Pendapatan dan Belanja Daerah provinsi dan sumber dana lainnya yang sifatnya tidak mengikat sesuai dengan ketentuan Peraturan Perundang-undangan.
+(3) Segala biaya yang diperlukan bagi pelaksanaan tugas Komisi Kabupaten/Kota Pengendalian Zoonosis dibebankan kepada Anggaran Pendapatan dan Belanja Daerah kabupaten/kota dan sumber dana lainnya yang sifatnya tidak mengikat sesuai dengan ketentuan Peraturan Perundang-undangan.

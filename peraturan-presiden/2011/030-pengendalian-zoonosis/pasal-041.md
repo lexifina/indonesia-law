@@ -1,0 +1,2 @@
+# Pasal 41
+Dengan berlakunya Peraturan Presiden ini, koordinasi pengendalian zoonosis oleh tim dan/atau wadah koordinasi di bidang pengendalian zoonosis yang telah ada tetap dilaksanakan, dan dalam jangka waktu paling lama 6 (enam) bulan sejak berlakunya Peraturan Presiden ini, koordinasi pengendalian zoonosis beralih kepada kelembagaan pengendalian zoonosis sebagaimana diatur dalam Peraturan Presiden ini.
