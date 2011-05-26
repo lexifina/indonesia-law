@@ -1,0 +1,4 @@
+# Pasal 6
+Pada saat Peraturan Pemerintah ini mulai berlaku:
+1. Peraturan pelaksanaan Peraturan Pemerintah Nomor 77 Tahun 2008 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Tenaga Nuklir Nasional (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 202, Tambahan Lembaran Negara Republik Indonesia Nomor 4948) dinyatakan tetap berlaku sepanjang tidak bertentangan dengan Peraturan Pemerintah ini dan belum diatur dengan peraturan pelaksanaan yang baru berdasarkan Peraturan Pemerintah ini.
+2. Peraturan Pemerintah Nomor 77 Tahun 2008 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Tenaga Nuklir Nasional (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 202, Tambahan Lembaran Negara Republik Indonesia Nomor 4948) dicabut dan dinyatakan tidak berlaku.
