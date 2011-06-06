@@ -1,0 +1,4 @@
+# Pasal 29
+(1) Menteri melakukan penyaluran pinjaman Pemerintah kepada Pemerintah Daerah setelah penandatanganan Perjanjian Pinjaman Daerah dan penetapan alokasi anggaran dalam APBN sesuai dengan ketentuan peraturan perundang-undangan.
+(2) Menteri melakukan penarikan dan penyaluran pinjaman Pemerintah kepada Pemerintah Daerah yang dananya berasal dari Pinjaman Dalam Negeri setelah penandatanganan Perjanjian Penerusan Pinjaman Dalam Negeri dan penetapan alokasi anggaran dalam APBN sesuai dengan ketentuan peraturan perundang-undangan.
+(3) Menteri melakukan penarikan dan penyaluran pinjaman Pemerintah kepada Pemerintah Daerah yang dananya berasal dari Pinjaman Luar Negeri setelah penandatanganan Perjanjian Penerusan Pinjaman Luar Negeri dan penetapan alokasi anggaran dalam APBN sesuai dengan ketentuan peraturan perundang-undangan.
