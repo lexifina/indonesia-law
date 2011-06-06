@@ -1,0 +1,7 @@
+# Pembukaan
+Menimbang: a. bahwa Pasal 2, Pasal 3 ayat (1), ayat (2), dan ayat (3), serta Pasal 5 Peraturan Pemerintah Nomor 17 Tahun 2009 tentang Pajak Penghasilan atas Penghasilan dari Transaksi Derivatif Berupa Kontrak Berjangka yang Diperdagangkan di Bursa, berdasarkan Putusan Mahkamah Agung dinyatakan bertentangan dengan peraturan yang lebih tinggi in casu Pasal 4 ayat (1) dan ayat (2) huruf c Undang-Undang Nomor 36 Tahun 2008 tentang Perubahan Keempat atas Undang-Undang Nomor 7 Tahun 1983 tentang Pajak Penghasilan dan karenanya tidak sah dan tidak berlaku umum;
+b. bahwa Peraturan Pemerintah Nomor 17 Tahun 2009 tentang Pajak Penghasilan atas Penghasilan dari Transaksi Derivatif Berupa Kontrak Berjangka yang Diperdagangkan di Bursa tidak dapat dilaksanakan dengan tidak berlakunya Pasal 2, Pasal 3 ayat (1), ayat (2), dan ayat (3), serta Pasal 5; dan
+c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Pemerintah tentang Pencabutan Peraturan Pemerintah Nomor 17 Tahun 2009 tentang Pajak Penghasilan atas Penghasilan dari Transaksi Derivatif Berupa Kontrak Berjangka yang Diperdagangkan di Bursa;
+Mengingat: Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PENCABUTAN PERATURAN PEMERINTAH NOMOR 17 TAHUN 2009 TENTANG PAJAK PENGHASILAN ATAS PENGHASILAN DARI TRANSAKSI DERIVATIF BERUPA KONTRAK BERJANGKA YANG DIPERDAGANGKAN DI BURSA.

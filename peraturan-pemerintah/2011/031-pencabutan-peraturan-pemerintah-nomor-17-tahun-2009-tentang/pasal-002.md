@@ -1,0 +1,2 @@
+# Pasal 2
+Terhadap Pajak Penghasilan yang bersifat final atas penghasilan dari transaksi derivatif berupa kontrak berjangka yang diperdagangkan di bursa yang telah dipungut berdasarkan Peraturan Pemerintah Nomor 17 Tahun 2009 tentang Pajak Penghasilan atas Penghasilan dari Transaksi Derivatif Berupa Kontrak Berjangka yang Diperdagangkan Di Bursa, dikembalikan dan pelaksanaannya dilakukan sesuai dengan mekanisme pengembalian kelebihan pembayaran pajak yang seharusnya tidak terutang.
