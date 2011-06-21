@@ -1,0 +1,3 @@
+# Pasal 56
+(1) Hasil penilaian tim evaluasi sebagaimana dimaksud dalam Pasal 55 disampaikan kepada menteri yang bertanggung jawab di bidang sarana dan prasarana lalu lintas dan angkutan jalan, gubernur, bupati, atau walikota sesuai dengan kewenangannya.
+(2) Dalam hal hasil penilaian tim evaluasi menyatakan hasil analisis dampak lalu lintas yang disampaikan sebagaimana dimaksud pada ayat (1) belum memenuhi persyaratan, menteri yang bertanggung jawab di bidang sarana dan prasarana lalu lintas dan angkutan jalan, gubernur, bupati, atau walikota mengembalikan hasil analisis kepada pengembang atau pembangun untuk disempurnakan.
