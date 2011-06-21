@@ -1,0 +1,3 @@
+# Pasal 32
+(1) Pengadaan, pemasangan, perbaikan, dan pemeliharaan perlengkapan jalan yang berkaitan langsung dengan pengguna jalan sebagaimana dimaksud dalam Pasal 28 huruf b untuk pembangunan dan preservasi jalan tol dilakukan oleh badan usaha jalan tol dengan berpedoman pada ketentuan yang ditetapkan oleh menteri yang bertanggung jawab di bidang sarana dan prasarana lalu lintas dan angkutan jalan.
+(2) Pengadaan, pemasangan, perbaikan, dan pemeliharaan perlengkapan jalan yang berkaitan langsung dengan pengguna jalan sebagaimana dimaksud pada ayat (1) dilakukan berdasarkan ketentuan sebagaimana dimaksud dalam Pasal 23.
