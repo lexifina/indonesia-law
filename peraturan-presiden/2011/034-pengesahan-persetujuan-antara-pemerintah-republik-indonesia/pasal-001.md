@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Persetujuan antara Pemerintah Republik Indonesia dengan Pemerintah Republik Arab Mesir mengenai Kerja Sama Ekonomi dan Teknik (Agreement between the Government of the Republic of Indonesia and the Government of the Arab Republic of Egypt on Economic and Technical Cooperation) yang telah ditandatangani pada tanggal 4 April 2007 di Jakarta, yang naskah aslinya dalam Bahasa Indonesia, Bahasa Arab, dan Bahasa Inggris sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
