@@ -1,0 +1,12 @@
+# Pasal 52
+(1) Apabila dalam masa penyelidikan, KADI menemukan bukti permulaan yang cukup mengenai adanya barang mengandung Subsidi yang menyebabkan Kerugian, KADI dapat menyampaikan laporan sementara hasil penyelidikan dan merekomendasikan kepada Menteri untuk mengenakan Tindakan Sementara.
+(2) Laporan sementara sebagaimana dimaksud pada ayat (1) diberitahukan kepada eksportir dan/atau eksportir produsen secara langsung atau melalui pemerintah negara pengekspor, pemohon atau Industri Dalam Negeri, dan importir.
+(3) Menteri menyampaikan rekomendasi KADI sebagaimana dimaksud pada ayat (1) kepada menteri dan/atau kepala lembaga pemerintah non kementerian yang terkait dengan Barang Yang Diselidiki untuk memperoleh pertimbangan dalam rangka kepentingan nasional.
+(4) Menteri dan/atau kepala lembaga pemerintah non kementerian sebagaimana dimaksud pada ayat (3) memberikan pertimbangan dalam jangka waktu paling lambat 14 (empat belas) hari kerja terhitung sejak tanggal surat Menteri mengenai permintaan pertimbangan.
+(5) Apabila dalam jangka waktu 14 (empat belas) hari kerja sebagaimana dimaksud pada ayat (4) menteri dan/atau kepala lembaga pemerintah non kementerian yang terkait dengan Barang Yang Diselidiki tidak menyampaikan pertimbangan, maka menteri dan/atau kepala lembaga pemerintahan non kementerian dianggap menyetujui rekomendasi KADI.
+(6) Berdasarkan pertimbangan sebagaimana dimaksud pada ayat (4), dalam jangka waktu 45 (empat puluh lima) hari kerja terhitung sejak tanggal rekomendasi KADI, Menteri memutuskan untuk menerima atau menolak rekomendasi KADI.
+(7) Dalam hal Menteri menerima rekomendasi KADI, Menteri dalam jangka waktu sebagaimana dimaksud pada ayat (6) menyampaikan kepada menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan mengenai keputusan:
+a. besarnya pengenaan Bea Masuk Imbalan Sementara yang jumlahnya paling tinggi sama dengan Subsidi Neto; dan
+b. jangka waktu pengenaan Bea Masuk Imbalan Sementara.
+(8) Menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan menetapkan besaran tarif dan jangka waktu pengenaan Bea Masuk Imbalan Sementara sesuai dengan keputusan Menteri sebagaimana dimaksud pada ayat (7) dalam jangka waktu paling lambat 30 (tiga puluh) hari kerja terhitung sejak tanggal diterimanya surat Menteri oleh menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan.
+(9) Penetapan sebagaimana dimaksud pada ayat (8) harus dengan mempertimbangkan kemudahan pelaksanaan pemungutan Bea Masuk Imbalan Sementara.

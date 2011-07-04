@@ -1,0 +1,5 @@
+# Pasal 102
+Pada saat Peraturan Pemerintah ini mulai berlaku:
+1. KADI yang dibentuk berdasarkan Peraturan Pemerintah Nomor 34 Tahun 1996 tentang Bea Masuk Antidumping dan Bea Masuk Imbalan dan KPPI yang dibentuk berdasarkan Keputusan Presiden Nomor 84 Tahun 2002 tentang Tindakan Pengamanan Industri Dalam Negeri dari Akibat Lonjakan Impor dinyatakan tetap berlaku dan melanjutkan tugasnya sesuai dengan Peraturan Pemerintah ini;
+2. segala keputusan dan kegiatan yang dilaksanakan oleh KADI berdasarkan Peraturan Pemerintah Nomor 34 Tahun 1996 tentang Bea Masuk Antidumping dan Bea Masuk Imbalan dan KPPI berdasarkan Keputusan Presiden Nomor 84 Tahun 2002 tentang Tindakan Pengamanan Industri Dalam Negeri dari Akibat Lonjakan Impor dinyatakan sah; dan
+3. peraturan pelaksanaan dari Peraturan Pemerintah Nomor 34 Tahun 1996 tentang Bea Masuk Antidumping dan Bea Masuk Imbalan dan Keputusan Presiden Nomor 84 Tahun 2002 tentang Tindakan Pengamanan Industri Dalam Negeri dari Akibat Lonjakan Impor dinyatakan tetap berlaku sepanjang tidak bertentangan atau belum diatur dengan peraturan pelaksanaan yang baru berdasarkan Peraturan Pemerintah ini.
