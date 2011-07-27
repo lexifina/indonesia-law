@@ -1,0 +1,2 @@
+# Pasal 2
+Dengan dibubarkannya Tim Koordinasi Percepatan Pembangunan Pembangkit Tenaga Listrik sebagaimana dimaksud dalam Pasal 1, tugas Tim Koordinasi Percepatan Pembangunan Pembangkit Tenaga Listrik yang belum terselesaikan selanjutnya dilakukan oleh Kementerian Energi dan Sumber Daya Mineral, Kementerian Keuangan, Kementerian Badan Usaha Milik Negara, dan Kementerian Perencanaan Pembangunan Nasional/Badan Perencanaan Pembangunan Nasional, sesuai tugas dan fungsinya masing-masing.
