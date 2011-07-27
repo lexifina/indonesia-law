@@ -1,0 +1,3 @@
+# Pasal 76
+(1) Dalam hal terjadi pengalihan alur pada sungai sehingga terbentuk alur sungai baru yang pelaksanaannya dibiayai Anggaran Pendapatan dan Belanja Negara dan/atau perolehan lainnya sesuai dengan ketentuan peraturan perundang-undangan, maka alur sungai baru dicatat sebagai barang milik negara sesuai dengan ketentuan peraturan perundang-undangan.
+(2) Dalam hal terjadi pengalihan alur pada sungai sehingga terbentuk alur sungai baru yang pelaksanaannya dibiayai Anggaran Pendapatan dan Belanja Daerah dan/atau perolehan lainnya sesuai dengan ketentuan peraturan perundang-undangan, maka alur sungai baru dicatat sebagai barang milik daerah sesuai dengan ketentuan peraturan perundang-undangan.
