@@ -1,0 +1,9 @@
+# Pasal 69
+(1) Zona L6 yang merupakan kawa san konservasi di wilayah pesisir dan pulau-pulau kecil sebagaimana dimaksud dalam Pasal 67 ayat (2) meliputi kawasan yang memiliki ciri khas tertentu yang dilindungi untuk mewujudkan pengelolaan wilayah pesisir dan pulau-pulau kecil secara berkelanjutan.
+(2) Zona L6 kawa san konservasi di wilayah pesisir dan pulau-pulau kecil sebagaimana dimaksud pada ayat (1) terdiri atas zona inti, zona pemanfaatan terbatas, dan/atau zona lainnya sesuai dengan peruntukan kawasan.
+(3) Zona L6 kawasan konservasi di wilayah pesisir dan pulau-pulau kecil sebagaimana dimaksud pada ayat (1) ditetapkan di:
+a. kawasan konservasi pulau kecil meliputi Pulau Barang Lompo, Pulau Kodingareng Lompo, Pulau Barang Caddi, Pulau Lae-Lae, Pulau Bone Balang, dan Pulau Samalona di Kecamatan Ujung Tanah Kota Makassar, serta Pulau Tanakeke di Kecamatan Mappakasunggu dan Pulau Sanrobenge di Kecamatan Galesong Kabupaten Takalar;
+b. kawasan konservasi perairan di perairan Kawasan Spermonde Kota Makassar;
+c. kawasan konservasi dan perlindungan ekosistem pesisir berupa kawasan hutan pantai berhutan bakau di sebagian wilayah Kecamatan Biringkanaya, sebagian wilayah Kecamatan Tallo, dan sebagian wilayah Kecamatan Tamalanrea di Kota Makassar, sebagian wilayah Kecamatan Marusu, sebagian wilayah Kecamatan Maros Baru, sebagian wilayah Kecamatan Lau, dan sebagian wilayah Kecamatan Bontoa di Kabupaten Maros, serta sebagian wilayah Kecamatan Mangarabombang di Kabupaten Takalar;
+d. kawasan konservasi dan perlindungan ekosistem pesisir berupa kawasan perlindungan terumbu karang di kawasan pesisir Mappakasunggu dan Mangarabombang di Kabupaten Takalar; dan
+e. kawasan konservasi maritim berupa permukiman nelayan di Kawasan Untia Kecamatan Biringkanaya Kota Makassar, Kawasan Galesong Kecamatan Galesong Kabupaten Takalar, Kawasan Maros Kecamatan Maros Baru, dan Kecamatan Marusu Kabupaten Maros.
