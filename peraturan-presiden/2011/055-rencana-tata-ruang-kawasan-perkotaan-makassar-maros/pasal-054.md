@@ -1,0 +1,3 @@
+# Pasal 54
+(1) Zona L2 yang merupakan RTH kota sebagaimana dimaksud dalam Pasal 50 ayat (2) huruf e terdiri atas RTH publik yang meliputi lahan dengan luas paling sedikit 2.500 (dua ribu lima ratus) meter persegi, berbentuk satu hamparan, berbentuk jalur, atau kombinasi dari bentuk satu hamparan dan jalur dan lahan didominasi komunitas tumbuhan, dan RTH privat.
+(2) Zona L2 yang merupakan RTH kota sebagaimana dimaksud pad a ayat (1) ditetapkan menyebar dan seimbang dengan memperhatikan fungsi ekologis, sosial-budaya, estetika, dan ekonomi dengan ketentuan RTH publik paling sedikit 20% (dua puluh persen) dan RTH privat paling sedikit 10% (sepuluh persen) dari luas kota yang berada di Kawasan Perkotaan Mamminasata.

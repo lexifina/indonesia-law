@@ -1,0 +1,8 @@
+# Pasal 91
+Arahan peraturan zonasi untuk kaw asan perk otaan inti sebagaimana dimaksud dalam Pasal 90 huruf a terdiri atas:
+a. kegiatan yang diperbolehkan sesuai peruntukan meliputi kegiatan pemerintahan provinsi, pemerintahan kota dan/atau kecamatan, perdagangan dan jasa skala internasional, nasional, dan regional, pelayanan pendidikan tinggi, pelayanan olah raga skala internasional, nasional, dan regional, pelayanan kesehatan skala internasional, nasional, dan regional, kegiatan industri manufaktur, kegiatan industri perikanan, pelayanan sistem angkutan umum penumpang dan angkutan barang regional, pelayanan transportasi laut internasional dan nasional, pelayanan transportasi udara internasional dan nasional, pertahanan dan keamanan negara, kegiatan pariwisata, dan kegiatan pertemuan, pameran, dan sosial budaya;
+b. kegiatan yang diperbolehkan dengan syarat meliputi kegiatan selai n kegiatan sebagaimana dimaksud huruf a yang memenuhi persyaratan teknis dan tidak mengganggu fungsi kawasan perkotaan inti;
+c. kegiatan yang tidak diperbolehkan meli puti kegiatan pertambangan, kegiatan industri yang menimbulkan polusi, dan kegiatan lainnya yang tidak sesuai dengan peruntukan kawasan perkotaan inti;
+d. pemanfaatan ruang untuk bangunan gedung dengan intensitas tinggi, baik ke arah horizontal maupun ke arah vertikal;
+e. pengembangan kawasan perkotaan inti dia rahkan sebagai kawasan yang memiliki kualitas daya dukung lingkungan tinggi dan kualitas pelayanan prasarana dan sarana tinggi; dan
+f. penyediaan RTH kota paling sedikit 30% (tiga puluh persen) dari luas kawasan perkotaan inti.
