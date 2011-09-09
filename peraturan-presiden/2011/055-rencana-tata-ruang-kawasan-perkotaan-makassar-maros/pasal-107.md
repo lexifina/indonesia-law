@@ -1,0 +1,4 @@
+# Pasal 107
+Arahan peraturan zonasi untuk kawasan tama n nasional sebagaimana dimaksud dalam Pasal 105 huruf b terdiri atas: a. kegiatan yang diperbolehkan meliputi kegiatan penelitian dan pengembangan ilmu pengetahuan, kegiatan pendidikan dan peningkatan kesadartahuan konservasi alam, penyimpanan dan/atau penyerapan karbon, pemanfaatan air, energi air, panas, dan angin, pariwisata alam, pemanfaatan tumbuhan dan satwa liar, serta pemanfaatan sumber plasma nutfah penunjang budi daya;
+b. kegiatan yang diperbo lehkan dengan syarat meliputi kegiatan pemanfaatan tradisional oleh masyarakat setempat yang dapat berupa kegiatan pemungutan hasil hutan bukan kayu, budi daya tradisional, dan perburuan tradisional terbatas untuk jenis yang tidak dilindungi; dan
+c. kegiatan yang tidak diperbolehkan meliputi kegiatan ya ng mengubah dan/atau merusak ekosistem asli kawasan taman nasional.
