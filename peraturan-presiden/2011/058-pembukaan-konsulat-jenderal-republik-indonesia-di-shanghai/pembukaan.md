@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang: a. bahwa dalam rangka lebih meningkatkan dan memperkokoh hubungan dan kerja sama bilateral antara Republik Indonesia dengan Republik Rakyat Tiongkok terutama pada wilayah Shanghai khususnya di bidang ekonomi dan konsuler, perlu dibuka Konsulat Jenderal Republik Indonesia di Shanghai sebagai upaya mewujudkan kepentingan Republik Indonesia;
+b. bahwa untuk kepentingan pembukaan Konsulat Jenderal Republik Indonesia di Shanghai, dipandang perlu menetapkan Peraturan Presiden tentang Pembukaan Konsulat Jenderal Republik Indonesia di Shanghai, Republik Rakyat Tiongkok;
+Mengingat: 1. Pasal 4 ayat (1) dan Pasal 11 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 1 Tahun 1982 tentang Pengesahan Konvensi Wina mengenai Hubungan Diplomatik beserta Protokol Opsionalnya mengenai Hal Memperoleh Kewarganegaraan (Vienna Convention on Diplomatic Relations and Optional Protocol to the Vienna Convention on Diplomatic Relations concerning Acquisition of Nationality, 1961) dan Pengesahan Konvensi Wina mengenai Hubungan Konsuler beserta Protokol Opsionalnya mengenai Hal Memperoleh Kewarganegaraan (Vienna Convention on Consular Relations and Optional Protocol to the Vienna Convention on Consular Relations concerning Acquisition of Nationality, 1963) (Lembaran Negara Republik Indonesia Tahun 1982 Nomor 2, Tambahan Lembaran Negara Republik Indonesia Nomor 3211);
+3. Undang-Undang Nomor 37 Tahun 1999 tentang Hubungan Luar Negeri (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 156, Tambahan Lembaran Negara Republik Indonesia Nomor 3882);
+4. Keputusan Presiden Nomor 108 Tahun 2003 tentang Organisasi Perwakilan Republik Indonesia di Luar Negeri;
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG PEMBUKAAN KONSULAT JENDERAL REPUBLIK INDONESIA DI SHANGHAI, REPUBLIK RAKYAT TIONGKOK.
