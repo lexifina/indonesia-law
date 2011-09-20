@@ -1,0 +1,3 @@
+# Pasal 13
+(1) Pemeriksaan kesehatan terhadap calon TKI dikenakan biaya dengan mengikuti besaran tarif yang ditetapkan oleh Menteri Kesehatan.
+(2) Sarana kesehatan dilarang memungut biaya pemeriksaan kesehatan di luar ketentuan sebagaimana dimaksud pada ayat (1). Bagian …
