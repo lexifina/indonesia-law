@@ -1,0 +1,7 @@
+# Pasal 10
+Strategi peningkatan kualitas dan jangkauan pelayanan jaringan prasarana transportasi, energi, telekomunikasi, sumber daya air, serta prasarana perkotaan Kawasan Perkotaan Mebidangro yang merata dan terpadu secara internasional, nasional, dan regional sebagaimana dimaksud dalam Pasal 7 huruf c terdiri atas:
+a. meningkatkan kualitas dan jangkauan pelayanan jaringan transportasi perkotaan yang seimbang dan terpadu antara jaringan jalan, jalur pedestrian, jalur sepeda, jalur evakuasi bencana, angkutan massal yang berbasis moda jalan, jaringan jalur kereta api, transportasi laut, dan transportasi udara yang tidak mengganggu keutuhan kawasan lindung dan ekosistem yang bersifat unik atau bernilai konservasi tinggi (highconservationvalue);
+b. meningkatkan kualitas dan jangkauan pelayanan jaringan energi listrik, minyak dan gas bumi untuk memenuhi kebutuhan masyarakat di Kawasan Perkotaan Mebidangro; ~ 14 ~
+c. meningkatkan kualitas dan jangkauan pelayanan jaringan telekomunikasi yang mencapai seluruh pusat kegiatan dan permukiman di Kawasan Perkotaan Mebidangro;
+d. meningkatkan konservasi sumber daya air, pendayagunaan sumber daya air, dan pengendalian daya rusak air dengan berbasis pengelolaan wilayah sungai secara terpadu; dan
+e. meningkatkan kualitas dan jangkauan pelayanan air minum, air limbah, drainase, dan persampahan secara terpadu untuk memenuhi kebutuhan masyarakat di Kawasan Perkotaan Mebidangro.

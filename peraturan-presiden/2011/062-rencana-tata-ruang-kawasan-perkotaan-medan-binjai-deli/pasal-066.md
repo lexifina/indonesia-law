@@ -1,0 +1,3 @@
+# Pasal 66
+(1) Zona L4 yang merupakan kawasan rawan gelombang pasang sebagaimana dimaksud dalam Pasal 64 ayat (2) huruf b meliputi kawasan sekitar pantai yang rawan terhadap gelombang pasang dengan kecepatan antara 10 (sepuluh) sampai dengan 100 (seratus) kilometer per jam yang timbul akibat angin kencang atau gravitasi bulan atau matahari.
+(2) Zona L4 yang merupakan kawasan rawan gelombang pasang sebagaimana dimaksud pada ayat (1) ditetapkan di sebagian wilayah Kecamatan Labuhan Deli, sebagian wilayah Kecamatan Hamparan Perak, sebagian wilayah Kecamatan Percut Sei Tuan, dan sebagian wilayah Kecamatan Pantai Labu di Kabupaten Deli Serdang. ~ 56 ~
