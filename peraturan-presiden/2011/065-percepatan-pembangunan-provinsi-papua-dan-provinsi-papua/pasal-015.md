@@ -1,0 +1,2 @@
+# Pasal 15
+Program dan kegiatan prioritas dalam Rencana Aksi Percepatan Pembangunan Provinsi Papua dan Provinsi Papua Barat dibiayai oleh Anggaran Pendapatan dan Belanja Negara, Anggaran Pendapatan dan Belanja Daerah Provinsi Papua dan Provinsi Papua Barat, dan Anggaran Pendapatan dan Belanja Daerah Kabupaten/Kota di wilayah Provinsi Papua dan Provinsi Papua Barat, serta sumber pendanaan lainnya dari pinjaman/hibah luar negeri, investasi swasta, dan nonpemerintah, sesuai peraturan perundang-undangan.
