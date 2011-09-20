@@ -1,0 +1,3 @@
+# Pasal 62
+(1) Zona L3 yang merupakan kawasan pantai berhutan bakau sebagaimana dimaksud dalam Pasal 58 ayat (2) huruf d meliputi koridor di sepanjang pantai dengan lebar paling sedikit 130 (seratus tiga puluh) kali nilai rata-rata perbedaan air pasang tertinggi dan terendah tahunan, diukur dari garis air surut terendah ke arah darat. ~ 54 ~
+(2) Zona L3 yang merupakan kawasan pantai berhutan bakau sebagaimana dimaksud pada ayat (1) ditetapkan di sebagian wilayah Kecamatan Medan Belawan di Kota Medan, serta sebagian wilayah Kecamatan Hamparan Perak dan sebagian wilayah Kecamatan Labuhan Deli di Kabupaten Deli Serdang.
