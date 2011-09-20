@@ -1,0 +1,4 @@
+# Pasal 2
+(1) Percepatan Pembangunan Provinsi Papua dan Provinsi Papua Barat dilaksanakan melalui peningkatan koordinasi, sinergi dan sinkronisasi perencanaan, serta pengendalian pelaksanaan program dan kegiatan yang berasal dari berbagai sumber pendanaan dan pelaku pembangunan sesuai dengan ketentuan peraturan perundang-undangan di bidang keuangan negara.
+(2) Percepatan Pembangunan Provinsi Papua dan Provinsi Papua Barat dilaksanakan dengan tujuan untuk meningkatkan kesejahteraan masyarakat Provinsi Papua dan Provinsi Papua Barat.
+(3) Pelaksanaan Percepatan Pembangunan Provinsi Papua dan Provinsi Papua Barat mengacu kepada Rencana Pembangunan Jangka Menengah (RPJM) Nasional tahun 2010-2014 dan RPJM Provinsi Papua serta RPJM Provinsi Papua Barat, serta memperhatikan Masterplan Percepatan dan Perluasan Pembangunan Ekonomi Indonesia (MP3EI) pada koridor ekonomi Papua - Kepulauan Maluku.
