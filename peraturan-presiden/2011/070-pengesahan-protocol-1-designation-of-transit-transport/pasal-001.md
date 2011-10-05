@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Protocol 1 Designation of Transit Transport Routes and Facilities (Protokol 1 Penetapan Rute-rute dan Fasilitas Angkutan Transit), yang telah ditandatangani di Bangkok, Thailand, pada tanggal 8 Februari 2007 yang naskah aslinya dalam Bahasa Inggris dan terjemahannya dalam Bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
