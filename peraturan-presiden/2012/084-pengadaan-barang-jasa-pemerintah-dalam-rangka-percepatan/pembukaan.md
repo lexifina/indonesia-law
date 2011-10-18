@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang: a bahwa dalam rangka percepatan pembangunan Provinsi Papua dan Provinsi Papua Barat, serta guna memberikan kesempatan dan peran yang lebih besar kepada orang asli Papua dalam pengadaan barang/jasa pemerintah yang dilakukan di wilayah Provinsi Papua dan Provinsi Papua Barat, perlu diatur beberapa pengecualian yang bersifat khusus dari ketentuan pengadaan barang/jasa pemerintah sebagaimana diatur dalam Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah, sebagaimana telah dua kali diubah terakhir dengan Peraturan Presiden Nomor 70 Tahun 2012;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Presiden tentang Pengadaan Barang/Jasa Pemerintah dalam rangka Percepatan Pembangunan Provinsi Papua dan Provinsi Papua Barat;
+Mengingat: 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 21 Tahun 2001 tentang Otonomi Khusus bagi Provinsi Papua (Lembaran Negara Republik Indonesia Tahun 2001 Nomor 135, Tambahan Lembaran Negara Republik Indonesia Nomor 4151), sebagaimana telah diubah dengan Undang-Undang Nomor 35 Tahun 2008 (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 112, Tambahan Lembaran Negara Republik Indonesia Nomor 4884);
+3. Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah, sebagaimana telah dua kali diubah terakhir dengan Peraturan Presiden Nomor 70 Tahun 2012 (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 155, Tambahan Lembaran Negara Republik Indonesia Nomor 5334);
+4. Peraturan Presiden Nomor 65 Tahun 2011 tentang Percepatan Pembangunan Provinsi Papua dan Provinsi Papua Barat;
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG PENGADAAN BARANG/ JASA PEMERINTAH DALAM RANGKA PERCEPATAN PEMBANGUNAN PROVINSI PAPUA DAN PROVINSI PAPUA BARAT.
