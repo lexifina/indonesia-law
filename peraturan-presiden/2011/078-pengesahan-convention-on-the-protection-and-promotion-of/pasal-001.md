@@ -1,0 +1,3 @@
+# Pasal 1
+(1) Mengesahkan Convention on the Protection and Promotion of the Diversity of Cultural Expressions (Konvensi tentang Proteksi dan Promosi Keanekaragaman Ekspresi Budaya) dengan Pernyataan (Declaration) terhadap Pasal 25 ayat (3).
+(2) Naskah asli Convention on the Protection and Promotion of the Diversity of Cultural Expressions (Konvensi tentang Proteksi dan Promosi Keanekaragaman Ekspresi Budaya) dengan Pernyataan (Declaration) terhadap Pasal 25 ayat (3) dalam Bahasa Arab, Bahasa China, Bahasa Inggris, Bahasa Perancis, Bahasa Rusia, dan Bahasa Spanyol sebagaimana terlampir dalam Bahasa Inggris serta terjemahannya dalam Bahasa Indonesia, merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
