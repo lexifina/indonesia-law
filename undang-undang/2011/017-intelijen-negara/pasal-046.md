@@ -1,0 +1,3 @@
+# Pasal 46
+(1) Setiap Personel Intelijen Negara yang membocorkan upaya, pekerjaan, kegiatan, Sasaran, informasi, fasilitas khusus, alat peralatan dan perlengkapan khusus, dukungan, dan/atau Personel Intelijen Negara yang berkaitan dengan penyelenggaraan fungsi dan aktivitas Intelijen Negara sebagaimana dimaksud dalam Pasal 18 huruf b dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun dan/atau pidana denda paling banyak Rp500.000.000,00 (lima ratus juta rupiah).
+(2) Dalam hal tindak pidana sebagaimana dimaksud pada ayat (1) dilakukan oleh Personel Intelijen Negara dalam keadaan perang dipidana dengan ditambah 1/3 (sepertiga) dari masing-masing ancaman pidana maksimumnya.
