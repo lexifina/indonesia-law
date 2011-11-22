@@ -1,0 +1,4 @@
+# Pasal 18
+(1) Dalam hal anggota Dewan Komisioner sebagaimana dimaksud dalam Pasal 10 ayat (4) huruf a sampai dengan huruf g, diberhentikan karena alasan sebagaimana dimaksud dalam Pasal 17 ayat (1) huruf a, huruf b, huruf d, huruf e, huruf f, huruf g, huruf h, huruf i, dan/atau huruf j, dilaksanakan penggantian anggota Dewan Komisioner antarwaktu sesuai dengan tata cara pemilihan anggota Dewan Komisioner sebagaimana diatur dalam Undang-Undang ini.
+(2) Anggota Dewan Komisioner pengganti diangkat untuk menggantikan jabatan anggota Dewan Komisioner yang diberhentikan sebagaimana dimaksud pada ayat (1) dan melanjutkan sisa masa jabatan anggota Dewan Komisioner yang digantikan.
+(3) Penggantian anggota Dewan Komisioner sebagaimana dimaksud pada ayat (1) tidak dilakukan apabila sisa masa jabatan anggota Dewan Komisioner yang diberhentikan kurang dari 1 (satu) tahun.

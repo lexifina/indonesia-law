@@ -1,0 +1,6 @@
+# Pasal 61
+(1) Tim transisi sebagaimana dimaksud dalam Pasal 60 ayat (1) bertugas membantu kelancaran pelaksanaan tugas Dewan Komisioner sebagaimana dimaksud dalam Pasal 59.
+(2) Dalam melaksanakan tugasnya, tim transisi berwenang untuk mengindentifikasi dan memverifikasi kekayaan, infrastruktur, informasi, dokumen, dan hal lain yang terkait dengan pengaturan dan pengawasan Lembaga Jasa Keuangan dan mempersiapkan pengalihan penggunaannya ke OJK.
+(3) Tim transisi wajib melaporkan kelancaran pelaksanaan tugas dan wewenangnya sebagaimana dimaksud pada ayat (1) dan ayat (2) kepada Menteri Keuangan, Gubernur Bank Indonesia, dan Ketua Dewan Komisioner OJK.
+(4) Menteri Keuangan, Gubernur Bank Indonesia, tim transisi, atau pejabat dan pegawai di Kementerian Keuangan dan Bank Indonesia yang terkait dengan fungsi, tugas, dan wewenang pengaturan dan pengawasan Lembaga Jasa Keuangan, wajib membantu kelancaran pelaksanaan tugas Dewan Komisioner sebagaimana dimaksud dalam Pasal 59.
+(5) Gubernur Bank Indonesia, Menteri Keuangan, dan/atau Ketua Dewan Komisioner OJK melaporkan perkembangan proses pengalihan fungsi, tugas, dan wewenang dari Bank Indonesia, Kementerian Keuangan, dan Badan Pengawas Pasar Modal dan Lembaga Keuangan ke OJK paling sedikit 1 (satu) kali dalam 3 (tiga) bulan kepada Dewan Perwakilan Rakyat.

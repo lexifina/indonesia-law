@@ -1,0 +1,9 @@
+# Pasal 70
+Pada saat Undang-Undang ini mulai berlaku:
+1. Undang-Undang Nomor 2 Tahun 1992 tentang Usaha Perasuransian (Lembaran Negara Republik Indonesia Tahun 1992 Nomor 13, Tambahan Lembaran Negara Republik Indonesia Nomor 3467) dan peraturan pelaksanaannya;
+2. Undang-Undang Nomor 7 Tahun 1992 tentang Perbankan (Lembaran Negara Republik Indonesia Tahun 1992 Nomor 31, Tambahan Lembaran Negara Republik Indonesia Nomor 3472) sebagaimana telah diubah dengan Undang-Undang Nomor 10 Tahun 1998 tentang Perubahan Atas Undang-Undang Nomor 7 Tahun 1992 tentang Perbankan (Lembaran Negara Republik Indonesia Tahun 1998 Nomor 182, Tambahan Lembaran Negara Republik Indonesia Nomor 3790) dan peraturan pelaksanaannya;
+3. Undang-Undang Nomor 11 Tahun 1992 tentang Dana Pensiun (Lembaran Negara Republik Indonesia Tahun 1992 Nomor 37, Tambahan Lembaran Negara Republik Indonesia Nomor 3477) dan peraturan pelaksanaannya;
+4. Undang-Undang Nomor 8 Tahun 1995 tentang Pasar Modal (Lembaran Negara Republik Indonesia Tahun 1995 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 3608) dan peraturan pelaksanaannya;
+5. Undang-Undang Nomor 23 Tahun 1999 tentang Bank Indonesia sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 6 Tahun 2009 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2008 tentang Perubahan Kedua Atas Undang-Undang Nomor 23 Tahun 1999 tentang Bank Indonesia menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 7, Tambahan Lembaran Negara Republik Indonesia Nomor 4962) dan peraturan pelaksanaannya;
+6. Undang-Undang Nomor 21 Tahun 2008 tentang Perbankan Syariah (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 94, Tambahan Lembaran Negara Republik Indonesia Nomor 4867) dan peraturan pelaksanaannya; dan
+7. peraturan perundang-undangan lainnya di sektor jasa keuangan, dinyatakan tetap berlaku sepanjang tidak bertentangan dan belum diganti berdasarkan Undang-Undang ini.

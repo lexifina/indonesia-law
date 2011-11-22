@@ -1,0 +1,7 @@
+# Pasal 12
+(1) Presiden memilih dan menyampaikan calon anggota Dewan Komisioner sebanyak 2 (dua) orang calon untuk setiap anggota Dewan Komisioner yang dibutuhkan kepada Dewan Perwakilan Rakyat, paling lama 12 (dua belas) hari kerja terhitung sejak tanggal diterimanya nama calon anggota Dewan Komisioner dari Panitia Seleksi sebagaimana dimaksud dalam Pasal 11 ayat (9).
+(2) Dari calon anggota Dewan Komisioner sebagaimana dimaksud pada ayat (1), Presiden mengajukan sebanyak 2 (dua) orang calon anggota Dewan Komisioner untuk dipilih oleh Dewan Perwakilan Rakyat sebagai Ketua Dewan Komisioner.
+(3) Calon anggota Dewan Komisioner yang tidak terpilih menjadi Ketua Dewan Komisioner sebagaimana dimaksud pada ayat (2) diikutsertakan untuk dipilih sebagai anggota Dewan Komisioner oleh Dewan Perwakilan Rakyat.
+(4) Dewan Perwakilan Rakyat memilih calon anggota Dewan Komisioner sesuai dengan jumlah anggota Dewan Komisioner yang dibutuhkan, paling lama 45 (empat puluh lima) hari kerja sejak diterimanya nama-nama calon anggota Dewan Komisioner dari Presiden sebagaimana dimaksud pada ayat (1).
+(5) Calon anggota Dewan Komisioner terpilih disampaikan Dewan Perwakilan Rakyat kepada Presiden paling lama 5 (lima) hari kerja sejak selesainya proses pemilihan calon anggota Dewan Komisioner sebagaimana dimaksud pada ayat (4).
+(6) Presiden mengangkat dan menetapkan calon terpilih sebagai anggota Dewan Komisioner paling lama 30 (tiga puluh) hari kerja terhitung sejak tanggal diterimanya nama calon anggota Dewan Komisioner terpilih dari Dewan Perwakilan Rakyat.
