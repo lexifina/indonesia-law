@@ -1,0 +1,3 @@
+# Pasal 53
+(1) Setiap Orang yang dengan sengaja mengabaikan, tidak memenuhi, atau menghambat pelaksanaan kewenangan OJK sebagaimana dimaksud dalam Pasal 9 huruf c, huruf d, huruf e, huruf f, huruf g, dan/atau Pasal 30 ayat (1) huruf a, dipidana dengan pidana penjara paling singkat 2 (dua) tahun dan pidana denda paling sedikit Rp5.000.000.000,00 (lima miliar rupiah) atau pidana penjara paling lama 6 (enam) tahun dan pidana denda paling banyak Rp15.000.000.000,00 (lima belas miliar rupiah).
+(2) Apabila pelanggaran sebagaimana dimaksud pada ayat (1) dilakukan oleh korporasi, dipidana dengan pidana denda paling sedikit Rp15.000.000.000,00 (lima belas miliar rupiah) atau paling banyak Rp45.000.000.000,00 (empat puluh lima miliar rupiah).
