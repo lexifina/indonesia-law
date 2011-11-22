@@ -1,0 +1,2 @@
+# Pasal 58
+Paling lama 7 (tujuh) bulan sejak Undang-undang ini diundangkan, Gubernur Bank Indonesia dan Menteri Keuangan masing-masing mengusulkan calon anggota Dewan Komisioner Ex-officio Bank Indonesia sebagaimana dimaksud Pasal 10 ayat (4) huruf h dan Ex-officio Kementerian Keuangan sebagaimana dimaksud Pasal 10 ayat (4) huruf i kepada Presiden untuk diangkat dan ditetapkan sebagai anggota Dewan Komisioner.
