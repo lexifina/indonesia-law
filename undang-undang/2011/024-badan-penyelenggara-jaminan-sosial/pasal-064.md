@@ -1,0 +1,2 @@
+# Pasal 64
+BPJS Ketenagakerjaan mulai beroperasi menyelenggarakan program jaminan kecelakaan kerja, program jaminan hari tua, program jaminan pensiun, dan program jaminan kematian bagi Peserta, selain peserta program yang dikelola PT TASPEN (Persero) dan PT ASABRI (Persero), sesuai dengan ketentuan Pasal 29 sampai dengan Pasal 46 Undang-Undang Nomor 40 Tahun 2004 tentang Sistem Jaminan Sosial Nasional (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 150, Tambahan Lembaran Negara Republik Indonesia Nomor 4456), paling lambat tanggal 1 Juli 2015.
