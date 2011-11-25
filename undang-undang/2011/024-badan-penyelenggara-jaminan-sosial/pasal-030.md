@@ -1,0 +1,7 @@
+# Pasal 30
+(1) Presiden memilih dan menetapkan anggota Dewan Pengawas yang berasal dari unsur Pemerintah dan anggota Direksi berdasarkan usul dari panitia seleksi.
+(2) Presiden mengajukan nama calon anggota Dewan Pengawas yang berasal dari unsur Pekerja, unsur Pemberi Kerja, dan unsur tokoh masyarakat kepada Dewan Perwakilan Rakyat Republik Indonesia sebanyak 2 (dua) kali jumlah jabatan yang diperlukan, paling lama 10 (sepuluh) hari kerja terhitung sejak tanggal diterimanya daftar nama calon dari panitia seleksi.
+(3) Dewan Perwakilan Rakyat Republik Indonesia memilih anggota Dewan Pengawas yang berasal dari unsur Pekerja, unsur Pemberi Kerja, dan unsur tokoh masyarakat sebagaimana dimaksud pada ayat (2), paling lama 20 (dua puluh) hari kerja terhitung sejak tanggal penerimaan usulan dari Presiden.
+(4) Pimpinan Dewan Perwakilan Rakyat Republik Indonesia menyampaikan nama calon terpilih sebagaimana dimaksud pada ayat (3) kepada Presiden paling lama 5 (lima) hari kerja terhitung sejak tanggal berakhirnya pemilihan.
+(5) Presiden menetapkan calon terpilih sebagaimana dimaksud pada ayat (4) paling lama 10 (sepuluh) hari kerja terhitung sejak tanggal penerimaan surat dari pimpinan Dewan Perwakilan Rakyat Republik Indonesia.
+(6) Penetapan anggota Dewan Pengawas dari unsur pemerintah dan anggota Direksi dilakukan bersama-sama dengan penetapan anggota Dewan Pengawas sebagaimana dimaksud pada ayat (5).
