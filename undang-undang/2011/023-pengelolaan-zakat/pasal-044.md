@@ -1,0 +1,2 @@
+# Pasal 44
+Pada saat Undang-Undang ini mulai berlaku, semua Peraturan Perundang-undangan tentang Pengelolaan Zakat dan peraturan pelaksanaan Undang-Undang Nomor 38 Tahun 1999 tentang Pengelolaan Zakat (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 164; Tambahan Lembaran Negara Republik Indonesia Nomor 3885) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Undang-Undang ini.
