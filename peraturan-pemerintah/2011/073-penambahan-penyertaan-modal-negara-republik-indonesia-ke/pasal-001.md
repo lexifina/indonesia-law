@@ -1,0 +1,2 @@
+# Pasal 1
+Negara Republik Indonesia melakukan penambahan penyertaan modal ke dalam modal saham Perusahaan Perseroan (Persero) PT Dirgantara Indonesia yang didirikan berdasarkan Peraturan Pemerintah Nomor 52 Tahun 2002 tentang Penyertaan Modal Negara Republik Indonesia Ke Dalam Modal Saham PT Dirgantara Indonesia, PT PAL Indonesia, PT Pindad, PT Dahana, PT Krakatau Steel, PT Barata Indonesia, PT Boma Bisma Indra, PT Industri Kereta Api, PT Industri Telekomunikasi Indonesia Dan PT LEN Industri Dan Pembubaran Perusahaan Perseroan (Persero) PT Bahana Pakarya Industri Strategis.
