@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang: a. bahwa Negara Republik Indonesia merupakan anggota dari Islamic Development Bank yang memiliki kewajiban untuk menyetor sejumlah dana sebagai penyertaan modal negara;
+b. bahwa dalam rangka mempertahankan besaran persentase modal Negara Republik Indonesia pada Islamic Development Bank dan untuk melaksanakan kewajiban sebagaimana dimaksud dalam huruf a, perlu melakukan penambahan penyertaan modal negara pada Islamic Development Bank;
+c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b serta untuk melaksanakan ketentuan Pasal 30 ayat (2) Undang-Undang Nomor 10 Tahun 2010 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2011 sebagaimana telah diubah dengan Undang-Undang Nomor 11 Tahun 2011 tentang Perubahan atas Undang-Undang Nomor 10 Tahun 2010 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2011, perlu menetapkan Peraturan Pemerintah tentang Penambahan Penyertaan Modal Negara Republik Indonesia pada Islamic Development Bank;
+Mengingat: 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 1 Tahun 2004 tentang Perbendaharaan Negara (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 5, Tambahan Lembaran Negara Republik Indonesia Nomor 4355);
+3. Undang-Undang Nomor 10 Tahun 2010 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2011 (Lembaran Negara Republik Indonesia Tahun 2010 Nomor 108, Tambahan Lembaran Negara Republik Indonesia Nomor 126) sebagaimana telah diubah dengan Undang-Undang Nomor 11 Tahun 2011 tentang Perubahan Atas Undang-Undang Nomor 10 Tahun 2010 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2011 (Lembaran Negara Republik Indonesia Tahun 2011 Nomor 81, Tambahan Lembaran Negara Republik Indonesia Nomor 5233);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PENAMBAHAN PENYERTAAN MODAL NEGARA REPUBLIK INDONESIA PADA ISLAMIC DEVELOPMENT BANK.
