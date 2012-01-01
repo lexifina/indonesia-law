@@ -1,0 +1,8 @@
+# Pasal 34
+(1) Atas permohonan Wajib Pajak, atau karena jabatannya, Direktur Jenderal Pajak dapat membetulkan surat ketetapan pajak, Surat Tagihan Pajak, Surat Keputusan Pembetulan, Surat Keputusan Keberatan, Surat Keputusan Pengurangan Sanksi Administrasi, Surat Keputusan Penghapusan Sanksi Administrasi, Surat Keputusan Pengurangan Ketetapan Pajak, Surat Keputusan Pembatalan Ketetapan Pajak, Surat Keputusan Pengembalian Pendahuluan Kelebihan Pajak, atau Surat Keputusan Pemberian Imbalan Bunga, yang dalam penerbitannya terdapat kesalahan tulis, kesalahan hitung, dan/atau kekeliruan penerapan ketentuan tertentu dalam peraturan perundang-undangan di bidang perpajakan.
+(2) Kesalahan hitung sebagaimana dimaksud pada ayat (1) meliputi:
+a. kesalahan yang berasal dari penjumlahan, pengurangan, perkalian, dan/atau pembagian suatu bilangan; atau
+b. kesalahan hitung yang diakibatkan oleh adanya penerbitan surat ketetapan pajak, Surat Tagihan Pajak, surat keputusan atau putusan yang terkait dengan bidang perpajakan.
+(3) Dalam hal terdapat kekeliruan pengkreditan Pajak Masukan Pajak Pertambahan Nilai pada surat keputusan atau surat ketetapan sebagaimana dimaksud pada ayat (1), pembetulan atas kekeliruan tersebut hanya dapat dilakukan apabila terdapat perbedaan besarnya Pajak Masukan yang menjadi kredit pajak dan Pajak Masukan tersebut tidak mengandung persengketaan antara fiskus dan Wajib Pajak.
+(4) Direktur Jenderal Pajak dalam jangka waktu paling lama 6 (enam) bulan sejak tanggal surat permohonan pembetulan diterima, harus memberi keputusan atas permohonan pembetulan yang diajukan Wajib Pajak sebagaimana dimaksud pada ayat (1).
+(5) Ketentuan lebih lanjut mengenai tata cara pembetulan diatur dengan atau berdasarkan Peraturan Menteri Keuangan.
