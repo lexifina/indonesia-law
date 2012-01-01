@@ -1,0 +1,8 @@
+# Pasal 7
+(1) Subsidi bahan bakar minyak (BBM) jenis tertentu dan bahan bakar gas cair (liquefied petroleum gas (LPG)) tabung 3 (tiga) kilogram Tahun Anggaran 2012 direncanakan sebesar Rp123.599.674.000.000,00 (seratus dua puluh tiga triliun lima ratus sembilan puluh sembilan miliar enam ratus tujuh puluh empat juta rupiah), dengan volume BBM jenis tertentu sebanyak 40.000.000 KL (empat puluh juta kiloliter).
+(2) Dari volume BBM jenis tertentu sebanyak 40.000.000 KL (empat puluh juta kiloliter) sebagaimana dimaksud pada ayat (1), sebanyak 2.500.000 KL (dua juta lima ratus ribu kiloliter) BBM jenis premium tidak dicairkan anggarannya dan akan dievaluasi realisasinya dalam APBN Perubahan Tahun Anggaran 2012.
+(3) Dalam hal hasil evaluasi volume BBM jenis premium sebanyak 2.500.000 KL (dua juta lima ratus ribu kiloliter) sebagaimana dimaksud pada ayat (2) dapat dihemat dalam APBN Perubahan Tahun Anggaran 2012, anggaran dari penghematan volume BBM jenis premium tersebut akan dialihkan untuk belanja infrastruktur, pendidikan, dan cadangan risiko fiskal dalam APBN Perubahan Tahun Anggaran 2012.
+(4) Pengendalian anggaran subsidi BBM jenis tertentu dan bahan bakar gas cair (liquefied petroleum gas (LPG)) tabung 3 (tiga) kilogram dalam Tahun Anggaran 2012 dilakukan melalui pengalokasian BBM bersubsidi secara lebih tepat sasaran dan kebijakan pengendalian konsumsi BBM bersubsidi.
+(5) Pajak Bahan Bakar Kendaraan Bermotor (PBBKB) untuk perhitungan subsidi BBM jenis tertentu sebesar 5% (lima persen).
+(6) Harga jual eceran BBM bersubsidi tidak mengalami kenaikan.
+(7) Subsidi BBM jenis tertentu dan LPG tabung 3 (tiga) kilogram sebagaimana dimaksud pada ayat (1) sudah termasuk PPN sesuai dengan ketentuan peraturan perundang-undangan.

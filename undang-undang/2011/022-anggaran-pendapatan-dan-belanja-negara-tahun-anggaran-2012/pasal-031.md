@@ -1,0 +1,6 @@
+# Pasal 31
+(1) Menteri Keuangan diberikan kewenangan untuk mengalokasikan anggaran kewajiban penjaminan Pemerintah untuk percepatan pembangunan pembangkit tenaga listrik yang menggunakan batubara; pemberian jaminan dan subsidi bunga oleh Pemerintah Pusat dalam rangka percepatan penyediaan air minum; dan penjaminan infrastruktur dalam proyek kerjasama Pemerintah dengan badan usaha yang dilakukan melalui badan usaha penjaminan infrastruktur.
+(2) Kewenangan sebagaimana dimaksud pada ayat (1) dilakukan dengan persetujuan Dewan Perwakilan Rakyat.
+(3) Dalam hal anggaran kewajiban penjaminan Pemerintah sebagaimana dimaksud pada ayat (1) telah dicairkan, diperhitungkan sebagai piutang/tagihan kepada entitas terjamin atau belanja Kementerian Negara/Lembaga.
+(4) Dalam hal terdapat anggaran kewajiban penjaminan Pemerintah yang telah dialokasikan sebagaimana dimaksud pada ayat (1) tidak habis digunakan dalam tahun berjalan, anggaran kewajiban penjaminan Pemerintah dimaksud dapat diakumulasikan dengan mekanisme pemindahbukuan ke dalam rekening dana cadangan penjaminan Pemerintah yang dibuka di Bank Indonesia untuk pembayaran kewajiban penjaminan Pemerintah pada tahun anggaran yang akan datang.
+(5) Ketentuan lebih lanjut mengenai pelaksanaan anggaran kewajiban penjaminan Pemerintah sebagaimana dimaksud pada ayat (4) diatur dengan Peraturan Menteri Keuangan.
