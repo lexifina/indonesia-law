@@ -1,0 +1,2 @@
+# Pasal 65
+Pada saat Peraturan Pemerintah ini mulai berlaku, peraturan pelaksanaan Peraturan Pemerintah Nomor 80 Tahun 2007 tentang Tata Cara Pelaksanaan Hak dan Kewajiban Perpajakan Berdasarkan Undang-Undang Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 28 Tahun 2007 (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 169, Tambahan Lembaran Negara Republik Indonesia Nomor 4797) dinyatakan tetap berlaku sepanjang tidak bertentangan dengan Peraturan Pemerintah ini.
