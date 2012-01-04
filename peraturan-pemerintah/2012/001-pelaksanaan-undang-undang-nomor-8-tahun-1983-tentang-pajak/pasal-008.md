@@ -1,0 +1,5 @@
+# Pasal 8
+(1) Penyerahan Barang Kena Pajak melalui juru lelang merupakan penyerahan Barang Kena Pajak yang dikenai Pajak Pertambahan Nilai atau Pajak Pertambahan Nilai dan Pajak Penjualan atas Barang Mewah.
+(2) Pemungutan Pajak Pertambahan Nilai atau Pajak Pertambahan Nilai dan Pajak Penjualan atas Barang Mewah atas penyerahan Barang Kena Pajak melalui juru lelang dilakukan dengan penerbitan Faktur Pajak oleh pemilik barang sesuai dengan ketentuan peraturan perundang-undangan di bidang perpajakan.
+(3) Dalam hal pemilik barang sebagaimana dimaksud pada ayat (2) tidak menerbitkan Faktur Pajak, pemungutan Pajak Pertambahan Nilai atau Pajak Pertambahan Nilai dan Pajak Penjualan atas Barang Mewah atas penyerahan Barang Kena Pajak melalui juru lelang dilakukan sendiri oleh pemenang lelang melalui Surat Setoran Pajak.
+(4) Ketentuan lebih lanjut mengenai tata cara pemungutan Pajak Pertambahan Nilai atau Pajak Pertambahan Nilai dan Pajak Penjualan atas Barang Mewah atas penyerahan Barang Kena Pajak melalui juru lelang diatur dengan Peraturan Menteri Keuangan.

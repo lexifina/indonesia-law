@@ -1,0 +1,3 @@
+# Pasal 18
+(1) Pengusaha Kena Pajak yang terutang Pajak Pertambahan Nilai atau Pajak Pertambahan Nilai dan Pajak Penjualan atas Barang Mewah pada lebih dari 1 (satu) tempat kegiatan usaha, dalam pemenuhan kewajiban perpajakannya dapat menyampaikan pemberitahuan tertulis kepada Direktur Jenderal Pajak untuk memilih satu tempat atau lebih sebagai tempat terutangnya Pajak Pertambahan Nilai atau Pajak Pertambahan Nilai dan Pajak Penjualan atas Barang Mewah.
+(2) Pengusaha Kena Pajak sebagaimana dimaksud pada ayat (1) wajib menyelenggarakan administrasi penjualan secara terpusat pada 1 (satu) atau lebih tempat kegiatan usaha.
