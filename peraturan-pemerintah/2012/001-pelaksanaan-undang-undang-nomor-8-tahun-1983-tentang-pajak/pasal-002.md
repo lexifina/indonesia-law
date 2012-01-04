@@ -1,0 +1,4 @@
+# Pasal 2
+(1) Pengusaha yang melakukan penyerahan sebagaimana dimaksud dalam Pasal 4 ayat (1) huruf a, huruf c, huruf f, huruf g, dan/atau huruf h Undang-Undang Pajak Pertambahan Nilai, kecuali pengusaha kecil yang batasannya ditetapkan oleh Menteri Keuangan, wajib melaporkan usahanya untuk dikukuhkan sebagai Pengusaha Kena Pajak.
+(2) Pengusaha yang sejak semula bermaksud melakukan penyerahan sebagaimana dimaksud dalam Pasal 4 ayat (1) huruf a, huruf c, huruf f, huruf g, dan/atau huruf h Undang-Undang Pajak Pertambahan Nilai dapat melaporkan usahanya untuk dikukuhkan sebagai Pengusaha Kena Pajak.
+(3) Pengusaha yang sudah dikukuhkan sebagai Pengusaha Kena Pajak sebagaimana dimaksud pada ayat (1) dan ayat (2) wajib memungut, menyetor, dan melaporkan Pajak Pertambahan Nilai atau Pajak Pertambahan Nilai dan Pajak Penjualan atas Barang Mewah yang terutang.
