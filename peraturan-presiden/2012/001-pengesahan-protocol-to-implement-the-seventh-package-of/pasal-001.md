@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Protocol to Implement the Seventh Package of Commitments under the ASEAN Framework Agreement on Services (Protokol untuk Melaksanakan Komitmen Paket Ketujuh dalam Persetujuan Kerangka Kerja ASEAN di Bidang Jasa), yang telah ditandatangani pada tanggal 26 Februari 2009 di Cha-am, Thailand yang naskah aslinya dalam Bahasa Inggris dan terjemahannya dalam Bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
