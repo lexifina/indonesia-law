@@ -1,0 +1,16 @@
+# Pasal 29
+(1) Strategi operasionalisasi perwujudan pembangkit tenaga listrik sebagaimana dimaksud dalam Pasal 27 huruf b meliputi:
+a. mengembangkan pembangkit listrik berbasis energi baru berupa PLTU, PLTG, PLTGU, PLTMG, dan PLTGB untuk memenuhi kebutuhan energi Pulau Kalimantan;
+b. mengembangkan pembangkit listrik berbasis energi terbarukan berupa PLTA, PLTM, PLTB, dan PLTS; dan
+c. mengembangkan pembangkit listrik pada mulut tambang di kawasan pertambangan batubara.
+(2) Pengembangan pembangkit listrik berbasis energi baru berupa PLTU, PLTG, PLTGU, PLTMG, dan PLTGB untuk memenuhi kebutuhan energi Pulau Kalimantan sebagaimana dimaksud pada ayat (1) huruf a dilakukan pada:
+a. PLTU Tanah Grogot (Kabupaten Paser), PLTU Kota Bangun (Kabupaten Kutai Kartanegara), PLTU Muara Jawa/Teluk Balikpapan (Kabupaten Kutai Kartanegara dan Kota Balikpapan), PLTU Kaltim Baru (Kota Balikpapan), PLTU Petung (Kabupaten Penajam Paser Utara), PLTU Melak (Kabupaten Kutai Barat), PLTU Nunukan (Kabupaten Nunukan), PLTU Berau (Kabupaten Berau), PLTU Tanjung Selor (Kabupaten Bulungan), PLTU Kaltim (Kota Balikpapan), PLTU Parit Baru (Kabupaten Pontianak), PLTU Pontianak (Kabupaten Pontianak), PLTU Pantai Kura-kura Singkawang (Kota Singkawang), PLTU Asam-asam (Kabupaten Tanah Laut), PLTU Singkawang Baru (Kota Singkawang), PLTU I Kalteng (Kabupaten Pulang Pisau), PLTU Sampit (Kabupaten Kotawaringin Timur) dan PLTU Gambut (Kabupaten Mempawah);
+b. PLTG Kaltim-Peaking, PLTG Senipah (Kabupaten Kutai Kartanegara), PLTG Sambera (Kota Samarinda), dan PLTG Tanjung Batu (Kabupaten Kutai Kartanegara);
+c. PLTGB Sangata (Kabupaten Kutai Timur), PLTGB Tanjung Redeb (Kabupaten Berau), PLTGB Tanjung Selor (Kabupaten Bulungan), dan PLTGB Malinau (Kabupaten Malinau);
+d. PLTMG Bontang (Kota Bontang); dan
+e. PLTGU Bangkanai (Kabupaten Barito Utara) dan PLTGU Tanjung Batu (Kabupaten Kutai Kartanegara).
+(3) Pengembangan pembangkit listrik berbasis energi terbarukan berupa PLTA, PLTM, PLTB, PLTS sebagaimana dimaksud pada ayat (1) huruf b dilakukan pada:
+a. PLTA Pade Kembayung (Kabupaten Landak), PLTA Nanga Pinoh (Kabupaten Melawi), PLTA Kusan (Kabupaten Kotabaru), PLTA Telake (Kabupaten Paser), PLTA Riam Kanan (Kabupaten Banjar), PLTA Sebakung (Kabupaten Paser), PLTA Sesayap (Kabupaten Tanah Tidung), PLTA Kayan (Kabupaten Bulungan), PLTA Kelai (Kabupaten Berau), PLTA Boh I dan Boh II (Kabupaten Malinau), dan PLTA M Noor (Kabupaten Banjar);
+b. PLTM Merasap 1 (Kabupaten Bengkayang); dan
+c. PLTB dan PLTS di Pulau Sebatik, Pulau Maratua, dan Pulau Sambit.
+(4) Pengembangan pembangkit listrik pada mulut tambang kawasan pertambangan batubara sebagaimana dimaksud pada ayat (1) huruf c dilakukan pada kawasan pertambangan batubara di Kabupaten Sintang, Kabupaten Kapuas Hulu, Kabupaten Murung Raya, Kabupaten Barito Utara, Kabupaten Barito Timur, Kabupaten Gunung Mas, Kabupaten Malinau, Kabupaten Nunukan, Kabupaten Bulungan, Kabupaten Berau, Kabupaten Kutai Timur, Kabupaten Kutai Kartanegara, Kabupaten Kutai Barat, Kabupaten Penajam Paser Utara, Kabupaten Paser, Kabupaten Tabalong, Kabupaten Balangan, Kabupaten Kotabaru, Kabupaten Tanah Bumbu, Kabupaten Tanah Laut, Kabupaten Hulu Sungai Tengah, dan Kabupaten Tapin.
