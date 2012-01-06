@@ -1,0 +1,2 @@
+# Pasal 1
+Negara Republik Indonesia melakukan penambahan penyertaan modal ke dalam modal Perusahaan Umum (Perum) Jasa Tirta I, yang didirikan berdasarkan Peraturan Pemerintah Nomor 5 Tahun 1990 tentang Perusahaan Umum (Perum) Jasa Tirta, sebagaimana telah diubah dan diatur kembali dengan Peraturan Pemerintah Nomor 93 Tahun 1999 tentang Perusahaan Umum (Perum) Jasa Tirta I, yang dilanjutkan berdirinya berdasarkan Peraturan Pemerintah Nomor 46 Tahun 2010 tentang Perusahaan Umum (Perum) Jasa Tirta I.
