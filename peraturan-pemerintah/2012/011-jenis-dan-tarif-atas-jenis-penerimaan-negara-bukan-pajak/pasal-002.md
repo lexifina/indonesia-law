@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Selain jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal 1 ayat (1), Badan Kepegawaian Negara dapat menyelenggarakan pendidikan dan pelatihan kepemimpinan tingkat III dan pendidikan dan pelatihan kepemimpinan tingkat IV bagi Pegawai Negeri Sipil dan pendidikan dan pelatihan prajabatan bagi Calon Pegawai Negeri Sipil di luar Badan Kepegawaian Negara berdasarkan ketentuan peraturan perundang-undangan.
+(2) Dalam hal Badan Kepegawaian Negara menyelenggarakan pendidikan dan pelatihan sebagaimana dimaksud pada ayat (1), besaran tarifnya mengacu pada Peraturan Pemerintah mengenai Jenis dan Tarif Atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Lembaga Administrasi Negara.
