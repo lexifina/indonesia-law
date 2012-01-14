@@ -1,0 +1,2 @@
+# Pasal 43
+Pada saat pelaksanaan pemberian Ganti Kerugian dan Pelepasan Hak sebagaimana dimaksud dalam Pasal 41 ayat (2) huruf a telah dilaksanakan atau pemberian Ganti Kerugian sudah dititipkan di pengadilan negeri sebagaimana dimaksud dalam Pasal 42 ayat (1), kepemilikan atau Hak Atas Tanah dari Pihak yang Berhak menjadi hapus dan alat bukti haknya dinyatakan tidak berlaku dan tanahnya menjadi tanah yang dikuasai langsung oleh negara.
