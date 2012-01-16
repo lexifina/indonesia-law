@@ -1,0 +1,2 @@
+# Pasal 1
+Pengelolaan atas Barang Milik Negara berupa Gedung Pusat Kehutanan dan Taman Hutan beserta bangunan pelengkapnya yang berdiri di atas tanah Hak Pengelolaan Nomor 1/Gelora atas nama Sekretariat Negara yang terletak di Jalan Gatot Subroto, Kelurahan Gelora, Kecamatan Tanah Abang, Jakarta Pusat, dilakukan sesuai ketentuan peraturan perundang-undangan di bidang pengelolaan Barang Milik Negara.
