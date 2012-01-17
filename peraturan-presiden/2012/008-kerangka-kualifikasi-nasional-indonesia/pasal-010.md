@@ -1,0 +1,4 @@
+# Pasal 10
+(1) Dengan ditetapkannya Peraturan Presiden ini, penjenjangan kualifikasi kompetensi pada sektor atau bidang profesi yang telah ada dilakukan penyesuaian dengan mengacu pada Peraturan Presiden ini dalam jangka waktu paling lama 5 (lima) tahun.
+(2) Dalam hal penjenjangan kualifikasi sebagaimana dimaksud pada ayat (1) telah terikat oleh perjanjian internasional atau telah diatur dengan peraturan perundangan-undangan yang lebih tinggi dilakukan harmonisasi dan/atau konversi.
+(3) Penyesuaian penjenjangan kualifikasi sebagaimana dimaksud pada ayat (1) dan harmonisasi dan/atau konversi kualifikasi sebagaimana dimaksud pada ayat (2) dilakukan melalui forum konvensi yang diinisiasi oleh kementerian yang membidangi ketenagakerjaan dan kementerian yang membidangi pendidikan dengan melibatkan pemangku kepentingan.
