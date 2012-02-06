@@ -1,0 +1,5 @@
+# Pasal 18
+(1) Rencana struktur ruang dan rencana pola ruang Pulau Sumatera merupakan perangkat operasional RTRWN di Pulau Sumatera yang berupa strategi operasionalisasi perwujudan struktur ruang dan pola ruang.
+(2) Rencana dalam peta dengan skala struktur ruang digambarkan 1:500.000 sebagaimana tercantum dalam Lampiran I yang merupakan bagian tidak terpisahkan dari Peraturan Presiden ini.
+(3) Rencana pola ruang digambarkan dalam peta dengan skala 1:500.000 sebagaimana tercantum dalam Lampiran II yang merupakan bagian tidak terpisahkan dari Peraturan Presiden ini.
+(4) Peta sebagaimana dimaksud pada ayat (2) dan ayat (3) merupakan gambaran sebaran indikatif lokasi pemanfaatan ruang untuk rencana struktur ruang dan rencana pola ruang nasional di Pulau Sumatera.
