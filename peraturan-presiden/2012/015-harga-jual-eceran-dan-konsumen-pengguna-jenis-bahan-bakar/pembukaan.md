@@ -1,0 +1,14 @@
+# Pembukaan
+Menimbang: a bahwa dengan mempertimbangkan perkembangan kebutuhan nasional atas jenis bahan bakar minyak tertentu dan dalam rangka pemberian subsidi yang lebih tepat sasaran kepada konsumen pengguna tertentu serta guna meningkatkan efisiensi penggunaan Anggaran Pendapatan dan Belanja Negara, perlu menata kembali kebijakan harga jual eceran dan pengguna jenis bahan bakar minyak tertentu;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Presiden tentang Harga Jual Eceran dan Konsumen Pengguna Jenis Bahan Bakar Minyak Tertentu;
+Mengingat: 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 8 Tahun 1983 tentang Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan Atas Barang Mewah (Lembaran Negara Republik Indonesia Tahun 1983 Nomor 51, Tambahan Lembaran Negara Republik Indonesia Nomor 3264) sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 42 Tahun 2009 (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 150, Tambahan Lembaran Negara Republik Indonesia Nomor 5069);
+3. Undang-Undang Nomor 22 Tahun 2001 tentang Minyak dan Gas Bumi (Lembaran Negara Republik Indonesia Tahun 2001 Nomor 136, Tambahan Lembaran Negara Republik Indonesia Nomor 4152);
+4. Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 125, Tambahan Lembaran Negara Republik Indonesia Nomor 4437) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-Undang Nomor 12 Tahun 2008 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 59, Tambahan Lembaran Negara Republik Indonesia Nomor 4844);
+5. Undang-Undang Nomor 30 Tahun 2007 tentang Energi (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 96, Tambahan Lembaran Negara Republik Indonesia Nomor 4746);
+6. Undang-Undang Nomor 20 Tahun 2008 tentang Usaha Mikro, Kecil dan Menengah (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 93, Tambahan Lembaran Negara Republik Indonesia Nomor 4866);
+7. Undang-Undang Nomor 28 Tahun 2009 tentang Pajak Daerah dan Retribusi Daerah (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 130, Tambahan Lembaran Negara Republik Indonesia Nomor 5049);
+8. Peraturan Pemerintah Nomor 36 Tahun 2004 tentang Kegiatan Usaha Hilir Minyak dan Gas Bumi (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 124, Tambahan Lembaran Negara Republik Indonesia Nomor 4436) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 30 Tahun 2009 (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 59, Tambahan Lembaran Negara Republik Indonesia Nomor 4996);
+9. Peraturan Presiden Nomor 71 Tahun 2005 tentang Penyediaan dan Pendistribusian Jenis Bahan Bakar Minyak Tertentu sebagaimana telah diubah dengan Peraturan Presiden Nomor 45 Tahun 2009;
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG HARGA JUAL ECERAN DAN KONSUMEN PENGGUNA JENIS BAHAN BAKAR MINYAK TERTENTU.
