@@ -1,0 +1,2 @@
+# Pasal 18
+Pengguna jasa angkutan multimoda tidak berhak menuntut kompensasi atas tindakan badan usaha angkutan multimoda yang membuka dan/atau memeriksa, tidak mengirim, atau tindakan tertentu atas barang berbahaya dan barang yang dapat menimbulkan bahaya terhadap harta benda, jiwa, dan lingkungan, jika barang yang dikirim oleh pengguna jasa angkutan multimoda kepada badan usaha angkutan multimoda tersebut tidak dilaporkan.
