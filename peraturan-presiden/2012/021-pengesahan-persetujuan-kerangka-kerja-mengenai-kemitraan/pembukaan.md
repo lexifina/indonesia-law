@@ -1,0 +1,7 @@
+# Pembukaan
+Menimbang: a. bahwa di Jakarta, pada tanggal 9 November 2009 Pemerintah Republik Indonesia telah menandatangani Persetujuan Kerangka Kerja mengenai Kemitraan dan Kerja Sama Menyeluruh antara Republik Indonesia, di Satu Pihak, dan Komunitas Eropa beserta Negara-negara Anggotanya, di Pihak Lainnya (Framework Agreement on Comprehensive Partnership and Cooperation between the Republic of Indonesia, of the One Part, and the European Community and its Member States, of the Other Part), sebagai hasil perundingan antara Delegasi-delegasi Pemerintah Republik Indonesia dan Komunitas Eropa beserta Negara-negara Anggotanya;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a, perlu mengesahkan Persetujuan tersebut dengan Peraturan Presiden;
+Mengingat: 1. Pasal 4 ayat (1) dan Pasal 11 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 24 Tahun 2000 tentang Perjanjian Internasional (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 185, Tambahan Lembaran Negara Republik Indonesia Nomor 4012);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG PENGESAHAN PERSETUJUAN KERANGKA KERJA MENGENAI KEMITRAAN DAN KERJA SAMA MENYELURUH ANTARA REPUBLIK INDONESIA, DI SATU PIHAK, DAN KOMUNITAS EROPA BESERTA NEGARA-NEGARA ANGGOTANYA, DI PIHAK LAINNYA (FRAMEWORK AGREEMENT ON COMPREHEN-SIVE PARTNERSHIP AND COOPERATION BETWEEN THE REPUBLIC OF INDONESIA, OF THE ONE PART, AND THE EUROPEAN COMMUNITY AND ITS MEMBER STATES, OF THE OTHER PART).
