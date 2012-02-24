@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Agreement on the Privileges and Immunities of the Association of Southeast Asian Nations (Persetujuan tentang Keistimewaan dan Kekebalan Perhimpunan Bangsa-Bangsa Asia Tenggara) yang telah ditandatangani oleh Pemerintah Republik Indonesia pada tanggal 25 Oktober 2009 di Cha-am Hua Hin, Thailand yang naskah aslinya dalam Bahasa Inggris dan terjemahannya dalam Bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
