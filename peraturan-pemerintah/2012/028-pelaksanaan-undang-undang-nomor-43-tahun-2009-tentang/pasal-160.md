@@ -1,0 +1,5 @@
+# Pasal 160
+(1) Pendanaan dalam rangka penyelenggaraan kearsipan yang diselenggarakan oleh lembaga kearsipan nasional, lembaga negara, perguruan tinggi negeri, dan kegiatan kearsipan tertentu oleh pemerintahan daerah dialokasikan dalam Anggaran Pendapatan dan Belanja Negara.
+(2) Pendanaan dalam rangka penyelenggaraan kearsipan yang diselenggarakan oleh pemerintahan daerah dialokasikan dalam Anggaran Pendapatan dan Belanja Daerah.
+(3) Pendanaan penyelenggaraan kearsipan sebagaimana dimaksud pada ayat (1) dan ayat (2) meliputi pendanaan untuk perumusan dan penetapan kebijakan, pembinaan kearsipan, pengelolaan arsip, penelitian dan pengembangan, pengembangan sumber daya manusia, penyelenggaraan pendidikan dan pelatihan kearsipan, penyediaan jaminan kesehatan, tambahan tunjangan sumber daya kearsipan, serta penyediaan prasarana dan sarana.
+(4) Penyusunan program penyelenggaraan kearsipan dalam rangka pengajuan pendanaan sebagaimana dimaksud pada ayat (3) menjadi tanggung jawab lembaga kearsipan dan unit kearsipan pada pencipta arsip sesuai dengan fungsi dan tugasnya.
