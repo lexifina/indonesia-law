@@ -1,0 +1,4 @@
+# Pasal 158
+(1) Anggota Tentara Nasional Indonesia, anggota Kepolisian Negara Republik Indonesia, pegawai BUMN, atau pegawai BUMD dapat diangkat sebagai arsiparis sepanjang dimungkinkan berdasarkan peraturan perundang-undangan yang mengatur manajemen anggota Tentara Nasional Indonesia, anggota Kepolisian Negara Republik Indonesia, pegawai BUMN, atau pegawai BUMD.
+(2) Untuk diangkat sebagai arsiparis, anggota Tentara Nasional Indonesia, anggota Kepolisian Negara Republik Indonesia, pegawai BUMN, atau pegawai BUMD sebagaimana dimaksud pada ayat (1) wajib mengikuti pendidikan dan pelatihan fungsional arsiparis.
+(3) Pengangkatan dan pembinaan karir arsiparis sebagaimana dimaksud pada ayat (1) menjadi tanggung jawab pimpinan lembaganya masing-masing dan dilaksanakan sesuai dengan peraturan perundang-undangan yang mengatur manajemen anggota Tentara Nasional Indonesia, anggota Kepolisian Negara Republik Indonesia, pegawai BUMN, atau pegawai BUMD.
