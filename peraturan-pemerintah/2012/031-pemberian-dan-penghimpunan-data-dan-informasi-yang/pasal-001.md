@@ -1,0 +1,4 @@
+# Pasal 1
+Dalam Peraturan Pemerintah ini, yang dimaksud dengan:
+1. Undang-Undang Ketentuan Umum dan Tata Cara Perpajakan yang selanjutnya disebut Undang-Undang KUP adalah Undang-Undang Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 16 Tahun 2009 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 5 Tahun 2008 tentang Perubahan Keempat atas Undang-Undang Nomor 6 Tahun 1983 tentang Ketentuan Umum dan Tata Cara Perpajakan Menjadi Undang-Undang.
+2. Data dan Informasi adalah kumpulan angka, huruf, kata, dan/atau citra, yang bentuknya dapat berupa surat, dokumen, buku, atau catatan serta keterangan tertulis, yang dapat memberikan petunjuk mengenai penghasilan dan/atau kekayaan/harta orang pribadi atau badan, termasuk kegiatan usaha atau pekerjaan bebas orang pribadi atau badan.
