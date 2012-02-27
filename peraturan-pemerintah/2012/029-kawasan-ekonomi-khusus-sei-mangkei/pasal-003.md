@@ -1,0 +1,3 @@
+# Pasal 3
+(1) Pemerintah Kabupaten Simalungun menetapkan badan usaha yang melakukan pembangunan dan pengelolaan Kawasan Ekonomi Khusus Sei Mangkei sesuai dengan ketentuan Peraturan Pemerintah tentang Penyelenggaraan Kawasan Ekonomi Khusus.
+(2) Badan Usaha sebagaimaan dimaksud pada ayat (1) melaksanakan pembangunan Kawasan Ekonomi Khusus Sei Mangkei sampai siap operasi dalam jangka waktu paling lama 36 (tiga puluh enam) bulan sejak berlakunya Peraturan Pemerintah ini.
