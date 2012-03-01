@@ -1,0 +1,3 @@
+# Pasal 21
+(1) Setiap Tenaga Kesehatan, penyelenggara Fasilitas Pelayanan Kesehatan, penyelenggara satuan pendidikan kesehatan, organisasi profesi di bidang kesehatan dan termasuk keluarganya dilarang menerima hadiah dan/atau bantuan dari produsen atau distributor Susu Formula Bayi dan/atau produk bayi lainnya yang dapat menghambat keberhasilan program pemberian ASI Eksklusif.
+(2) Bantuan dari produsen atau distributor Susu Formula Bayi sebagaimana dimaksud pada ayat (1) dapat diterima hanya untuk tujuan membiayai kegiatan pelatihan, penelitian dan pengembangan, pertemuan ilmiah, dan/atau kegiatan lainnya yang sejenis.
