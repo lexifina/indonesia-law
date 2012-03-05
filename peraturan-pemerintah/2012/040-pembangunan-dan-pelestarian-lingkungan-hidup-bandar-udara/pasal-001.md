@@ -1,0 +1,13 @@
+# Pasal 1
+Dalam Peraturan Pemerintah ini yang dimaksud dengan:
+1. Kebandarudaraan adalah segala sesuatu yang berkaitan dengan penyelenggaraan Bandar Udara dan kegiatan lainnya dalam melaksanakan fungsi keselamatan, keamanan, kelancaran, dan ketertiban arus lalu lintas pesawat udara, penumpang, kargo dan/atau pos, tempat perpindahan intra dan/atau antarmoda serta meningkatkan pertumbuhan ekonomi nasional dan daerah.
+2. Penerbangan adalah satu kesatuan sistem yang terdiri atas pemanfaatan wilayah udara, pesawat udara, Bandar Udara, angkutan udara, navigasi penerbangan, keselamatan dan keamanan, lingkungan hidup, serta fasilitas penunjang dan fasilitas umum lainnya.
+3. Bandar Udara adalah kawasan di daratan dan/atau perairan dengan batas-batas tertentu yang digunakan sebagai tempat pesawat udara mendarat dan lepas landas, naik turun penumpang, bongkar muat barang, dan tempat perpindahan intra dan antarmoda transportasi, yang dilengkapi dengan fasilitas keselamatan dan keamanan penerbangan, serta fasilitas pokok dan fasilitas penunjang lainnya.
+4. Keselamatan Penerbangan adalah suatu keadaan terpenuhinya persyaratan keselamatan dalam pemanfaatan wilayah udara, pesawat udara, bandar udara, angkutan udara, navigasi penerbangan, serta fasilitas penunjang dan fasilitas umum lainnya.
+5. Keamanan Penerbangan adalah suatu keadaan yang memberikan perlindungan kepada penerbangan dari tindakan melawan hukum melalui keterpaduan pemanfaatan sumber daya manusia, fasilitas, dan prosedur.
+6. Unit Penyelenggara Bandar Udara adalah lembaga pemerintah di Bandar Udara yang bertindak sebagai penyelenggara bandar udara yang memberikan jasa pelayanan kebandarudaraan untuk bandar udara yang belum diusahakan secara komersial.
+7. Badan Usaha Bandar Udara adalah badan usaha milik negara, badan usaha milik daerah, atau badan hukum Indonesia berbentuk perseroan terbatas atau koperasi, yang kegiatan utamanya mengoperasikan Bandar Udara untuk pelayanan umum.
+8. Pemrakarsa adalah Pemerintah, Pemerintah Daerah, badan usaha milik negara, badan usaha milik daerah atau badan hukum Indonesia yang mempunyai hak untuk pelaksanaan pembangunan, mengoperasikan dan mengusahakan Bandar Udara.
+9. Pemerintah Pusat yang selanjutnya disebut Pemerintah, adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan negara Republik Indonesia sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
+10. Pemerintah Daerah adalah gubernur, bupati, atau walikota, dan perangkat daerah sebagai unsur penyelenggara pemerintahan daerah.
+11. Menteri adalah menteri yang menyelenggarakan urusan pemerintahan di bidang penerbangan.
