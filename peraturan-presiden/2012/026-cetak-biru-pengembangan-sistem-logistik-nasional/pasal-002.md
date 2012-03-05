@@ -1,0 +1,2 @@
+# Pasal 2
+Cetak Biru Pengembangan Sistem Logistik Nasional sebagaimana dimaksud dalam Pasal 1, berfungsi sebagai acuan bagi menteri, pimpinan lembaga non kementerian, gubernur, dan bupati/walikota dalam rangka penyusunan kebijakan dan rencana kerja yang terkait pengembangan Sistem Logistik Nasional di bidang tugas masing-masing, yang dituangkan dalam dokumen rencana strategis masing-masing kementerian/lembaga pemerintah non kementerian dan pemerintah daerah sebagai bagian dari dokumen perencanaan pembangunan.
