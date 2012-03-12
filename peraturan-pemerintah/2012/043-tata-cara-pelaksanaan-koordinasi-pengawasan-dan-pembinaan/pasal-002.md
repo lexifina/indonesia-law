@@ -1,0 +1,4 @@
+# Pasal 2
+(1) Kepolisian Negara Republik Indonesia yang selanjutnya disingkat Polri adalah Kepolisian Nasional yang merupakan satu kesatuan dalam melaksanakan peran memelihara keamanan dan ketertiban masyarakat, menegakkan hukum, serta memberikan perlindungan, pengayoman dan pelayanan kepada masyarakat dalam rangka terpeliharanya keamanan dalam negeri.
+(2) Polri melakukan Koordinasi, Pengawasan, dan Pembinaan Teknis terhadap Polsus, PPNS, dan Pam Swakarsa yang memiliki kewenangan kepolisian secara terbatas, bertujuan untuk meningkatkan kerjasama, menunjang kelancaran pelaksanaan tugas, serta untuk menjamin agar kegiatan yang dilakukan dapat berjalan sesuai dengan ketentuan peraturan perundang-undangan.
+(3) Koordinasi, pengawasan, dan pembinaan teknis terhadap pengemban fungsi kepolisian terbatas dilaksanakan secara proporsional dan berjenjang mulai dari tingkat daerah sampai dengan tingkat pusat.
