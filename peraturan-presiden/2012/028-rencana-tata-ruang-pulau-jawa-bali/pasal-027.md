@@ -1,0 +1,6 @@
+# Pasal 27
+(1) Strategi operasionalisasi perwujudan ruang udara untuk penerbangan sebagaimana dimaksud dalam Pasal 20 ayat (4) huruf b meliputi:
+a. mengendalikan kegiatan budi daya di sekitar bandar udara yang digunakan untuk operasi penerbangan; dan
+b. memanfaatkan bersama ruang udara untuk penerbangan guna kepentingan pertahanan dan keamanan negara.
+(2) Pengendalian kegiatan budi daya di sekitar bandar udara yang digunakan untuk operasi penerbangan sebagaimana dimaksud pada ayat (1) huruf a dilakukan di sekitar Bandar Udara Soekarno-Hatta, Bandar Udara Juanda, Bandar Udara Ngurah Rai, Bandar Udara Adisutjipto, Bandar Udara Adi Sumarmo, Bandar Udara Kertajati (Majalengka), Bandar Udara Ahmad Yani, Bandar Udara Cakrabhuwana, Bandar Udara Abdulrachman Saleh, dan Bandar Udara Husein Sastranegara.
+(3) Pemanfaatan bersama ruang udara untuk penerbangan guna kepentingan pertahanan dan keamanan negara sebagaimana dimaksud pada ayat (1) huruf b dilakukan pada ruang udara di Bandar Udara Soekarno-Hatta, Bandar Udara Juanda, Bandar Udara Ngurah Rai, Bandar Udara Adisutjipto, Bandar Udara Adi Sumarmo, Bandar Udara Kertajati (Majalengka), Bandar Udara Ahmad Yani, Bandar Udara Cakrabhuwana, Bandar Udara Abdulrachman Saleh, dan Bandar Udara Husein Sastranegara.

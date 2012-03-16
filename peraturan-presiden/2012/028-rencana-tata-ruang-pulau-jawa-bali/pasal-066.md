@@ -1,0 +1,6 @@
+# Pasal 66
+(1) Strategi operasionalisasi perwujudan kawasan andalan dengan sektor unggulan perdagangan dan jasa sebagaimana dimaksud dalam Pasal 58 ayat (3) huruf h meliputi:
+a. mengembangkan kawasan untuk kegiatan sektor unggulan perdagangan dan jasa, permukiman, serta didukung prasarana dan sarana; dan
+b. meningkatkan keterkaitan kawasan andalan dengan sektor unggulan perdagangan dan jasa dengan kawasan perkotaan nasional sebagai pusat pengembangan kawasan andalan yang terhubung dengan akses ke dan dari pelabuhan dan/atau bandar udara.
+(2) Pengembangan kawasan untuk kegiatan sektor unggulan perdagangan dan jasa, permukiman, serta didukung prasarana dan sarana sebagaimana dimaksud pada ayat (1) huruf a dilakukan di Kawasan Andalan Perkotaan Jakarta.
+(3) Peningkatan keterkaitan kawasan andalan dengan sektor unggulan perdagangan dan jasa dengan kawasan perkotaan nasional sebagai pusat pengembangan kawasan andalan yang terhubung dengan akses ke dan dari pelabuhan dan/atau bandar udara sebagaimana dimaksud pada ayat (1) huruf b meliputi peningkatan keterkaitan Kawasan Andalan Perkotaan Jakarta dengan PKN Kawasan Perkotaan Jabodetabek yang terhubung dengan akses ke dan dari Pelabuhan Tanjung Priok dan Bandar Udara Soekarno-Hatta.
