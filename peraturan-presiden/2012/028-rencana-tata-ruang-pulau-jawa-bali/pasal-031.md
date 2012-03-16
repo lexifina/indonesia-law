@@ -1,0 +1,25 @@
+# Pasal 31
+(1) Strategi operasionalisasi perwujudan jaringan transmisi tenaga listrik sebagaimana dimaksud dalam Pasal 28 huruf c meliputi:
+a. mengembangkan dan memantapkan interkoneksi jaringan transmisi tenaga listrik seluruh Pulau Jawa-Bali dan antara Pulau Jawa-Bali dan Pulau Sumatera serta Pulau Kalimantan;
+b. merehabilitasi jaringan transmisi tenaga listrik di Pulau Jawa-Bali yang melayani kawasan perkotaan nasional dan kawasan andalan;
+c. mengembangkan jaringan transmisi tenaga listrik untuk kawasan tertinggal dan terisolasi, termasuk pulau-pulau kecil; dan
+d. mengendalikan pengembangan jaringan transmisi tenaga listrik bertegangan tinggi dengan memperhatikan kawasan perkotaan dan kawasan permukiman tingkat kepadatan tinggi.
+(2) Pengembangan dan pemantapan interkoneksi jaringan transmisi tenaga listrik seluruh Pulau Jawa-Bali dan antara Pulau Jawa-Bali dan Pulau Sumatera serta Pulau Kalimantan sebagaimana dimaksud pada ayat (1) huruf a dilakukan pada:
+a. interkoneksi jaringan transmisi tenaga listrik seluruh Pulau Jawa-Bali yang meliputi Jaringan Transmisi Pantai Utara Jawa, Jaringan Transmisi Pantai Selatan Jawa, Jaringan Pengumpan Selatan-Utara, dan Jaringan Transmisi Bali;
+b. interkoneksi jaringan transmisi tenaga listrik antara Pulau Jawa-Bali dan Pulau Sumatera yang menghubungkan jaringan transmisi tenaga listrik Pulau Jawa-Bali dengan jaringan transmisi tenaga listrik Pulau Sumatera; dan
+c. interkoneksi jaringan transmisi tenaga listrik antara Pulau Jawa-Bali dan Pulau Kalimantan yang menghubungkan jaringan transmisi tenaga listrik Pulau Jawa-Bali dengan jaringan transmisi tenaga listrik Pulau Kalimantan.
+(3) Rehabilitasi jaringan transmisi tenaga listrik di Pulau Jawa-Bali yang melayani kawasan perkotaan nasional dan kawasan andalan sebagaimana dimaksud pada ayat (1) huruf b dilakukan pada:
+a. rehabilitasi Jaringan Transmisi Pantai Utara Jawa yang melayani:
+1. PKN Cilegon, PKN Serang, PKN Kawasan Perkotaan Jabodetabek, PKW Cikampek-Cikopo, PKW Indramayu, PKN Cirebon, PKW Tegal, PKW Pekalongan, PKN Kawasan Perkotaan Kedungsepur, PKW Cepu, PKW Bojonegoro, PKN Kawasan Perkotaan Gerbangkertosusila, PKW Probolinggo, dan PKW Banyuwangi; dan
+2. Kawasan Andalan Bojonegara-Merak-Cilegon, Kawasan Andalan Perkotaan Jakarta, Kawasan Andalan Ciayumaja Kuning dan Sekitarnya, Kawasan Andalan Kedungsepur, Kawasan Andalan Wanarakuti, Kawasan Andalan Tuban-Bojonegoro, Kawasan Andalan Gerbangkertosusila, Kawasan Andalan Probolinggo-Pasuruan-Lumajang, Kawasan Andalan Situbondo-Bondowoso-Jember, dan Kawasan Andalan Banyuwangi dan Sekitarnya.
+b. rehabilitasi Jaringan Transmisi Pantai Selatan Jawa yang melayani:
+1. PKW Pandeglang, PKW Rangkas Bitung, Bogor (bagian PKN Kawasan Perkotaan Jabodetabek), PKW Palabuhanratu, PKW Sukabumi, PKN Kawasan Perkotaan Bandung Raya, PKW Tasikmalaya, PKW Pangandaran, PKN Cilacap, PKW Kebumen, PKW Sleman, PKN Yogyakarta, PKW Bantul, PKW Klaten, PKN Surakarta, PKW Madiun, dan PKW Kediri; dan
+2. Kawasan Andalan Yogyakarta dan Sekitarnya, Kawasan Andalan Subosuka-Wonosraten, Kawasan Andalan Madiun dan Sekitarnya, Kawasan Andalan Kediri-Tulung Agung-Blitar, Kawasan Andalan Malang dan Sekitarnya, Kawasan Andalan Situbondo-Bondowoso-Jember, dan Kawasan Andalan Banyuwangi dan Sekitarnya.
+c. rehabilitasi Jaringan Transmisi Pengumpan Selatan-Utara Jawa yang melayani:
+1. PKN Kawasan Perkotaan Jabodetabek, PKN Kawasan Perkotaan Bandung Raya, PKW Kadipaten, PKN Cirebon, PKN Surakarta, Semarang (bagian PKN Kawasan Perkotaan Kedungsepur), PKW Boyolali, PKW Kudus, Surabaya (bagian PKN Kawasan Perkotaan Gerbangkertosusila), dan PKW Tuban; dan
+2. Kawasan Andalan Perkotaan Jakarta, Kawasan Andalan Bopunjur dan Sekitarnya, Kawasan Andalan Cekungan Bandung, Kawasan Andalan Ciayumaja Kuning dan Sekitarnya, Kawasan Andalan Subosuka-Wonosraten, Kawasan Andalan Kedungsepur, Kawasan Andalan Wanarakuti, Kawasan Andalan Gerbangkertosusila, Kawasan Andalan Tuban-Bojonegoro, dan Kawasan Andalan Madura dan Kepulauan.
+d. rehabilitasi Jaringan Transmisi Bali yang melayani:
+1. PKN Kawasan Perkotaan Sarbagita, PKW Singaraja, PKW Semarapura, dan PKW Negara; dan
+2. Kawasan Andalan Bali Utara dan Kawasan Andalan Bali Selatan.
+(4) Pengembangan jaringan transmisi tenaga listrik untuk kawasan tertinggal dan terisolasi, termasuk pulau-pulau kecil sebagaimana dimaksud pada ayat (1) huruf d dilakukan di Kabupaten Kepulauan Seribu, Kepulauan Karimunjawa (Kabupaten Jepara), Pulau Bawean (Kabupaten Gresik), Pulau Kangean (Kabupaten Sumenep), Pulau Raas (Kabupaten Sumenep), dan Pulau Sapudi (Kabupaten Sumenep).
+(5) Pengendalian pengembangan jaringan transmisi tenaga listrik bertegangan tinggi dengan memperhatikan kawasan perkotaan dan kawasan permukiman tingkat kepadatan tinggi sebagaimana dimaksud pada ayat (1) huruf d dilakukan di PKN Kawasan Perkotaan Jabodetabek, PKN Kawasan Perkotaan Bandung Raya, PKN Cirebon, PKN Kawasan Perkotaan Kedungsepur, PKN Surakarta, PKN Yogyakarta, PKN Kawasan Perkotaan Gerbangkertosusila, PKN Malang, dan PKN Kawasan Perkotaan Sarbagita.
