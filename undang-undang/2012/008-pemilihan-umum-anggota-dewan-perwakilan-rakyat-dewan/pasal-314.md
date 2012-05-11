@@ -1,0 +1,2 @@
+# Pasal 314
+Setiap anggota KPPS/KPPSLN yang tidak menjaga, mengamankan keutuhan kotak suara, dan menyerahkan kotak suara tersegel yang berisi surat suara, berita acara pemungutan suara, dan sertifikat hasil penghitungan suara kepada PPS atau kepada PPLN bagi KPPSLN pada hari yang sama sebagaimana dimaksud dalam Pasal 182 ayat (4) dan ayat (5) dipidana dengan pidana penjara paling lama 1 (satu) tahun 6 (enam) bulan dan denda paling banyak Rp18.000.000,00 (delapan belas juta rupiah).

@@ -1,0 +1,2 @@
+# Pasal 191
+PPK wajib menyerahkan kepada KPU Kabupaten/Kota surat suara calon anggota DPR, DPD, DPRD provinsi, dan DPRD kabupaten/kota dari TPS dalam kotak suara tersegel serta berita acara rekapitulasi hasil penghitungan perolehan suara dan sertifikat rekapitulasi hasil penghitungan perolehan suara Partai Politik Peserta Pemilu di tingkat PPK yang dilampiri berita acara pemungutan suara dan sertifikat hasil penghitungan suara dari TPS.

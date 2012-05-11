@@ -1,0 +1,4 @@
+# Pasal 185
+(1) Pengawas Pemilu Lapangan wajib menyampaikan laporan atas dugaan pelanggaran, penyimpangan dan/atau kesalahan dalam pelaksanaan rekapitulasi hasil penghitungan perolehan suara Partai Politik Peserta Pemilu dan suara calon anggota DPR, DPD, DPRD provinsi, dan DPRD kabupaten/kota kepada PPS.
+(2) Saksi dapat menyampaikan laporan atas dugaan pelanggaran, penyimpangan dan/atau kesalahan dalam pelaksanaan rekapitulasi hasil penghitungan perolehan suara Partai Politik Peserta Pemilu dan suara calon anggota DPR, DPD, DPRD provinsi, dan DPRD kabupaten/kota kepada PPS.
+(3) PPS wajib langsung menindaklanjuti laporan sebagaimana dimaksud pada ayat (1) dan ayat (2) pada hari pelaksanaan rekapitulasi hasil penghitungan perolehan suara Partai Politik Peserta Pemilu dan suara calon anggota DPR, DPD, DPRD provinsi, dan DPRD kabupaten/kota.

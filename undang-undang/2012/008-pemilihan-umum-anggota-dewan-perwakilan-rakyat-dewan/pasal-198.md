@@ -1,0 +1,4 @@
+# Pasal 198
+(1) Bawaslu Provinsi wajib menyampaikan laporan atas dugaan adanya pelanggaran, penyimpangan, dan/atau kesalahan dalam pelaksanaan rekapitulasi hasil penghitungan perolehan suara Partai Politik Peserta Pemilu dan perolehan suara calon anggota DPR, DPD, DPRD provinsi, dan DPRD kabupaten/kota kepada KPU Provinsi.
+(2) Saksi dapat menyampaikan laporan atas dugaan adanya pelanggaran, penyimpangan dan/atau kesalahan dalam pelaksanaan rekapitulasi hasil penghitungan perolehan suara Partai Politik Peserta Pemilu dan perolehan suara calon anggota DPR, DPD, DPRD provinsi, dan DPRD kabupaten/kota kepada KPU Provinsi.
+(3) KPU Provinsi wajib langsung menindaklanjuti laporan sebagaimana dimaksud pada ayat (1) dan ayat (2) pada hari pelaksanaan rekapitulasi penghitungan perolehan suara Partai Politik Peserta Pemilu dan perolehan suara calon anggota DPR, DPD, DPRD provinsi, dan DPRD kabupaten/kota.

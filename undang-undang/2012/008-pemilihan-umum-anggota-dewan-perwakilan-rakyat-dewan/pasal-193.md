@@ -1,0 +1,7 @@
+# Pasal 193
+(1) KPU Kabupaten/Kota membuat berita acara penerimaan rekapitulasi hasil penghitungan perolehan suara Partai Politik Peserta Pemilu dan perolehan suara calon anggota DPR, DPD, DPRD provinsi, dan DPRD kabupaten/kota dari PPK.
+(2) KPU Kabupaten/Kota melakukan rekapitulasi hasil penghitungan perolehan suara Partai Politik Peserta Pemilu dan perolehan suara calon anggota DPR, DPD, DPRD provinsi, dan DPRD kabupaten/kota sebagaimana dimaksud pada ayat (1) dalam rapat yang dihadiri saksi Peserta Pemilu dan Panwaslu Kabupaten/Kota.
+(3) KPU Kabupaten/Kota membuat berita acara rekapitulasi hasil penghitungan perolehan suara dan sertifikat rekapitulasi hasil penghitungan perolehan suara Partai Politik Peserta Pemilu dan perolehan suara calon anggota DPR, DPD, DPRD provinsi, dan DPRD kabupaten/kota.
+(4) KPU Kabupaten/Kota mengumumkan rekapitulasi hasil penghitungan perolehan suara Partai Politik Peserta Pemilu dan perolehan suara calon anggota DPR, DPD, DPRD provinsi, dan DPRD kabupaten/kota sebagaimana dimaksud pada ayat (3).
+(5) KPU Kabupaten/Kota menetapkan rekapitulasi hasil penghitungan perolehan suara Partai Politik Peserta Pemilu dan perolehan suara calon anggota DPRD kabupaten/kota.
+(6) KPU Kabupaten/Kota menyerahkan berita acara rekapitulasi hasil penghitungan perolehan suara dan sertifikat rekapitulasi hasil penghitungan perolehan suara Partai Politik Peserta Pemilu dan perolehan suara calon anggota DPR, DPD, DPRD provinsi, dan DPRD kabupaten/kota kepada saksi Peserta Pemilu, Panwaslu Kabupaten/Kota, dan KPU Provinsi.

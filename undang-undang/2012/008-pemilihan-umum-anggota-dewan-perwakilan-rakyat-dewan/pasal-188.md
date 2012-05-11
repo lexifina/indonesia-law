@@ -1,0 +1,7 @@
+# Pasal 188
+(1) PPK membuat berita acara penerimaan hasil penghitungan perolehan suara Partai Politik Peserta Pemilu dan perolehan suara calon anggota DPR, DPD, DPRD provinsi, dan DPRD kabupaten/kota dari PPS.
+(2) PPK melakukan rekapitulasi hasil penghitungan perolehan suara Partai Politik Peserta Pemilu dan perolehan suara calon anggota DPR, DPD, DPRD provinsi, dan DPRD kabupaten/kota sebagaimana dimaksud pada ayat (1) dalam rapat yang dihadiri saksi Peserta Pemilu dan Panwaslu Kecamatan.
+(3) Rekapitulasi penghitungan suara dilakukan dengan membuka kotak suara tersegel untuk mengambil sampul yang berisi berita acara pemungutan suara dan sertifikat hasil penghitungan suara, kemudian kotak ditutup dan disegel kembali.
+(4) PPK membuat berita acara rekapitulasi hasil penghitungan perolehan suara Partai Politik Peserta Pemilu dan perolehan suara calon anggota DPR, DPD, DPRD provinsi, dan DPRD kabupaten/kota dan membuat sertifikat rekapitulasi hasil penghitungan perolehan suara.
+(5) PPK mengumumkan hasil rekapitulasi penghitungan perolehan suara Partai Politik Peserta Pemilu dan perolehan suara calon anggota DPR, DPD, DPRD provinsi, dan DPRD kabupaten/kota sebagaimana dimaksud pada ayat (3) di tempat umum.
+(6) PPK menyerahkan berita acara rekapitulasi hasil penghitungan perolehan suara Partai Politik Peserta Pemilu dan perolehan suara calon anggota DPR, DPD, DPRD provinsi, dan DPRD kabupaten/kota dan sertifikat rekapitulasi hasil penghitungan perolehan suara tersebut kepada saksi Peserta Pemilu, Panwaslu Kecamatan, dan KPU Kabupaten/Kota.

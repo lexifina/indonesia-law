@@ -1,0 +1,2 @@
+# Pasal 298
+Setiap orang yang dengan sengaja membuat surat atau dokumen palsu dengan maksud untuk memakai atau menyuruh orang memakai, atau setiap orang yang dengan sengaja memakai surat atau dokumen palsu untuk menjadi bakal calon anggota DPR, DPD, DPRD provinsi, DPRD kabupaten/kota atau calon Peserta Pemilu sebagaimana dimaksud dalam Pasal 64 dan dalam Pasal 74 dipidana dengan pidana penjara paling lama 6 (enam) tahun dan denda paling banyak Rp72.000.000,00 (tujuh puluh dua juta rupiah).

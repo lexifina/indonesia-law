@@ -1,0 +1,3 @@
+# Pasal 110
+(1) Dalam hal terdapat bukti permulaan yang cukup bahwa PPK melakukan kesengajaan atau kelalaian dalam pelaksanaan Kampanye Pemilu yang mengakibatkan terganggunya pelaksanaan Kampanye Pemilu di tingkat kecamatan, Panwaslu Kecamatan melaporkan kepada Panwaslu Kabupaten/Kota.
+(2) Dalam hal terdapat bukti permulaan yang cukup bahwa pelaksana Kampanye, peserta kampanye atau petugas kampanye melakukan kesengajaan atau kelalaian dalam pelaksanaan Kampanye Pemilu yang mengakibatkan terganggunya pelaksanaan Kampanye Pemilu di tingkat kecamatan, Panwaslu Kecamatan melaporkan kepada Panwaslu Kabupaten/Kota dan menyampaikan temuan kepada PPK.
