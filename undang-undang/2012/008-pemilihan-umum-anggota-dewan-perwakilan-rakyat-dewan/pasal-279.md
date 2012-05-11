@@ -1,0 +1,3 @@
+# Pasal 279
+(1) Pelaksana kampanye, peserta kampanye, dan petugas kampanye yang dengan sengaja mengakibatkan terganggunya pelaksanaan Kampanye Pemilu di tingkat desa atau nama lain/kelurahan dipidana dengan pidana kurungan paling lama 1 (satu) tahun dan denda paling banyak Rp12.000.000,00 (dua belas juta rupiah).
+(2) Pelaksana kampanye, peserta kampanye, dan petugas kampanye yang karena kelalaiannya mengakibatkan terganggunya pelaksanaan Kampanye Pemilu di tingkat desa atau nama lain/kelurahan dipidana dengan pidana kurungan paling lama 6 (enam) bulan dan denda paling banyak Rp6.000.000,00 (enam juta rupiah).

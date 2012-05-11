@@ -1,0 +1,5 @@
+# Pasal 181
+(1) Hasil penghitungan suara di TPS/TPSLN dituangkan ke dalam berita acara pemungutan dan penghitungan suara serta ke dalam sertifikat hasil penghitungan suara Pemilu anggota DPR, DPD, DPRD provinsi, dan DPRD kabupaten/kota dengan menggunakan format yang diatur dalam peraturan KPU.
+(2) Berita acara pemungutan dan penghitungan suara serta sertifikat hasil penghitungan suara sebagaimana dimaksud pada ayat (1) ditandatangani oleh seluruh anggota KPPS/KPPSLN dan saksi Peserta Pemilu yang hadir.
+(3) Dalam hal terdapat anggota KPPS/KPPSLN dan saksi Peserta Pemilu yang hadir tidak menandatangani sebagaimana dimaksud pada ayat (2), berita acara pemungutan dan penghitungan suara serta sertifikat hasil penghitungan suara ditandatangani oleh anggota KPPS/KPPSLN dan saksi Peserta Pemilu yang hadir dan bersedia menandatangani.
+(4) Berita acara pemungutan dan penghitungan suara serta sertifikat hasil penghitungan suara yang telah ditandatangani sebagaimana dimaksud pada ayat (3) wajib disimpan sebagai dokumen negara sesuai dengan ketentuan peraturan perundang-undangan.

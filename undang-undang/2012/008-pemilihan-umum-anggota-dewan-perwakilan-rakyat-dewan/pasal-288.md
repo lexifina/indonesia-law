@@ -1,0 +1,2 @@
+# Pasal 288
+Setiap anggota KPPS/KPPSLN yang dengan sengaja tidak memberikan salinan 1 (satu) eksemplar berita acara pemungutan dan penghitungan suara, serta sertifikat hasil penghitungan suara kepada saksi Peserta Pemilu, Pengawas Pemilu Lapangan/Pengawas Pemilu Luar Negeri, PPS/PPLN, dan PPK melalui PPS sebagaimana dimaksud dalam Pasal 182 ayat (2) dan ayat (3) dipidana dengan pidana kurungan paling lama 1 (satu) tahun dan denda paling banyak Rp12.000.000,00 (dua belas juta rupiah)

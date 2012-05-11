@@ -1,0 +1,2 @@
+# Pasal 308
+Setiap orang yang dengan sengaja menggunakan kekerasan, dan/atau menghalangi seseorang yang akan melakukan haknya untuk memilih, melakukan kegiatan yang menimbulkan gangguan ketertiban dan ketenteraman pelaksanaan pemungutan suara, atau menggagalkan pemungutan suara dipidana dengan pidana penjara paling lama 2 (dua) tahun dan denda paling banyak Rp24.000.000,00 (dua puluh empat juta rupiah).

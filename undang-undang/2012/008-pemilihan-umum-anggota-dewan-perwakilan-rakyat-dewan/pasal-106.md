@@ -1,0 +1,3 @@
+# Pasal 106
+(1) Dalam hal terdapat bukti permulaan yang cukup bahwa PPS dengan sengaja melakukan atau lalai dalam pelaksanaan Kampanye Pemilu yang mengakibatkan terganggunya pelaksanaan Kampanye Pemilu di tingkat desa atau nama lain/kelurahan, Pengawas Pemilu Lapangan menyampaikan laporan kepada Panwaslu Kecamatan.
+(2) Dalam hal terdapat bukti permulaan yang cukup bahwa pelaksana kampanye, peserta kampanye, atau petugas kampanye dengan sengaja melakukan atau lalai dalam pelaksanaan kampanye yang mengakibatkan terganggunya pelaksanaan Kampanye Pemilu di tingkat desa atau nama lain/kelurahan, Pengawas Pemilu Lapangan menyampaikan laporan kepada PPS.

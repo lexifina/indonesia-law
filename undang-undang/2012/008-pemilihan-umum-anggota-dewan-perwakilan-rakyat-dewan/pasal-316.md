@@ -1,0 +1,2 @@
+# Pasal 316
+PPK yang tidak menyerahkan kotak suara tersegel, berita acara rekapitulasi hasil penghitungan perolehan suara, dan sertifikat rekapitulasi hasil penghitungan perolehan suara Partai Politik Peserta Pemilu dan suara calon anggota DPR, DPD, DPRD provinsi, dan DPRD kabupaten/kota di tingkat PPK sebagaimana dimaksud dalam Pasal 191 kepada KPU Kabupaten/Kota dipidana dengan pidana penjara paling lama 2 (dua) tahun dan denda paling banyak Rp24.000.000,00 (dua puluh empat juta rupiah).

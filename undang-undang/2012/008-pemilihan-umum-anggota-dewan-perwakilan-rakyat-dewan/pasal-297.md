@@ -1,0 +1,2 @@
+# Pasal 297
+Setiap orang yang dengan sengaja melakukan perbuatan curang untuk menyesatkan seseorang, dengan memaksa, dengan menjanjikan atau dengan memberikan uang atau materi lainnya untuk memperoleh dukungan bagi pencalonan anggota DPD dalam Pemilu sebagaimana dimaksud dalam Pasal 13 dipidana dengan pidana dengan pidana penjara paling lama 3 (tiga) tahun dan denda paling banyak Rp36.000.000,00 (tiga puluh enam juta rupiah).

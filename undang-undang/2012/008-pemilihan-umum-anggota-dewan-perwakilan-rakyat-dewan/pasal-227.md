@@ -1,0 +1,3 @@
+# Pasal 227
+(1) Dalam hal terdapat perbedaan jumlah suara pada sertifikat hasil penghitungan suara dari TPS dengan sertifikat hasil penghitungan suara yang diterima PPS dari TPS, saksi Peserta Pemilu tingkat kecamatan dan saksi Peserta Pemilu di TPS, Panwaslu Kecamatan, atau Pengawas Pemilu Lapangan, maka PPS melakukan penghitungan suara ulang untuk TPS yang bersangkutan.
+(2) Penghitungan suara ulang di TPS dan rekapitulasi hasil penghitungan suara ulang di PPS sebagaimana dimaksud dalam Pasal 223 ayat (2) dan Pasal 225 dilaksanakan paling lama 5 (lima) hari setelah hari/tanggal pemungutan suara berdasarkan keputusan PPS.
