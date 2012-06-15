@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Rancangan Peraturan Presiden tentang Pengesahan Trade Agreement Between The Government of the Republic of Indonesia and the Government of the Kingdom of Thailand (Persetujuan Perdagangan antara Pemerintah Republik Indonesia dan Pemerintah Kerajaan Thailand), yang telah ditandatangani pada tanggal 16 November 2011 di Bali yang naskah aslinya dalam Bahasa Inggris dan terjemahannya dalam Bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
