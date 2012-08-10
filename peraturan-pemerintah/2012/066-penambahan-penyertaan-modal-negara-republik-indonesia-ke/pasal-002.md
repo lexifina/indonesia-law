@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Nilai penambahan penyertaan modal negara sebagaimana dimaksud dalam Pasal 1 sebesar Rp12.535.595.114,00 (dua belas miliar lima ratus tiga puluh lima juta lima ratus sembilan puluh lima ribu seratus empat belas rupiah).
+(2) Penambahan penyertaan modal negara sebagaimana dimaksud pada ayat (1) berasal dari pengalihan Barang Milik Negara pada Kementerian Kelautan dan Perikanan Republik Indonesia yang pengadaannya bersumber dari Anggaran Pendapatan dan Belanja Negara dengan perincian sebagaimana tercantum dalam lampiran yang merupakan bagian tidak terpisahkan dari Peraturan Pemerintah ini.
