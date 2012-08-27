@@ -1,0 +1,4 @@
+# Pasal 48
+(1) Anggota Dewan Pengawas dilarang menjadi pengurus partai politik, calon anggota legislatif, anggota legislatif, calon kepala daerah, calon wakil kepala daerah, kepala daerah, dan/atau wakil kepala daerah.
+(2) Pengurus partai politik, calon anggota legislatif, anggota legislatif, calon kepala daerah, calon wakil kepala daerah, kepala daerah, dan/atau wakil kepala daerah dilarang untuk diangkat menjadi anggota Dewan Pengawas.
+(3) Dalam hal anggota Dewan Pengawas menjadi pengurus partai politik, calon anggota legislatif, anggota legislatif, calon kepala daerah, calon wakil kepala daerah, kepala daerah, dan/atau wakil kepala daerah, yang bersangkutan berhenti dari jabatannya sebagai anggota Dewan Pengawas terhitung sejak ditetapkan menjadi pengurus partai politik, calon anggota legislatif, anggota legislatif, calon kepala daerah, calon wakil kepala daerah, kepala daerah, dan/atau wakil kepala daerah.

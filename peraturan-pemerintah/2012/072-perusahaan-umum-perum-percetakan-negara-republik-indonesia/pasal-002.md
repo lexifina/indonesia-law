@@ -1,0 +1,2 @@
+# Pasal 2
+Perusahaan yang didirikan dengan Peraturan Pemerintah Nomor 1 Tahun 1962 tentang Pendirian Badan Pimpinan Umum Perusahaan Percetakan Negara, sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 46 Tahun 1991 tentang Pengalihan Bentuk Perusahaan Negara Percetakan Negara Republik Indonesia menjadi Perusahaan Umum (Perum) dan diatur kembali dengan Peraturan Pemerintah Nomor 133 Tahun 2000 tentang Perusahaan Umum (Perum) Percetakan Negara Republik Indonesia, dilanjutkan berdirinya berdasarkan Peraturan Pemerintah ini.
