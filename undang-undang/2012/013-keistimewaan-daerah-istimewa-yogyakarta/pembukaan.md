@@ -1,0 +1,11 @@
+# Pembukaan
+Menimbang: a. bahwa negara mengakui dan menghormati satuan-satuan pemerintahan daerah yang bersifat khusus atau bersifat istimewa yang diatur dengan undang-undang;
+b. bahwa Kasultanan Ngayogyakarta Hadiningrat dan Kadipaten Pakualaman yang telah mempunyai wilayah, pemerintahan, dan penduduk sebelum lahirnya Negara Kesatuan Republik Indonesia pada tanggal 17 Agustus 1945 berperan dan memberikan sumbangsih yang besar dalam mempertahankan, mengisi, dan menjaga keutuhan Negara Kesatuan Republik Indonesia;
+c. bahwa Undang-Undang Nomor 3 Tahun 1950 tentang Pembentukan Daerah Istimewa Jogjakarta sebagaimana telah diubah beberapa kali, terakhir dengan Undang-Undang Nomor 9 Tahun 1955 tentang Perubahan Undang-Undang Nomor 3 jo. Nomor 19 Tahun 1950 tentang Pembentukan Daerah Istimewa Yogyakarta belum mengatur secara lengkap mengenai keistimewaan Daerah Istimewa Yogyakarta;
+d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu membentuk Undang-Undang tentang Keistimewaan Daerah Istimewa Yogyakarta;
+Mengingat: 1. Pasal 5 ayat (1), Pasal 18, Pasal 18A, Pasal 18B, dan Pasal 20 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 3 Tahun 1950 tentang Pembentukan Daerah Istimewa Jogjakarta (Berita Negara Republik Indonesia Tahun 1950 Nomor 3) sebagaimana telah diubah beberapa kali, terakhir dengan Undang-Undang Nomor 9 Tahun 1955 tentang Perubahan Undang-Undang Nomor 3 jo. Nomor 19 Tahun 1950 tentang Pembentukan Daerah Istimewa Yogyakarta (Lembaran Negara Republik Indonesia Tahun 1955 Nomor 43, Tambahan Lembaran Negara Republik Indonesia Nomor 827);
+3. Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 125, Tambahan Lembaran Negara Republik Indonesia Nomor 4437) sebagaimana telah diubah beberapa kali, terakhir dengan Undang-Undang Nomor 12 Tahun 2008 tentang Perubahan Kedua atas Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 59, Tambahan Lembaran Negara Republik Indonesia Nomor 4844);
+Dengan Persetujuan Bersama DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA
+MEMUTUSKAN:
+Menetapkan: UNDANG-UNDANG TENTANG KEISTIMEWAAN DAERAH ISTIMEWA YOGYAKARTA.
