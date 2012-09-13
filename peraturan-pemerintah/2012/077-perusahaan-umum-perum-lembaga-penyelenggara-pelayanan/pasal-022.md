@@ -1,0 +1,14 @@
+# Pasal 22
+(1) Dalam hal terjadi kekosongan jabatan anggota Direksi, diatur ketentuan:
+a. Menteri dalam waktu paling lama 30 (tiga puluh) hari terhitung sejak tanggal terjadi kekosongan jabatan sudah harus mengangkat anggota Direksi untuk mengisi kekosongan jabatan tersebut;
+b. selama jabatan anggota Direksi kosong dan Menteri belum mengisi jabatan anggota Direksi yang kosong sebagaimana dimaksud pada huruf a, Dewan Pengawas menunjuk salah seorang anggota Direksi lainnya atau Menteri dapat menunjuk pihak lain untuk sementara menjalankan tugas anggota Direksi yang kosong tersebut sebagai pelaksana tugas anggota Direksi dengan tugas, kewenangan, dan kewajiban yang sama;
+c. dalam... DISTRIBUSI II
+c. dalam hal kekosongan jabatan anggota Direksi disebabkan karena berakhirnya masa jabatan dan Menteri belum mengangkat anggota Direksi baru, anggota Direksi yang berakhir masa jabatan tersebut dapat diangkat oleh Menteri sebagai pelaksana tugas anggota Direksi untuk sementara menjalankan tugas anggota Direksi yang kosong tersebut dengan kewajiban dan kewenangan yang sama sampai dengan diangkatnya anggota Direksi yang definitif; dan
+d. pelaksana tugas anggota Direksi yang kosong sebagaimana dimaksud pada huruf b dan huruf c, selain anggota Direksi yang masih menjabat, memperoleh gaji dan tunjangan atau fasilitas yang sama dengan anggota Direksi yang kosong tersebut, tidak termasuk santunan purna jabatan.
+(2) Dalam hal seluruh jabatan Direksi kosong, diatur ketentuan sebagai berikut:
+a. Menteri dalam waktu paling lama 30 (tiga puluh) hari terhitung sejak tanggal terjadi kekosongan jabatan sudah harus mengangkat anggota Direksi untuk mengisi kekosongan jabatan tersebut;
+b. selama jabatan Direksi kosong dan Menteri belum mengisi jabatan Direksi yang kosong sebagaimana dimaksud pada huruf a, untuk sementara Perum diurus oleh Dewan Pengawas atau pihak lain yang ditunjuk oleh Menteri sebagai pelaksana tugas anggota Direksi dengan tugas, kewenangan, dan kewajiban yang sama;
+c. dalam rangka melaksanakan pengurusan sebagaimana dimaksud pada huruf b, Dewan Pengawas dapat melakukannya secara bersama-sama atau menunjuk salah seorang atau lebih di antara mereka untuk melakukan pengurusan Perum;
+d. dalam hal seluruh jabatan Direksi kosong karena berakhirnya masa jabatan dan Menteri belum mengangkat penggantinya, semua anggota Direksi yang telah berakhir masa jabatannya tersebut dapat diangkat oleh Dewan Pengawas atau Menteri untuk menjalankan pekerjaannya sebagai pelaksana tugas anggota Direksi dengan tugas, kewenangan, dan kewajiban yang sama; dan
+e. pelaksana... DISTRIBUSI II
+e. pelaksana tugas anggota Direksi yang kosong sebagaimana dimaksud pada huruf b dan huruf d, selain Dewan Pengawas memperoleh gaji dan tunjangan dan/atau fasilitas yang sama dengan anggota Direksi yang kosong tersebut, tidak termasuk santunan purna jabatan.
