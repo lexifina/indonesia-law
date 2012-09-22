@@ -1,0 +1,26 @@
+# Pasal 3
+(1) Realisasi Pendapatan Negara dan Hibah Tahun Anggaran 2011 adalah sebesar Rp1.210.599.653.359.415 (satu kuadriliun dua ratus sepuluh triliun lima ratus sembilan puluh sembilan miliar enam ratus lima puluh tiga juta tiga ratus lima puluh sembilan ribu empat ratus lima belas rupiah).
+(2) Realisasi Belanja Negara Tahun Anggaran 2011 adalah sebesar Rp1.294.999.146.475.024 (satu kuadriliun dua ratus sembilan puluh empat triliun sembilan ratus sembilan puluh sembilan miliar seratus empat puluh enam juta empat ratus tujuh puluh lima ribu dua puluh empat rupiah).
+(3) Berdasarkan realisasi Pendapatan Negara dan Hibah sebagaimana dimaksud pada ayat (1) dan Belanja Negara sebagaimana dimaksud pada ayat (2), maka terjadi Defisit Anggaran Tahun Anggaran 2011 sebesar Rp84.399.493.115.609 (delapan puluh empat triliun tiga ratus sembilan puluh sembilan miliar empat ratus sembilan puluh tiga juta seratus lima belas ribu enam ratus sembilan rupiah).
+(4) Pembiayaan untuk menutup Defisit Anggaran Tahun Anggaran 2011 sebagaimana dimaksud pada ayat (3) adalah sebesar Rp130.948.869.624.420 (seratus tiga puluh triliun sembilan ratus empat puluh delapan miliar delapan ratus enam puluh sembilan juta enam ratus dua puluh empat ribu empat ratus dua puluh rupiah).
+(5) Berdasarkan Defisit Anggaran sebagaimana dimaksud pada ayat (3) dan Pembiayaan sebagaimana dimaksud pada ayat (4), maka terdapat Sisa Lebih Pembiayaan Anggaran (SiLPA) sebesar Rp46.549.376.508.811 (empat puluh enam triliun lima ratus empat puluh sembilan miliar tiga ratus tujuh puluh enam juta lima ratus delapan ribu delapan ratus sebelas rupiah).
+(6) Saldo Anggaran Lebih (SAL) sampai dengan akhir Tahun Anggaran 2011 adalah sebesar Rp105.089.371.724.754 (seratus lima triliun delapan puluh sembilan miliar tiga ratus tujuh puluh satu juta tujuh ratus dua puluh empat ribu tujuh ratus lima puluh empat rupiah) yang berasal dari:
+a. SAL sampai dengan akhir Tahun Anggaran 2010, yakni sebesar Rp98.909.703.335.446 (sembilan puluh delapan triliun sembilan ratus sembilan miliar tujuh ratus tiga juta tiga ratus tiga puluh lima ribu empat ratus empat puluh enam rupiah);
+b. ditambah dengan SiLPA Tahun Anggaran 2011 sebesar Rp46.549.376.508.811 (empat puluh enam triliun lima ratus empat puluh sembilan miliar tiga ratus tujuh puluh enam juta lima ratus delapan ribu delapan ratus sebelas rupiah);
+c. ditambah selisih kas lebih Tahun Anggaran 2010 sebesar Rp39.873.345.073 (tiga puluh sembilan miliar delapan ratus tujuh puluh tiga juta tiga ratus empat puluh lima ribu tujuh puluh tiga rupiah);
+d. ditambah dengan koreksi atas SAL dan SiLPA sebesar minus Rp90.538.415.576 (sembilan puluh miliar lima ratus tiga puluh delapan juta empat ratus lima belas ribu lima ratus tujuh puluh enam rupiah); dan
+e. dikurangi penggunaan SAL tahun 2010 sebesar Rp40.319.043.049.000 (empat puluh triliun tiga ratus sembilan belas miliar empat puluh tiga juta empat puluh sembilan ribu rupiah).
+(7) Koreksi SAL dan SiLPA sebesar minus Rp90.538.415.576 (sembilan puluh miliar lima ratus tiga puluh delapan juta empat ratus lima belas ribu lima ratus tujuh puluh enam rupiah) sebagaimana dimaksud pada ayat (6) terdiri atas:
+a. Koreksi saldo awal Kas Kantor Pelayanan Perbendaharaan Negara (KPPN) sebesar minus Rp205.049.095 (dua ratus lima juta empat puluh sembilan ribu sembilan puluh lima rupiah);
+b. Koreksi saldo awal Kas pada Badan Layanan Umum (BLU) sebesar Rp26.554.437.138 (dua puluh enam miliar lima ratus lima puluh empat juta empat ratus tiga puluh tujuh ribu seratus tiga puluh delapan rupiah);
+c. Koreksi saldo awal Kas Hibah di Kementerian Negara/Lembaga sebesar minus Rp160.523.500 (seratus enam puluh juta lima ratus dua puluh tiga ribu lima ratus rupiah);
+d. Penyesuaian pengembalian pendapatan tahun lalu sebesar minus Rp102.364.746.513 (seratus dua miliar tiga ratus enam puluh empat juta tujuh ratus empat puluh enam ribu lima ratus tiga belas rupiah);
+e. Penyesuaian Uang Persediaan (UP) sebesar minus Rp551.052.742 (lima ratus lima puluh satu juta lima puluh dua ribu tujuh ratus empat puluh dua rupiah);
+f. Penyesuaian Rekening Retur sebesar minus Rp216.316.651 (dua ratus enam belas juta tiga ratus enam belas ribu enam ratus lima puluh satu rupiah);
+g. Penyesuaian Pendapatan Anggaran Lain-lain sebesar minus Rp52.302 (lima puluh dua ribu tiga ratus dua rupiah);
+h. Penyesuaian Kas Hibah Langsung sebesar minus Rp372.860.700 (tiga ratus tujuh puluh dua juta delapan ratus enam puluh ribu tujuh ratus rupiah);
+i. Penyesuaian Kas KPPN sebesar Rp212.666.914 (dua ratus dua belas juta enam ratus enam puluh enam ribu sembilan ratus empat belas rupiah);
+j. Penyesuaian Transfer sebesar Rp4.176.986 (empat juta seratus tujuh puluh enam ribu sembilan ratus delapan puluh enam rupiah);
+k. Penyesuaian Kas pada BLU sebesar minus Rp375.080.500 (tiga ratus tujuh puluh lima juta delapan puluh ribu lima ratus rupiah); dan
+l. Penyesuaian Kas di BUN sebesar minus Rp13.064.014.611 (tiga belas miliar enam puluh empat juta empat belas ribu enam ratus sebelas rupiah).
+(8) Realisasi Anggaran Pendapatan dan Belanja Negara sebagaimana dimaksud pada ayat (1) dan ayat (2), termasuk realisasi penerimaan minyak bumi dan gas alam yang dilaporkan berdasarkan asas neto.
