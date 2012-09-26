@@ -1,0 +1,2 @@
+# Pasal 22
+Dalam melaksanakan tugasnya, Sekretaris Jenderal Bawaslu, Kepala Biro, Kepala Sekretariat Bawaslu Provinsi, Kepala Bagian, Kepala Subbagian, Kepala Sekretariat Panwaslu Kabupaten/Kota, Kepala Sekretariat Panwaslu Kecamatan, dan kelompok jabatan fungsional wajib menerapkan prinsip koordinasi, integrasi, dan sinkronisasi, baik di lingkungan masing-masing maupun antar satuan organisasi dalam Sekretariat Jenderal Bawaslu, Sekretariat Bawaslu Provinsi, Sekretariat Panwaslu Kabupaten/Kota, dan Sekretariat Panwaslu Kecamatan.

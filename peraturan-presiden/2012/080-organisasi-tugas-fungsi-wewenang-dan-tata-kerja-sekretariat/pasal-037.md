@@ -1,0 +1,3 @@
+# Pasal 37
+(1) Ketentuan lebih lanjut mengenai tugas, fungsi, susunan organisasi, tata kerja Sekretariat Jenderal Bawaslu, Sekretariat Bawaslu Provinsi, Sekretariat Panwaslu Kabupaten/Kota, dan Sekretariat Panwaslu Kecamatan ditetapkan dengan Peraturan Badan Pengawas Pemilu setelah mendapat persetujuan tertulis dari Menteri yang bertanggung jawab di bidang pendayagunaan aparatur negara dan reformasi birokrasi.
+(2) Dalam rangka memberikan dukungan keahlian di bidang pengawasan Pemilu dan penegakan kode etik Penyelenggara Pemilu, Sekretaris Jenderal Bawaslu dapat mengangkat tenaga ahli paling banyak 10 (sepuluh) orang.
