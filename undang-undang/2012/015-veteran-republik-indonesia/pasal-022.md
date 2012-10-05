@@ -1,0 +1,2 @@
+# Pasal 22
+Setiap orang yang dengan sengaja memberikan keterangan yang tidak benar mengenai dirinya atau diri orang lain yang mengakibatkan diberikannya Tanda Kehormatan Veteran Republik Indonesia sebagaimana dimaksud dalam Pasal 20 dipidana dengan pidana penjara paling lama 4 (empat) tahun dan/atau denda paling banyak Rp180.000.000,00 (seratus delapan puluh juta rupiah), serta dicabut keveteranannya.
