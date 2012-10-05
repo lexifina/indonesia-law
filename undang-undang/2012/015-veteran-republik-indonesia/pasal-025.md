@@ -1,0 +1,2 @@
+# Pasal 25
+Pada saat Undang-Undang ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Undang-Undang Nomor 7 Tahun 1967 tentang Veteran Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 1967 Nomor 17, Tambahan Lembaran Negara Republik Indonesia Nomor 2826) dinyatakan masih tetap berlaku sepanjang tidak bertentangan atau belum diganti berdasarkan Undang-Undang ini.
