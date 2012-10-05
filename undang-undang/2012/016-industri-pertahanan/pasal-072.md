@@ -1,0 +1,3 @@
+# Pasal 72
+(1) Setiap orang yang memproduksi Alat Peralatan Pertahanan dan Keamanan yang bersifat strategis tanpa mendapat izin menteri yang menyelenggarakan urusan pemerintahan di bidang pertahanan sebagaimana dimaksud dalam Pasal 67 dipidana dengan pidana penjara paling lama 5 (lima) tahun dan/atau denda paling banyak Rp10.000.000.000,00 (sepuluh miliar rupiah).
+(2) Dalam hal tindak pidana sebagaimana dimaksud pada ayat (1) dilakukan dalam keadaan perang, pelaku dipidana dengan pidana penjara paling lama 15 (lima belas) tahun dan/atau denda paling banyak Rp25.000.000.000,00 (dua puluh lima miliar rupiah).

@@ -1,0 +1,12 @@
+# Pembukaan
+Menimbang: a. bahwa tujuan Negara Kesatuan Republik Indonesia adalah melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi dan keadilan sosial, yang senantiasa diwujudkan dalam kehidupan bermasyarakat, berbangsa, dan bernegara;
+b. bahwa untuk melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia, serta untuk mempertahankan kedaulatan negara dan keutuhan wilayah Negara Kesatuan Republik Indonesia, pertahanan dan keamanan negara dilaksanakan melalui sistem pertahanan dan keamanan negara yang membutuhkan ketersediaan alat peralatan pertahanan dan keamanan serta didukung oleh kemampuan industri pertahanan dalam negeri yang mandiri untuk mencapai tujuan nasional;
+c. bahwa pengembangan industri pertahanan merupakan bagian terpadu dari perencanaan strategis pengelolaan sumber daya nasional untuk kepentingan pertahanan dan keamanan negara;
+d. bahwa ketersediaan alat peralatan pertahanan dan keamanan selama ini belum didukung oleh kemampuan industri pertahanan secara optimal sehingga menyebabkan ketergantungan terhadap produk alat peralatan pertahanan dan keamanan dari luar negeri;
+e. bahwa untuk mewujudkan ketersediaan alat peralatan pertahanan dan keamanan secara mandiri yang didukung oleh kemampuan industri pertahanan, diperlukan pengelolaan manajemen yang visioner dengan memperhatikan tata kelola pemerintahan yang baik, mengandalkan sumber daya manusia yang memiliki idealisme dan intelektualisme tinggi pada berbagai tingkatan manajemen sehingga mampu mengikuti perkembangan zaman;
+f. bahwa selama ini ketentuan peraturan perundang-undangan di bidang industri pertahanan belum sepenuhnya mendorong dan memajukan pertumbuhan industri dan keunggulan sumber daya manusia yang mampu mencapai kemandirian pemenuhan kebutuhan alat peralatan pertahanan dan keamanan;
+g. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, huruf c, huruf d, huruf e, dan huruf f perlu membentuk Undang-Undang tentang Industri Pertahanan;
+Mengingat: Pasal 20, Pasal 21, Pasal 30 ayat (5), dan Pasal 33 ayat (5) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+Dengan Persetujuan Bersama DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA
+MEMUTUSKAN:
+Menetapkan: UNDANG-UNDANG TENTANG INDUSTRI PERTAHANAN.

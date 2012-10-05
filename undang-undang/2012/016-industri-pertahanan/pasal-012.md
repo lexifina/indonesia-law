@@ -1,0 +1,2 @@
+# Pasal 12
+Industri komponen utama dan/atau penunjang sebagaimana dimaksud dalam Pasal 10 ayat (1) huruf b merupakan badan usaha milik negara dan/atau badan usaha milik swasta yang memproduksi komponen utama dan/atau mengintegrasikan komponen atau suku cadang dengan bahan baku menjadi komponen utama Alat Peralatan Pertahanan dan Keamanan dan/atau wahana (platform) sistem alat utama sistem senjata.
