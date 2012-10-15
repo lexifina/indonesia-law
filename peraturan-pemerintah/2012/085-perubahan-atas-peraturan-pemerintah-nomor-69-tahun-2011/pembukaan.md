@@ -1,0 +1,10 @@
+# Pembukaan
+Menimbang: a. bahwa penyertaan modal negara untuk pendirian ASEAN Infrastructure Fund telah ditetapkan dengan Peraturan Pemerintah Nomor 69 Tahun 2011 tentang Penyertaan Modal Negara Republik Indonesia Dalam Rangka Pendirian ASEAN Infrastructure Fund;
+b. bahwa dalam rangka penyertaan modal negara untuk pendirian ASEAN Infrastructure Fund tersebut pada huruf a, telah dilakukan perubahan alokasi sumber dana penyertaan modal negara yang semula bersumber dari dana Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2011 menjadi bersumber dari dana Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2012;
+c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b perlu menetapkan Peraturan Pemerintah tentang Perubahan atas Peraturan Pemerintah Nomor 69 Tahun 2011 tentang Penyertaan Modal Negara Republik Indonesia Dalam Rangka Pendirian ASEAN Infrastructure Fund;
+Mengingat: 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 1 Tahun 2004 tentang Perbendaharaan Negara (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 5, Tambahan Lembaran Negara Republik Indonesia Nomor 4355);
+3. Undang-Undang Nomor 22 Tahun 2011 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2012 (Lembaran Negara Republik Indonesia Tahun 2011 Nomor 113, Tambahan Lembaran Negara Republik Indonesia Nomor 5254) sebagaimana telah diubah dengan Undang-Undang Nomor 4 Tahun 2012 tentang Perubahan atas Undang-Undang Nomor 22 Tahun 2011 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2012 (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 87, Tambahan Lembaran Negara Republik Indonesia Nomor 5303);
+4. Peraturan Pemerintah Nomor 69 Tahun 2011 tentang Penyertaan Modal Negara Republik Indonesia Dalam Rangka Pendirian ASEAN Infrastructure Fund (Lembaran Negara Republik Indonesia Tahun 2011 Nomor 157);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 69 TAHUN 2011 TENTANG PENYERTAAN MODAL NEGARA REPUBLIK INDONESIA DALAM RANGKA PENDIRIAN ASEAN INFRASTRUCTURE FUND.
