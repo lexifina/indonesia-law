@@ -1,0 +1,5 @@
+# Pasal 62
+(1) Pengakuan dengan status terdaftar sebagaimana dimaksud dalam Pasal 61 ayat (2) huruf a dapat diberikan oleh Menteri setelah penyelenggara sertifikasi elektronik memenuhi persyaratan proses pendaftaran yang ditetapkan dalam Peraturan Menteri.
+(2) Pengakuan dengan status tersertifikasi sebagaimana dimaksud dalam Pasal 61 ayat (2) huruf b diberikan oleh Menteri setelah penyelenggara sertifikasi elektronik memperoleh status terdaftar dan mendapatkan sertifikat sebagai penyelenggara sertifikasi elektronik tersertifikasi dari lembaga sertifikasi penyelenggara sertifikasi elektronik yang terakreditasi.
+(3) Pengakuan dengan status berinduk sebagaimana dimaksud dalam Pasal 61 ayat (2) huruf c diberikan oleh Menteri setelah penyelenggara sertifikasi elektronik memperoleh status tersertifikasi dan mendapatkan sertifikat sebagai penyelenggara sertifikasi elektronik berinduk.
+(4) Ketentuan lebih lanjut mengenai tata cara pemberian pengakuan penyelenggara sertifikasi elektronik diatur dalam Peraturan Menteri. Pasal 63... DISTRIBUSI II
