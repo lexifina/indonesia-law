@@ -1,0 +1,7 @@
+# Pembukaan
+Menimbang: a. bahwa untuk memperkuat konsolidasi demokrasi di Indonesia melalui sejumlah pembaruan yang mengarah pada penguatan sistem dan kelembagaan Partai Politik serta transparansi dan akuntabilitas pengelolaan Partai Politik, beberapa ketentuan dalam Peraturan Pemerintah Nomor 5 Tahun 2009 tentang Bantuan Keuangan kepada Partai Politik perlu dilakukan perubahan;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan untuk melaksanakan ketentuan Pasal 34 ayat (4) Undang-Undang Nomor 2 Tahun 2011 tentang Perubahan atas Undang-Undang Nomor 2 Tahun 2008 tentang Partai Politik, perlu menetapkan Peraturan Pemerintah tentang Perubahan atas Peraturan Pemerintah Nomor 5 Tahun 2009 tentang Bantuan Keuangan kepada Partai Politik;
+Mengingat: 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 2 Tahun 2008 tentang Partai Politik (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 2, Tambahan Lembaran Negara Republik Indonesia Nomor 4801) sebagaimana telah diubah dengan Undang-Undang Nomor 2 Tahun 2011 tentang Perubahan atas Undang-Undang Nomor 2 Tahun 2008 tentang Partai Politik (Lembaran Negara Republik Indonesia Tahun 2011 Nomor 8, Tambahan Lembaran Negara Republik Indonesia Nomor 5189);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 5 TAHUN 2009 TENTANG BANTUAN KEUANGAN KEPADA PARTAI POLITIK.
