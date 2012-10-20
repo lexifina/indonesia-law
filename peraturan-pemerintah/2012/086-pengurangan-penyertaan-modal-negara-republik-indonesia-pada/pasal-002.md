@@ -1,0 +1,5 @@
+# Pasal 2
+(1) Pengurangan penyertaan modal Negara sebagaimana dimaksud dalam Pasal 1 sebesar Rp804.671.584.634,00 (delapan ratus empat miliar enam ratus tujuh puluh satu juta lima ratus delapan puluh empat ribu enam ratus tiga puluh empat rupiah), yang terdiri atas:
+a. modal disetor Perusahaan Perseroan (Persero) PT Perusahaan Pengelola Aset pada Perusahaan Perseroan (Persero) PT Waskita Karya sebesar Rp474.992.100.000,00 (empat ratus tujuh puluh empat miliar sembilan ratus sembilan puluh dua juta seratus ribu rupiah); dan
+b. akumulasi keuntungan porsi penyertaan Perusahaan Perseroan (Persero) PT Perusahaan Pengelola Aset pada Perusahaan Perseroan (Persero) PT Waskita Karya sebesar Rp329.679.484.634,00 (tiga ratus dua puluh sembilan miliar enam ratus tujuh puluh sembilan juta empat ratus delapan puluh empat ribu enam ratus tiga puluh empat rupiah).
+(2) Pengurangan penyertaan modal Negara sebagaimana dimaksud pada ayat (1) diambil dari sebagian modal Perusahaan Perseroan (Persero) PT Perusahaan Pengelola Aset yang diperuntukkan untuk restrukturisasi dan/atau revitalisasi Badan Usaha Milik Negara.
