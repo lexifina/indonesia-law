@@ -1,0 +1,12 @@
+# Pembukaan
+Menimbang: a. bahwa Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam jabatan fungsional Kepaniteraan Mahkamah Konstitusi, perlu diberikan tunjangan jabatan fungsional yang sesuai dengan beban kerja dan tanggung jawab pekerjaannya;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan dalam rangka meningkatkan kesejahteraan dan produktivitas kerja Pegawai Negeri Sipil yang bersangkutan, perlu menetapkan Peraturan Presiden tentang Tunjangan Jabatan Fungsional Kepaniteraan Mahkamah Konstitusi;
+Mengingat: 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 8 Tahun 1974 tentang Pokok-Pokok Kepegawaian (Lembaran Negara Republik Indonesia Tahun 1974 Nomor 55, Tambahan Lembaran Negara Republik Indonesia Nomor 3041) sebagaimana telah diubah dengan Undang-Undang Nomor 43 Tahun 1999 (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 169, Tambahan Lembaran Negara Republik Indonesia Nomor 3890);
+3. Undang-Undang Nomor 24 Tahun 2003 tentang Mahkamah Konstitusi (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 98, Tambahan Lembaran Negara Republik Indonesia Nomor 4316) sebagaimana telah diubah dengan Undang-Undang Nomor 8 Tahun 2011 (Lembaran Negara Republik Indonesia Tahun 2011 Nomor 70, Tambahan Lembaran Negara Republik Indonesia Nomor 5226);
+4. Peraturan Pemerintah Nomor 7 Tahun 1977 tentang Gaji Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 1977 Nomor 11, Tambahan Lembaran Negara Republik Indonesia Nomor 3098) sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Pemerintah Nomor 15 Tahun 2012 (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 32);
+5. Peraturan Pemerintah Nomor 16 Tahun 1994 tentang Jabatan Fungsional Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 1994 Nomor 22, Tambahan Lembaran Negara Republik Indonesia Nomor 3547) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 40 Tahun 2010 (Lembaran Negara Republik Indonesia Tahun 2010 Nomor 51, Tambahan Lembaran Negara Republik Indonesia Nomor 5121);
+6. Peraturan Presiden Republik Indonesia Nomor 49 Tahun 2012 tentang Kepaniteraan dan Sekretariat Jenderal Mahkamah Konstitusi (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 111);
+7. Keputusan Presiden Nomor 87 Tahun 1999 tentang Rumpun Jabatan Fungsional Pegawai Negeri Sipil;
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG TUNJANGAN JABATAN FUNGSIONAL KEPANITERAAN MAHKAMAH KONSTITUSI.
