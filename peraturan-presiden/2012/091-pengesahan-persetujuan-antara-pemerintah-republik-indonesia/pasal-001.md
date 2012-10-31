@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Hongaria mengenai Pembebasan Visa Bagi Pemegang Paspor Diplomatik dan Dinas (Agreement between the Government of the Republic of Indonesia and the Government of Hungary on the Exemption of Visa Requirements for Holders of Diplomatic and Service Passports) yang telah ditandatangani pada tanggal 24 April 2012 di Jakarta, yang naskah aslinya dalam Bahasa Indonesia, Bahasa Hongaria, dan Bahasa Inggris sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
