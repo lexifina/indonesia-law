@@ -1,0 +1,3 @@
+# Pasal 137
+(1) Setiap Orang yang memproduksi Pangan yang dihasilkan dari Rekayasa Genetik Pangan yang belum mendapatkan persetujuan Keamanan Pangan sebelum diedarkan sebagaimana dimaksud dalam Pasal 77 ayat (1) dipidana dengan pidana penjara paling lama 5 (lima) tahun atau denda paling banyak Rp10.000.000.000,00 (sepuluh miliar rupiah).
+(2) Setiap Orang yang melakukan kegiatan atau proses Produksi Pangan dengan menggunakan bahan baku, bahan tambahan Pangan, dan/atau bahan lain yang dihasilkan dari Rekayasa Genetik Pangan yang belum mendapatkan persetujuan Keamanan Pangan sebelum diedarkan sebagaimana dimaksud dalam Pasal 77 ayat (2) dipidana dengan pidana penjara paling lama 5 (lima) tahun atau denda paling banyak Rp10.000.000.000,00 (sepuluh miliar rupiah).

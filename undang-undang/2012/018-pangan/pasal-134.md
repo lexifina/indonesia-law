@@ -1,0 +1,2 @@
+# Pasal 134
+Setiap Orang yang melakukan Produksi Pangan Olahan tertentu untuk diperdagangkan, yang dengan sengaja tidak menerapkan tata cara pengolahan Pangan yang dapat menghambat proses penurunan atau kehilangan kandungan Gizi bahan baku Pangan yang digunakan sebagaimana dimaksud dalam Pasal 64 ayat (1) dipidana dengan pidana penjara paling lama 1 (satu) tahun atau denda paling banyak Rp2.000.000.000,00 (dua miliar rupiah).
