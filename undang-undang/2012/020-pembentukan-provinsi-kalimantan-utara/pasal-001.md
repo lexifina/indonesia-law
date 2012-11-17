@@ -1,0 +1,9 @@
+# Pasal 1
+Dalam Undang-Undang ini yang dimaksud dengan:
+1. Pemerintah pusat, selanjutnya disebut Pemerintah, adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan negara Republik Indonesia sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
+2. Daerah otonom, selanjutnya disebut daerah, adalah kesatuan masyarakat hukum yang mempunyai batas-batas wilayah yang berwenang mengatur dan mengurus urusan pemerintahan dan kepentingan masyarakat setempat menurut prakarsa sendiri berdasarkan aspirasi masyarakat dalam sistem Negara Kesatuan Republik Indonesia.
+3. Provinsi Kalimantan Timur adalah provinsi sebagaimana dimaksud dalam Undang-Undang Nomor 25 Tahun 1956 tentang Pembentukan Daerah-Daerah Otonom Propinsi Kalimantan Barat, Kalimantan Selatan dan Kalimantan Timur.
+4. Kabupaten Bulungan adalah kabupaten sebagaimana dimaksud dalam Undang-Undang Nomor 27 Tahun 1959 tentang Penetapan Undang-Undang Darurat Nomor 3 Tahun 1953 tentang Pembentukan Kabupaten Daerah Tingkat II di Kalimantan, yang merupakan kabupaten asal Provinsi Kalimantan Timur.
+5. Kota Tarakan adalah kota sebagaimana dimaksud dalam Undang-Undang Nomor 29 Tahun 1997 tentang Pembentukan Kotamadya Daerah Tingkat II Tarakan di Provinsi Kalimantan Timur, yang merupakan kota asal Provinsi Kalimantan Timur.
+6. Kabupaten Nunukan dan Kabupaten Malinau adalah kabupaten sebagaimana dimaksud dalam Undang-Undang Nomor 47 Tahun 1999 tentang Pembentukan Kabupaten Nunukan, Kabupaten Malinau, Kabupaten Kutai Barat, Kabupaten Kutai Timur, dan Kota Bontang di Provinsi Kalimantan Timur, yang merupakan kabupaten asal Provinsi Kalimantan Timur.
+7. Kabupaten Tana Tidung adalah kabupaten sebagaimana dimaksud dalam Undang-Undang Nomor 34 Tahun 2007 tentang Pembentukan Kabupaten Tana Tidung di Provinsi Kalimantan Timur, yang merupakan kabupaten asal Provinsi Kalimantan Timur.
