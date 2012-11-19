@@ -1,0 +1,8 @@
+# Pembukaan
+Menimbang: a. bahwa di Bali, Indonesia, pada tanggal 17 November 2011 Pemerintah Republik Indonesia telah menandatangani Agreement on the Establishment of the ASEAN Coordinating Centre for Humanitarian Assistance on Disaster Management (Persetujuan Mengenai Pemben-tukan Pusat Koordinasi ASEAN untuk Bantuan Kemanusiaan Bagi Penanggulangan Bencana) yang merupakan perwujudan komitmen dalam ASEAN Agreement on Disaster Management and Emergency Response (Persetujuan ASEAN Mengenai Penanggulangan Bencana dan Penanganan Darurat) sebagai hasil perundingan para Menteri Luar Negeri Negara-negara Anggota ASEAN;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a, perlu mengesahkan Agreement on the Establishment of the ASEAN Coordinating Centre for Humanitarian Assistance on Disaster Management (Persetujuan Mengenai Pembentukan Pusat Koordinasi ASEAN untuk Bantuan Kemanusiaan Bagi Penanggulangan Bencana) dengan Peraturan Presiden;
+Mengingat: 1. Pasal 4 ayat (1) dan Pasal 11 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 24 Tahun 2000 tentang Perjanjian Internasional (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 185, Tambahan Lembaran Negara Republik Indonesia Nomor 4012);
+3. Undang-Undang Nomor 24 Tahun 2007 tentang Penanggulangan Bencana (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 66; Tambahan Lembaran Negara Republik Indonesia Nomor 4723);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG PENGESAHAN AGREEMENT ON THE ESTABLISHMENT OF THE ASEAN COORDINATING CENTRE FOR HUMANITARIAN ASSISTANCE ON DISASTER MANAGEMENT (PERSETUJUAN MENGENAI PEM-BENTUKAN PUSAT KOORDINASI ASEAN UNTUK BANTUAN KEMANUSIAAN BAGI PENANGGU-LANGAN BENCANA).
