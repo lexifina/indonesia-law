@@ -1,0 +1,4 @@
+# Pasal 7
+Pada saat Peraturan Pemerintah ini mulai berlaku:
+a. Peraturan pelaksanaan Peraturan Pemerintah Nomor 75 Tahun 2007 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Lembaga Ilmu Pengetahuan Indonesia (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 11, Tambahan Lembaran Negara Republik Indonesia Nomor 4361) dinyatakan tetap berlaku sepanjang tidak bertentangan dengan Peraturan Pemerintah ini dan belum diatur dengan peraturan pelaksanaan yang baru berdasarkan Peraturan Pemerintah ini.
+b. Peraturan Pemerintah Nomor 75 Tahun 2007 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Lembaga Ilmu Pengetahuan Indonesia (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 11, Tambahan Lembaran Negara Republik Indonesia Nomor 4361) dicabut dan dinyatakan tidak berlaku.
