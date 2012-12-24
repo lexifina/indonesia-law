@@ -1,0 +1,2 @@
+# Pasal 39
+Setiap orang dilarang menyiarkan dan menggambarkan dalam bentuk gambar atau foto, menayangkan, menampilkan atau menampakkan orang sedang merokok, memperlihatkan batang Rokok, asap Rokok, bungkus Rokok atau yang berhubungan dengan Produk Tembakau serta segala bentuk informasi Produk Tembakau di media cetak, media penyiaran, dan media teknologi informasi yang berhubungan dengan kegiatan komersial/iklan atau membuat orang ingin merokok.
