@@ -1,0 +1,11 @@
+# Pembukaan
+Menimbang: a. bahwa jumlah Penduduk Wajib KTP saat ini telah melampaui target perekaman KTP Elektronik yang telah ditentukan pada tahun 2009 sehingga terdapat kelebihan jumlah Penduduk Wajib KTP yang belum terakomodir perekamannya;
+b. bahwa beberapa ketentuan dalam Peraturan Presiden Nomor 26 Tahun 2009 tentang Penerapan Kartu Tanda Penduduk Berbasis Nomor Induk Kependudukan Secara Nasional perlu disesuaikan dengan perkembangan yang ada;
+c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Presiden tentang Perubahan Ketiga Atas Peraturan Presiden Nomor 26 Tahun 2009 tentang Penerapan Kartu Tanda Penduduk Berbasis Nomor Induk Kependudukan Secara Nasional;
+Mengingat: 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 125, Tambahan Lembaran Negara Republik Indonesia Nomor 4437) sebagaimana telah diubah beberapa kali, terakhir dengan Undang-Undang Nomor 12 Tahun 2008 (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 59, Tambahan Lembaran Negara Republik Indonesia Nomor 4844);
+3. Undang-Undang Nomor 23 Tahun 2006 tentang Administrasi Kependudukan (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 124, Tambahan Lembaran Negara Republik Indonesia Nomor 4674);
+4. Peraturan Pemerintah Nomor 37 Tahun 2007 tentang Pelaksanaan Undang-Undang Nomor 23 Tahun 2006 tentang Administrasi Kependudukan (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 80, Tambahan Lembaran Negara Republik Indonesia Nomor 4736) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 102 Tahun 2012 (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 265, Tambahan Lembaran Negara Republik Indonesia Nomor 5373);
+5. Peraturan Presiden Nomor 26 Tahun 2009 tentang Penerapan Kartu Tanda Penduduk Berbasis Nomor Induk Kependudukan Secara Nasional sebagaimana telah diubah beberapa kali, terakhir dengan Peraturan Presiden Nomor 67 Tahun 2011;
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG PERUBAHAN KETIGA ATAS PERATURAN PRESIDEN NOMOR 26 TAHUN 2009 TENTANG PENERAPAN KARTU TANDA PENDUDUK BERBASIS NOMOR INDUK KEPENDUDUKAN SECARA NASIONAL.
