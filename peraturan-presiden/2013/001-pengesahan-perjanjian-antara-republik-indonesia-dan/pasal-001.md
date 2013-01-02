@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Perjanjian antara Republik Indonesia dan Republik Portugal tentang Pembebasan Visa Tinggal Jangka Pendek untuk Pemegang Paspor Diplomatik, Dinas dan Khusus (Agreement between the Republic of Indonesia and the Portuguese Republic on Short-Term Stay Visa Exemption for Holders of Diplomatic, Service and Special Passports) yang telah ditandatangani pada tanggal 22 Mei 2012 di Jakarta, yang naskah aslinya dalam Bahasa Indonesia, Bahasa Portugis, dan Bahasa Inggris sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
