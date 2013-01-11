@@ -1,0 +1,6 @@
+# Pasal 1
+Dalam Undang-Undang ini yang dimaksud dengan:
+1. Pemerintah pusat, selanjutnya disebut Pemerintah, adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan negara Republik Indonesia sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
+2. Daerah otonom, selanjutnya disebut daerah, adalah kesatuan masyarakat hukum yang mempunyai batas-batas wilayah yang berwenang mengatur dan mengurus urusan pemerintahan dan kepentingan masyarakat setempat menurut prakarsa sendiri berdasarkan aspirasi masyarakat dalam sistem Negara Kesatuan Republik Indonesia.
+3. Provinsi Maluku Utara adalah provinsi sebagaimana dimaksud dalam Undang-Undang Nomor 46 Tahun 1999 tentang Pembentukan Propinsi Maluku Utara, Kabupaten Buru, dan Kabupaten Maluku Tenggara Barat;
+4. Kabupaten Kepulauan Sula adalah kabupaten sebagaimana dimaksud dalam Undang-Undang Nomor 1 Tahun 2003 tentang Pembentukan Kabupaten Halmahera Utara, Kabupaten Halmahera Selatan, Kabupaten Kepulauan Sula, Kabupaten Halmahera Timur dan Kota Tidore Kepulauan di Provinsi Maluku Utara yang merupakan kabupaten asal Kabupaten Pulau Taliabu.
