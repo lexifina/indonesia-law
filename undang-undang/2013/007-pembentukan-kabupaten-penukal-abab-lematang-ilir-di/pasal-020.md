@@ -1,0 +1,2 @@
+# Pasal 20
+Sebelum Bupati Penukal Abab Lematang Ilir bersama Dewan Perwakilan Rakyat Daerah Kabupaten Penukal Abab Lematang Ilir menetapkan peraturan daerah, dan Bupati Penukal Abab Lematang Ilir menetapkan peraturan bupati sebagai pelaksanaan Undang-Undang ini, semua peraturan daerah dan Peraturan Bupati Muara Enim sepanjang tidak bertentangan dengan Undang-Undang ini tetap berlaku di Kabupaten Penukal Abab Lematang Ilir.
