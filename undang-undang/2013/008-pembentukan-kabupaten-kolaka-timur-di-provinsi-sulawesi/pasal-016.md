@@ -1,0 +1,9 @@
+# Pasal 16
+(1) Pemerintah Kabupaten Kolaka sesuai dengan kesanggupannya memberikan hibah berupa uang untuk menunjang kegiatan penyelenggaraan pemerintahan Kabupaten Kolaka Timur sebesar Rp3.000.000.000,00 (tiga miliar rupiah) setiap tahun selama 2 (dua) tahun berturut-turut serta untuk pelaksanaan pemilihan Bupati dan/atau Wakil Bupati Kolaka Timur pertama kali sebesar Rp2.000.000.000,00 (dua miliar rupiah).
+(2) Pemerintah Provinsi Sulawesi Tenggara memberikan bantuan dana untuk menunjang kegiatan penyelenggaraan pemerintahan Kabupaten Kolaka Timur sebesar Rp4.000.000.000,00 (empat miliar rupiah) setiap tahun selama 2 (dua) tahun berturut-turut serta untuk pelaksanaan pemilihan Bupati dan/atau Wakil Bupati Kolaka Timur pertama kali sebesar Rp2.000.000.000,00 (dua miliar rupiah).
+(3) Pemberian hibah sebagaimana dimaksud pada ayat (1) dan pemberian bantuan dana sebagaimana dimaksud pada ayat (2) dimulai sejak pelantikan Penjabat Bupati Kolaka Timur.
+(4) Apabila Kabupaten Kolaka tidak memenuhi kesanggupannya memberikan hibah sesuai ketentuan sebagaimana dimaksud pada ayat (1), Pemerintah mengurangi penerimaan dana perimbangan dari Kabupaten Kolaka untuk diberikan kepada Pemerintah Kabupaten Kolaka Timur.
+(5) Apabila Provinsi Sulawesi Tenggara tidak memenuhi kesanggupannya memberikan bantuan dana sesuai ketentuan sebagaimana dimaksud pada ayat (2), Pemerintah mengurangi penerimaan dana perimbangan dari Provinsi Sulawesi Tenggara untuk diberikan kepada Pemerintah Kabupaten Kolaka Timur.
+(6) Penjabat...
+(6) Penjabat Bupati Kolaka Timur menyampaikan laporan pertanggungjawaban realisasi penggunaan hibah sebagaimana dimaksud pada ayat (1) kepada Bupati Kolaka.
+(7) Penjabat Bupati Kolaka Timur menyampaikan laporan pertanggungjawaban realisasi penggunaan dana hibah dan dana bantuan sebagaimana dimaksud pada ayat (1) dan ayat (2) kepada Gubernur Sulawesi Tenggara.
