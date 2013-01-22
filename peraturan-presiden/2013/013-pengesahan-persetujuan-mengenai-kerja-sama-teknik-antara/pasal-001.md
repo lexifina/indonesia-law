@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Persetujuan Mengenai Kerja Sama Teknik antara Pemerintah Republik Indonesia dan Pemerintah Republik Argentina (Agreement on Technical Cooperation between the Government of the Republic of Indonesia and the Government of the Argentine Republic) yang telah ditandatangani pada tanggal 24 Agustus 2011 di Buenos Aires yang naskah aslinya dalam Bahasa Indonesia, Bahasa Spanyol, dan Bahasa Inggris sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
