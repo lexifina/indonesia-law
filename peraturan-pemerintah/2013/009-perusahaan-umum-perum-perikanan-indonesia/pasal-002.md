@@ -1,0 +1,2 @@
+# Pasal 2
+Perusahaan yang didirikan dengan Peraturan Pemerintah Nomor 2 Tahun 1990 tentang Perusahaan Umum (Perum) Prasarana Perikanan Samudera, dan diatur kembali dengan Peraturan Pemerintah Nomor 23 Tahun 2000 tentang Perusahaan Umum (Perum) Prasarana Perikanan Samudera, dilanjutkan berdirinya dan diubah namanya menjadi Perusahaan Umum (Perum) Perikanan Indonesia, berdasarkan Peraturan Pemerintah ini.
