@@ -1,0 +1,2 @@
+# Pasal 1
+Negara Republik Indonesia melakukan penambahan penyertaan modal ke dalam modal saham Perusahaan Perseroan (Persero) PT Perkebunan Nusantara IX yang didirikan berdasarkan Peraturan Pemerintah Nomor 14 Tahun 1996 tentang Peleburan Perusahaan Perseroan (Persero) PT Perkebunan XV-XVI dan Perusahaan Perseroan (Persero) PT Perkebunan XVIII menjadi Perusahaan Perseroan (Persero) PT Perkebunan Nusantara IX.
