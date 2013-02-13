@@ -1,0 +1,2 @@
+# Pasal 1
+Negara Republik Indonesia melakukan penambahan penyertaan modal ke dalam modal saham Perusahaan Perseroan (Persero) PT Perkebunan Nusantara II yang didirikan berdasarkan Peraturan Pemerintah Nomor 7 Tahun 1996 tentang Peleburan Perusahaan Perseroan (Persero) PT Perkebunan II dan Perusahaan Perseroan (Persero) PT Perkebunan IX menjadi Perusahaan Perseroan (Persero) PT Perkebunan Nusantara II.
