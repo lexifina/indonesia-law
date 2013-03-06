@@ -1,0 +1,2 @@
+# Pasal 3
+Besarnya tunjangan Penyuluh Pertanian, Pengendali Organisme Pengganggu Tumbuhan, Pengawas Benih Tanaman, Pengawas Bibit Ternak, Medik Veteriner, Paramedik Veteriner, dan Pengawas Mutu Pakan sebagaimana dimaksud dalam Pasal 2 adalah sebagaimana tercantum dalam Lampiran I, Lampiran II, Lampiran III, Lampiran IV, Lampiran V, Lampiran VI, dan Lampiran VII yang merupakan bagian tidak terpisahkan dari Peraturan Presiden ini.

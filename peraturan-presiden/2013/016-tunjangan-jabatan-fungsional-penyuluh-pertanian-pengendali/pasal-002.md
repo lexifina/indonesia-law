@@ -1,0 +1,2 @@
+# Pasal 2
+Kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Penyuluh Pertanian, Pengendali Organisme Pengganggu Tumbuhan, Pengawas Benih Tanaman, Pengawas Bibit Ternak, Medik Veteriner, Paramedik Veteriner, dan Pengawas Mutu Pakan, diberikan tunjangan Penyuluh Pertanian, Pengendali Organisme Pengganggu Tumbuhan, Pengawas Benih Tanaman, Pengawas Bibit Ternak, Medik Veteriner, Paramedik Veteriner, dan Pengawas Mutu Pakan setiap bulan.
