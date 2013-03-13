@@ -1,0 +1,2 @@
+# Pasal 4
+Setiap Orang yang dengan sengaja menyediakan, mengumpulkan, memberikan, atau meminjamkan Dana, baik langsung maupun tidak langsung, dengan maksud digunakan seluruhnya atau sebagian untuk melakukan Tindak Pidana Terorisme, organisasi teroris, atau teroris dipidana karena melakukan tindak pidana pendanaan terorisme dengan pidana penjara paling lama 15 (lima belas) tahun dan pidana denda paling banyak Rp1.000.000.000,00 (satu miliar rupiah).

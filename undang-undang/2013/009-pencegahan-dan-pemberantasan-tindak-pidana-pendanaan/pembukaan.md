@@ -1,0 +1,12 @@
+# Pembukaan
+Menimbang: a. bahwa berdasarkan Pembukaan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, negara Indonesia bertujuan melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia dan untuk memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial, perlu dilakukan tindakan tegas terhadap segala bentuk ancaman yang mengganggu rasa aman warga negara dan mengganggu kedaulatan negara, termasuk ancaman tindak pidana terorisme dan aktivitas yang mendukung terjadinya aksi terorisme;
+b. bahwa unsur pendanaan merupakan salah satu faktor utama dalam setiap aksi terorisme sehingga upaya penanggulangan tindak pidana terorisme harus diikuti dengan upaya pencegahan dan pemberantasan terhadap pendanaan terorisme;
+c. bahwa Indonesia yang telah meratifikasi International Convention for the Suppression of the Financing of Terrorism, 1999 (Konvensi Internasional Pemberantasan Pendanaan Terorisme, 1999) berkewajiban membuat atau menyelaraskan peraturan perundang-undangan terkait dengan pendanaan terorisme sesuai dengan ketentuan yang diatur di dalam konvensi tersebut;
+d. bahwa ketentuan peraturan perundang-undangan yang berkaitan dengan pendanaan terorisme belum mengatur pencegahan dan pemberantasan tindak pidana pendanaan terorisme secara memadai dan komprehensif;
+e. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, huruf c, dan huruf d, perlu membentuk Undang-Undang tentang Pencegahan dan Pemberantasan Tindak Pidana Pendanaan Terorisme;
+Mengingat: 1. Pasal 5 ayat (1), Pasal 20, dan Pasal 28J Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 15 Tahun 2003 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2002 tentang Pemberantasan Tindak Pidana Terorisme, Menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 45, Tambahan Lembaran Negara Republik Indonesia Nomor 4284);
+3. Undang-Undang Nomor 6 Tahun 2006 tentang Pengesahan International Convention for the Suppression of the Financing of Terrorism, 1999 (Konvensi Internasional Pemberantasan Pendanaan Terorisme, 1999) (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 29, Tambahan Lembaran Negara Republik Indonesia Nomor 4617);
+Dengan Persetujuan Bersama DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA
+MEMUTUSKAN:
+Menetapkan: UNDANG-UNDANG TENTANG PENCEGAHAN DAN PEMBERANTASAN TINDAK PIDANA PENDANAAN TERORISME.
