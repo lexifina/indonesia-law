@@ -1,0 +1,2 @@
+# Pasal 146
+Nakhoda, awak kapal, atau tenaga ahli asing di atas kapal laut, alat apung, atau instalasi yang beroperasi di wilayah perairan dan wilayah yurisdiksi Indonesia sesuai dengan ketentuan peraturan perundang-undangan yang telah mendapatkan persetujuan penerbitan Izin Tinggal terbatas sebagaimana dimaksud dalam Pasal 145 ayat (7) harus melapor kepada Kepala Kantor Imigrasi yang membawahi wilayah kerja yang bersangkutan untuk mendapatkan teraan Izin Tinggal terbatas.
