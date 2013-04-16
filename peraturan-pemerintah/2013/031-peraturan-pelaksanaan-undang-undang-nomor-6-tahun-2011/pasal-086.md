@@ -1,0 +1,3 @@
+# Pasal 86
+(1) Orang Asing dari negara tertentu dengan perjanjian bilateral, regional, dan multilateral yang bersifat timbal balik dapat dibebaskan dari kewajiban memiliki Visa dinas untuk melakukan kunjungan singkat ke Wilayah Indonesia.
+(2) Orang Asing yang akan ditempatkan pada perwakilan diplomatik, konsuler, organisasi internasional, atau yang akan bertugas di Wilayah Indonesia dalam kerangka kerja sama teknik antara Pemerintah Republik Indonesia dengan pemerintah negara lain dan/atau organisasi internasional berdasarkan suatu perjanjian internasional, termasuk anggota keluarga yang mendampinginya yang memenuhi ketentuan sebagaimana dimaksud dalam Pasal 82 ayat (3), harus memiliki Visa dinas sebelum masuk ke Wilayah Indonesia.
