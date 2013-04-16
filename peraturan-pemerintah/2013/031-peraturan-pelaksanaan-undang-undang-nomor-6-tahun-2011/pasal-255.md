@@ -1,0 +1,2 @@
+# Pasal 255
+Penyusunan Peraturan Menteri atau Peraturan Menteri Luar Negeri sebagaimana dimaksud dalam Pasal 22, Pasal 39 ayat (3), Pasal 44 ayat (3), Pasal 69, Pasal 70, Pasal 88, Pasal 96, Pasal 97 ayat (2), Pasal 108, Pasal 115 ayat (2), Pasal 124, Pasal 132, Pasal 147, Pasal 156 ayat (2), Pasal 164, Pasal 169, Pasal 171, Pasal 193, dan Pasal 201 berkoordinasi dengan kementerian/lembaga terkait.
