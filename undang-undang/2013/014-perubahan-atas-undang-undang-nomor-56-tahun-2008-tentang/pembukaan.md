@@ -1,0 +1,16 @@
+# Pembukaan
+Menimbang: a. bahwa untuk melaksanakan Putusan Mahkamah Konstitusi Nomor 127/PUU-VII/2009 tanggal 25 Januari 2010 perlu dilakukan perubahan terhadap Undang-Undang Nomor 56 Tahun 2008 tentang Pembentukan Kabupaten Tambrauw di Provinsi Papua Barat;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu membentuk Undang-Undang tentang Perubahan atas Undang-Undang Nomor 56 Tahun 2008 tentang Pembentukan Kabupaten Tambrauw di Provinsi Papua Barat;
+Mengingat: 1. Pasal 5 ayat (1), Pasal 18, Pasal 18A, Pasal 18B, Pasal 20, dan Pasal 22D Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 12 Tahun 1969 tentang Pembentukan Propinsi Otonom Irian Barat dan Kabupaten-Kabupaten Otonom di Propinsi Irian Barat (Lembaran Negara Republik Indonesia Tahun 1969 Nomor 47, Tambahan Lembaran Negara Republik Indonesia Nomor 2907);
+3. Undang-Undang Nomor 21 Tahun 2001 tentang Otonomi Khusus Bagi Provinsi Papua (Lembaran Negara Republik Indonesia Tahun 2001 Nomor 135, Tambahan Lembaran Negara Republik Indonesia Nomor 4151);
+4. Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 125, Tambahan Lembaran Negara Republik Indonesia Nomor 4437) sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 12 Tahun 2008 tentang Perubahan Kedua atas Undang-Undang Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 59, Tambahan Lembaran Negara Republik Indonesia Nomor 4844);
+5. Undang-Undang Nomor 33 Tahun 2004 tentang Perimbangan Keuangan antara Pemerintah Pusat dan Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 126, Tambahan Lembaran Negara Republik Indonesia Nomor 4438);
+6. Undang-Undang Nomor 35 Tahun 2008 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2008 tentang Perubahan atas Undang-Undang Nomor 21 Tahun 2001 tentang Otonomi Khusus Bagi Provinsi Papua menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 112, Tambahan Lembaran Negara Republik Indonesia Nomor 4884);
+7. Undang-Undang Nomor 56 Tahun 2008 tentang Pembentukan Kabupaten Tambrauw di Provinsi Papua Barat (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 193, Tambahan Lembaran Negara Republik Indonesia Nomor 4940);
+8. Undang-Undang Nomor 27 Tahun 2009 tentang Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Rakyat Daerah (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 123, Tambahan Lembaran Negara Republik Indonesia Nomor 5043);
+9. Undang-Undang Nomor 15 Tahun 2011 tentang Penyelenggara Pemilihan Umum (Lembaran Negara Republik Indonesia Tahun 2011 Nomor 101, Tambahan Lembaran Negara Republik Indonesia Nomor 5246);
+10. Undang-Undang Nomor 8 Tahun 2012 tentang Pemilihan Umum Anggota Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Rakyat Daerah (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 117, Tambahan Lembaran Negara Republik Indonesia Nomor 5316);
+Dengan Persetujuan Bersama DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA
+MEMUTUSKAN:
+Menetapkan: UNDANG-UNDANG TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 56 TAHUN 2008 TENTANG PEMBENTUKAN KABUPATEN TAMBRAUW DI PROVINSI PAPUA BARAT.
