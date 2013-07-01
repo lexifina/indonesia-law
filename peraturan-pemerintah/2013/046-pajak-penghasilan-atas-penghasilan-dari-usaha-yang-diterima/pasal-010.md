@@ -1,0 +1,5 @@
+# Pasal 10
+Hal khusus terkait peredaran bruto sebagai dasar untuk dapat dikenai Pajak Penghasilan yang bersifat final sebagaimana diatur dalam Peraturan Pemerintah ini, diatur sebagai berikut:
+1. didasarkan pada jumlah peredaran bruto Tahun Pajak terakhir sebelum Tahun Pajak berlakunya Peraturan Pemerintah ini yang disetahunkan, dalam hal Tahun Pajak terakhir sebelum Tahun Pajak berlakunya Peraturan Pemerintah ini meliputi kurang dari jangka waktu 12 (dua belas) bulan;
+2. didasarkan pada jumlah peredaran bruto dari bulan saat Wajib Pajak terdaftar sampai dengan bulan sebelum berlakunya Peraturan Pemerintah ini yang disetahunkan, dalam hal Wajib Pajak terdaftar pada Tahun Pajak yang sama dengan Tahun Pajak saat berlakunya Peraturan Pemerintah ini di bulan sebelum Peraturan Permerintah ini berlaku;
+3. didasarkan pada jumlah peredaran bruto pada bulan pertama diperolehnya penghasilan dari usaha yang disetahunkan, dalam hal Wajib Pajak yang baru terdaftar sebagai Wajib Pajak sejak berlakunya Peraturan Pemerintah ini.
