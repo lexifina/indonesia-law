@@ -1,0 +1,2 @@
+# Pasal 43
+Pada saat Peraturan Presiden ini mulai berlaku, seluruh jabatan yang ada beserta pejabat yang memangku jabatan di lingkungan BATAN, sebagaimana dimaksud dalam Keputusan Presiden Nomor 110 Tahun 2001 tentang Unit Organisasi dan Tugas Eselon I Lembaga Pemerintah Non Departemen sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Presiden Nomor 4 Tahun 2013, tetap berlaku dan pejabatnya tetap melaksanakan tugas dan fungsinya sampai dengan diatur kembali berdasarkan Peraturan Presiden ini.
