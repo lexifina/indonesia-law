@@ -1,0 +1,3 @@
+# Pasal 81
+(1) Setiap orang yang merupakan anggota atau pengurus Ormas, atau anggota atau pengurus ormas yang didirikan oleh warga negara asing, baik sendiri-sendiri maupun bersama-sama melakukan tindak pidana, dipidana sesuai dengan ketentuan peraturan perundang-undangan.
+(2) Setiap orang yang merupakan anggota atau pengurus Ormas, atau anggota atau pengurus ormas yang didirikan oleh warga negara asing, baik sendiri-sendiri maupun bersama-sama melakukan tindakan yang menimbulkan kerugian bagi pihak lain, pihak yang dirugikan berhak mengajukan gugatan perdata sesuai dengan ketentuan peraturan perundang-undangan.
