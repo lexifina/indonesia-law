@@ -1,0 +1,2 @@
+# Pasal 97
+Setiap orang yang menghilangkan atau mengubah letak dan mengambil bagian benda jatuh Antariksa yang jatuh di wilayah kedaulatan dan wilayah yurisdiksi Negara Kesatuan Republik Indonesia sebagaimana dimaksud dalam Pasal 58 ayat (3) dan Pasal 63 ayat (1), yang sudah diberi tanda batas larangan masuk dalam area benda jatuh tersebut, dipidana dengan pidana penjara paling lama 6 (enam) bulan atau denda paling banyak Rp500.000.000,00 (lima ratus juta rupiah).
