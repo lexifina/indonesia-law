@@ -1,0 +1,19 @@
+# Peraturan Presiden Nomor 53 Tahun 2013 tentang Perubahan Sekolah Tinggi Agama Islam Negeri Pontianak menjadi Institut Agama Islam Negeri Pontianak
+
+Perpres 53/2013 · in force 2013-08-06 (in force on promulgation, the day printed in its closing) · signed 2013-07-30 · promulgated 2013-08-06
+
+Source: JDIH Sekretariat Negara, <https://jdih.setneg.go.id/detailperaturan?jenis=PERPRES&nomor=53&tahun=2013> (PDF: <https://jdih.setneg.go.id/api/hukumproduk/pdf?l=uploads&f=Perpres_53_2013.pdf&fl=P16040>). Status in that database on retrieval: berlaku.
+
+The text as enacted, from the PDF's own text layer. The elucidation (Penjelasan) and annexes (Lampiran) are not included; chapter and part headings are not kept as files.
+
+| Provision | File |
+| --- | --- |
+| Pembukaan | [pembukaan.md](pembukaan.md) |
+| Pasal 1 | [pasal-001.md](pasal-001.md) |
+| Pasal 2 | [pasal-002.md](pasal-002.md) |
+| Pasal 3 | [pasal-003.md](pasal-003.md) |
+| Pasal 4 | [pasal-004.md](pasal-004.md) |
+| Pasal 5 | [pasal-005.md](pasal-005.md) |
+| Pasal 6 | [pasal-006.md](pasal-006.md) |
+| Pasal 7 | [pasal-007.md](pasal-007.md) |
+| Penutup | [penutup.md](penutup.md) |
