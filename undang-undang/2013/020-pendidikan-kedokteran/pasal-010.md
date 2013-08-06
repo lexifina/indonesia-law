@@ -1,0 +1,2 @@
+# Pasal 10
+Dalam hal adanya peningkatan kebutuhan pelayanan kesehatan, Menteri setelah berkoordinasi dengan menteri yang menyelenggarakan urusan pemerintahan di bidang kesehatan dapat menugaskan Fakultas Kedokteran dan Fakultas Kedokteran Gigi untuk meningkatkan kuota penerimaan Mahasiswa program dokter layanan primer, dokter spesialis-subspesialis, dan/atau dokter gigi spesialis-subspesialis sepanjang memenuhi daya tampung dan daya dukung sesuai dengan ketentuan Peraturan Perundang-undangan.
