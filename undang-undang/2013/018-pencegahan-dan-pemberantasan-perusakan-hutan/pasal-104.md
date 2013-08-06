@@ -1,0 +1,2 @@
+# Pasal 104
+Setiap pejabat yang dengan sengaja melakukan pembiaran terjadinya perbuatan pembalakan liar sebagaimana dimaksud dalam Pasal 12 sampai dengan Pasal 17 dan Pasal 19, tetapi tidak menjalankan tindakan sebagaimana dimaksud dalam Pasal 27 dipidana dengan pidana penjara paling singkat 6 (enam) bulan dan paling lama 15 (lima belas) tahun serta pidana denda paling sedikit Rp1.000.000.000,00 (satu miliar rupiah) dan paling banyak Rp7.500.000.000,00 (tujuh miliar lima ratus juta rupiah).
