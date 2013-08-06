@@ -1,0 +1,2 @@
+# Pasal 113
+Pada saat Undang-Undang ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksana dari Undang-Undang Nomor 41 Tahun 1999 tentang Kehutanan (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 167, Tambahan Lembaran Negara Nomor 3888) yang mengatur tindak pidana perusakan hutan dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan Undang-Undang ini.

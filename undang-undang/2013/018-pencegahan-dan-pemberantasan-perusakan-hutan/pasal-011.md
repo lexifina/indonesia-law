@@ -1,0 +1,6 @@
+# Pasal 11
+(1) Perbuatan perusakan hutan sebagaimana dimaksud dalam Undang-Undang ini meliputi kegiatan pembalakan liar dan/atau penggunaan kawasan hutan secara tidak sah yang dilakukan secara terorganisasi.
+(2) Perbuatan perusakan hutan secara terorganisasi merupakan kegiatan yang dilakukan oleh suatu kelompok yang terstruktur, yang terdiri atas 2 (dua) orang atau lebih, dan yang bertindak secara bersama-sama pada waktu tertentu dengan tujuan melakukan perusakan hutan.
+(3) Kelompok terstruktur sebagaimana dimaksud pada ayat (2) tidak termasuk kelompok masyarakat yang bertempat tinggal di dalam dan/atau di sekitar kawasan hutan yang melakukan perladangan tradisional dan/atau melakukan penebangan kayu di luar kawasan hutan konservasi dan hutan lindung untuk keperluan sendiri dan tidak untuk tujuan komersial.
+(4) Masyarakat yang bertempat tinggal di dalam dan/atau di sekitar kawasan hutan yang melakukan penebangan kayu di luar kawasan hutan konservasi dan hutan lindung untuk keperluan sendiri dan tidak untuk tujuan komersial harus mendapat izin dari pejabat yang berwenang sesuai dengan ketentuan peraturan perundang-undangan.
+(5) Ketentuan mengenai penebangan kayu di luar kawasan hutan konservasi dan hutan lindung untuk keperluan sendiri dan tidak untuk tujuan komersial diatur lebih lanjut dengan Peraturan Pemerintah.
