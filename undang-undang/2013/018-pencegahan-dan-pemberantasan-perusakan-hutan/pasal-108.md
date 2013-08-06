@@ -1,0 +1,2 @@
+# Pasal 108
+Selain penjatuhan sanksi pidana sebagaimana dimaksud dalam Pasal 82, Pasal 84, Pasal 94, Pasal 96, Pasal 97 huruf a, Pasal 97 huruf b, Pasal 104, Pasal 105, atau Pasal 106 dikenakan juga uang pengganti, dan apabila tidak terpenuhi, terdakwa dikenai hukuman penjara yang lamanya tidak melebihi ancaman maksimum dari pidana pokok sesuai dengan ketentuan dalam Undang-undang ini dan lama pidana sudah ditentukan dalam putusan pengadilan.

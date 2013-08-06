@@ -1,0 +1,4 @@
+# Pasal 112
+Pada saat Undang-Undang ini mulai berlaku:
+a. ketentuan Pasal 50 ayat (1) dan ayat (3) huruf a, huruf f, huruf g, huruf h, huruf j, serta huruf k; dan
+b. ketentuan Pasal 78 ayat (1) mengenai ketentuan pidana terhadap Pasal 50 ayat (1) serta ayat (2) mengenai ketentuan pidana terhadap Pasal 50 ayat (3) huruf a dan huruf b, ayat (6), ayat (7), ayat (9), dan ayat (10) dalam Undang-Undang Nomor 41 Tahun 1999 tentang Kehutanan (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 167, Tambahan Lembaran Negara Republik Indonesia Nomor 3888) sebagaimana telah diubah dengan Undang-Undang Nomor 19 Tahun 2004 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2004 tentang Perubahan atas Undang-Undang Nomor 41 Tahun 1999 tentang Kehutanan menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 86, Tambahan Lembaran Negara Republik Indonesia Nomor 4412) dicabut dan dinyatakan tidak berlaku.
