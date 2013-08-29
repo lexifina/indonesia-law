@@ -1,0 +1,3 @@
+# Pasal 9
+(1) Dalam rangka pelaksanaan Pengembangan Anak Usia Dini Holistik-Integratif dibentuk Gugus Tugas Pengembangan Anak Usia Dini Holistik-Integratif, yang selanjutnya dalam Peraturan Presiden ini disebut Gugus Tugas.
+(2) Gugus Tugas berkedudukan di bawah dan bertanggung jawab kepada Presiden. Pasal 10 …
