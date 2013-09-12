@@ -1,0 +1,2 @@
+# Pasal 51
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua Peraturan Perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Pemerintah Nomor 27 Tahun 2002 tentang Pengelolaan Limbah Radioaktif (Lembaran Negara Republik Indonesia Tahun 2002 Nomor 52, Tambahan Lembaran Negara Republik Indonesia Nomor 4202), dinyatakan masih berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini.
