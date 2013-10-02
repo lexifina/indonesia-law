@@ -1,0 +1,2 @@
+# Pasal 55
+Pada saat Peraturan Presiden ini mulai berlaku, seluruh jabatan yang ada beserta pejabat yang memangku jabatan di lingkungan BPN RI, Kantor Wilayah Badan Pertanahan Nasional, dan Kantor Pertanahan sebagaimana dimaksud dalam Peraturan Presiden Nomor 10 Tahun 2006 tentang Badan Pertanahan Nasional sebagaimana telah diubah dengan Peraturan Presiden Nomor 85 Tahun 2012 tetap berlaku beserta pejabatnya tetap melaksanakan tugas dan fungsinya sampai dengan dibentuknya jabatan baru dan diangkat pejabat baru berdasarkan Peraturan Presiden ini.
