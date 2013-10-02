@@ -1,0 +1,2 @@
+# Pasal 56
+Pada saat Peraturan Presiden ini mulai berlaku, semua ketentuan peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 10 Tahun 2006 tentang Badan Pertanahan Nasional sebagaimana telah diubah dengan Peraturan Presiden Nomor 85 Tahun 2012, dinyatakan masih tetap berlaku sepanjang belum diubah dan/atau diganti dengan peraturan perundang-undangan yang baru berdasarkan Peraturan Presiden ini.
