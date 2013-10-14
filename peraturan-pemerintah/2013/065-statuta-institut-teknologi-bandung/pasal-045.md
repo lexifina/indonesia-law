@@ -1,0 +1,2 @@
+# Pasal 45
+Sistem pengendalian dan pengawasan internal ITB merupakan proses yang integral pada tindakan dan kegiatan yang dilakukan secara terus menerus oleh pimpinan dan seluruh pegawai ITB untuk memberikan keyakinan memadai atas tercapainya tujuan organisasi melalui kegiatan yang efektif dan efisien, keandalan pelaporan keuangan, pengamanan aset negara, dan ketaatan terhadap ketentuan peraturan perundang-undangan.
