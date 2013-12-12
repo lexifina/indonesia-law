@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Agreement On The Establishment Of The Centre For Indonesia-Malaysia-Thailand Growth Triangle Sub Regional Cooperation (Persetujuan Pembentukan Pusat Kerja Sama Subregional Segitiga Pertumbuhan Indonesia-Malaysia-Thailand) yang telah ditandatangani pada tanggal 25 April 2013 di Bandar Seri Begawan, Brunei Darussalam, yang naskah aslinya dalam Bahasa Inggris dan terjemahannya dalam Bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
