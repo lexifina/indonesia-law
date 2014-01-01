@@ -1,0 +1,2 @@
+# Pasal 26
+Selain harus memenuhi ketentuan sebagaimana dimaksud dalam Pasal 23 ayat (2), BPJS Kesehatan dalam melakukan investasi aset BPJS Kesehatan dilarang menempatkan dana pada perusahaan yang sahamnya dimiliki anggota direksi, anggota dewan pengawas, pegawai BPJS Kesehatan, pegawai lembaga pengawas BPJS, anggota DJSN, atau pihak yang mempunyai hubungan keluarga karena perkawinan dan keturunan sampai derajat ketiga dengan anggota direksi, anggota dewan pengawas, anggota DJSN, pegawai BPJS, dan pegawai lembaga pengawas BPJS.
