@@ -1,0 +1,11 @@
+# Pembukaan
+Menimbang: a. bahwa ketentuan mengenai kewajiban pemerintah sebagai pemberi kerja bagi pegawai negeri sipil dan penerima pensiun untuk membayar dan menyetor iuran program jaminan kesehatan yang menjadi tanggung jawabnya, telah diatur dalam Undang-Undang Nomor 24 Tahun 2011 tentang Badan Peneyelenggara Jaminan Sosial dan peraturan pelaksananya;
+b. bahwa dalam rangka mensinkronisasi pengaturan mengenai penyelenggaraan jaminan kesehatan bagi pegawai negeri sipil dan penerima pensiun sesuai dengan Undang-Undang Nomor 24 Tahun 2011 tentang Badan Peneyelenggara Jaminan Sosial, perlu mencabut Peraturan Pemerintah Nomor 28 Tahun 2003 tentang Subsidi dan Iuran Pemerintah dalam Penyelenggaraan Asuransi Kesehatan Bagi Pegawai Negeri Sipil dan Penerima Pensiun;
+c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Pemerintah tentang Pencabutan Peraturan Pemerintah Nomor 28 Tahun 2003 tentang Subsidi dan Iuran Pemerintah dalam Penyelenggaraan Asuransi Kesehatan Bagi Pegawai Negeri Sipil dan Penerima Pensiun;
+Mengingat: 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 8 Tahun 1974 tentang Pokok-Pokok Kepegawaian (Lembaran Negara Republik Indonesia Tahun 1974 Nomor 55, Tambahan Lembaran Negara Republik Indonesia Nomor 3041) sebagaimana telah diubah dengan Undang-Undang Nomor 43 Tahun 1999 (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 169, Tambahan Lembaran Negara Republik Indonesia Nomor 3890);
+3. Undang-Undang Nomor 40 Tahun 2004 tentang Sistem Jaminan Sosial Nasional (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 150, Tambahan Lembaran Negara Republik Indonesia Nomor 4456);
+4. Undang-Undang Nomor 36 Tahun 2009 tentang Kesehatan (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 144, Tambahan Lembaran Negara Republik Indonesia Nomor 5063);
+5. Undang-Undang Nomor 24 Tahun 2011 tentang Badan Penyelenggara Jaminan Sosial (Lembaran Negara Republik Indonesia Tahun 2011 Nomor 116, Tambahan Lembaran Negara Republik Indonesia Nomor 5256);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PENCABUTAN PERATURAN PEMERINTAH NOMOR 28 TAHUN 2003 TENTANG SUBSIDI DAN IURAN PEMERINTAH DALAM PENYELENGGARAAN ASURANSI KESEHATAN BAGI PEGAWAI NEGERI SIPIL DAN PENERIMA PENSIUN.
