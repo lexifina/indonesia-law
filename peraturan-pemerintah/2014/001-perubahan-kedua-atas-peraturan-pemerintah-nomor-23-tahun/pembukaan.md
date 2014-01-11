@@ -1,0 +1,8 @@
+# Pembukaan
+Menimbang: a. bahwa dalam rangka meningkatkan manfaat mineral bagi rakyat dan untuk kepentingan pembangunan daerah, maka perlu peningkatan nilai tambah mineral melalui kegiatan pengolahan dan pemurnian sumber daya mineral di dalam negeri sebagaimana dimaksud dalam Pasal 103 dan Pasal 170 Undang-Undang Nomor 4 Tahun 2009 tentang Pertambangan Mineral dan Batubara;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Pemerintah tentang Perubahan Kedua Atas Peraturan Pemerintah Nomor 23 Tahun 2010 tentang Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara;
+Mengingat: 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 4 Tahun 2009 tentang Pertambangan Mineral dan Batubara (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 4, Tambahan Lembaran Negara Republik Indonesia Nomor 4959);
+3. Peraturan Pemerintah Nomor 23 Tahun 2010 tentang Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara (Lembaran Negara Republik Indonesia Tahun 2010 Nomor 29, Tambahan Lembaran Negara Republik Indonesia Nomor 5111) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 24 Tahun 2012 tentang Perubahan Atas Peraturan Pemerintah Nomor 23 Tahun 2010 tentang Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 45, Tambahan Lembaran Negara Republik Indonesia Nomor 5282);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PERUBAHAN KEDUA ATAS PERATURAN PEMERINTAH NOMOR 23 TAHUN 2010 TENTANG PELAKSANAAN KEGIATAN USAHA PERTAMBANGAN MINERAL DAN BATUBARA.
