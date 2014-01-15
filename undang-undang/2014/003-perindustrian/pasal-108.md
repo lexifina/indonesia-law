@@ -1,0 +1,2 @@
+# Pasal 108
+Ketentuan lebih lanjut mengenai pemberian izin usaha Industri sebagaimana dimaksud dalam Pasal 101, izin perluasan sebagaimana dimaksud dalam Pasal 104, izin usaha Kawasan Industri sebagaimana dimaksud dalam Pasal 105 dan kewajiban berlokasi di Kawasan Industri sebagaimana dimaksud dalam Pasal 106 serta tata cara pengenaan sanksi administratif dan besaran denda administratif sebagaimana dimaksud dalam Pasal 107 diatur dalam Peraturan Pemerintah.

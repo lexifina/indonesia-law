@@ -1,0 +1,14 @@
+# Pasal 119
+(1) Selain penyidik pejabat Polisi Negara Republik Indonesia, pejabat pegawai negeri sipil tertentu di lingkungan instansi pemerintah yang lingkup tugas dan tanggung jawabnya di bidang Perindustrian diberi wewenang khusus sebagai Penyidik Pegawai Negeri Sipil sebagaimana dimaksud dalam Undang-Undang Hukum Acara Pidana untuk melakukan penyidikan sesuai dengan Undang-Undang ini.
+(2) Penyidik Pegawai Negeri Sipil sebagaimana dimaksud pada ayat (1), berwenang:
+a. menerima laporan dari Setiap Orang tentang adanya dugaan tindak pidana mengenai SNI, spesifikasi teknis, dan/atau pedoman tata cara yang diberlakukan secara wajib di bidang Industri;
+b. melakukan pemeriksaan atas kebenaran laporan atau keterangan yang berkenaan dengan tindak pidana mengenai SNI, spesifikasi teknis, dan/atau pedoman tata cara yang diberlakukan secara wajib di bidang Industri;
+c. memanggil orang untuk didengar dan diperiksa sebagai saksi dalam perkara tindak pidana mengenai SNI, spesifikasi teknis, dan/atau pedoman tata cara yang diberlakukan secara wajib di bidang Industri;
+d. memanggil dan melakukan pemeriksaan terhadap Setiap Orang yang diduga melakukan tindak pidana mengenai SNI, spesifikasi teknis, dan/atau pedoman tata cara yang diberlakukan secara wajib di bidang Industri;
+e. meminta keterangan dan barang bukti dari Setiap Orang sehubungan dengan peristiwa tindak pidana mengenai SNI, spesifikasi teknis, dan/atau pedoman tata cara yang diberlakukan secara wajib di bidang Industri;
+f. melakukan pemeriksaan dan penggeledahan di tempat tertentu yang diduga menjadi tempat penyimpanan atau tempat diperoleh barang bukti dan menyita benda yang dapat digunakan sebagai barang bukti dan/atau alat bukti dalam tindak pidana mengenai SNI, spesifikasi teknis, dan/atau pedoman tata cara yang diberlakukan secara wajib di bidang Industri;
+g. meminta bantuan tenaga ahli dalam melakukan penyidikan tindak pidana mengenai SNI, spesifikasi teknis, dan/atau pedoman tata cara yang diberlakukan secara wajib di bidang Industri;
+h. menangkap pelaku tindak pidana mengenai SNI, spesifikasi teknis, dan/atau pedoman tata cara yang diberlakukan secara wajib di bidang Industri; dan/atau
+i. menghentikan penyidikan apabila tidak terdapat cukup bukti tentang adanya tindak pidana mengenai SNI, spesifikasi teknis, dan/atau pedoman tata cara yang diberlakukan secara wajib di bidang Industri atau peristiwa tersebut ternyata bukan merupakan tindak pidana atau penyidikan dihentikan demi hukum.
+(3) Penyidik Pegawai Negeri Sipil sebagaimana dimaksud pada ayat (1) memberitahukan dimulainya penyidikan, melaporkan hasil penyidikan, dan memberitahukan penghentian penyidikan kepada penuntut umum melalui pejabat Polisi Negara Republik Indonesia.
+(4) Dalam melaksanakan penyidikan sebagaimana dimaksud pada ayat (1), Penyidik Pegawai Negeri Sipil dapat meminta bantuan kepada aparat penegak hukum.
