@@ -1,0 +1,3 @@
+# Pasal 100
+(1) Status Desa dapat diubah menjadi Desa Adat, kelurahan dapat diubah menjadi Desa Adat, Desa Adat dapat diubah menjadi Desa, dan Desa Adat dapat diubah menjadi kelurahan berdasarkan prakarsa masyarakat yang bersangkutan melalui Musyawarah Desa dan disetujui oleh Pemerintah Daerah Kabupaten/Kota.
+(2) Dalam hal Desa diubah menjadi Desa Adat, kekayaan Desa beralih status menjadi kekayaan Desa Adat, dalam hal kelurahan berubah menjadi Desa Adat, kekayaan kelurahan beralih status menjadi kekayaan Desa Adat, dalam hal Desa Adat berubah menjadi Desa, kekayaan Desa Adat beralih status menjadi kekayaan Desa, dan dalam hal Desa Adat berubah menjadi kelurahan, kekayaan Desa Adat beralih status menjadi kekayaan Pemerintah Daerah Kabupaten/Kota.

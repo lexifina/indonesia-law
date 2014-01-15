@@ -1,0 +1,3 @@
+# Pasal 15
+(1) Rancangan Peraturan Daerah tentang pembentukan, penghapusan, penggabungan, dan/atau perubahan status Desa menjadi kelurahan atau kelurahan menjadi Desa sebagaimana dimaksud dalam Pasal 14 yang telah mendapatkan persetujuan bersama Bupati/Walikota dengan Dewan Perwakilan Rakyat Daerah diajukan kepada Gubernur.
+(2) Gubernur melakukan evaluasi Rancangan Peraturan Daerah tentang pembentukan, penghapusan, penggabungan, dan/atau perubahan status Desa menjadi kelurahan atau kelurahan menjadi Desa sebagaimana dimaksud pada ayat (1) berdasarkan urgensi, kepentingan nasional, kepentingan daerah, kepentingan masyarakat Desa, dan/atau peraturan perundang-undangan.
