@@ -1,0 +1,3 @@
+# Pasal 44
+(1) Kepala Desa yang diberhentikan sementara sebagaimana dimaksud dalam Pasal 41 dan Pasal 42 setelah melalui proses peradilan ternyata terbukti tidak bersalah berdasarkan putusan pengadilan yang telah mempunyai kekuatan hukum tetap, paling lama 30 (tiga puluh) hari sejak penetapan putusan pengadilan diterima oleh Kepala Desa, Bupati/Walikota merehabilitasi dan mengaktifkan kembali Kepala Desa yang bersangkutan sebagai Kepala Desa sampai dengan akhir masa jabatannya.
+(2) Apabila Kepala Desa yang diberhentikan sementara sebagaimana dimaksud pada ayat (1) telah berakhir masa jabatannya, Bupati/Walikota harus merehabilitasi nama baik Kepala Desa yang bersangkutan.

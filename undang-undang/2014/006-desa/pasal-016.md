@@ -1,0 +1,6 @@
+# Pasal 16
+(1) Gubernur menyatakan persetujuan terhadap Rancangan Peraturan Daerah sebagaimana dimaksud dalam Pasal 15 paling lama 20 (dua puluh) hari setelah menerima Rancangan Peraturan Daerah.
+(2) Dalam hal Gubernur memberikan persetujuan atas Rancangan Peraturan Daerah sebagaimana dimaksud pada ayat (1), Pemerintah Daerah Kabupaten/Kota melakukan penyempurnaan dan penetapan menjadi Peraturan Daerah paling lama 20 (dua puluh) hari.
+(3) Dalam hal Gubernur menolak memberikan persetujuan terhadap Rancangan Peraturan Daerah sebagaimana dimaksud pada ayat (1), Rancangan Peraturan Daerah tersebut tidak dapat disahkan dan tidak dapat diajukan kembali dalam waktu 5 (lima) tahun setelah penolakan oleh Gubernur.
+(4) Dalam hal Gubernur tidak memberikan persetujuan atau tidak memberikan penolakan terhadap Rancangan Peraturan Daerah yang dimaksud dalam Pasal 15 dalam jangka waktu sebagaimana dimaksud pada ayat (1), Bupati/Walikota dapat mengesahkan Rancangan Peraturan Daerah tersebut serta sekretaris daerah mengundangkannya dalam Lembaran Daerah.
+(5) Dalam hal Bupati/Walikota tidak menetapkan Rancangan Peraturan Daerah yang telah disetujui oleh Gubernur, Rancangan Peraturan Daerah tersebut dalam jangka waktu 20 (dua puluh) hari setelah tanggal persetujuan Gubernur dinyatakan berlaku dengan sendirinya.

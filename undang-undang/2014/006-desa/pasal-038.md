@@ -1,0 +1,4 @@
+# Pasal 38
+(1) Calon Kepala Desa terpilih dilantik oleh Bupati/Walikota atau pejabat yang ditunjuk paling lama 30 (tiga puluh) hari setelah penerbitan keputusan Bupati/Walikota.
+(2) Sebelum memangku jabatannya, Kepala Desa terpilih bersumpah/berjanji.
+(3) Sumpah/janji sebagaimana dimaksud pada ayat (2) sebagai berikut: “Demi Allah/Tuhan, saya bersumpah/berjanji bahwa saya akan memenuhi kewajiban saya selaku Kepala Desa dengan sebaik-baiknya, sejujur-jujurnya, dan seadil-adilnya; bahwa saya akan selalu taat dalam mengamalkan dan mempertahankan Pancasila sebagai dasar negara; dan bahwa saya akan menegakkan kehidupan demokrasi dan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 serta melaksanakan segala peraturan perundang-undangan dengan selurus-lurusnya yang berlaku bagi Desa, daerah, dan Negara Kesatuan Republik Indonesia”.
