@@ -1,0 +1,2 @@
+# Pasal 132
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua Peraturan Perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Pemerintah Nomor 43 tahun 2006 tentang Perizinan Reaktor Nuklir (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 106, Tambahan Lembaran Negara Republik Indonesia Nomor 4668) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini.
