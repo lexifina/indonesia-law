@@ -1,0 +1,2 @@
+# Pasal 5
+Pada saat Peraturan Pemerintah ini mulai berlaku, ketentuan Peraturan Pemerintah Nomor 32 Tahun 1979 tentang Pemberhentian Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 1979 Nomor 47, Tambahan Lembaran Negara Republik Indonesia Nomor 3149) sebagaimana telah empat kali diubah terakhir dengan Peraturan Pemerintah Nomor 19 Tahun 2013 (Lembaran Negara Republik Indonesia Tahun 2013 Nomor 51), dinyatakan tidak berlaku sepanjang mengatur batas usia pensiun bagi pegawai negeri sipil yang menduduki jabatan fungsional.
