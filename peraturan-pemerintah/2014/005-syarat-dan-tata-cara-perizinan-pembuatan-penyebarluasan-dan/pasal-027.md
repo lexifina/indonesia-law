@@ -1,0 +1,2 @@
+# Pasal 27
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan perundang-undangan yang mengatur atau berkaitan dengan syarat dan tata cara perizinan Pembuatan, Penyebarluasan, dan Penggunaan Produk Pornografi untuk tujuan dan kepentingan pendidikan dan Pelayanan Kesehatan, dan di tempat dan dengan cara khusus dinyatakan tetap berlaku sepanjang tidak bertentangan atau belum diganti berdasarkan Peraturan Pemerintah ini.
