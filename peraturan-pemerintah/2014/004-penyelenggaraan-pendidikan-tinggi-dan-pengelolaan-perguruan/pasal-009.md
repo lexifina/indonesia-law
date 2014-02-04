@@ -1,0 +1,3 @@
+# Pasal 9
+(1) Pendirian, perubahan, dan pembubaran universitas pemerintah dan Institut yang diselenggarakan oleh ditetapkan dengan peraturan presiden atas usul Menteri setelah mendapat pertimbangan tertulis dari yang menyelenggarakan urusan pemerintahan Tglt-eri di bidang pendayagunaan aparatur negar-a.
+(2) Pendirian, perubahan, dan pembubaran Sekolah Tinggi, Politeknik, Akademi, dan Akademi Komunitas ditetapkan Iang diselenggarakan oleh pemerintah dengan Peraturan Menteri setelah mendapat pertimbangan tertulis dari menteri yang menyelenggarakan urusan pemerintahan di billan[ pendayagunaan aparatur negara.
