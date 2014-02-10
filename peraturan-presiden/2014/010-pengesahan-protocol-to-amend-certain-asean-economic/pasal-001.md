@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Protocol to Amend Certain ASEAN Economic Agreements Related to Trade in Goods (Protokol untuk Mengubah Perjanjian Ekonomi ASEAN Tertentu terkait Perdagangan Barang) yang telah ditandatangani di Hanoi, Vietnam, pada tanggal 8 Maret 2013 yang naskah aslinya dalam bahasa Inggris dan terjemahannya dalam Bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
