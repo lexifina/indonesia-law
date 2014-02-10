@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan Tunjangan Jabatan Fungsional Analis Pasar Hasil Pertanian, yang selanjutnya disebut dengan tunjangan Analis Pasar Hasil Pertanian adalah tunjangan jabatan fungsional yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Analis Pasar Hasil Pertanian sesuai dengan ketentuan peraturan perundang-undangan.
