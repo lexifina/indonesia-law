@@ -1,0 +1,3 @@
+# Pasal 5
+(1) Menteri mengajukan permohonan penetapan Lembaga Pelaksana yang dipilih berdasarkan hasil seleksi kepada Presiden setelah mendengar pertimbangan menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan.
+(2) Penetapan Lembaga Pelaksana sebagaimana dimaksud pada ayat (1) dan ketentuan mengenai pembinaan, pengawasan, persyaratan dan kepesertaan penjaminan, pengumpulan dana, pengelolaan dana, struktur organisasi dan fungsi administrasi Lembaga Pelaksana, serta hal-hal yang terkait dengan pelaksanaan penjaminan Lembaga Pelaksana diatur dengan peraturan pemerintah tersendiri.
