@@ -1,0 +1,2 @@
+# Pasal 2
+Sebelum Lembaga Jaminan Resi Gudang berdiri dan melaksanakan kegiatannya berdasarkan Undang-Undang Nomor 9 Tahun 2006 tentang Sistem Resi Gudang sebagaimana telah diubah dengan Undang-Undang Nomor 9 Tahun 2011 tentang Perubahan atas Undang-Undang Nomor 9 Tahun 2006 tentang Sistem Resi Gudang, pelaksanaan fungsi, tugas, kewajiban, dan wewenang Lembaga Jaminan dilaksanakan oleh Lembaga Pelaksana.
