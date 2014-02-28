@@ -1,0 +1,4 @@
+# Pasal 73
+(1) USU memiliki sarana yang meliputi perabot, peralatan pendidikan, media pendidikan, buku dan sumber belajar lainnya, bahan habis pakai, serta pelengkapan lain yang diperlukan untuk menunjang proses pembelajaran yang teratur dan berkelanjutan.
+(2) USU memiliki prasarana yang meliputi lahan, ruang kelas, ruang pimpinan satuan pendidikan, ruang pendidik, ruang tata usaha, ruang perpustakaan, ruang laboratorium, ruang bengkel kerja, ruang unit produksi, ruang kantin, instalasi daya dan jasa, tempat berolahraga, tempat beribadah, tempat bermain, tempat rekreasi, dan ruang/tempat lain yang diperlukan untuk menunjang proses pembelajaran yang teratur dan berkelanjutan.
+(3) Sarana dan prasarana sebagaimana dimaksud pada ayat (1) dan ayat (2) harus memenuhi Standar Nasional Pendidikan Tinggi.
