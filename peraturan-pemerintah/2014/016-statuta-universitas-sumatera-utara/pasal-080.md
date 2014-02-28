@@ -1,0 +1,2 @@
+# Pasal 80
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan internal USU yang merupakan peraturan pelaksana dari Peraturan Pemerintah Nomor 56 Tahun 2003 tentang Penetapan Universitas Sumatera Utara sebagai Badan Hukum Milik Negara (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 125), dinyatakan masih tetap berlaku sepanjang tidak bertentangan berdasarkan Peraturan Pemerintah ini.
