@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Perjanjian antara Republik Indonesia dan Republik India tentang Bantuan Hukum Timbal Balik dalam Masalah Pidana (Treaty between the Republic of Indonesia and the Republic of India on Mutual Legal Assistance in Criminal Matters) yang ditandatangani pada tanggal 25 Januari 2011 di New Delhi yang salinan naskah aslinya dalam bahasa Indonesia, bahasa Hindi, dan bahasa Inggris sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Undang-Undang ini.
