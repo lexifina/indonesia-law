@@ -1,0 +1,2 @@
+# Pasal 107
+Pelaku Usaha yang menyimpan Barang kebutuhan pokok dan/atau Barang penting dalam jumlah dan waktu tertentu pada saat terjadi kelangkaan Barang, gejolak harga, dan/atau hambatan lalu lintas Perdagangan Barang sebagaimana dimaksud dalam Pasal 29 ayat (1) dipidana dengan pidana penjara paling lama 5 (lima) tahun dan/atau pidana denda paling banyak Rp50.000.000.000,00 (lima puluh miliar rupiah).
