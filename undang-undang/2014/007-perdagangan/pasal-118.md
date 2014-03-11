@@ -1,0 +1,5 @@
+# Pasal 118
+Pada saat Undang-Undang ini mulai berlaku:
+a. Undang-Undang Nomor 2 Prp Tahun 1960 tentang Pergudangan (Lembaran Negara Republik Indonesia Tahun 1960 Nomor 14) sebagaimana telah diubah dengan Undang-Undang Nomor 11 Tahun 1965 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 5 Tahun 1962 tentang Perubahan Undang-Undang Nomor 2 Prp Tahun 1960 tentang Pergudangan menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 1965 Nomor 54, Tambahan Lembaran Negara Republik Indonesia Nomor 2759);
+b. Undang-Undang Nomor 10 Tahun 1961 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 1961 tentang Barang menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 1961 Nomor 215, Tambahan Lembaran Negara Republik Indonesia Nomor 2210); dan
+c. Undang-Undang Nomor 8 Prp Tahun 1962 tentang Perdagangan Barang-Barang dalam Pengawasan (Lembaran Negara Republik Indonesia Tahun 1962 Nomor 42, Tambahan Lembaran Negara Republik Indonesia Nomor 2469), dicabut dan dinyatakan tidak berlaku.
