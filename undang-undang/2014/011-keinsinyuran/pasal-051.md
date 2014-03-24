@@ -1,0 +1,2 @@
+# Pasal 51
+Setiap Insinyur atau Insinyur Asing yang melaksanakan tugas profesi tidak memenuhi standar Keinsinyuran sebagaimana dimaksud dalam Pasal 25 huruf c sehingga mengakibatkan kecelakaan, cacat, hilangnya nyawa seseorang, kegagalan pekerjaan Keinsinyuran, dan/atau hilangnya harta benda dipidana dengan pidana penjara paling lama 5 (lima) tahun dan/atau pidana denda paling banyak Rp1.000.000.000,00 (satu miliar rupiah).
