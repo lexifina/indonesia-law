@@ -1,0 +1,9 @@
+# Pasal 4
+Rencana Tata Ruang Kawasan Perbatasan Negara berfungsi sebagai pedoman untuk:
+a. penyusunan rencana pembangunan di Kawasan Perbatasan Negara;
+b. pemanfaatan ruang dan pengendalian pemanfaatan ruang Kawasan Perbatasan Negara;
+c. perwujudan keterpaduan, keterkaitan, dan keseimbangan perkembangan antar wilayah kabupaten/kota, serta keserasian antarsektor di Kawasan Perbatasan Negara;
+d. penetapan lokasi dan fungsi ruang untuk investasi di Kawasan Perbatasan Negara;
+e. penataan ruang wilayah provinsi dan kabupaten/kota di Kawasan Perbatasan Negara;
+f. pengelolaan Kawasan Perbatasan Negara; dan
+g. perwujudan keterpaduan rencana pengembangan Kawasan Perbatasan Negara dengan kawasan sekitarnya.
