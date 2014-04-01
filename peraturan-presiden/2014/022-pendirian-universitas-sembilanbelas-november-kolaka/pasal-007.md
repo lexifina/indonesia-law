@@ -1,0 +1,2 @@
+# Pasal 7
+Ketentuan lebih lanjut yang diperlukan bagi pelaksanaan Peraturan Presiden ini diatur oleh Menteri Pendidikan dan Kebudayaan, Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi, Menteri Keuangan, dan/atau Kepala Badan Kepegawaian Negara baik secara bersama-sama maupun sendiri-sendiri sesuai dengan bidang tugasnya masing-masing dengan memperhatikan ketentuan peraturan perundang-undangan.
