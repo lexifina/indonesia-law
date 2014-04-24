@@ -1,0 +1,3 @@
+# Pasal 96
+(1) Barang Milik Negara/Daerah yang digunakan oleh Badan Layanan Umum/Badan Layanan Umum Daerah merupakan kekayaan negara/daerah yang tidak dipisahkan untuk menyelenggarakan kegiatan Badan Layanan Umum/Badan Layanan Umum Daerah yang bersangkutan.
+(2) Pengelolaan Barang Milik Negara/Daerah sebagaimana dimaksud pada ayat (1) mengikuti ketentuan yang diatur dalam Peraturan Pemerintah ini dan peraturan pelaksanaannya, kecuali terhadap barang yang dikelola dan/atau dimanfaatkan sepenuhnya untuk menyelenggarakan kegiatan pelayanan umum sesuai dengan tugas dan fungsi Badan Layanan Umum/Badan Layanan Umum Daerah, diatur tersendiri dalam Peraturan Pemerintah tentang Badan Layanan Umum dan peraturan pelaksanaannya.
