@@ -1,0 +1,3 @@
+# Pasal 19
+(1) Barang Milik Negara yang telah ditetapkan status penggunaannya pada Pengguna Barang dapat digunakan sementara oleh Pengguna Barang lainnya dalam jangka waktu tertentu tanpa harus mengubah status Penggunaan Barang Milik Negara tersebut setelah terlebih dahulu mendapatkan persetujuan Pengelola Barang.
+(2) Barang Milik Daerah yang telah ditetapkan status penggunaannya pada Pengguna Barang dapat digunakan sementara oleh Pengguna Barang lainnya dalam jangka waktu tertentu tanpa harus mengubah status Penggunaan Barang Milik Daerah tersebut setelah terlebih dahulu mendapatkan persetujuan Gubernur/ Bupati/Walikota.
