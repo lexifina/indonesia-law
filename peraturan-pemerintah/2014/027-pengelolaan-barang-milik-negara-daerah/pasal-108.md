@@ -1,0 +1,3 @@
+# Pasal 108
+(1) Dalam hal Peraturan Pemerintah tentang Badan Layanan Umum dan/atau peraturan pelaksanaannya belum mengatur pengelolaan dan/atau Pemanfaatan Barang Milik Negara/Daerah sebagaimana dimaksud dalam Pasal 96 ayat (2), pengelolaan dan pemanfaatannya berpedoman pada ketentuan yang diatur dalam Peraturan Pemerintah ini.
+(2) Perjanjian Kerja Sama Pemanfaatan Barang Milik Negara/Daerah yang telah dilaksanakan oleh Badan Layanan Umum/Daerah sebelum Peraturan Pemerintah ini berlaku, dinyatakan berlaku dengan ketentuan wajib disesuaikan dengan Peraturan Pemerintah ini paling lama 2 (dua) tahun terhitung sejak Peraturan Pemerintah ini diundangkan.
