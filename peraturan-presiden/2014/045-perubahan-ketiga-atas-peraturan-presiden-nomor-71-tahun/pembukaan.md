@@ -1,0 +1,10 @@
+# Pembukaan
+Menimbang: a. bahwa dengan memperhatikan aspek teknis dan kebutuhan, pelaksanaan beberapa proyek pembangkit tenaga listrik sebagaimana dimaksud dalam Peraturan Presiden Nomor 71 Tahun 2006 tentang Penugasan kepada PT Perusahaan Listrik Negara (Persero) untuk Melakukan Percepatan Pembangunan Pembangkit Tenaga Listrik yang Menggunakan Batubara sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Presiden Nomor 47 Tahun 2011 mengalami perubahan nama, kapasitas, dan lokasi proyek;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Presiden tentang Perubahan Ketiga atas Peraturan Presiden Nomor 71 Tahun 2006 tentang Penugasan Kepada PT Perusahaan Listrik Negara (Persero) Untuk Melakukan Percepatan Pembangunan Pembangkit Tenaga Listrik Yang Menggunakan Batubara;
+Mengingat: 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 30 Tahun 2009 tentang Ketenagalistrikan (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 133, Tambahan Lembaran Negara Republik Indonesia Nomor 5052);
+3. Peraturan Pemerintah Nomor 14 Tahun 2012 tentang Kegiatan Usaha Penyediaan Tenaga Listrik (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 28, Tambahan Lembaran Negara Republik Indonesia Nomor 5281);
+4. Peraturan Presiden Nomor 71 Tahun 2006 tentang Penugasan kepada PT Perusahaan Listrik Negara (Persero) untuk Melakukan Percepatan Pembangunan Pembangkit Tenaga Listrik yang Menggunakan Batubara sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Presiden Nomor 47 Tahun 2011;
+5. Peraturan Presiden Nomor 71 Tahun 2012 tentang Penyelenggaraan Pengadaan Tanah Bagi Pembangunan Untuk Kepentingan Umum (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 156);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG PERUBAHAN KETIGA ATAS PERATURAN PRESIDEN NOMOR 71 TAHUN 2006 TENTANG PENUGASAN KEPADA PT PERUSAHAAN LISTRIK NEGARA (PERSERO) UNTUK MELAKUKAN PERCEPATAN PEMBANGUNAN PEMBANGKIT TENAGA LISTRIK YANG MENGGUNAKAN BATUBARA.
