@@ -1,0 +1,3 @@
+# Pasal 131
+(1) Menteri dan menteri yang menyelenggarakan urusan pemerintahan di bidang perencanaan pembangunan nasional menetapkan pedoman pelaksanaan pembangunan Desa, pembangunan kawasan perdesaan, pemberdayaan masyarakat Desa, dan pendampingan Desa sesuai dengan kewenangan masing-masing.
+(2) Menteri/pimpinan lembaga pemerintah nonkementerian teknis terkait dapat menetapkan pedoman pelaksanaan pembangunan Desa, pembangunan kawasan perdesaan, pemberdayaan masyarakat Desa, dan pendampingan Desa sesuai dengan kewenangannya setelah berkoordinasi dengan Menteri dan menteri yang menyelenggarakan urusan pemerintahan di bidang perencanaan pembangunan nasional.

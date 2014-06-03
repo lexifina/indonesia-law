@@ -1,0 +1,2 @@
+# Pasal 55
+Dalam hal sisa masa jabatan kepala Desa yang berhenti tidak lebih dari 1 (satu) tahun karena diberhentikan sebagaimana dimaksud dalam Pasal 54 ayat (1) huruf a dan huruf b serta ayat (2) huruf b, huruf c, huruf d, huruf f, dan huruf g, bupati/walikota mengangkat pegawai negeri sipil dari pemerintah daerah kabupaten/kota sebagai penjabat kepala Desa sampai terpilihnya kepala Desa yang baru.
