@@ -1,0 +1,2 @@
+# Pasal 27
+Ketentuan mengenai evaluasi rancangan peraturan daerah kabupaten/kota pembentukan Desa, pemberian nomor register, dan pemberian kode Desa sebagaimana dimaksud dalam Pasal 14 sampai dengan Pasal 15 berlaku secara mutatis mutandis terhadap penetapan rancangan peraturan daerah kabupaten/kota mengenai perubahan status desa adat menjadi desa, pemberian nomor register, dan pemberian kode desa.
