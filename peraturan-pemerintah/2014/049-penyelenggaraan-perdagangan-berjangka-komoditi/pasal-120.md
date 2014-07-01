@@ -1,0 +1,2 @@
+# Pasal 120
+Ketentuan lebih lanjut mengenai pemberian persetujuan bagi Pialang Berjangka yang dapat melakukan Penyaluran amanat Nasabah ke Bursa Berjangka luar negeri, persyaratan dan tata cara penyaluran amanat Nasabah dan dana jaminan, serta penetapan daftar Bursa Berjangka beserta Kontrak Berjangka dan/atau Kontrak Derivatif lainnya yang dapat disalurkan ke Bursa Berjangka luar negeri diatur dengan Peraturan Kepala Bappebti.

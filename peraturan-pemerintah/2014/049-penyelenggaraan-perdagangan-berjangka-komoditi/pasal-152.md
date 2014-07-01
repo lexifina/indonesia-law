@@ -1,0 +1,2 @@
+# Pasal 152
+Dalam hal Penyelenggara Sistem Perdagangan Alternatif dan/atau Peserta Sistem Perdagangan Alternatif tidak melaporkan setiap transaksi Kontrak Derivatif lainnya ke Bursa Berjangka dan tidak mendaftarkan setiap transaksi Kontrak Derivatif lainnya ke Lembaga Kliring Berjangka, maka Penyelenggara Sistem Perdagangan Alternatif dan/atau Peserta Sistem Perdagangan Alternatif wajib mengembalikan dana Nasabah yang terkait dengan transaksi yang tidak dilaporkan dan menanggung seluruh kerugian yang timbul akibat dari transaksi yang tidak didaftarkan.

@@ -1,0 +1,4 @@
+# Pasal 129
+(1) Pialang Berjangka wajib membuat, menyimpan, dan memelihara catatan keuangan yang terpisah untuk setiap Nasabah, yang meliputi uang masuk dan keluar dan semua transaksi Kontrak Berjangka, Kontrak Derivatif Syariah, dan/atau Kontrak Derivatif lainnya di Bursa Berjangka dalam negeri dan/atau luar negeri yang mencakup waktu, harga, jumlah transaksi, dan jenis komoditi.
+(2) Pialang Berjangka wajib menyampaikan konfirmasi tentang posisi keuangan Nasabah, mencakup berbagai biaya yang dikeluarkan untuk transaksi dan jasa kepada Nasabah setiap hari, paling lambat hari kerja berikutnya.
+(3) Pialang Berjangka wajib membuat konfirmasi paling sedikit 1 (satu) bulan sekali kepada Nasabah tentang posisi terbuka Kontrak Berjangka, Kontrak Derivatif Syariah, dan/atau Kontrak Derivatif lainnya dan harga yang terjadi, laba atau rugi bersih yang belum nyata, semua dana Nasabah, dan berbagai biaya yang dibebankan kepada rekening Nasabah tersebut.
