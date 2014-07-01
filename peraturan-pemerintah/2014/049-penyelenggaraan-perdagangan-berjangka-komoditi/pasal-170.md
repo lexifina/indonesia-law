@@ -1,0 +1,2 @@
+# Pasal 170
+Selain sanksi administratif sebagaimana dimaksud dalam Pasal 158, sanksi denda administratif dapat dikenai kepada setiap Pihak sebagaimana dimaksud dalam Pasal 156 ayat (1) paling banyak Rp50.000.000,00 (lima puluh juta rupiah) bagi orang perseorangan dan paling banyak Rp100.000.000,00 (seratus juta rupiah) bagi Pihak yang bukan orang perseorangan, yang melanggar peraturan perundang-undangan di bidang Perdagangan Berjangka.
