@@ -1,0 +1,2 @@
+# Pasal 4
+Dalam hal keadaan darurat, Ketua, Wakil Ketua, dan Anggota Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, Badan Pemeriksa Keuangan, Komisi Yudisial, Hakim Mahkamah Konstitusi, Hakim Agung Mahkamah Agung, Menteri, Wakil Menteri, dan Pejabat Tertentu yang sedang melaksanakan tugas di luar negeri dapat langsung mendapatkan layanan kesehatan di luar negeri, yang dilakukan melalui mekanisme penggantian biaya.
