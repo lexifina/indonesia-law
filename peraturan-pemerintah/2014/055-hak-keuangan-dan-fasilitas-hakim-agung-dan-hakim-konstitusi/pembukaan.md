@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang: bahwa untuk memberikan jaminan keamanan dan kesejahteraan Hakim sebagaimana diatur dalam Pasal 48 Undang-Undang Nomor 48 Tahun 2009 tentang Kekuasaan Kehakiman, Pasal 6 ayat (1) Undang-Undang Nomor 24 Tahun 2003 tentang Mahkamah Konstitusi serta Peraturan Pemerintah Nomor 94 Tahun 2012 tentang Hak Keuangan dan Fasilitas Hakim yang Berada di Bawah Lingkungan Mahkamah Agung, dan berdasarkan Putusan Mahkamah Konstitusi Nomor 37/PUU-X/2012 tanggal 31 Juli 2012, perlu menetapkan Peraturan Pemerintah tentang Hak Keuangan dan Fasilitas Hakim Agung dan Hakim Konsitusi.
+Mengingat: 1. Pasal 5 ayat (2) Undang–Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 14 Tahun 1985 tentang Mahkamah Agung (Lembaran Negara Republik Indonesia Tahun 1985 Nomor 73, Tambahan Lembaran Negara Republik Indonesia Nomor 3316) sebagaimana telah diubah dua kali terakhir dengan Undang-Undang Nomor 3 Tahun 2009 (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 3, Tambahan Lembaran Negara Republik Indonesia Nomor 4958);
+3. Undang-Undang Nomor 24 Tahun 2003 tentang Mahkamah Konstitusi (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 98, Tambahan Lembaran Negara Republik Indonesia Nomor 4316) sebagaimana telah diubah dengan Undang-Undang Nomor 8 Tahun 2011 (Lembaran Negara Republik Indonesia Tahun 2011 Nomor 70, Tambahan Lembaran Negara Republik Indonesia Nomor 5226);
+4. Undang-Undang Nomor 48 Tahun 2009 tentang Kekuasaan Kehakiman (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 157, Tambahan Lembaran Negara Republik Indonesia Nomor 5076);
+5. Undang-Undang Nomor 5 Tahun 2014 tentang Apartur Sipil Negara (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 6, Tambahan Lembaran Negara Nomor 5494);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG HAK KEUANGAN DAN FASILITAS HAKIM AGUNG DAN HAKIM KONSITUSI.
