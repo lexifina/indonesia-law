@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Perjanjian Ekstradisi antara Republik Indonesia dan Republik India (Extradition Treaty between the Republic of Indonesia and the Republic of India) yang ditandatangani pada tanggal 25 Januari 2011 di New Delhi yang salinan naskah aslinya dalam bahasa Indonesia, bahasa Hindi, dan bahasa Inggris sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Undang-Undang ini.
