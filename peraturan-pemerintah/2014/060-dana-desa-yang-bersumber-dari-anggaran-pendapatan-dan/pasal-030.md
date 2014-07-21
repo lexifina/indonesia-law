@@ -1,0 +1,2 @@
+# Pasal 30
+Dalam hal menteri teknis/pimpinan lembaga pemerintah nonkementerian tidak menyampaikan usulan kebutuhan anggaran program yang berbasis Desa untuk Tahun Anggaran 2015 atau kebutuhan anggaran program berbasis Desa yang diusulkan lebih rendah daripada pagu alokasi Tahun Anggaran 2014, Menteri dengan mempertimbangkan kapasitas fiskal nasional dapat menetapkan pagu anggaran untuk program yang berbasis Desa Tahun Anggaran 2015 berdasarkan pagu alokasi program berbasis Desa Tahun Anggaran 2014.
