@@ -1,0 +1,2 @@
+# Pasal 32
+Dalam hal menteri teknis/pimpinan lembaga pemerintah nonkementerian tidak menyampaikan usulan kebutuhan anggaran program yang berbasis Desa Tahun Anggaran 2016 dan tahun anggaran berikutnya atau kebutuhan anggaran program berbasis Desa yang diusulkan lebih rendah daripada pagu alokasi tahun anggaran sebelumnya, Menteri dengan mempertimbangkan kapasitas fiskal nasional dapat menetapkan pagu anggaran untuk program yang berbasis Desa Tahun Anggaran 2016 dan tahun anggaran berikutnya berdasarkan Dana Desa yang dialokasikan tahun anggaran sebelumnya.
