@@ -1,0 +1,2 @@
+# Pasal 6
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua Peraturan Perundang-undangan yang merupakan pelaksanaan dari Peraturan Pemerintah Nomor 57 Tahun 2007 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Koordinasi Survei dan Pemetaan Nasional (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 127, Tambahan Lembaran Negara Republik Indonesia Nomor 4772) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini.
