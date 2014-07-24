@@ -1,0 +1,9 @@
+# Pasal 57
+(1) Strategi operasionalisasi perwujudan pengembangan Kawasan Andalan dengan sektor unggulan industri sebagaimana dimaksud dalam Pasal 51 ayat (3) huruf f meliputi:
+a. mengembangkan kawasan untuk kegiatan industri yang berdaya saing, ramah lingkungan, padat modal, padat karya, hemat air, hemat energi, dan bernilai tambah tinggi, permukiman, serta didukung prasarana dan sarana; dan
+b. meningkatkan keterkaitan antara Kawasan Andalan dengan sektor unggulan industri dan kawasan perkotaan nasional sebagai pusat pengembangan Kawasan Andalan yang terhubung dengan akses ke dan dari pelabuhan dan/atau bandar udara.
+(2) Pengembangan kawasan untuk kegiatan industri yang berdaya saing, ramah lingkungan, padat modal, padat karya, dan bernilai tambah tinggi, permukiman, serta didukung prasarana dan sarana sebagaimana dimaksud pada ayat (1) huruf a dilakukan di Kawasan Andalan Kei-Aru-Pulau Wetar-Pulau Tanimbar, Kawasan Andalan Ternate-Tidore-Sidangoli-Sofifi-Weda dan Sekitarnya, dan Kawasan Andalan Kepulauan Sula.
+(3) Peningkatan keterkaitan Kawasan Andalan dengan sektor unggulan industri dengan kawasan perkotaan nasional sebagai pusat pengembangan Kawasan Andalan yang terhubung dengan akses ke dan dari pelabuhan dan/atau bandar udara sebagaimana dimaksud pada ayat (1) huruf b meliputi:
+a. keterkaitan antara Kawasan Andalan Kei-Aru-Pulau Wetar-Pulau Tanimbar dengan PKW Tual-Langgur, PKSN Dobo, PKSN Saumlaki, dan PKSN Ilwaki, serta Pelabuhan Saumlaki, Pelabuhan Tual, Pelabuhan Dobo, Pelabuhan Batugoyang dan Bandar Udara Olilit;
+b. keterkaitan antara Kawasan Andalan Ternate-Tidore-Sidangoli-Sofifi-Weda dan Sekitarnya dengan PKN Ternate-Sofifi, PKW Tidore, dan PKW Tobelo, serta Pelabuhan Ternate, Pelabuhan Sofifi, Pelabuhan Tobelo dan Bandar Udara Sultan Babullah; dan
+c. keterkaitan antara Kawasan Andalan Kepulauan Sula dengan PKW Sanana serta Pelabuhan Falabisahaya dan Pelabuhan Mangole.

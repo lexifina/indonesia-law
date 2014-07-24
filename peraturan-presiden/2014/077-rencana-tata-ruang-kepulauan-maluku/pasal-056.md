@@ -1,0 +1,11 @@
+# Pasal 56
+(1) Strategi operasionalisasi perwujudan pengembangan Kawasan Andalan dengan sektor unggulan pertambangan sebagaimana dimaksud dalam Pasal 51 ayat (3) huruf e meliputi:
+a. mengembangkan kawasan untuk kegiatan eksploitasi tambang, kegiatan industri pengolahan pertambangan, lokasi pembuangan tailing dengan memperhatikan daya dukung dan daya tampung lingkungan hidup, permukiman, serta didukung prasarana dan sarana; dan
+b. meningkatkan keterkaitan antara Kawasan Andalan dengan sektor unggulan pertambangan dan kawasan perkotaan nasional sebagai pusat pengembangan Kawasan Andalan yang terhubung dengan akses ke dan dari pelabuhan.
+(2) Pengembangan kawasan untuk kegiatan eksploitasi tambang, kegiatan industri pengolahan dan industri jasa hasil tambang, lokasi pembuangan tailing dengan memperhatikan daya dukung dan daya tampung lingkungan hidup, permukiman, serta didukung prasarana dan sarana sebagaimana dimaksud pada ayat (1) huruf a dilakukan di Kawasan Andalan Laut Banda dan Sekitarnya, Kawasan Andalan Laut Arafura dan Sekitarnya, Kawasan Andalan Ternate-Tidore-Sidangoli-Sofifi-Weda dan Sekitarnya, Kawasan Andalan Kepulauan Sula, dan Kawasan Andalan Laut Halmahera dan Sekitarnya.
+(3) Peningkatan keterkaitan antara Kawasan Andalan dengan sektor unggulan pertambangan dan kawasan perkotaan nasional sebagai pusat pengembangan Kawasan Andalan yang terhubung dengan akses ke dan dari pelabuhan sebagaimana dimaksud pada ayat (1) huruf c meliputi:
+a. keterkaitan antara Kawasan Andalan Laut Banda dan Sekitarnya dengan PKN Ambon dan PKW Masohi serta Pelabuhan Ambon dan Pelabuhan Bandaneira;
+b. keterkaitan antara Kawasan Andalan Laut Arafura dan Sekitarnya dengan PKSN Saumlaki dan PKSN Dobo serta Pelabuhan Saumlaki Pelabuhan Dobo, dan Pelabuhan Batugoyang;
+c. keterkaitan antara Kawasan Andalan Ternate-Tidore-Sidangoli-Sofifi-Weda dan Sekitarnya dengan PKN Ternate-Sofifi, PKW Tidore, dan PKW Tobelo, serta Pelabuhan Ternate, Pelabuhan Tobelo, dan Pelabuhan Sofifi;
+d. keterkaitan antara Kawasan Andalan Kepulauan Sula dengan PKW Sanana serta Pelabuhan Falabisahaya dan Pelabuhan Mangole; dan
+e. keterkaitan antara Kawasan Andalan Laut Halmahera dan Sekitarnya dengan PKN Ternate-Sofifi dan PKW Tidore serta Pelabuhan Ternate, Pelabuhan Babang, dan Pelabuhan Sofifi.
