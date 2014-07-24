@@ -1,0 +1,22 @@
+# Pasal 48
+(1) Strategi operasionalisasi perwujudan kawasan peruntukan pariwisata sebagaimana dimaksud dalam Pasal 42 huruf f meliputi:
+a. merehabilitasi dan mengembangkan kawasan peruntukan pariwisata berbasis ekowisata, wisata budaya dan wisata bahari yang didukung ketersediaan prasarana dan sarana pariwisata;
+b. mengembangkan secara terbatas zona pemanfaatan wisata budaya dan bahari pada kawasan konservasi;
+c. melestarikan dan mengembangkan kawasan peruntukan pariwisata berbasis cagar budaya dan ilmu pengetahuan yang didukung ketersediaan prasarana dan sarana pariwisata; dan
+d. meningkatkan keterkaitan antarkawasan pariwisata serta antara kawasan pariwisata dan kawasan perkotaan nasional.
+(2) Rehabilitasi dan pengembangan kawasan peruntukan pariwisata berbasis ekowisata, wisata budaya dan wisata bahari yang didukung ketersediaan prasarana dan sarana pariwisata sebagaimana dimaksud pada ayat (1) huruf a dilakukan pada:
+a. kawasan ekowisata di Suaka Margasatwa Pulau Baun, Suaka Margasatwa Pulau Kobror, Suaka Margasatwa Tanimbar, Taman Nasional Aketajawe-Lolobata, Taman Nasional Manusela,Taman Wisata Alam Laut Pulau Kasa, Taman Wisata Alam Laut Pulau Marsegu dan Sekitarnya, dan Taman Wisata Alam Laut Pulau Pombo;
+b. kawasan wisata budaya di Kawasan Manusela-Masohi dan Sekitarnya pada Gugus Pulau Seram Selatan, Kawasan Buru dan Sekitarnya pada Gugus Pulau Buru, Kawasan Bandaneira dan Sekitarnya pada Gugus Kepulauan Banda, Kawasan Tanimbar dan Sekitarnya pada Gugus Kepulauan Tanimbar, Kawasan Ternate dan Sekitarnya pada Gugus Pulau Ternate-Tidore, Kawasan Tidore dan Sekitarnya pada Gugus Pulau Ternate-Tidore, Kawasan Maba dan Sekitarnya pada Gugus Pulau Halmahera Timur-Halmahera Tengah, serta Kawasan Tobelo dan Sekitarnya pada Gugus Pulau Halmahera Utara; dan
+c. Kawasan wisata bahari di Kawasan Ambon pada Gugus Pulau Ambon dan Pulau-Pulau Lease, Kawasan Buru pada Gugus Pulau Buru, Kawasan Bandaneira dan Sekitarnya pada Gugus Kepulauan Banda, Kawasan Kei dan Sekitarnya pada Gugus Kepulauan Kei, Kawasan Tanimbar dan Sekitarnya pada Gugus Kepulauan Tanimbar, Kawasan Morotai dan Sekitarnya pada Gugus Pulau Morotai, serta Kawasan Guraici dan Sekitarnya pada Gugus Pulau Halmahera Selatan.
+(3) Pengembangan secara terbatas zona pemanfaatan wisata budaya dan bahari pada kawasan konservasi sebagaimana dimaksud pada ayat (1) huruf b dilakukan pada:
+a. zona pemanfaatan wisata budaya di Benteng Nieuw Zeelandia/Benteng Haruku, Benteng Hoorn/Pelauw, Benteng Kapahaha, Benteng Barneveld, Benteng Tahula, Benteng Torre dan Benteng Tzobe; dan
+b. zona pemanfaatan wisata bahari di Suaka Alam Perairan Kepulauan Aru Bagian Tenggara dan Laut di Sekitarnya, Taman Wisata Perairan Laut Banda, Taman Wisata Alam Laut Pulau Kasa, Taman Wisata Alam Laut Pulau Marsegu dan Sekitarnya, serta Taman Wisata Alam Laut Pulau Pombo.
+(4) Pengembangan kawasan peruntukan pariwisata berbasis cagar budaya dan ilmu pengetahuan yang didukung ketersediaan prasarana dan sarana pariwisata sebagaimana dimaksud pada ayat (1) huruf c dilakukan di Kawasan Manusela-Masohi dan Sekitarnya, Kawasan Buru dan Sekitarnya, Kawasan Bandaneira dan Sekitarnya, Kawasan Tanimbar dan Sekitarnya, Kawasan Ternate dan Sekitarnya, Kawasan Tidore dan Sekitarnya, Kawasan Maba dan Sekitarnya, serta Kawasan Tobelo dan Sekitarnya.
+(5) Peningkatan keterkaitan antarkawasan pariwisata serta antara kawasan pariwisata dan kawasan perkotaan nasional sebagaimana dimaksud pada ayat (1) huruf d meliputi:
+a. keterkaitan antara Kawasan Buru dan Sekitarnya, Kawasan Ambon, serta Kawasan Manusela-Masohi dan Sekitarnya dan PKN Ambon, PKW Namlea, serta PKW Masohi;
+b. keterkaitan antara Kawasan Bandaneira dan Sekitarnya serta Kawasan Ambon dan PKN Ambon;
+c. keterkaitan antara Kawasan Bandaneira dan Sekitarnya, Kawasan Tanimbar dan Sekitarnya serta Kawasan Kei dan Sekitarnya dan PKW Tual-Langgur serta PKSN Saumlaki;
+d. keterkaitan antara Kawasan Tanimbar dan Sekitarnya serta Kawasan Kei dan Sekitarnya dan PKW Tual-Langgur serta PKSN Saumlaki;
+e. keterkaitan antara Kawasan Morotai dan Sekitarnya serta Kawasan Tobelo dan Sekitarnya dan PKW Tobelo serta PKSN Daruba;
+f. keterkaitan antara Kawasan Tobelo dan Sekitarnya, Kawasan Maba dan Sekitarnya, Kawasan Ternate dan Sekitarnya, serta Kawasan Tidore dan Sekitarnya dan PKN Ternate-Sofifi, PKW Tobelo, serta PKW Tidore; dan
+g. keterkaitan antara Kawasan Guraici dan Sekitarnya serta Kawasan Tidore dan Sekitarnya dan PKW Tidore serta PKW Labuha.
