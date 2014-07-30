@@ -1,0 +1,5 @@
+# Pasal 91
+(1) Berdasarkan pertimbangan atau saran Pembimbing Kemasyarakatan, Pekerja Sosial Profesional atau Tenaga Kesejahteraan Sosial atau Penyidik dapat merujuk Anak, Anak Korban, atau Anak Saksi ke instansi atau lembaga yang menangani pelindungan anak atau lembaga kesejahteraan sosial anak.
+(2) Dalam hal Anak Korban memerlukan tindakan pertolongan segera, Penyidik, tanpa laporan sosial dari Pekerja Sosial Profesional, dapat langsung merujuk Anak Korban ke rumah sakit atau lembaga yang menangani pelindungan anak sesuai dengan kondisi Anak Korban.
+(3) Berdasarkan hasil Penelitian Kemasyarakatan dari Pembimbing Kemasyarakatan dan laporan sosial dari Pekerja Sosial Profesional atau Tenaga Kesejahteraan Sosial, Anak, Anak Korban, dan/atau Anak Saksi berhak memperoleh rehabilitasi medis, rehabilitasi sosial, dan reintegrasi sosial dari lembaga atau instansi yang menangani pelindungan anak.
+(4) Anak Korban dan/atau Anak Saksi yang memerlukan pelindungan dapat memperoleh pelindungan dari lembaga yang menangani pelindungan saksi dan korban atau rumah perlindungan sosial sesuai dengan ketentuan peraturan perundang-undangan.
