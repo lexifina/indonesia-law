@@ -1,0 +1,3 @@
+# Pasal 278
+(1) DPD menyampaikan daftar inventarisasi masalah rancangan undang-undang yang berasal dari DPR atau Presiden yang berkaitan dengan otonomi daerah, hubungan pusat dan daerah, pembentukan dan pemekaran serta penggabungan daerah, pengelolaan sumber daya alam dan sumber daya ekonomi lainnya, serta yang berkaitan dengan perimbangan keuangan pusat dan daerah kepada DPR paling lama 60 (enam puluh) Hari sejak diterimanya usulan rancangan undang-undang dari DPR atau Presiden.
+(2) Daftar inventarisasi masalah sebagaimana dimaksud pada ayat (1) disampaikan kepada DPR dan Presiden dengan surat pengantar pimpinan DPD.

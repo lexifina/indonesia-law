@@ -1,0 +1,6 @@
+# Pasal 174
+(1) DPR menerima dan menindaklanjuti pertimbangan tertulis mengenai rancangan undang-undang tentang APBN dan rancangan undang-undang yang berkaitan dengan pajak, pendidikan, dan agama yang disampaikan oleh DPD sebelum memasuki tahap pembahasan antara DPR dan Presiden.
+(2) Apabila rancangan undang-undang sebagaimana dimaksud pada ayat (1) berasal dari Presiden, pimpinan DPR setelah menerima surat Presiden menyampaikan surat kepada pimpinan DPD agar DPD memberikan pertimbangannya.
+(3) Apabila rancangan undang-undang sebagaimana dimaksud pada ayat (1) berasal dari DPR, pimpinan DPR menyampaikan surat kepada pimpinan DPD agar DPD memberikan pertimbangannya.
+(4) Pertimbangan DPD sebagaimana dimaksud pada ayat (2) dan ayat (3) disampaikan secara tertulis melalui pimpinan DPR paling lama 30 (tiga puluh) Hari sejak diterimanya surat pimpinan DPR, kecuali rancangan undang-undang tentang APBN disampaikan paling lambat 14 (empat belas) Hari sebelum diambil persetujuan bersama antara DPR dan Presiden.
+(5) Pada rapat paripurna DPR berikutnya, pimpinan DPR memberitahukan kepada anggota DPR perihal diterimanya pertimbangan DPD atas rancangan undang-undang sebagaimana dimaksud pada ayat (4) dan meneruskannya kepada Badan Musyawarah untuk diteruskan kepada alat kelengkapan DPR yang akan membahasnya.

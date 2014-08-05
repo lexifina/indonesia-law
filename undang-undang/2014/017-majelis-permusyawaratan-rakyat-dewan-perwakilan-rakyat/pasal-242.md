@@ -1,0 +1,4 @@
+# Pasal 242
+(1) Anggota DPR yang berhenti antarwaktu sebagaimana dimaksud dalam Pasal 239 ayat (1) dan Pasal 240 ayat (1) digantikan oleh calon anggota DPR yang memperoleh suara terbanyak urutan berikutnya dalam daftar peringkat perolehan suara dari partai politik yang sama pada daerah pemilihan yang sama.
+(2) Dalam hal calon anggota DPR yang memperoleh suara terbanyak urutan berikutnya sebagaimana dimaksud pada ayat (1) meninggal dunia, mengundurkan diri, atau tidak lagi memenuhi syarat sebagai calon anggota DPR, anggota DPR sebagaimana dimaksud pada ayat (1) digantikan oleh calon anggota DPR yang memperoleh suara terbanyak urutan berikutnya dari partai politik yang sama pada daerah pemilihan yang sama.
+(3) Masa jabatan anggota DPR pengganti antarwaktu melanjutkan sisa masa jabatan anggota DPR yang digantikannya.
