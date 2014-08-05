@@ -1,0 +1,8 @@
+# Pasal 224
+(1) Anggota DPR tidak dapat dituntut di depan pengadilan karena pernyataan, pertanyaan, dan/atau pendapat yang dikemukakannya baik secara lisan maupun tertulis di dalam rapat DPR ataupun di luar rapat DPR yang berkaitan dengan fungsi serta wewenang dan tugas DPR.
+(2) Anggota DPR tidak dapat dituntut di depan pengadilan karena sikap, tindakan, kegiatan di dalam rapat DPR ataupun di luar rapat DPR yang semata-mata karena hak dan kewenangan konstitusional DPR dan/atau anggota DPR.
+(3) Anggota DPR tidak dapat diganti antarwaktu karena pernyataan, pertanyaan, dan/atau pendapat yang dikemukakannya baik di dalam rapat DPR maupun di luar rapat DPR yang berkaitan dengan fungsi serta wewenang dan tugas DPR.
+(4) Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku dalam hal anggota yang bersangkutan mengumumkan materi yang telah disepakati dalam rapat tertutup untuk dirahasiakan atau hal lain yang dinyatakan sebagai rahasia negara menurut ketentuan peraturan perundang-undangan.
+(5) Pemanggilan dan permintaan keterangan kepada anggota DPR yang diduga melakukan tindak pidana sehubungan dengan pelaksanaan tugas sebagaimana dimaksud pada ayat (1), ayat (2), ayat (3) dan ayat (4) harus mendapatkan persetujuan tertulis dari Mahkamah Kehormatan Dewan.
+(6) Mahkamah Kehormatan Dewan harus memproses dan memberikan putusan atas surat pemohonan tersebut dalam jangka waktu paling lama 30 (tiga puluh) Hari setelah diterimanya permohonan persetujuan pemanggilan keterangan tersebut.
+(7) Dalam hal Mahkamah Kehormatan Dewan memutuskan tidak memberikan persetujuan atas pemanggilan angggota DPR, surat pemanggilan sebagaimana dimaksud pada ayat (5) tidak memiliki kekuatan hukum/batal demi hukum.
