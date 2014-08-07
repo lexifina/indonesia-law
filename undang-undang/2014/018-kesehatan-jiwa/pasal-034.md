@@ -1,0 +1,2 @@
+# Pasal 34
+Pelayanan Kesehatan Jiwa dasar sebagaimana dimaksud dalam Pasal 33 ayat (2) huruf a merupakan pelayanan Kesehatan Jiwa yang diselenggarakan terintegrasi dalam pelayanan kesehatan umum di Puskesmas dan jejaring, klinik pratama, praktik dokter dengan kompetensi pelayanan Kesehatan Jiwa, rumah perawatan, serta fasilitas pelayanan di luar sektor kesehatan dan fasilitas rehabilitasi berbasis masyarakat.
