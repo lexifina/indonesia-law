@@ -1,0 +1,2 @@
+# Pasal 35
+Ketentuan mengenai pemberian Tanda Kehormatan Veteran Republik Indonesia sebagaimana dimaksud dalam Pasal 9, Dana Kehormatan sebagaimana dimaksud dalam Pasal 14, Tunjangan Veteran dan Tunjangan Janda, Duda dan Yatim-Piatu sebagaimana dimaksud dalam Pasal 18, Santunan Cacat dan Tunjangan Cacat sebagaimana dimaksud dalam Pasal 23 ayat (1) serta Alat Bantu Tubuh sebagaimana dimaksud dalam Pasal 27, berlaku terhitung mulai tanggal 1 Januari 2015.
