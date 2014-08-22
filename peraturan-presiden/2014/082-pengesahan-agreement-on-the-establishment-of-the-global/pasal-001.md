@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Agreement on the Establishment of the Global Green Growth Institute (Persetujuan Pembentukan Lembaga Global Pertumbuhan Hijau) yang ditandatangani oleh Pemerintah Indonesia pada tanggal 17 September 2012 di Seoul, Korea Selatan, yang naskah aslinya dalam Bahasa Inggris serta terjemahannya dalam Bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
