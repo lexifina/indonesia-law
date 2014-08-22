@@ -1,0 +1,4 @@
+# Pasal 11
+(1) Pusat Pelayanan Primer sebagaimana dimaksud dalam Pasal 10 ayat (3) meliputi kawasan perkotaan PKW Sidikalang, PKW Balige, PKL Tarutung, PKL Parapat-Ajibata, PKL Merek, PKL Pangururan, dan Dolok Sanggul.
+(2) Pusat Pelayanan Sekunder sebagaimana dimaksud dalam Pasal 10 ayat (4) meliputi kawasan perkotaan PKL Siborong-borong, PKL Porsea, Muara, Nainggolan, Tiga Ras, Tomok, Sagala, Onan Runggu, Haranggaol Horison, Tele, Bakkara, dan Ambarita.
+(3) Pusat Pelayanan Tersier sebagaimana dimaksud dalam Pasal 10 ayat (5) meliputi kawasan perkotaan Ronggur Nihuta, Sabulan, Lintong Nihuta, Laguboti, Sipultak, Sipoholon, Sipahutar, Paranginan, Sigumpar, Silaen, Narumonda I, Sigaol, Lumban Julu, Pangobusan, Lumban Lobu, Tiga Baru, Silumboyah, Tiga lingga, Gunung Sitember, Sitinjo, Siempat Rube, Parlilitan, Pollung, Siempat Rube 1, Singgabur, Mogang Palipi, Sumbul, Tampahan, Silalahi Sabungan, Harian, dan Tuk-Tuk.

@@ -1,0 +1,6 @@
+# Pasal 81
+Arahan peraturan zonasi untuk suaka margasatwa sebagaimana dimaksud dalam Pasal 79 huruf b dan c terdiri atas:
+a. kegiatan yang diperbolehkan sesuai dengan peruntukannya meliputi kegiatan penelitian dan pengembangan ilmu pengetahuan, pendidikan, wisata alam, dan peningkatan kesadartahuan konservasi alam, penyimpangan dan/atau penyerapan karbon, pemanfaatan air, energi air, panas, dan angin, serta pemanfaatan sumber plasma nutfah utuk penunjang budi daya;
+b. kegiatan yang diperbolehkan dengan syarat meliputi kegiatan pariwisata terbatas dan pendirian bangunan yang dibatasi hanya untuk menunjang kegiatan sebagaimana dimaksud pada huruf a yang tidak mengganggu fungsi kawasan suaka margasatwa dan cagar alam;
+c. kegiatan yang tidak diperbolehkan meliputi kegiatan penanaman tumbuhan dan pelepasan satwa yang bukan merupakan tumbuhan dan satwa endemik kawasan, perburuan terhadap satwa yang berada di dalam kawasan, kegiatan budi daya yang dapat mengancam kerusakan habitat dan keanekaragaman hayati untuk tumbuhan endemik, dan kegiatan lain yang mengganggu fungsi kawasan suaka margasatwa; dan
+d. penyediaan prasarana dan sarana minimum berupa sarana pengawasan dan perlindungan populasi satwa liar dan habitatnya.
