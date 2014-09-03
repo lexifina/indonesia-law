@@ -1,0 +1,2 @@
+# Pasal 180
+Ketentuan mengenai penyebarluasan Prolegnas, Rancangan Undang-Undang, dan Undang-Undang sebagaimana dimaksud dalam Pasal 170 sampai dengan Pasal 179 berlaku secara mutatis mutandis terhadap penyebarluasan Program Penyusunan Rancangan Peraturan Pemerintah, Program Penyusunan Rancangan Peraturan Presiden, Rancangan Peraturan Pemerintah, Rancangan Peraturan Presiden, Peraturan Pemerintah, dan Peraturan Presiden.
