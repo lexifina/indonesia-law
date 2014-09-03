@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Isle of Man untuk Pertukaran Informasi Berkenaan dengan Keperluan Perpajakan (Agreement between the Government of the Republic of Indonesia and the Government of Isle of Man for the Exchange of Information relating to Tax Matters), yang telah ditandatangani pada tanggal 22 Juni 2011 di London, Inggris, yang salinan naskah aslinya dalam Bahasa Indonesia dan Bahasa Inggris sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
