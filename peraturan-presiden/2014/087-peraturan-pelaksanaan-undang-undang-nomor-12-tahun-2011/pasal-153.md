@@ -1,0 +1,2 @@
+# Pasal 153
+Menteri atau pejabat yang ditunjuk menandatangani pengundangan Peraturan Perundang-undangan yang ditetapkan oleh Majelis Permusyawaratan Rakyat, DPR, Dewan Perwakilan Daerah, Mahkamah Agung, Mahkamah Konstitusi, Komisi Yudisial, menteri, badan, lembaga atau komisi yang setingkat yang dibentuk dengan Undang-Undang atau Pemerintah atas perintah Undang-Undang, ataupun berdasarkan kewenangan dengan membubuhkan tanda tangan pada naskah Peraturan Perundang-undangan tersebut.
