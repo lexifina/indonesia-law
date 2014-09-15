@@ -1,0 +1,2 @@
+# Pasal 31
+Dalam hal penanggung jawab usaha dan/atau kegiatan tidak melakukan pemulihan fungsi Ekosistem Gambut sebagaimana dimaksud dalam Pasal 30 dalam jangka waktu paling lama 30 (tiga puluh) hari sejak diketahuinya terjadi kerusakan, Menteri, gubernur, atau bupati/wali kota sesuai dengan kewenangannya menetapkan pihak ketiga untuk melakukan pemulihan fungsi Ekosistem Gambut atas beban biaya penanggung jawab usaha dan/atau kegiatan.
