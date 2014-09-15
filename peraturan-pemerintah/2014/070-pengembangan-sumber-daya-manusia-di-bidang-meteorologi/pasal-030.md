@@ -1,0 +1,2 @@
+# Pasal 30
+Setiap sumber daya manusia di bidang Meteorologi, Klimatologi, dan Geofisika yang telah melakukan pekerjaan di bidang Meteorologi, Klimatologi, atau Geofisika selama 3 (tiga) tahun secara terus menerus sebelum Peraturan Pemerintah ini diundangkan, dianggap sudah berkompeten dan diberikan sertifikat kompetensi atau sertifikat keahlian tanpa melalui uji kompetensi di bidang Meteorologi, Klimatologi, dan Geofisika.
