@@ -1,0 +1,3 @@
+# Pasal 79
+(1) Pada saat Undang-Undang ini mulai berlaku, semua izin usaha pertambangan Panas Bumi yang telah ada sebelum berlakunya Undang-Undang ini wajib disesuaikan menjadi Izin Panas Bumi yang ditetapkan oleh Menteri, dan tetap berlaku sampai berakhirnya izin.
+(2) Dalam rangka penyesuaian menjadi Izin Panas Bumi sebagaimana dimaksud pada ayat (1), gubernur atau bupati/wali kota sesuai dengan kewenangannya wajib menyerahkan dokumen izin usaha pertambangan Panas Bumi yang telah diterbitkan sebelum berlakunya Undang-Undang ini kepada Menteri dalam jangka waktu paling lama 6 (enam) bulan sejak berlakunya Undang-Undang ini.
