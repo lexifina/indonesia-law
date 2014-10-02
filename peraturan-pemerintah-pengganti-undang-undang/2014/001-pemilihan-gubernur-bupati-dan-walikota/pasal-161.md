@@ -1,0 +1,5 @@
+# Pasal 161
+(1) Gubernur sebelum memangku jabatannya dilantik dengan mengucapkan sumpah/janji yang dipandu oleh pejabat yang melantik.
+(2) Sumpah/janji Gubernur sebagaimana dimaksud pada ayat (1) adalah sebagai berikut: "Demi Allah (Tuhan), saya bersumpah/berjanji akan memenuhi kewajiban saya sebagai Gubernur dengan sebaik-baiknya dan seadil-adilnya, memegang teguh Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 dan menjalankan segala Undang-Undang dan peraturannya dengan selurus-lurusnya, serta berbakti kepada masyarakat, nusa, dan bangsa."
+(3) Bupati dan Walikota sebelum memangku jabatannya dilantik dengan mengucapkan sumpah/janji yang dipandu oleh pejabat yang melantik.
+(4) Sumpah/janji Bupati dan Walikota sebagaimana dimaksud pada ayat (3) adalah sebagai berikut: "Demi Allah (Tuhan), saya bersumpah/berjanji akan memenuhi kewajiban saya sebagai Bupati dan Walikota dengan sebaik-baiknya dan seadil-adilnya, memegang teguh Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 dan menjalankan segala Undang-Undang dan peraturannya dengan selurus-lurusnya, serta berbakti kepada masyarakat, nusa, dan bangsa."

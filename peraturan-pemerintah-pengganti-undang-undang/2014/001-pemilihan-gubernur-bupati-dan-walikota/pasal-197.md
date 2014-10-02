@@ -1,0 +1,3 @@
+# Pasal 197
+(1) Dalam hal KPU Provinsi dan KPU Kabupaten/Kota tidak menetapkan perolehan hasil Pemilihan sebagaimana diatur dalam Undang-Undang ini, anggota KPU Provinsi dan KPU Kabupaten/Kota dipidana dengan pidana penjara paling singkat 24 (dua puluh empat) bulan dan paling lama 60 (enam puluh) bulan dan denda paling sedikit Rp240.000.000,00 (dua ratus empat puluh juta rupiah) dan paling banyak Rp600.000.000,00 (enam ratus juta rupiah).
+(2) Setiap orang atau lembaga yang mengumumkan hasil penghitungan cepat pada hari/tanggal pemungutan suara, dipidana dengan pidana penjara paling singkat 6 (enam) bulan dan paling lama 18 (delapan belas) bulan dan denda paling sedikit Rp6.000.000,00 (enam juta rupiah) dan paling banyak Rp18.000.000,00 (delapan belas juta rupiah).

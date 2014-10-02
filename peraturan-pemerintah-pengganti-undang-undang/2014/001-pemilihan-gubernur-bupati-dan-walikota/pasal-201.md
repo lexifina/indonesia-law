@@ -1,0 +1,8 @@
+# Pasal 201
+(1) Pemungutan suara serentak dalam Pemilihan Gubernur, Bupati, dan Walikota yang masa jabatannya berakhir pada tahun 2015 dilaksanakan di hari dan bulan yang sama pada tahun 2015.
+(2) Pemungutan suara serentak dalam Pemilihan Gubernur, Bupati, dan Walikota yang masa jabatannya berakhir pada tahun 2016, tahun 2017 dan tahun 2018 dilaksanakan di hari dan bulan yang sama pada tahun 2018, dengan masa jabatan Gubernur, Bupati, dan Walikota sampai dengan tahun 2020.
+(3) Dalam hal Pemilihan sebagaimana dimaksud pada ayat (2) tidak dapat diselenggarakan karena tidak terdapat calon yang mendaftar maka diangkat penjabat Gubernur, penjabat Bupati, dan penjabat Walikota sampai terpilihnya Gubernur, Bupati, dan Walikota pada tahun 2020.
+(4) Pemungutan suara serentak dalam Pemilihan yang masa jabatannya berakhir pada tahun 2019 dilaksanakan di hari dan bulan yang sama pada tahun 2020.
+(5) Pemungutan suara serentak dalam Pemilihan Gubernur, Bupati, dan Walikota di seluruh wilayah Negara Kesatuan Republik Indonesia dilaksanakan pada hari dan bulan yang sama pada tahun 2020.
+(6) Untuk mengisi kekosongan jabatan Gubernur, Bupati, dan Walikota yang berakhir masa jabatan tahun 2016 dan tahun 2017 diangkat penjabat Gubernur, penjabat Bupati, dan penjabat Walikota sampai dengan terpilihnya Gubernur, Bupati, dan Walikota yang definitif pada tahun 2018.
+(7) Untuk mengisi kekosongan jabatan Gubernur, Bupati, dan Walikota yang berakhir masa jabatan tahun 2019, diangkat penjabat Gubernur, penjabat Bupati, dan penjabat Walikota sampai dengan terpilihnya Gubernur, Bupati, dan Walikota yang definitif pada tahun 2020.
