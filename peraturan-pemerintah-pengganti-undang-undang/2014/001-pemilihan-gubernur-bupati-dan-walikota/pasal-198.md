@@ -1,0 +1,2 @@
+# Pasal 198
+Ketua dan anggota KPU Provinsi dan KPU Kabupaten/Kota yang tidak melaksanakan putusan pengadilan yang telah mempunyai kekuatan hukum tetap sebagaimana dimaksud dalam Pasal 150 ayat (2), dipidana dengan pidana penjara paling singkat 12 (dua belas) bulan dan paling lama 24 (dua puluh empat) bulan dan denda paling sedikit Rp12.000.000,00 (dua belas juta rupiah) dan paling banyak Rp24.000.000,00 (dua puluh empat juta rupiah).
