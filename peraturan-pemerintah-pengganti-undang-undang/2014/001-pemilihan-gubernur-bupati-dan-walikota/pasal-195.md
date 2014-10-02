@@ -1,0 +1,2 @@
+# Pasal 195
+Setiap orang yang dengan sengaja merusak, mengganggu, atau mendistorsi sistem informasi penghitungan suara hasil Pemilihan Gubernur, Bupati, dan Walikota, dipidana dengan pidana penjara paling singkat 60 (enam puluh) bulan dan paling lama 120 (seratus dua puluh) bulan dan denda paling sedikit Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) dan paling banyak Rp5.000.000.000,00 (lima miliar rupiah).

@@ -1,0 +1,2 @@
+# Pasal 185
+Setiap orang yang dengan sengaja memberikan keterangan yang tidak benar atau menggunakan identitas diri palsu untuk mendukung bakal Calon perseorangan Gubernur, bakal Calon perseorangan Bupati, dan bakal Calon perseorangan Walikota, dipidana dengan pidana penjara paling singkat 12 (dua belas) bulan dan paling lama 36 (tiga puluh enam) bulan dan denda paling sedikit Rp12.000.000,00 (dua belas juta rupiah) dan paling banyak Rp36.000.000,00 (tiga puluh enam juta rupiah).

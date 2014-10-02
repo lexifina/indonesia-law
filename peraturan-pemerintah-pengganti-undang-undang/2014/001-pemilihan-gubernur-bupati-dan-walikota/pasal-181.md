@@ -1,0 +1,2 @@
+# Pasal 181
+Setiap orang yang dengan sengaja dan mengetahui bahwa suatu surat adalah tidak sah atau dipalsukan, menggunakannya, atau menyuruh orang lain menggunakannya sebagai surat sah, dipidana dengan pidana penjara paling singkat 36 (tiga puluh enam) bulan dan paling lama 72 (tujuh puluh dua) bulan dan denda paling sedikit Rp36.000.000,00 (tiga puluh enam juta rupiah) dan paling banyak Rp72.000.000,00 (tujuh puluh dua juta rupiah).
