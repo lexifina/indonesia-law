@@ -1,0 +1,5 @@
+# Pasal 269
+(1) Evaluasi terhadap rancangan Perda Provinsi tentang RPJMD yang dilakukan oleh Menteri sebagaimana dimaksud dalam Pasal 267 ayat (1) dilaksanakan untuk menguji kesesuaian dengan RPJPD Provinsi dan RPJMN, kepentingan umum dan/atau ketentuan peraturan perundang-undangan yang lebih tinggi.
+(2) Hasil evaluasi terhadap rancangan Perda Provinsi tentang RPJMD sebagaimana dimaksud pada ayat (1) disampaikan oleh Menteri kepada Gubernur paling lama 15 (lima belas) Hari sejak rancangan Perda dimaksud diterima.
+(3) Apabila Menteri menyatakan hasil evaluasi rancangan Perda Provinsi tentang RPJMD tidak sesuai dengan RPJPD provinsi dan RPJMN, kepentingan umum dan/atau ketentuan peraturan perundang-undangan yang lebih tinggi, gubernur bersama DPRD melakukan penyempurnaan paling lama 7 (tujuh) Hari sejak hasil evaluasi diterima.
+(4) Dalam hal hasil evaluasi tidak ditindaklanjuti oleh gubernur dan DPRD dan gubernur menetapkan rancangan Perda Provinsi tentang RPJMD menjadi Perda, Menteri membatalkan Perda dimaksud.

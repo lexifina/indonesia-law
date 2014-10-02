@@ -1,0 +1,5 @@
+# Pasal 234
+(1) Kepala Perangkat Daerah provinsi diisi dari pegawai negeri sipil yang memenuhi persyaratan sesuai dengan ketentuan peraturan perundang-undangan.
+(2) Kepala Perangkat Daerah kabupaten/kota diisi dari pegawai negeri sipil yang memenuhi persyaratan sesuai dengan ketentuan peraturan perundang-undangan dan bertugas di wilayah Daerah provinsi yang bersangkutan.
+(3) Dalam hal di wilayah Daerah provinsi yang bersangkutan sebagaimana dimaksud pada ayat (2) tidak terdapat pegawai negeri sipil yang memenuhi persyaratan, kepala perangkat daerah kabupaten/kota dapat diisi dari pegawai negeri sipil yang memenuhi persyaratan sesuai dengan ketentuan peraturan perundang-undangan dan yang bertugas di wilayah Daerah provinsi lain.
+(4) Proses pengangkatan kepala Perangkat Daerah yang menduduki jabatan administrator dilakukan melalui seleksi sesuai dengan proses seleksi bagi jabatan pimpinan tinggi pratama di instansi Daerah sebagaimana diatur dalam undang-undang mengenai aparatur sipil negara.

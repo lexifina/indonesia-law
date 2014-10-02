@@ -1,0 +1,2 @@
+# Pasal 326
+Ketentuan lebih lanjut mengenai tata cara evaluasi rancangan Perda tentang APBD, rancangan Perda tentang perubahan APBD, rancangan Perda tentang pertanggungjawaban pelaksanaan APBD, rancangan Perkada tentang penjabaran APBD, rancangan Perkada tentang penjabaran perubahan APBD, dan rancangan Perkada tentang penjabaran pertanggungjawaban pelaksanaan APBD, serta rancangan Perda tentang pajak daerah dan rancangan Perda tentang retribusi daerah diatur dengan Peraturan Menteri.

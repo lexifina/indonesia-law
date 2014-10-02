@@ -1,0 +1,3 @@
+# Pasal 295
+(1) Lain-lain pendapatan Daerah yang sah sebagaimana dimaksud dalam Pasal 285 ayat (1) huruf c merupakan seluruh pendapatan Daerah selain pendapatan asli Daerah dan pendapatan transfer, yang meliputi hibah, dana darurat, dan lain-lain pendapatan sesuai dengan ketentuan peraturan perundang-undangan.
+(2) Hibah sebagaimana dimaksud pada ayat (1) merupakan bantuan berupa uang, barang, dan/atau jasa yang berasal dari Pemerintah Pusat, Daerah yang lain, masyarakat, dan badan usaha dalam negeri atau luar negeri yang bertujuan untuk menunjang peningkatan penyelenggaraan Urusan Pemerintahan yang menjadi kewenangan Daerah.

@@ -1,0 +1,11 @@
+# Pasal 164
+(1) Pimpinan DPRD kabupaten/kota terdiri atas:
+a. 1 (satu) orang ketua dan 3 (tiga) orang wakil ketua untuk DPRD kabupaten/kota yang beranggotakan 45 (empat puluh lima) sampai dengan 50 (lima puluh) orang; dan
+b. 1 (satu) orang ketua dan 2 (dua) orang wakil ketua untuk DPRD kabupaten/kota yang beranggotakan 20 (dua puluh) sampai dengan 44 (empat puluh empat) orang.
+(2) Pimpinan sebagaimana dimaksud pada ayat (1) berasal dari partai politik berdasarkan urutan perolehan kursi terbanyak di DPRD kabupaten/kota.
+(3) Ketua DPRD kabupaten/kota ialah anggota DPRD kabupaten/kota yang berasal dari partai politik yang memperolah kursi terbanyak pertama di DPRD kabupaten/kota.
+(4) Dalam hal terdapat lebih dari 1 (satu) partai politik yang memperoleh kursi terbanyak pertama sebagaimana dimaksud pada ayat (3), ketua DPRD kabupaten/kota ialah anggota DPRD kabupaten/kota yang berasal dari partai politik yang memperoleh suara terbanyak.
+(5) Dalam hal terdapat lebih dari 1 (satu) partai politik yang memperoleh suara terbanyak sama sebagaimana dimaksud pada ayat (4), penentuan ketua DPRD kabupaten/kota dilakukan berdasarkan persebaran perolehan suara partai politik yang paling merata urutan pertama.
+(6) Dalam hal ketua DPRD kabupaten/kota ditetapkan dari anggota DPRD kabupaten/kota sebagaimana dimaksud pada ayat (3), wakil ketua DPRD kabupaten/kota ditetapkan dari anggota DPRD kabupaten/kota yang berasal dari partai politik yang memperoleh kursi terbanyak kedua, ketiga, dan/atau keempat sesuai dengan jumlah wakil ketua DPRD kabupaten/kota.
+(7) Dalam hal ketua DPRD kabupaten/kota ditetapkan dari anggota DPRD kabupaten/kota sebagaimana dimaksud pada ayat (4), wakil ketua DPRD kabupaten/kota ditetapkan dari anggota DPRD kabupaten/kota yang berasal dari partai politik yang memperoleh urutan suara terbanyak kedua, ketiga, dan/atau keempat sesuai dengan jumlah wakil ketua DPRD kabupaten/kota.
+(8) Dalam hal ketua DPRD kabupaten/kota ditetapkan dari anggota DPRD kabupaten/kota sebagaimana dimaksud pada ayat (5), wakil ketua DPRD kabupaten/kota ditetapkan dari anggota DPRD kabupaten/kota yang berasal dari partai politik yang memperoleh persebaran suara paling merata urutan kedua, ketiga, dan/atau keempat sesuai dengan jumlah wakil ketua DPRD kabupaten/kota.

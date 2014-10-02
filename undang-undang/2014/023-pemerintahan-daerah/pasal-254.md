@@ -1,0 +1,4 @@
+# Pasal 254
+(1) Kepala daerah wajib menyebarluaskan Perda yang telah diundangkan dalam lembaran daerah dan Perkada yang telah diundangkan dalam berita daerah.
+(2) Kepala daerah yang tidak menyebarluaskan Perda dan Perkada yang telah diundangkan sebagaimana dimaksud pada ayat (1) dikenai sanksi administratif berupa teguran tertulis oleh Menteri untuk gubernur dan oleh gubernur sebagai wakil Pemerintah Pusat untuk bupati/wali kota.
+(3) Dalam hal teguran tertulis sebagaimana dimaksud pada ayat (2) telah disampaikan 2 (dua) kali berturut-turut dan tetap tidak dilaksanakan, kepala daerah diwajibkan mengikuti program pembinaan khusus pendalaman bidang pemerintahan yang dilaksanakan oleh Kementerian serta tugas dan kewenangannya dilaksanakan oleh wakil kepala daerah atau oleh pejabat yang ditunjuk.

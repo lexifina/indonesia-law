@@ -1,0 +1,8 @@
+# Pasal 324
+(1) Rancangan Perda Provinsi tentang pajak daerah dan retribusi daerah yang telah disetujui bersama sebelum ditetapkan oleh gubernur paling lama 3 (tiga) Hari disampaikan kepada Menteri untuk dievaluasi.
+(2) Menteri melakukan evaluasi terhadap rancangan Perda Provinsi tentang pajak daerah dan retribusi daerah sebagaimana dimaksud pada ayat (1) untuk menguji kesesuaiannya dengan ketentuan peraturan perundang-undangan yang lebih tinggi dan kepentingan umum.
+(3) Hasil evaluasi sebagaimana dimaksud pada ayat (1) disampaikan oleh Menteri kepada gubernur paling lama 15 (lima belas) Hari terhitung sejak rancangan Perda Provinsi dimaksud diterima.
+(4) Dalam hal Menteri menyatakan hasil evaluasi rancangan Perda Provinsi tentang pajak daerah dan retribusi daerah sesuai dengan ketentuan peraturan perundang-undangan yang lebih tinggi dan/atau kepentingan umum, gubernur menetapkan rancangan Perda Provinsi dimaksud menjadi Perda Provinsi.
+(5) Dalam hal Menteri menyatakan hasil evaluasi rancangan Perda Provinsi tentang pajak daerah dan retribusi daerah tidak sesuai dengan ketentuan peraturan perundang-undangan yang lebih tinggi dan/atau kepentingan umum, gubernur bersama DPRD melakukan penyempurnaan paling lama 7 (tujuh) Hari terhitung sejak hasil evaluasi diterima.
+(6) Dalam hal hasil evaluasi tidak ditindaklanjuti oleh gubernur dan DPRD, dan gubernur menetapkan rancangan Perda Provinsi tentang pajak daerah dan retribusi daerah menjadi Perda, Menteri membatalkan seluruh atau sebagian isi Perda Provinsi dimaksud.
+(7) Menteri dalam melakukan evaluasi rancangan Perda Provinsi tentang pajak daerah dan retribusi daerah berkoordinasi dengan menteri yang menyelenggarakan urusan pemerintahan bidang keuangan.

@@ -1,0 +1,6 @@
+# Pasal 294
+(1) Dana otonomi khusus sebagaimana dimaksud dalam Pasal 285 ayat (2) huruf a angka 2 dialokasikan kepada Daerah yang memiliki otonomi khusus sesuai dengan ketentuan undang-undang mengenai otonomi khusus.
+(2) Dana keistimewaan sebagaimana dimaksud dalam Pasal 285 ayat (2) huruf a angka 3 dialokasikan kepada Daerah istimewa sesuai dengan ketentuan undang-undang mengenai keistimewaan.
+(3) Dana Desa sebagaimana dimaksud dalam Pasal 285 ayat (2) huruf a angka 4 dialokasikan oleh Pemerintah Pusat untuk mendanai penyelenggaraan pemerintahan, pelaksanaan pembangunan, dan pembinaan kemasyarakatan, serta pemberdayaan masyarakat Desa berdasarkan kewenangan dan kebutuhan Desa sesuai dengan ketentuan undang-undang mengenai Desa.
+(4) Pendapatan bagi hasil sebagaimana dimaksud dalam Pasal 285 ayat (2) huruf b angka 1 adalah dana yang bersumber dari pendapatan tertentu Daerah yang dialokasikan kepada Daerah lain berdasarkan angka persentase tertentu sesuai dengan ketentuan peraturan perundang-undangan.
+(5) Bantuan keuangan sebagaimana dimaksud dalam Pasal 285 ayat (2) huruf b angka 2 adalah dana yang diberikan oleh Daerah kepada Daerah lainnya baik dalam rangka kerja sama Daerah maupun untuk tujuan tertentu lainnya.

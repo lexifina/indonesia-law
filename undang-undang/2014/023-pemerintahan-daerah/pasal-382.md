@@ -1,0 +1,8 @@
+# Pasal 382
+(1) Dalam hal Daerah provinsi berdasarkan hasil evaluasi penyelenggaraan Pemerintahan Daerah berkinerja rendah, Menteri, menteri teknis, dan kepala lembaga pemerintah nonkementerian melakukan pembinaan terhadap penyelenggaraan Urusan Pemerintahan tertentu yang menjadi kewenangan Daerah.
+(2) Menteri melakukan fasilitasi khusus terhadap penyelenggaraan Pemerintahan Daerah provinsi yang telah dibina namun tidak menunjukkan perbaikan kinerja.
+(3) Fasilitasi khusus sebagaimana dimaksud pada ayat (2) dilakukan jika penyelenggaraan Urusan Pemerintahan tertentu yang menjadi kewenangan Daerah yang berkinerja rendah namun tidak berpotensi merugikan kepentingan umum secara meluas.
+(4) Menteri dalam melakukan fasilitasi khusus sebagaimana dimaksud pada ayat (2) berkoordinasi dengan menteri teknis dan kepala lembaga pemerintah nonkementerian.
+(5) Gubernur sebagai wakil Pemerintah Pusat melakukan fasilitasi khusus kepada penyelenggaraan Pemerintah Daerah kabupaten/kota yang telah dibina namun tidak menunjukkan perbaikan kinerja.
+(6) Dalam hal Daerah provinsi dan Daerah kabupaten/kota yang sudah dibina sebagaimana dimaksud pada ayat (1) dan ayat (2) tidak menunjukkan perbaikan kinerja dan berpotensi merugikan kepentingan umum secara meluas, Pemerintah Pusat melakukan pengambilalihan pelaksanaan Urusan Pemerintahan tertentu atas biaya yang diperhitungkan dari APBD yang bersangkutan.
+(7) Pemerintah Pusat dapat melimpahkan kepada gubernur sebagai wakil Pemerintah Pusat untuk melaksanakan Urusan Pemerintahan yang menjadi kewenangan Daerah kabupaten/kota yang diambil alih oleh Pemerintah Pusat sebagaimana dimaksud pada ayat (6).
