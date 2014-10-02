@@ -1,0 +1,6 @@
+# Pasal 83
+(1) Kepala daerah dan/atau wakil kepala daerah diberhentikan sementara tanpa melalui usulan DPRD karena didakwa melakukan tindak pidana kejahatan yang diancam dengan pidana penjara paling singkat 5 (lima) tahun, tindak pidana korupsi, tindak pidana terorisme, makar, tindak pidana terhadap keamanan negara, dan/atau perbuatan lain yang dapat memecah belah Negara Kesatuan Republik Indonesia.
+(2) Kepala daerah dan/atau wakil kepala daerah yang menjadi terdakwa sebagaimana dimaksud pada ayat (1) diberhentikan sementara berdasarkan register perkara di pengadilan.
+(3) Pemberhentian sementara kepala daerah dan/atau wakil kepala daerah sebagaimana dimaksud pada ayat (1) dan ayat (2) dilakukan oleh Presiden untuk gubernur dan/atau wakil gubernur serta oleh Menteri untuk bupati dan/atau wakil bupati atau wali kota dan/atau wakil wali kota.
+(4) Kepala daerah dan/atau wakil kepala daerah diberhentikan tanpa melalui usulan DPRD apabila terbukti melakukan tindak pidana sebagaimana dimaksud pada ayat (1) berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum tetap.
+(5) Pemberhentian sebagaimana dimaksud pada ayat (4) dilakukan oleh Presiden untuk gubernur dan/atau wakil gubernur serta oleh Menteri untuk bupati dan/atau wakil bupati atau wali kota dan/atau wakil wali kota.

@@ -1,0 +1,5 @@
+# Pasal 268
+(1) Evaluasi terhadap rancangan Perda Provinsi tentang RPJPD yang dilakukan oleh Menteri sebagaimana dimaksud dalam Pasal 267 ayat (1) dilaksanakan untuk menguji kesesuaian dengan RPJPN dan rencana tata ruang wilayah provinsi, kepentingan umum dan/atau ketentutan peraturan perundang-undangan yang lebih tinggi.
+(2) Hasil evaluasi terhadap rancangan Perda Provinsi tentang RPJPD sebagaimana dimaksud pada ayat (1) disampaikan oleh Menteri kepada gubernur paling lama 15 (lima belas) Hari sejak Rancangan Perda diterima.
+(3) Apabila Menteri menyatakan hasil evaluasi rancangan Perda Provinsi tentang RPJPD tidak sesuai dengan RPJPN dan rencana tata ruang wilayah provinsi, kepentingan umum, dan/atau peraturan perundang-undangan yang lebih tinggi, gubernur bersama DPRD melakukan penyempurnaan paling lama 7 (tujuh) Hari sejak hasil evaluasi diterima.
+(4) Apabila hasil evaluasi tidak ditindaklanjuti oleh gubernur dan DPRD serta gubernur menetapkan rancangan Perda Provinsi tentang RPJPD menjadi Perda, Menteri membatalkan Perda dimaksud.

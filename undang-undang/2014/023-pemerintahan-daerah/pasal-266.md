@@ -1,0 +1,3 @@
+# Pasal 266
+(1) Apabila penyelenggara Pemerintahan Daerah tidak menetapkan Perda tentang RPJPD dan RPJMD sebagaimana dimaksud dalam Pasal 264 ayat (3) dan ayat (4), anggota DPRD dan kepala daerah dikenai sanksi administratif berupa tidak dibayarkan hak-hak keuangan yang diatur dalam ketentuan peraturan perundang-undangan selama 3 (tiga) bulan.
+(2) Apabila kepala daerah tidak menetapkan Perkada tentang RKPD sebagaimana dimaksud dalam Pasal 264 ayat (2), kepala daerah dikenai sanksi administratif berupa tidak dibayarkan hak-hak keuangan yang diatur dalam peraturan perundang-undangan selama 3 (tiga) bulan.

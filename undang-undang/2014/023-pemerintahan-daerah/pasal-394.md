@@ -1,0 +1,5 @@
+# Pasal 394
+(1) Informasi pembangunan Daerah dan informasi keuangan Daerah sebagaimana dimaksud dalam Pasal 391 ayat (1) wajib diumumkan kepada masyarakat.
+(2) Selain diumumkan kepada masyarakat sebagaimana dimaksud pada ayat (1), informasi keuangan Daerah wajib disampaikan kepala daerah kepada Menteri dan menteri yang menyelenggarakan urusan pemerintahan bidang keuangan sesuai dengan ketentuan peraturan perundang-undangan.
+(3) Kepala daerah yang tidak mengumumkan informasi pembangunan Daerah dan informasi keuangan Daerah sebagaimana dimaksud pada ayat (1) dan tidak menyampaikan informasi keuangan Daerah sebagaimana dimaksud pada ayat (2) dikenai sanksi administratif berupa teguran tertulis oleh Menteri untuk gubernur dan oleh gubernur sebagai wakil Pemerintah Pusat untuk bupati/wali kota.
+(4) Dalam hal sanksi teguran tertulis 2 (dua) kali berturut-turut tetap tidak dilaksanakan, kepala daerah dikenai sanksi berupa mengikuti program pembinaan khusus pendalaman bidang pemerintahan yang dilaksanakan oleh Kementerian serta tugas dan kewenangannya dilaksanakan oleh wakil kepala daerah atau oleh pejabat yang ditunjuk.

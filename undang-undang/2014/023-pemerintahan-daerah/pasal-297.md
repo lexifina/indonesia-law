@@ -1,0 +1,3 @@
+# Pasal 297
+(1) Komisi, rabat, potongan, atau penerimaan lain dengan nama dan dalam bentuk apa pun yang dapat dinilai dengan uang secara langsung sebagai akibat dari penjualan, tukar-menukar, hibah, asuransi, dan/atau pengadaan barang dan jasa termasuk penerimaan bunga, jasa giro, atau penerimaan lain sebagai akibat penyimpanan uang pada bank, penerimaan dari hasil pemanfaatan barang Daerah atau dari kegiatan lainnya merupakan pendapatan Daerah.
+(2) Semua pendapatan Daerah sebagaimana dimaksud pada ayat (1) apabila berbentuk uang harus segera disetor ke kas umum Daerah dan berbentuk barang menjadi milik Daerah yang dicatat sebagai inventaris Daerah.

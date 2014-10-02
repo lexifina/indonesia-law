@@ -1,0 +1,4 @@
+# Pasal 68
+(1) Kepala daerah dan/atau wakil kepala daerah yang tidak melaksanakan program strategis nasional sebagaimana dimaksud dalam Pasal 67 huruf f dikenai sanksi administratif berupa teguran tertulis oleh Menteri untuk gubernur dan/atau wakil gubernur serta oleh gubernur sebagai wakil Pemerintah Pusat untuk bupati dan/atau wakil bupati atau wali kota dan/atau wakil wali kota.
+(2) Dalam hal teguran tertulis sebagaimana dimaksud pada ayat (1) telah disampaikan 2 (dua) kali berturut-turut dan tetap tidak dilaksanakan, kepala daerah dan/atau wakil kepala daerah diberhentikan sementara selama 3 (tiga) bulan.
+(3) Dalam hal kepala daerah dan/atau wakil kepala daerah telah selesai menjalani pemberhentian sementara sebagaimana dimaksud pada ayat (2), tetap tidak melaksanakan program strategis nasional, yang bersangkutan diberhentikan sebagai kepala daerah dan/atau wakil kepala daerah.
