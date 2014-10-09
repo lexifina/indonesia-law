@@ -1,0 +1,2 @@
+# Pasal 4
+Ketentuan lebih lanjut yang diperlukan bagi pelaksanaan Peraturan Presiden ini, diatur oleh menteri yang menyelenggarakan urusan pemerintahan di bidang pendidikan, menteri yang menyelenggarakan urusan pemerintahan di bidang aparatur Negara, menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan, dan/atau Kepala Badan Kepegawaian Negara, baik secara bersama-sama maupun sendiri-sendiri sesuai dengan bidang tugasnya masing-masing dengan berdasarkan ketentuan peraturan perundang-undangan.
