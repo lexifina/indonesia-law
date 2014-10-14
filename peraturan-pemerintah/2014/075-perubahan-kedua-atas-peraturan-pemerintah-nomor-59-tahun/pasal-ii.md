@@ -1,0 +1,4 @@
+# Pasal II
+1. Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Pemerintah Nomor 59 Tahun 2007 tentang Kegiatan Usaha Panas Bumi (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 132, Tambahan Lembaran Negara Republik Indonesia Nomor 4777) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 70 Tahun 2010 tentang Perubahan atas Peraturan Pemerintah Nomor 59 Tahun 2007 tentang Kegiatan Usaha Panas Bumi (Lembaran Negara Republik Indonesia Tahun 2010 Nomor 121, Tambahan Lembaran Negara Republik Indonesia Nomor 5163) dinyatakan masih tetap
+2014, No.261 16 berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini.
+2. Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan.
