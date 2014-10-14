@@ -1,0 +1,2 @@
+# Pasal 19
+Untuk menjamin penyediaan prasarana dan fasilitas pendukung Angkutan umum, penyediaan Kendaraan Bermotor Umum, dan pengembangan sumber daya manusia di bidang Angkutan umum sebagaimana dimaksud dalam Pasal 16 huruf b, Pasal 16 huruf d, Pasal 16 huruf g, Pasal 17 huruf b, Pasal 17 huruf d, Pasal 17 huruf g, Pasal 18 huruf b, Pasal 18 huruf d, dan Pasal 18 huruf g, Pemerintah dan Pemerintah Daerah dapat mengikutsertakan partisipasi sektor swasta.
