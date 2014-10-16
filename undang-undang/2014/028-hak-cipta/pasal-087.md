@@ -1,0 +1,4 @@
+# Pasal 87
+(1) Untuk mendapatkan hak ekonomi setiap Pencipta, Pemegang Hak Cipta, pemilik Hak Terkait menjadi anggota Lembaga Manajemen Kolektif agar dapat menarik imbalan yang wajar dari pengguna yang memanfaatkan Hak Cipta dan Hak Terkait dalam bentuk Iayanan publik yang bersifat komersial. (2\ Pengguna Hak Cipta dan Hak Terkait yang memanfaatkan Hak sebagaimana dimaksud pada ayat (1) membayar Royalti kepada Pencipta, Pemegang Hak Cipta, atau pemilik Hak Terkait, melalui Lembaga Manajemen Kolektif.
+(3) Pengguna sebagaimana dimaksud pada ayat (1) membuat perjanjian dengan Lembaga Manajemen Kolektif yang berisi kewajiban untuk membayar Royalti atas Hak Cipta dan Hak Terkait yang digunakan.
+(4) Tidak dianggap sebagai pelanggaran Undang-Undang ini, pemanfaatan Ciptaan dan/ atau produk Hak Terkait secara komersial oleh pengguna sepanjang pengguna telah melakukan dan memenuhi kewajiban sesuai perjanjian dengan Lembaga Manajemen Kolektif.

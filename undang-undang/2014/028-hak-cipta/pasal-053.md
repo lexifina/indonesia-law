@@ -1,0 +1,2 @@
+# Pasal 53
+(1) Ciptaan atau produk Hak Terkait yang menggunakan sarana produksi dan/atau penyimpanan data berbasis teknologi informasi dan/atau teknologi tinggi, wajib memenuhi aturan perizinan dan persyaratan produksi yang ditetapkan oleh instansi yang berwenang. (2t Ketentuan lebih lanjut mengenai sarana produksi dan/atau penyimpanan data berbasis teknologi informasi dan/atau teknologi tinggi sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Pemerintah.

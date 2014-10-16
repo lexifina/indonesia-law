@@ -1,0 +1,2 @@
+# Pasal 17
+(1) Hak ekonomi atas suatu Ciptaan tetap berada di tangan Pencipta atau Pemegang Hak Cipta selama Pencipta atau Peme gang Hak Cipta tidak mengalihkan seluruh hak ekonomi dari Pencipta atau Pemegang Hak Cipta tersebut kepada penerima pengalihan hak atas Ciptaan. t2l Hak ekonomi yang dialihkan Pencipta atau Pemegang Hak Cipta untuk seluruh atau sebagian tidak dapat dialihkan untuk kedua kalinya oleh Pencipta atau Pemegang Hak Cipta yang sama.

@@ -1,0 +1,2 @@
+# Pasal 33
+(1) Dalam ha1 Ciptaan terdiri atas beberapa bagian tersendiri yang diciptakan oleh 2 (dua) Orang atau lebih, yang dianggap sebagai Pencipta yaitu Orang yang memimpin dan mengawasi penyelesaian seluruh Ciptaan. (2t Dalam hal Orang yang memimpin dan mengawasi penyelesaian seluruh Ciptaan sebagaimana dimaksud pada ayat (1) tidak ada, yang dianggap sebagai Pencipta yaitu Orang yang menghimpun Ciptaan dengan tidak mengurangi Hak Cipta masing-masing atas bagian Ciptaannya.

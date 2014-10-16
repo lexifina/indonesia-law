@@ -1,0 +1,3 @@
+# Pasal 60
+(1) Hak Cipta atas ekspresi budaya tradisional yang dipegang oleh negara sebagaimana dimaksud dalam Pasal 38 ayat (1) berlaku tanpa batas waktu. -29_ (2t Hak Cipta atas Ciptaan yang Penciptanya tidak diketahui yang dipegang oleh negara sebagaimana dimaksud Pasal 39 ayat (1) dan ayat (3) berlaku selama 50 (lima puluh) tahun sejak Ciptaan tersebut pertama kali dilakukan Pengumuman.
+(3) Hak Cipta atas Ciptaan yang dilaksanakan oleh pihak yang melakukan Pengumuman sebagaimana dimaksud dalam Pasal 39 ayat (2) berlaku selama 50 (lima puluh) tahun sejak Ciptaan tersebut pertama kali dilakukan Pengumuman.

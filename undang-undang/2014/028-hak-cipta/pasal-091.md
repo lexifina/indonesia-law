@@ -1,0 +1,2 @@
+# Pasal 91
+(1) Lembaga Manajemen Kolektif hanya dapat menggunakan dana operasional paling banyak 2Oo/o (dua puluh persen) dari jumlah keseluruhan Royalti yang dikumpuikan setiap tahunnya. (21 Pada 5 (lima) tahun pertama sejak berdirinya Lembaga Manajemen Kolektif berdasarkan Undang-Undang ini, Lembaga Manajemen Kolektif dapat menggunakan dana operasional paling banyak 30% (tiga puluh persen) dari jumlah keseluruhan Royalti yang dikumpulkan setiap tahunnya.

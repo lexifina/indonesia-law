@@ -1,0 +1,10 @@
+# Pasal 86
+(l) Terhadap permohonan lisensi wajib sebagaimana dimaksud dalam Pasal 85, Menteri dapat:
+a. mewajibkan Pemegang Hak Cipta untuk melaksanakan sendiri penerjemahan dan/atau Penggandaan Ciptaan di wilayah negara Republik Indonesia dalam waktu yang ditentukan;
+b. mewajibkan Pemegang Hak Cipta yang bersangkutan untuk memberikan izin kepada pihak lain untuk melaksanakan penerjemahan dan/atau Penggandaan Ciptaan di wilayah negara Republik Indonesia dalam waktu yang ditentukan dalam ha1 Pemegang Hak Cipta yang bersangkutan tidak melaksanakan sendiri; atau
+c. menunjuk pihak lain untuk melakukan penerjemahan dan/atau Penggandaan Ciptaan dalam hal Pemegang Hak Cipta tidak melaksanakan kewajiban sebagaimana dimaksud dalam huruf b. (2t Kewajiban melaksanakan penerjemahan sebagaimana dimaksud pada ayat (l) dilaksanakan setelah lewat jangka waktu 3 (tiga) tahun sejak Ciptaan di bidang ilmu pengetahuan dan sastra dilakukan Pengumuman selama karya tersebut belum pernah diterjemahkan ke dalam bahasa Indonesia.
+(3) Kewajiban melakukan Penggandaan sebagaimana dimaksud pada ayat (1) dilaksanakan setelah lewat jangka waktu:
+a. 3 (tiga) tahun sejak buku di bidang matematika dan ilmu pengetahuan alam dilakukan Pengumuman dan buku tersebut belum pernah dilakukan Penggandaan di wilayah Negara Kesatuan Republik Indonesia; b.3 (tiga) tahun sejak buku di bidang ilmu sosial dilakukan Pengumuman dan buku tersebut belum pernah dilakukan Penggandaan di wilayah Negara Kesatuan Republik Indonesia; dan
+c. 3 (tiga) tahun sejak buku di bidang seni dan sastra dilakukan Pengumuman dan buku tersebut belum pernah dilakukan Penggandaan di wilayah Negara Kesatuan Republik Indonesia.
+(4) Penerjemahan atau Penggandaan sebagaimana dimaksud pada ayat (1) hanya digunakan di wilayah Negara Kesatuan Republik Indonesia. R EPUBL IK IN D ONES IA (s) Pelaksanaan ketentuan sebagaimana dimaksud pada ayat (1) huruf b dan huruf c disertai imbalan yang wajar.
+(6) Ketentuan lebih lanjut mengenai lisensi wajib diatur dengan Peraturan Pemerintah.
