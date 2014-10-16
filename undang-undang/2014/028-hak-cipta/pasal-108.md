@@ -1,0 +1,6 @@
+# Pasal 108
+(1) Jika permohonan penetapan sementara telah memenuhi persyaratan sebagaimana dimaksud dalam Pasal 107, panitera Pengadilan Niaga mencatat permohonan dan wajib menyerahkan permohonan penetapan sementara dalam waktu paling lama 1x24 (satu kali dua puluh empat) jam kepada ketua Pengadilan Niaga.
+(2) Dalam waktu paling lama 2 (dua) Hari terhitung sejak tanggal diterimanya permohonan penetapan sementara sebagaimana dimaksud pada ayat ( 1 ), ketua Pengadilan Niaga menunjuk hakim Pengadilan Niaga untuk memeriksa permohonan penetapan sementara.
+(3) Dalam waktu paling lama 2 (dua) Hari terhitung sejak tanggal penunjukkan sebagaimana dimaksud pada ayat (2lr, hakim Pengadilan Niaga memutuskan untuk mengabulkan atau menolak permohonan penetapan sementara.
+(4) Dalam hal permohonan penetapan sementara dikabulkan, hakim Pengadilan Niaga mengeluarkan penetapan sementara pengadilan. $).)-ilay4,{ PRESIDEN R EPUBL IK IN D ONES IA _48-(s) Penetapan sementara pengadilan sebagaimana dimaksud pada ayat (4) diberitahukan kepada pihak yang dikenai tindakan penetapan sementara pengadilan dalam waktu paling lama 1x24 (satu kali dua puluh empat) jam.
+(6) Dalam hal permohonan penetapan sementara ditolak, hakim Pengadilan Niaga memberitahukan penolakan tersebut kepada pemohon penetapan sementara dengan disertai alasan.

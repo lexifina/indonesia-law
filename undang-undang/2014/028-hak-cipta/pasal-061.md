@@ -1,0 +1,2 @@
+# Pasal 61
+(r) Masa berlaku pelindungan Hak Cipta atas Clptaan yang dilakukan Pengumuman bagian per bagian dihitung sejak tanggal Pengumuman bagian yang terakhir. (21 Dalam menentukan masa berlaku pelindungan Hak Cipta atas Ciptaan yang terdiri atas 2 (dua) jilid atau lebih yang dilakukan Pengumuman secara berkala dan tidak bersamaan waktunya, setiap jilid Ciptaan dianggap sebagai Ciptaan tersendiri.

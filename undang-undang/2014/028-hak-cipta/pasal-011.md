@@ -1,0 +1,2 @@
+# Pasal 11
+(1) Hak ekonomi untuk melakukan Pendistribusian Ciptaan atau salinannya sebagaimana dimaksud dalam Pasal 9 ayat (1) huruf e tidak berlaku terhadap Ciptaan atau salinannya yang telah dijual atau yang telah dialihkan kepemilikan Ciptaan kepada siapapun. (21 Hak ekonomi untuk menyewakan Ciptaan atau salinannya sebagaimana dimaksud dalam Pasal 9 ayat (1) huruf i tidak berlaku terhadap Program Komputer dalam hal Program Komputer tersebut bukan merupakan objek esensial dari penyewaan.

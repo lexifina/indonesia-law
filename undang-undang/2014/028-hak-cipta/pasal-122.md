@@ -1,0 +1,4 @@
+# Pasal 122
+Pada saat Undang-Undang ini mulai berlaku, perjanjian atas Ciptaan buku dan/ atau hasil karya tulis lainnya serta lagu dan/atau musik dengan atau tanpa teks yang dialihkan dalam perjanjian jual putus dan/atau pengalihan tanpa batas waktu yang telah dibuat sebelum berlakunya Undang-Undang ini dikembalikan kepada Pencipta dengan ketentuan sebagai berikut:
+a. Perjanjian jual putus yang pada saat diberlakukannya Undang-Undang ini telah mencapai jangka waktu 25 (dua puluh lima) tahun dikembalikan Hak Ciptanya kepada Pencipta 2 (dua) tahun sejak berlakunya Undang-Undang ini;
+b. Perjanjian jual putus yang pada saat diberlakukannya Undang-Undang ini belum mencapai jangka waktu 25 (dua puluh lima) tahun dikembalikan Hak Ciptanya kepada Pencipta setelah mencapai 25 (dua puluh lima) tahun sejak ditanda tanganinya perjanjian jual putus dimaksud ditambah 2 (dua) tahun. R t-,rtlLll. i( lN D ONES lA

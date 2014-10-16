@@ -1,0 +1,2 @@
+# Pasal 115
+Setiap Orang yang tanpa persetujuan dari orang yang dipotret atau ahli warisnya melakukan Penggunaan Secara Komersial, Penggandaan, Pengumuman, Pendistribusian, atau Komunikasi atas Potret sebagaimana dimaksud dalam Pasal 12 untuk kepentingan reklame atau periklanan untuk Penggunaan Secara Komersial baik dalam media elektonik maupun non elektronik, dipidana dengan pidana denda paling banyak Rp500.000.000,00 (lima ratus juta rupiah).
