@@ -1,0 +1,3 @@
+# Pasal 95
+(1) Penyelesaian sengketa Hak Cipta dapat dilakukan melalui alternatif penyelesaian sengketa, arbitrase, atau pengadilan. (21 Pengadilan yang berwenang sebagaimana dimaksud ayat (1) adalah Pengadilan Niaga. (s) Pengadilan lainnya selain Pengadilan Niaga sebagaimana dimaksud ayat (2) tidak berwenang menangani penyelesaian sengketa Hak Cipta.
+(4) Selain pelanggaran Hak Cipta dan/atau Hak Terkait dalam bentuk Pembajakan, sepanjang para pihak yang bersengketa diketahui keberadaannya dan/atau berada di wilayah Negara Kesatuan Republik Indonesia harus menempuh terlebih dahulu penyelesaian sengketa melalui mediasi sebelum melakukan tuntutan pidana.

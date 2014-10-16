@@ -1,0 +1,3 @@
+# Pasal 56
+(1) Menteri yang menyelenggarakan urusan pemerintahan di bidang telekomunikasi dan informatika berdasarkan rekomendasi sebagaimana dimaksud dalam Pasal 55 ayat (3) dapat menutup konten, dan/atau hak akses pengguna yang melanggar Hak Cipta dan/atau Hak terkait dalam sistem elektronik dan menjadikan layanan sistem elektronik tidak dapat diakses.
+(2) Ketentuan lebih Ianjut tentang pelaksanaan penutupan konten dan/atau hak akses pengguna yang melanggar Hak Cipta dan/atau Hak Terkait dalam sistem elektronik atau menjadikan layanan sistem elektronik sebagaimana ( dimaksud pada ayat 1) ditetapkan oleh peraturan bersama Menteri dan menteri yang tugas dan tanggung jawabnya di bidang komunikasi dan informatika. BAB IX,.

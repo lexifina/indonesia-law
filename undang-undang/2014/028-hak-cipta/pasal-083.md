@@ -1,0 +1,3 @@
+# Pasal 83
+(1) Perjanjian Lisensi harus dicatatkan oleh Menteri dalam daftar umum perjanjian Lisensi Hak Cipta dengan dikenai biaya. (21 Perjanjian Lisensi yang tidak memenuhi ketentuan sebagaimana dimaksud dalam Pasal 82 tidak dapat dicatat dalam daftar umum perjanjian Lisensi.
+(3) Jika perjanjian Lisensi tidak dicatat dalam daftar umum sebagaimana dimaksud pada ayat (1), perjanjian Lisensi tersebut tidak mempunyai akibat hukum terhadap pihak ketiga. (41 Ketentuan lebih lanjut mengenai tata cara pencatatan ( 1) perjanjian Lisensi sebagaimana dimaksud pada ayat diatur dengan Peraturan Pemerintah.

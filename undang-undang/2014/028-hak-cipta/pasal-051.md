@@ -1,0 +1,3 @@
+# Pasal 51
+(1) Pemerintah dapat menyelenggarakan Pengumuman, Pendistribusian, atau Komunikasi atas suatu Ciptaan melalui radio, televisi dan / atau sarana lain untuk kepentingan nasional tanpa izin dari Pemegang Hak Cipta, dengan ketentuan wajib memberikan imbalan kepada Pemegang Hak Cipta.
+(2) Lembaga Penyiaran yang melakukan Pengumuman, Pendistribusian, atau Komunikasi atas Ciptaan sebagaimana dimaksud pada ayat (1) berhak mendokumentasikan Ciptaan hanya untuk Lembaga Penyiaran tersebut dengan ketentuan untuk Penyiaran selanjutnya, Lembaga Penyiaran tersebut harus rnendapatkan izin Pemegang Hak Cipta. BAB VII.., f,,D PRESIDEN R EP IJBL IK INDONESIA
