@@ -1,0 +1,2 @@
+# Pasal 225
+Setiap Orang yang menghasilkan Limbah B3, Pengumpul Limbah B3, Pengangkut Limbah B3, Pemanfaat Limbah B3, Pengolah Limbah B3, dan/atau Penimbun Limbah B3 sebagaimana dimaksud dalam Pasal 224 wajib menyelenggarakan pelatihan dan geladi kedaruratan untuk kegiatan yang dilakukannya paling sedikit 1 (satu) kali dalam 1 (satu) tahun untuk memastikan Sistem Tanggap Darurat Pengelolaan Limbah B3 dapat dilaksanakan.

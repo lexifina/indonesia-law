@@ -1,0 +1,6 @@
+# Pasal 253
+(1) Setiap Orang yang menghasilkan Limbah B3, Pengumpul Limbah B3, Pengangkut Limbah B3, Pemanfaat Limbah B3, Pengolah Limbah B3, dan/atau Penimbun Limbah B3 yang tidak memenuhi atau melakukan pelanggaran terhadap ketentuan Pasal 217, Pasal 220, Pasal 224, Pasal 225, Pasal 227 ayat (2), Pasal 229 ayat (2), Pasal 231 ayat (2), Pasal 232 ayat (2), Pasal 233, Pasal 234 ayat (2), Pasal 235 ayat (2), dan/atau Pasal 236 ayat (2) dikenakan sanksi administratif.
+(2) Sanksi administratif sebagaimana dimaksud pada ayat (1) berupa paksaan pemerintah.
+(3) Paksaan pemerintah sebagaimana dimaksud pada ayat (2) berupa tindakan lain yang bertujuan untuk menghentikan pelanggaran dan tindakan memulihkan fungsi lingkungan hidup.
+(4) Menteri, gubernur, atau bupati/wali kota sesuai dengan kewenangannya memberikan sanksi administratif berupa paksaan pemerintah kepada Setiap Orang yang menghasilkan Limbah B3, Pengumpul Limbah B3, Pengangkut Limbah B3, Pemanfaat Limbah B3, Pengolah Limbah B3, dan/atau Penimbun Limbah B3 sebagaimana dimaksud pada ayat (1).
+(5) Ketentuan lebih lanjut mengenai kriteria dan jangka waktu pemenuhan terhadap ketentuan paksaan pemerintah diatur dalam Peraturan Menteri.

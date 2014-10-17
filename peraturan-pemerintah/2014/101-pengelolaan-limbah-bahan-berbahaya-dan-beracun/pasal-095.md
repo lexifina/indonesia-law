@@ -1,0 +1,2 @@
+# Pasal 95
+Setiap Orang yang menghasilkan Limbah B3 dari sumber spesifik sebagaimana tercantum dalam Tabel 3 dan Tabel 4 Lampiran I yang tidak terpisahkan dari Peraturan Pemerintah ini, yang akan melakukan Pemanfaatan Limbah B3 dari sumber spesifik sebagai produk samping, dikecualikan dari kewajiban memiliki izin Pengelolaan Limbah B3 untuk kegiatan Pemanfaatan Limbah B3 sebagaimana dimaksud dalam Pasal 56 ayat (1).

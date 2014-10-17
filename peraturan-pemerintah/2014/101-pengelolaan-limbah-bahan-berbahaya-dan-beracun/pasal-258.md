@@ -1,0 +1,2 @@
+# Pasal 258
+Pada saat Peraturan Pemerintah ini mulai berlaku, Peraturan Pemerintah Nomor 18 Tahun 1999 tentang Pengelolaan Limbah Bahan Berbahaya dan Beracun (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 31, Tambahan Lembaran Negara Republik Indonesia Nomor 3815) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 85 Tahun 1999 (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 190, Tambahan Lembaran Negara Republik Indonesia Nomor 3910) dicabut dan dinyatakan tidak berlaku.
