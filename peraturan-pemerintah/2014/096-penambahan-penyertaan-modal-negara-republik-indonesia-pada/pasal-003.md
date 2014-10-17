@@ -1,0 +1,2 @@
+# Pasal 3
+Pemerintah dapat melakukan pembayaran penambahan penyertaan modal Negara melebihi sebagaimana dimaksud dalam Pasal 2 ayat (1) yang diakibatkan oleh selisih kurs, untuk memenuhi kewajiban Negara Republik Indonesia pada ASEAN Infrastructure Fund sebesar USD47.538.519,63 (empat puluh tujuh juta lima ratus tiga puluh delapan ribu lima ratus sembilan belas dolar Amerika Serikat enam puluh tiga sen) yang terdiri dari pemenuhan kewajiban tahun 2014 dan pelunasan kekurangan pembayaran kewajiban tahun 2013.
