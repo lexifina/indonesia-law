@@ -1,0 +1,2 @@
+# Pasal 3
+Pemerintah dapat melakukan pembayaran penambahan penyertaan modal Negara melebihi sebagaimana dimaksud dalam Pasal 2 ayat (1) yang diakibatkan oleh selisih kurs, untuk memenuhi kewajiban Negara Republik Indonesia pada International Bank for Reconstruction and Development sebesar USD17.418.483,66 (tujuh belas juta empat ratus delapan belas ribu empat ratus delapan puluh tiga dolar Amerika Serikat enam puluh enam sen) yang terdiri dari pemenuhan kewajiban tahun 2014 dan pelunasan kekurangan pembayaran kewajiban tahun 2013.
