@@ -1,0 +1,2 @@
+# Pasal 3
+Pemerintah dapat melakukan pembayaran penambahan penyertaan modal Negara melebihi sebagaimana dimaksud dalam Pasal 2 ayat (1) yang diakibatkan oleh selisih kurs, untuk memenuhi kewajiban Negara Republik Indonesia pada Asian Development Bank sebesar USD39.799.486,04 (tiga puluh sembilan juta tujuh ratus sembilan puluh sembilan ribu empat ratus delapan puluh enam dolar Amerika Serikat empat sen) yang terdiri dari pemenuhan kewajiban tahun 2014 dan pelunasan kekurangan pembayaran kewajiban tahun 2013.
