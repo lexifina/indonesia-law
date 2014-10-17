@@ -1,0 +1,2 @@
+# Pasal 3
+Pemerintah dapat melakukan pembayaran penambahan penyertaan modal Negara melebihi sebagaimana dimaksud dalam Pasal 2 ayat (1) yang diakibatkan oleh selisih kurs, untuk memenuhi kewajiban Negara Republik Indonesia pada International Finance Corporation sebesar USD1.508.136,96 (satu juta lima ratus delapan ribu seratus tiga puluh enam dolar Amerika Serikat sembilan puluh enam sen) yang terdiri dari pemenuhan kewajiban tahun 2014 dan pelunasan kekurangan pembayaran kewajiban tahun 2013.
