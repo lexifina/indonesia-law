@@ -1,0 +1,2 @@
+# Pasal 2
+Universitas Papua sebagaimana dimaksud dalam Pasal 1 menyelenggarakan pendidikan akademik dan dapat menyelenggarakan pendidikan vokasi dalam berbagai rumpun ilmu pengetahuan dan/atau teknologi dan jika memenuhi syarat dapat menyelenggarakan pendidikan profesi.
