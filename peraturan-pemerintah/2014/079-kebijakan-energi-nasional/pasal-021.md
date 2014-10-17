@@ -1,0 +1,3 @@
+# Pasal 21
+Pemerintah ( 1) Subsidi disediakan oleh Pemerintah dan Daerah. ( 1) diberikan (2) Subsidi sebagaimana dimaksud pada ayat dalam hal: a.penerapan Keekonomian Berkeadilan sebagaimana dimaksud dalam Pasal 20 ayat (1) tidak dapat dilaksanakan; dan/ atau b. harga Energi Terbarukan sebagaimana dimaksud dalam Pasal 20 ayat (21 huruf b lebih mahal daripada harga Energi dari bahan bakar minyak yang tidak disubsidi. ( i ) (3) Penyediaan subsidi sebagaimana dimaksud pada ayat dilakukan secara tepat sasaran untuk golongan masyarakat tidak mampu.
+(4) Pengurangan subsidi bahan bakar minyak dan listrik secara bertahap sampai kemampuan daya beli masyarakat tercapai. REPIIRI. IK IN D ONES IA _18-
