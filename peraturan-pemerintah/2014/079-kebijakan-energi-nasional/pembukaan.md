@@ -1,0 +1,4 @@
+# Pembukaan
+Menimbang: a. bahwa untuk melaksanakan ketentuan Pasal Undang-Undang Nomor 30 Tahun 2007 tentang Energi, perlu menyusun kebijakan energi nasional;
+b. bahwa rancangan kebijakan energi nasional telah mendapat persetujuan Dewan Perwakilan Rakyat Republik Indonesia melalui Keputusan Dewan Perwakilan Rakyat Republik Indonesia Nomor 01/DPR Rl llll I 2Ol3-2Ola; bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Pemerintah tentang Kebijakan Energi Nasional;
+Mengingat. t. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; c Undang-Undang Nomor 30 Tahun 2007 tentang Energi (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 96, Tambahan Lembaran Negara Republik Indonesia Nomor a796]'; MEMUTUSI(AN: ENERGI MenetapKan: PERATURAN PEMERINTAH TENTANG KEBIJAKAN NASIONAL. BAB i.,. ili i- r,.1i. rri ll.lDONESla

@@ -1,0 +1,4 @@
+# Pasal 8
+Sasaran penyediaan dan pemanfaatan Energi Primer dan Energi Final sebagai berikut:
+a. terpenuhinya penyediaan Energi Primer pada tahun 2025 sekitar 400 MTOE (empat ratus million tonnes of oil equiualent) dan pada tahun 2050 sekitar 1.000 MTOE (seribu million tonnes of oil equiualent); padab. tercapainya pemanfaatan energi primer per kapita tahun 2025 sekitar 1,4 TOE (satu koma empaL tonnes of oil equiualentl dan pada tahun 2050 sekitar 3,2TOE (tiga koma dua fonnes of oit equiualent); padac. terpenuhinya penyediaan kapasitas pembangkit Iistrik tahun 2025 sekitar 115 GW (seratus lima belas giga watt) dan pada tahun 2050 sekitar 430 GW (empat ratus tiga puluh giga watt); dan
+d. tercapainya pemanfaatan listrik per kapita pada tahun 2025 sekitar 2.500 KWh (dua ribu lima ratus kilo watt hours) dan pada tahun 2050 sekitar 7.000 KWh (tujuh ribu kilo watt hoursl.
