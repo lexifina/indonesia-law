@@ -1,0 +1,2 @@
+# Pasal 3
+Pemerintah dapat melakukan pembayaran penambahan penyertaan modal Negara melebihi sebagaimana dimaksud dalam Pasal 2 ayat (1) yang diakibatkan oleh selisih kurs, untuk memenuhi kewajiban Negara Republik Indonesia pada International Fund for Agricultural Development sebesar USD3.560.613,62 (tiga juta lima ratus enam puluh ribu enam ratus tiga belas dolar Amerika Serikat enam puluh dua sen) yang terdiri dari pemenuhan kewajiban tahun 2014 dan pelunasan kekurangan pembayaran kewajiban tahun 2013.
