@@ -1,0 +1,6 @@
+# Pasal 154
+(1) Dalam hal terdapat perubahan dokumen sebagaimana dimaksud dalam Pasal 153 ayat (3) huruf c sampai dengan huruf i dan/atau huruf j, penerbitan perpanjangan izin oleh Menteri dilaksanakan sesuai dengan ketentuan sebagaimana dimaksud dalam Pasal 152.
+(2) Dalam hal tidak terdapat perubahan dokumen sebagaimana dimaksud ayat (1), Menteri melakukan evaluasi paling lama 10 (sepuluh) hari kerja sejak permohonan diterima.
+(3) Dalam hal hasil evaluasi sebagaimana dimaksud pada ayat (2) menunjukkan:
+a. permohonan perpanjangan izin memenuhi persyaratan, Menteri menerbitkan perpanjangan izin Pengelolaan Limbah B3 untuk kegiatan Penimbunan Limbah B3 paling lama 7 (tujuh) hari kerja sejak hasil evaluasi diketahui; atau
+b. permohonan perpanjangan izin tidak memenuhi persyaratan, Menteri menolak permohonan perpanjangan izin Pengelolaan Limbah B3 untuk kegiatan Penimbunan Limbah B3 disertai dengan alasan penolakan.
