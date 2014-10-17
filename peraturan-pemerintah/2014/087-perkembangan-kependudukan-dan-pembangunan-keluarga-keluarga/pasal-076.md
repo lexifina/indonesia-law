@@ -1,0 +1,2 @@
+# Pasal 76
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Pemerintah Nomor 21 Tahun I994 tentang Penyelenggaraan Pembangunan Keluarga Sejahtera (Lembaran Negara Republik Indonesia Tahun 1994 Nomor 30, Tambahan Lembaran Negara Republik Indonesia Nomor 3553), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini.
