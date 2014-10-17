@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Georgia mengenai Pembebasan Visa bagi Pemegang Paspor Diplomatik dan Dinas (Agreement between the Government of the Republic of Indonesia and the Government of Georgia on Visa Exemption for Holders of Diplomatic and Service Passports) yang telah ditandatangani pada tanggal 6 November 2013 di Bali, yang naskah aslinya dalam Bahasa Indonesia, Bahasa Georgia, dan Bahasa Inggris sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
