@@ -1,0 +1,2 @@
+# Pasal 3
+Pemerintah dapat melakukan pembayaran penambahan penyertaan modal Negara melebihi sebagaimana dimaksud dalam Pasal 2 ayat (1) yang diakibatkan oleh selisih kurs, untuk memenuhi kewajiban Negara Republik Indonesia pada Islamic Corporation for the Development of the Private Sector sebesar USD178.415,02 (seratus tujuh puluh delapan ribu empat ratus lima belas dolar Amerika Serikat dua sen) sebagai pelunasan kekurangan pembayaran kewajiban tahun 2013.
