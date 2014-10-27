@@ -1,0 +1,4 @@
+# Pasal 7
+Dalam hal organisasi dan tata kerja Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional sebagaimana dimaksud dalam Pasal 1 ayat (1) angka 27 belum terbentuk maka Menteri Agraria dan Tata Ruang/Kepala Badan Pertanahan Nasional memimpin dan mengkoordinasikan:
+a. penyelenggaraan tugas dan fungsi di bidang tata ruang yang dilaksanakan oleh Kementerian Pekerjaan Umum; dan
+b. penyelenggaraan urusan pemerintahan di bidang pertanahan yang dilaksanakan oleh Badan Pertanahan Nasional, sesuai dengan Peraturan Presiden Nomor 24 Tahun 2010 tentang Kedudukan, Tugas, dan Fungsi Kementerian Negara serta Susunan Organisasi, Tugas, dan Fungsi Eselon I Kementerian Negara sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Presiden Nomor 135 Tahun 2014 dan Peraturan Presiden Nomor 63 Tahun 2013 tentang Badan Pertanahan Nasional Republik Indonesia.

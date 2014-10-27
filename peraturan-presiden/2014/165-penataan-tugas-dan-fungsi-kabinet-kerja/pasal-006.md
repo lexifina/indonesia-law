@@ -1,0 +1,5 @@
+# Pasal 6
+Dalam hal organisasi dan tata kerja Kementerian Desa, Pembangunan Daerah Tertinggal dan Transmigrasi sebagaimana dimaksud dalam Pasal 1 ayat (1) angka 26 belum terbentuk maka Menteri Desa, Pembangunan Daerah Tertinggal, dan Transmigrasi memimpin dan mengkoordinasikan:
+a. penyelenggaraan tugas dan fungsi di bidang desa yang meliputi kelembagaan dan pelatihan masyarakat desa, pemberdayaan adat dan sosial budaya masyarakat desa, usaha ekonomi masyarakat desa, dan sumber daya alam dan teknologi tepat guna perdesaan yang dilaksanakan oleh Kementerian Dalam Negeri;
+b. penyelenggaraan urusan pemerintahan di bidang pembangunan daerah tertinggal yang dilaksanakan oleh Kementerian Pembangunan Daerah Tertinggal; dan
+c. penyelenggaraan urusan pemerintahan di bidang transmigrasi yang dilaksanakan oleh Kementerian Tenaga Kerja dan Transmigrasi, sesuai dengan Peraturan Presiden Nomor 24 Tahun 2010 tentang Kedudukan, Tugas, dan Fungsi Kementerian Negara serta Susunan Organisasi, Tugas, dan Fungsi Eselon I Kementerian Negara sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Presiden Nomor 135 Tahun 2014.
