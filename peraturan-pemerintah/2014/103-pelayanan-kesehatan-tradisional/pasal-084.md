@@ -1,0 +1,2 @@
+# Pasal 84
+Penyehat tradisional, tenaga kesehatan tradisional, Panti Sehat, Fasilitas Pelayanan Kesehatan Tradisional, dan Fasilitas Pelayanan Kesehatan yang memberikan Pelayanan Kesehatan Tradisional Empiris, Pelayanan Kesehatan Tradisional Komplementer, dan Pelayanan Kesehatan Tradisional Integrasi harus menyesuaikan dengan Peraturan Pemerintah ini paling lama 2 (dua) tahun sejak Peraturan Pemerintah ini diundangkan.
