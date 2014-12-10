@@ -1,0 +1,2 @@
+# Pasal 117
+Arahan pemberian insentif dan disinsentif sebagaimana dimaksud dalam Pasal 86 ayat (2) huruf c merupakan acuan bagi Pemerintah dan Pemerintah Daerah sebagai upaya pengendalian pemanfaatan ruang dalam rangka mewujudkan Rencana Tata Ruang Kawasan Perbatasan Negara.
