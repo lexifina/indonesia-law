@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang: a. bahwa kerja sama Internasional di bidang Ilmu Pengetahuan dan Teknologi antara Pemerintah Republik Indonesia dan Pemerintah Republik Belarus memiliki peran penting dan strategis dalam meningkatkan akselerasi pembangunan nasional di segala bidang terutama peningkatan kualitas penguasaan, pemanfaatan, dan pemajuan Ilmu Pengetahuan dan Teknologi;
+b. bahwa Pemerintah Republik Indonesia dan Pemerintah Republik Belarus telah menandatangani Persetujuan mengenai Kerja Sama di Bidang Ilmu Pengetahuan dan Teknologi (Agreement Between the Government of the Republic Of Indonesia and the Government of the Republic of Belarus on Scientific and Technological Cooperation);
+c. bahwa berdasarkan ketentuan Pasal 11 ayat (1) dan Pasal 15 Undang-Undang Nomor 24 Tahun 2000 tentang Perjanjian Internasional, persetujuan tersebut perlu disahkan dengan Peraturan Presiden;
+d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c perlu menetapkan Peraturan Presiden tentang Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Republik Belarus mengenai Kerja Sama di Bidang Ilmu Pengetahuan dan Teknologi (Agreement Between the Government of the Republic of Indonesia and the Government of the Republic of Belarus on Scientific and Technological Cooperation);
+Mengingat: 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 24 Tahun 2000 tentang Perjanjian Internasional (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 185, Tambahan Lembaran Negara Republik Indonesia Nomor 4012);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG PENGESAHAN PERSETUJUAN ANTARA PEMERINTAH REPUBLIK INDONESIA DAN PEMERINTAH REPUBLIK BELARUS MENGENAI KERJA SAMA DI BIDANG ILMU PENGETAHUAN DAN TEKNOLOGI (AGREEMENT BETWEEN THE GOVERNMENT OF THE REPUBLIC OF INDONESIA AND THE GOVERNMENT OF THE REPUBLIC OF BELARUS ON SCIENTIFIC AND TECHNOLOGICAL COOPERATION).
