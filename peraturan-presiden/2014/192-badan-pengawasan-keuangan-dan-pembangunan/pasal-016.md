@@ -1,0 +1,13 @@
+# Pasal 16
+Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 15, Deputi Bidang Pengawasan Instansi Pemerintah Bidang Politik, Hukum, Keamanan, Pembangunan Manusia, dan Kebudayaan menyelenggarakan fungsi:
+a. pengkajian, perumusan, dan penyusunan kebijakan teknis pengawasan intern terhadap akuntabilitas keuangan negara dan program lintas sektoral pembangunan nasional pada instansi pemerintah pusat bidang politik, hukum, keamanan, pembangunan manusia, dan kebudayaan;
+b. penyusunan pedoman dan petunjuk teknis pengawasan intern terhadap akuntabilitas keuangan negara dan program lintas sektoral pembangunan nasional instansi pemerintah pusat bidang politik, hukum, keamanan, pembangunan manusia, dan kebudayaan;
+c. pengawasan intern terhadap akuntabilitas penerimaan dan akuntabilitas pengeluaran keuangan negara dan program lintas sektoral pembangunan nasional dan/atau kegiatan lain yang seluruh atau sebagian keuangannya dibiayai oleh anggaran negara dan/atau subsidi bidang politik, hukum, keamanan, pembangunan manusia, dan kebudayaan;
+d. pengawasan intern terhadap perencanaan dan pelaksanaan pemanfaatan aset negara pada instansi pemerintah pusat bidang politik, hukum, keamanan, pembangunan manusia, dan kebudayaan;
+e. pengoordinasian penyelenggaraan pengawasan intern terhadap akuntabilitas keuangan negara dan program lintas sektoral pembangunan nasional pada instansi pemerintah pusat bidang politik, hukum, keamanan, pembangunan manusia, dan kebudayaan;
+f. perumusan kebijakan dan pelaksanaan pembinaan penyelenggaraan Sistem Pengendalian Intern Pemerintah pada instansi pemerintah pusat bidang politik, hukum, keamanan, pembangunan manusia, dan kebudayaan;
+g. pembinaan kapabilitas pengawasan intern pemerintah pada instansi pemerintah pusat bidang politik, hukum, keamanan, pembangunan manusia, dan kebudayaan;
+h. pelaksanaan kegiatan pengawasan berdasarkan penugasan Pemerintah di bidang politik, hukum, keamanan, pembangunan manusia, dan kebudayaan sesuai peraturan perundang-undangan;
+i. pemberian asistensi atas reviu laporan keuangan dan kinerja pada instansi pemerintah pusat bidang politik, hukum, keamanan, pembangunan manusia, dan kebudayaan;
+j. pengawasan terhadap Penerimaan Negara Bukan Pajak pada instansi pemerintah pusat dan wajib bayar bidang politik, hukum, keamanan, pembangunan manusia, dan kebudayaan; dan
+k. pelaksanaan analisis, evaluasi dan pengolahan hasil pengawasan penyelenggaraan akuntabilitas keuangan negara dan program lintas sektoral pembangunan nasional pada instansi pemerintah pusat bidang politik, hukum, keamanan, pembangunan manusia, dan kebudayaan.
