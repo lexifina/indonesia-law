@@ -1,0 +1,3 @@
+# Pasal 16
+(1) Jenis BBM Tertentu untuk Minyak Tanah (Kerosene) diberikan subsidi per liter yang merupakan pengeluaran negara yang dihitung dari selisih kurang antara harga jual eceran per liter Jenis BBM Tertentu untuk Minyak Tanah (Kerosene) setelah dikurangi pajak-pajak, dengan harga dasar per liter jenis BBM Tertentu untuk Minyak Tanah (Kerosene).
+(2) Jenis BBM Tertentu untuk Minyak Solar (Gas Oil) diberikan subsidi tetap dari selisih kurang harga dasar per liter jenis BBM Tertentu untuk Minyak Solar (Gas Oil) setelah ditambah pajak-pajak sesuai dengan ketentuan peraturan perundang-undangan.
