@@ -1,0 +1,9 @@
+# Pasal 24
+Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 23, Deputi Bidang Akuntan Negara menyelenggarakan fungsi:
+a. pengkajian, perumusan, dan penyusunan kebijakan teknis pengawasan terhadap akuntabilitas penyelenggaraan tata kelola pada badan usaha dan badan lainnya yang didalamnya terdapat kepentingan keuangan dan pembangunan atau kepentingan lain dari Pemerintah Pusat dan/atau Pemerintah Daaerah;
+b. penyusunan pedoman dan petunjuk teknis pengawasan terhadap akuntabilitas penyelenggaraan tata kelola pada badan usaha dan badan lainnya yang didalamnya terdapat kepentingan keuangan dan pembangunan atau kepentingan lain dari Pemerintah Pusat dan/atau Pemerintah Daerah;
+c. pengawasan intern terhadap akuntabilitas penyelenggaraan tata kelola pada badan usaha dan badan lainnya yang didalamnya terdapat kepentingan keuangan dan pembangunan atau kepentingan lain dari Pemerintah Pusat dan/atau Pemerintah Daerah;
+d. pengawasan terhadap Penerimaan Negara Bukan Pajak pada badan usaha dan badan lainnya yang didalamnya terdapat kepentingan keuangan dan pembangunan atau kepentingan lain dari Pemerintah Pusat dan/atau Pemerintah Daerah;
+e. pelaksanaan sosialisasi, konsultansi, dan bimbingan teknis akuntabilitas penyelenggaraan tata kelola kepada badan usaha dan badan lainnya yang didalamnya terdapat kepentingan keuangan dan pembangunan atau kepentingan lain dari Pemerintah Pusat dan/atau Pemerintah Daerah;
+f. pelaksanaan analisis, evaluasi dan pengolahan hasil pengawasan akuntabilitas penyelenggaraan tata kelola pada badan usaha dan badan lainnya yang didalamnya terdapat kepentingan keuangan dan pembangunan atau kepentingan lain dari Pemerintah Pusat dan/atau Pemerintah Daerah; dan
+g. pelaksanaan kegiatan pengawasan berdasarkan penugasan pemerintah di bidang akuntan negara sesuai peraturan perundang-undangan.
