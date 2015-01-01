@@ -1,0 +1,11 @@
+# Pembukaan
+Menimbang: a. bahwa Anggaran Pendapatan dan Belanja Negara sebagai wujud dari pengelolaan keuangan negara dilaksanakan secara terbuka dan bertanggung jawab untuk sebesar-besarnya kemakmuran rakyat;
+b. bahwa Rancangan Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2015 termuat dalam Rancangan Undang-Undang tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2015 yang disusun sesuai dengan kebutuhan penyelenggaraan pemerintahan negara dan kemampuan dalam menghimpun pendapatan negara dalam rangka mendukung terwujudnya perekonomian nasional berdasarkan atas demokrasi ekonomi dengan prinsip kebersamaan, efisiensi, berkeadilan, berkelanjutan, berwawasan lingkungan, kemandirian, serta dengan menjaga keseimbangan kemajuan dan kesatuan ekonomi nasional;
+c. bahwa dalam pembahasan Rancangan Undang-Undang tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2015 antara Dewan Perwakilan Rakyat bersama Pemerintah telah memperhatikan pertimbangan Dewan Perwakilan Daerah yang termuat dalam Surat Keputusan DPD Nomor 78/DPD RI/IV/2013-2014 tanggal 2 September 2014;
+d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, serta melaksanakan ketentuan Pasal 23 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, perlu membentuk Undang-Undang tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2015;
+Mengingat: 1. Pasal 5 ayat (1), Pasal 20 ayat (2) dan ayat (4), Pasal 23 ayat (1) dan ayat (2), Pasal 31 ayat (4), dan Pasal 33 ayat (1), ayat (2), ayat (3), dan ayat (4) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 17 Tahun 2003 tentang Keuangan Negara (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 47, Tambahan Lembaran Negara Republik Indonesia Nomor 4286);
+3. Undang-Undang Nomor 17 Tahun 2014 tentang Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Rakyat Daerah (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 182, Tambahan Lembaran Negara Republik Indonesia Nomor 5568);
+Dengan Persetujuan Bersama DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA
+MEMUTUSKAN:
+Menetapkan: UNDANG-UNDANG TENTANG ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN 2015.
