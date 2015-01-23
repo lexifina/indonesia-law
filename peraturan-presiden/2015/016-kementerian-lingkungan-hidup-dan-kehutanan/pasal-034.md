@@ -1,0 +1,10 @@
+# Pasal 34
+Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 33, Direktorat Jenderal Penegakan Hukum Lingkungan Hidup dan Kehutanan menyelenggarakan fungsi:
+a. perumusan kebijakan di bidang penyelenggaraan pencegahan, pengawasan, pengamanan, penanganan pengaduan, penyidikan, penerapan hukum administrasi, perdata, dan pidana dalam ranah lingkungan hidup dan kehutanan, serta dukungan operasi penegakan hukum lingkungan hidup dan kehutanan;
+b. pelaksanaan kebijakan di bidang penyelenggaraan pencegahan, pengawasan, pengamanan, penanganan pengaduan, penyidikan, penerapan hukum administrasi, perdata, dan pidana dalam ranah lingkungan hidup dan kehutanan, serta dukungan operasi penegakan hukum lingkungan hidup dan kehutanan;
+c. penyusunan norma, standar, prosedur, dan kriteria di bidang penyelenggaraan pencegahan, pengawasan, pengamanan, penanganan pengaduan, penyidikan, penerapan hukum administrasi, perdata, dan pidana dalam ranah lingkungan hidup dan kehutanan, serta dukungan operasi penegakan hukum lingkungan hidup dan kehutanan;
+d. koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang penyelenggaraan pencegahan, pengawasan, pengamanan, penanganan pengaduan, penyidikan, penerapan hukum administrasi, perdata dan pidana dalam ranah lingkungan hidup dan kehutanan, serta dukungan operasi penegakan hukum lingkungan hidup dan kehutanan;
+e. pelaksanaan bimbingan teknis dan supervisi atas pelaksanaan urusan penyelenggaraan pencegahan, pengawasan, pengamanan, penanganan pengaduan, penyidikan, penerapan hukum administrasi, perdata dan pidana dalam ranah lingkungan hidup dan kehutanan, serta dukungan operasi penegakan hukum lingkungan hidup dan kehutanan di daerah;
+f. pelaksanaan evaluasi dan pelaporan penyelenggaraan pencegahan, pengawasan, pengamanan, penanganan pengaduan, penyidikan, penerapan hukum administrasi, perdata, dan pidana dalam ranah lingkungan hidup dan kehutanan, serta dukungan operasi penegakan hukum lingkungan hidup dan kehutanan;
+g. pelaksanaan administrasi Direktorat Jenderal Penegakan Hukum Lingkungan Hidup dan Kehutanan; dan
+h. pelaksanaan fungsi lain yang diberikan oleh Menteri.
