@@ -1,0 +1,2 @@
+# Pasal 20
+Pada saat Peraturan Presiden ini mulai berlaku, seluruh jabatan yang ada beserta pejabat yang memangku jabatan di lingkungan BPN, Kantor Wilayah BPN, dan Kantor Pertanahan sebagaimana dimaksud dalam Peraturan Presiden Nomor 63 Tahun 2013 tentang Badan Pertanahan Nasional tetap melaksanakan tugas dan fungsinya sampai dengan dibentuknya jabatan baru dan diangkat pejabat baru berdasarkan Peraturan Presiden ini.
