@@ -1,0 +1,3 @@
+# Pasal 76
+(1) Dalam hal terdapat penggabungan tugas dan fungsi pada urusan pemerintahan yang diselenggarakan oleh Kementerian Kelompok III dengan urusan pemerintahan yang diselenggarakan oleh Kementerian Kelompok II, maka fungsi dan susunan organisasi mengikuti Kementerian Kelompok II sebagaimana dimaksud dalam Pasal 5 ayat (2) dan Pasal 7 ayat (1).
+(2) Dalam hal terdapat penggabungan tugas dan fungsi pada urusan pemerintahan yang diselenggarakan oleh Kementerian Kelompok I atau Kementerian Kelompok II dengan urusan pemerintahan yang diselenggarakan oleh Kementerian Kelompok III, maka fungsi dan susunan organisasi mengikuti Kementerian Kelompok II sebagaimana dimaksud dalam Pasal 5 ayat (2) dan Pasal 7 ayat (1).
