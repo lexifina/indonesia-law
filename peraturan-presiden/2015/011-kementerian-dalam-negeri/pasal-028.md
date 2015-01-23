@@ -1,0 +1,10 @@
+# Pasal 28
+Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 27, Direktorat Jenderal Kependudukan dan Pencatatan Sipil menyelenggarakan fungsi:
+a. perumusan kebijakan di bidang pendaftaran penduduk, pencatatan sipil, pengelolaan informasi administrasi kependudukan, pemanfaatan database kependudukan, Nomor Induk Kependudukan (NIK) dan Kartu Tanda Penduduk Elektronik (KTP-el), dan standar kualifikasi sumber daya manusia pelaksana Administrasi Kependudukan;
+b. pelaksanaan kebijakan di bidang fasilitasi pendaftaran penduduk dan pencatatan sipil, pengelolaan informasi administrasi kependudukan, fasilitasi pemanfaatan database kependudukan, NIK dan KTP-el, dan penyusunan standar kualifikasi sumber daya manusia pelaksana Administrasi Kependudukan;
+c. pelaksanaan pembinaan umum dan koordinasi di bidang pendaftaran penduduk dan pencatatan sipil, pengelolaan informasi administrasi kependudukan, pemanfaatan database kependudukan, NIK dan KTP-el, sumber daya manusia pelaksana Administrasi Kependudukan;
+d. penyusunan norma, standar, prosedur, dan kriteria di bidang pendaftaran penduduk dan pencatatan sipil, pengelolaan informasi administrasi kependudukan, pemanfaatan database kependudukan, NIK dan KTP-el, sumber daya manusia pelaksana Administrasi Kependudukan;
+e. pemberian bimbingan teknis dan supervisi di bidang pendaftaran penduduk dan pencatatan sipil, pengelolaan informasi administrasi kependudukan, pemanfaatan database kependudukan, NIK dan KTP-el, sumber daya manusia pelaksana Administrasi Kependudukan, serta penyelenggaraan administrasi kependudukan di daerah;
+f. pelaksanaan pemantauan, evaluasi, dan pelaporan di bidang penyelenggaraan pendaftaran penduduk dan pencatatan sipil, pengelolaan informasi administrasi kependudukan, pemanfaatan database kependudukan, NIK dan KTP-el, sumber daya manusia pelaksana Administrasi Kependudukan, serta penyelenggaraan administrasi kependudukan di daerah;
+g. pelaksanaan administrasi Direktorat Jenderal Kependudukan dan Pencatatan Sipil; dan
+h. pelaksanaan fungsi lain yang diberikan oleh Menteri.
