@@ -1,0 +1,4 @@
+# Pasal 50
+Pada saat Peraturan Presiden ini mulai berlaku:
+a. Ketentuan mengenai Kementerian Pembangungan Daerah Tertinggal, Direktorat Jenderal Pemberdayaan Masyarakat dan Desa Kementerian Dalam Negeri, Direktorat Jenderal Pembinaan Pembangunan Kawasan Transmigrasi dan Direktorat Jenderal Pembinaan Pengembangan Masyarakat dan Kawasan Transmigrasi Kementerian Tenaga Kerja dan Transmigrasi dalam Peraturan Presiden Nomor 24 Tahun 2010 tentang Kedudukan, Tugas, dan Fungsi Kementerian Negara serta Susunan Organisasi, Tugas, dan Fungsi Eselon I Kementerian Negara sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Presiden Nomor 135 Tahun 2014; dan
+b. Peraturan Presiden Nomor 165 Tahun 2014 tentang Penataan Tugas dan Fungsi Kabinet Kerja, sepanjang mengatur mengenai Kementerian Desa, Pembangunan Daerah Tertinggal, dan Transmigrasi; dicabut dan dinyatakan tidak berlaku.
