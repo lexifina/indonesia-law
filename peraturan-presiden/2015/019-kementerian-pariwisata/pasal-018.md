@@ -1,0 +1,2 @@
+# Pasal 18
+Deputi Bidang Pengembangan Kelembagaan Kepariwisataan mempunyai tugas menyelenggarakan perumusan kebijakan serta koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang program pengembangan kelembagaan kepariwisata-an, penelitian dan pengembangan kebijakan kepariwisataan, pengembangan dan kompetensi sumber daya manusia kepariwisataan, pendidikan dan pelatihan sumber daya manusia aparatur serta pengendalian transformasi.
