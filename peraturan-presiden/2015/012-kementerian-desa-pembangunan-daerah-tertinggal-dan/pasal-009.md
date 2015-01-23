@@ -1,0 +1,2 @@
+# Pasal 9
+Direktorat Jenderal Pembangunan dan Pemberdayaan Masyarakat Desa mempunyai tugas menyelenggarakan perumusan dan pelaksanaan kebijakan di bidang pembinaan pengelolaan pelayanan sosial dasar, pengembangan usaha ekonomi desa, pendayagunaan sumber daya alam dan teknologi tepat guna, pembangunan sarana prasarana desa, dan pemberdayaan masyarakat desa sesuai ketentuan peraturan perundang-undangan.
