@@ -1,0 +1,5 @@
+# Pasal 5
+Uang kompensasi/penghargaan sebagaimana dimaksud dalam Pasal 2 tidak diberikan dalam hal Ketua dan Anggota Komisi Pemilihan Umum, Ketua dan Anggota Komisi Pemilihan Umum Provinsi/Komisi Independen Pemilihan Aceh, dan Ketua dan Anggota Komisi Pemilihan Umum Kabupaten/Kota/Komisi Independen Pemilihan Kabupaten/ Kota sebagai penyelenggara Pemilihan Umum Tahun 2009:
+a. dijatuhi pidana penjara berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum tetap karena melakukan tindak pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih;
+b. dijatuhi pidana berdasarkan putusan pengadilan yang telah memperoleh kekuatan hukum tetap karena melakukan tindak pidana pemilihan umum; dan/atau
+c. melakukan perbuatan yang terbukti menghambat Komisi Pemilihan Umum, Komisi Pemilihan Umum Provinsi/ Komisi Independen Pemilihan Aceh, dan Komisi Pemilihan Umum Kabupaten/Kota/Komisi Independen Pemilihan Kabupaten/Kota dalam mengambil keputusan dan penetapan sesuai dengan ketentuan peraturan perundang-undangan.
