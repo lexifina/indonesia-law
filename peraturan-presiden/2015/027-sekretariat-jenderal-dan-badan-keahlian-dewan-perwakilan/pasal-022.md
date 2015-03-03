@@ -1,0 +1,4 @@
+# Pasal 22
+(1) Staf Khusus Pimpinan Dewan Perwakilan Rakyat Republik Indonesia mempunyai tugas memberikan saran dan pertimbangan kepada Pimpinan Dewan Perwakilan Rakyat Republik Indonesia dan melaksanakan tugas tertentu sesuai penugasan Pimpinan Dewan Perwakilan Rakyat Republik Indonesia di luar tugas yang sudah dicakup dalam susunan organisasi Sekretariat Jenderal.
+(2) Staf Khusus Pimpinan Dewan Perwakilan Rakyat Republik Indonesia sebagaimana dimaksud pada ayat (1) dapat diangkat paling banyak 3 (tiga) orang Staf Khusus untuk Ketua Dewan Perwakilan Rakyat Republik Indonesia dan paling banyak 2 (dua) orang Staf Khusus untuk masing-masing Wakil Ketua Dewan Perwakilan Rakyat Republik Indonesia.
+(3) Staf Khusus Pimpinan Dewan Perwakilan Rakyat Republik Indonesia sebagaimana dimaksud pada ayat (2) bertanggung jawab kepada Ketua dan Wakil Ketua Dewan Perwakilan Rakyat Republik Indonesia sesuai penugasannya.
