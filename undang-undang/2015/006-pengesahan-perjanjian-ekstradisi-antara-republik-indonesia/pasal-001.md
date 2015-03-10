@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Perjanjian Ekstradisi antara Republik Indonesia dan Papua Nugini (Extradition Treaty between the Republic of Indonesia and the Independent State of Papua New Guinea) yang ditandatangani pada tanggal 17 Juni 2013 di Jakarta yang salinan naskah aslinya dalam bahasa Indonesia dan bahasa Inggris sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Undang-Undang ini.
