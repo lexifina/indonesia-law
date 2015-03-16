@@ -1,0 +1,2 @@
+# Pasal 12
+Direktorat Jenderal Industri Kimia, Tekstil, dan Aneka mempunyai tugas menyelenggarakan perumusan dan pelaksanaan kebijakan di bidang pendalaman dan penguatan struktur industri, peningkatan daya saing, pengembangan iklim usaha, promosi industri dan jasa industri, standardisasi industri, teknologi industri, pengembangan industri strategis dan industri hijau, serta peningkatan penggunaan produk dalam negeri pada industri kimia hulu, industri kimia hilir, industri barang galian non logam, serta industri tekstil dan industri aneka.
