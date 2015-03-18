@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang: a. bahwa dalam rangka mewujudkan pemilihan gubernur dan wakil gubernur, bupati dan wakil bupati, serta walikota dan wakil walikota yang demokratis, perlu dilakukan penyempurnaan terhadap penyelenggaraan pemilihan gubernur dan wakil gubernur, bupati dan wakil bupati, serta walikota dan wakil walikota;
+b. bahwa beberapa ketentuan penyelenggaraan pemilihan gubernur dan wakil gubernur, bupati dan wakil bupati, serta walikota dan wakil walikota berdasarkan Peraturan Pemerintah Pengganti Undang-Undang Republik Indonesia Nomor 1 Tahun 2014 tentang Pemilihan Gubernur, Bupati, dan Walikota yang telah ditetapkan menjadi Undang-Undang Nomor 1 Tahun 2015, perlu dilakukan perubahan;
+c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu membentuk Undang-Undang tentang Perubahan atas Undang-Undang Nomor 1 Tahun 2015 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2014 tentang Pemilihan Gubernur, Bupati, dan Walikota menjadi Undang-Undang;
+Mengingat: 1. Pasal 18 ayat (4), Pasal 20, Pasal 21, dan 22D ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 1 Tahun 2015 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2014 tentang Pemilihan Gubernur, Bupati, dan Walikota menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 23, Tambahan Lembaga Negara Republik Indonesia Nomor 5656);
+Dengan Persetujuan Bersama DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA
+MEMUTUSKAN:
+Menetapkan: UNDANG-UNDANG TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 1 TAHUN 2015 TENTANG PENETAPAN PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG NOMOR 1 TAHUN 2014 TENTANG PEMILIHAN GUBERNUR, BUPATI, DAN WALIKOTA MENJADI UNDANG-UNDANG.
