@@ -1,0 +1,2 @@
+# Pasal 10
+Bagi Pegawai Direktorat Jenderal Pajak yang Tunjangan Kinerjanya ditetapkan lebih besar daripada Tunjangan Kinerja sebagaimana dimaksud dalam Peraturan Presiden Nomor 156 Tahun 2014 tentang Tunjangan Kinerja Pegawai di Lingkungan Kementerian Keuangan dan Tunjangan Tambahan Unsur Tunjangan Khusus Pembinaan Keuangan Negara pada peringkat jabatan yang selama ini telah diberikan maka dibayarkan selisihnya terhitung mulai bulan Januari 2015.
