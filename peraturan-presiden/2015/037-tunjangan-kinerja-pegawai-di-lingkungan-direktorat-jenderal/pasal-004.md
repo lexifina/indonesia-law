@@ -1,0 +1,2 @@
+# Pasal 4
+Bagi pejabat Kementerian Keuangan yang ditugaskan di lingkungan Direktorat Jenderal Pajak yang tunjangan kinerjanya sebagaimana dimaksud dalam Peraturan Presiden Nomor 156 Tahun 2014 tentang Tunjangan Kinerja Pegawai di Lingkungan Kementerian Keuangan lebih kecil dari tunjangan kinerja yang diatur dalam Peraturan Presiden ini, akan diberikan selisih tunjangan kinerja sebagaimana diatur dalam Peraturan Presiden ini.
