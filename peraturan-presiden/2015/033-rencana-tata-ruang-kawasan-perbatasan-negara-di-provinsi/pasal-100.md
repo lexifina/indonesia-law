@@ -1,0 +1,11 @@
+# Pasal 100
+Arahan peraturan zonasi untuk Zona B1 sebagaimana dimaksud dalam Pasal 93 ayat (3) huruf a terdiri atas:
+a. kegiatan yang diperbolehkan meliputi kegiatan permukiman perkotaan dengan intensitas kepadatan sedang dan tinggi, kegiatan pelayanan pertahanan dan keamanan negara, kegiatan pelayanan kepabeanan, imigrasi, karantina, dan keamanan, kegiatan pelayanan pemerintahan, kegiatan industri pengolahan hasil perikanan, garam rakyat, rumput laut, perkebunan, pertambangan minyak dan gas bumi, dan/atau pertanian serta industri perkapalan dan jasa maritim, kegiatan perdagangan dan jasa skala internasional, nasional, dan lokal, kegiatan pelayanan pendidikan perikanan, perkebunan, pariwisata, pertanian tanaman pangan, dan hortikultura, kegiatan pelayanan kesehatan, kegiatan pelayanan angkutan umum dan angkutan barang regional, kegiatan pelayanan transportasi laut dan penyeberangan internasional dan nasional, kegiatan pelayanan transportasi udara internasional dan nasional, kegiatan penyediaan lokasi dan jalur evakuasi bencana, dan pendirian bangunan untuk kepentingan pemantauan ancaman bencana;
+b. kegiatan yang diperbolehkan dengan syarat meliputi kegiatan selain sebagaimana dimaksud pada huruf a yang tidak mengganggu fungsi Zona B1;
+c. kegiatan yang tidak diperbolehkan meliputi kegiatan yang mengganggu dan/atau merusak fungsi kawasan pertahanan dan keamanan negara, kegiatan industri yang menimbulkan polutan, kegiatan yang menghalangi dan/atau menutup lokasi dan jalur evakuasi bencana, serta kegiatan lain yang mengganggu fungsi Zona B1;
+d. penerapan intensitas pemanfaatan ruang meliputi:
+1. penerapan ketentuan tata bangunan dan lingkungan yang meliputi ketentuan KDB, KLB, KDH, KTB, serta ketinggian bangunan dan GSB terhadap jalan sesuai dengan ketentuan peraturan perundang-undangan;
+2. penerapan ketentuan tata bangunan dan lingkunganyang berbasis mitigasi bencana; dan
+3. pengembangan pusat permukiman ke arah intensitas tinggi dengan tingkat KWT paling tinggi 60% (enam puluh persen);
+e. penyediaan RTH paling sedikit 30% (tiga puluh persen) dari luas kawasan; dan
+f. penyediaan prasarana dan sarana minimum permukiman perkotaan meliputi prasarana lingkungan, utilitas umum, serta lokasi dan jalur evakuasi bencana.
