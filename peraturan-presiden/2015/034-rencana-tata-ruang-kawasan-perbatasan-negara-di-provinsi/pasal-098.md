@@ -1,0 +1,33 @@
+# Pasal 98
+(1) Arahan peraturan zonasi untuk Zona L5 sebagaimana dimaksud dalam Pasal 93 ayat (2) huruf e terdiri atas:
+a. arahan peraturan zonasi untuk kawasan rawan gempa bumi;
+b. arahan peraturan zonasi untuk kawasan rawan tsunami;
+c. arahan peraturan zonasi untukkawasan rawan abrasi;dan
+d. arahan peraturan zonasi untuk kawasan imbuhan air tanah.
+(2) Arahan peraturan zonasi untuk kawasan rawan gempa bumi sebagaimana dimaksud pada ayat (1) huruf a terdiri atas:
+a. kegiatan yang diperbolehkan meliputi kegiatan budidaya berbasis mitigasi bencana pada kawasan rawan gempa bumi, kegiatan kehutanan, dan RTH; ~ 118 ~
+b. kegiatan yang diperbolehkan dengan syarat meliputi kegiatan pertanian, perkebunan, pendirian bangunan permukiman,dan jaringan prasarana serta kegiatan selain sebagaimana dimaksud pada huruf a yang tidak meningkatkan dampak negatif bencana;
+c. kegiatan yang tidak diperbolehkan meliputi kegiatan yang meningkatkan dampak negatif bencana;
+d. penyediaan prasarana dan sarana minimun meliputipenyediaan jalur evakuasi bencana gempa bumi; dan
+e. ketentuan khusus untuk kawasan rawan gempa bumiberupa penerapan ketentuan konstruksi bangunan tahan gempa.
+(3) Arahan peraturan zonasi untuk kawasan rawan tsunami sebagaimana dimaksud pada ayat (1) huruf b terdiri atas:
+a. kegiatan yang diperbolehkan meliputi kegiatan penanaman bakau dan terumbu karang, pendirian bangunan pengamanan pantai, penyediaan lokasi dan pendirian bangunan penyelamatan serta jalur evakuasi bencana, dan kegiatan pendirian bangunan untuk kepentingan pemantauan ancaman bencana;
+b. kegiatan yang diperbolehkan dengan syarat meliputi kegiatan selain sebagaimana dimaksud pada huruf a dengan menggunakan rekayasa teknologi yang sesuai dengan kondisi, jenis, dan ancaman bencana;
+c. kegiatan yang tidak diperbolehkan meliputi kegiatan yang menimbulkan kerusakan hutan bakau atau terumbu karang, serta kegiatan yang menghalangi dan/atau menutup jalur evakuasi bencana, dan merusak atau mengganggu sistem peringatan dini bencana; dan
+d. penyediaan prasarana dan sarana minimum meliputi:
+1. penyediaan lokasi dan jalur evakuasi bencana;
+2. pembangunan bangunan penyelamatan; dan ~ 119 ~
+3. pemasangan peralatan pemantauan dan peringatan tsunami.
+(4) Arahan peraturan zonasi untuk kawasan rawan abrasi sebagaimana dimaksud pada ayat (1) huruf c terdiri atas:
+a. kegiatan yang diperbolehkan meliputi kegiatan pendirian bangunan pengamanan pantai, penanaman tanaman pantai seperti kelapa, nipah, dan bakau, kegiatan pencegahan abrasi pantai, penentuan lokasi dan jalur evakuasi bencana abrasi, serta kegiatan pendirian bangunan untuk kepentingan pemantauan ancaman bencana abrasi;
+b. kegiatan yang diperbolehkan dengan syarat meliputi kegiatan selain sebagaimana dimaksud pada huruf a yang tidak berpotensi menyebabkan terjadinya abrasi;
+c. kegiatan yang tidak diperbolehkan meliputi kegiatan yang menimbulkan kerusakan hutan bakau dan/atau terumbu karang dan kegiatan yang berpotensi dan/atau menimbulkan terjadinya abrasi; dan
+d. penyediaan prasarana dan sarana minimum berupa sarana perlindungan dan pembuatan struktur alami serta pembuatan struktur buatan untuk mencegah abrasi.
+(5) Arahan peraturan zonasi untuk kawasan imbuhan air tanah sebagaimana dimaksud pada ayat (1) huruf d terdiri atas:
+a. kegiatan yang diperbolehkan meliputi kegiatan pemeliharaan, pelestarian, dan perlindungan kawasan imbuhan air tanah terutama pada daerah dengan kelerengan lebih besar dari 40% (empat puluh persen);
+b. kegiatan yang diperbolehkan dengan syarat meliputi kegiatan budi daya secara terbatas yang memiliki kemampuan tinggi dalam menahan limpasan air hujan, serta kegiatan selain sebagaimana dimaksud pada huruf a yang tidak menggangu dan/atau merusak kelestarian fungsi kawasan imbuhan air tanah; ~ 120 ~
+c. kegiatan yang tidak diperbolehkan meliputi kegiatan yang dapat mengganggu dan/atau merusak kelestarian fungsi kawasan imbuhan air tanah; dan
+d. penyediaan prasarana dan sarana minimum meliputi:
+1. sarana perlindungan kawasan imbuhan air tanah;
+2. penyediaan sumur resapan pada lahan terbangun yang sudah ada; dan
+3. penerapan prinsip zero delta Q policy terhadap setiap kegiatan budi daya terbangun yang diajukan izinnya.
