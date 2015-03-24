@@ -1,0 +1,13 @@
+# Pasal 111
+Arahan peraturan zonasi untuk Zona A1 sebagaimana dimaksud dalam Pasal 98 ayat (3) huruf g terdiri atas:
+a. kegiatan yang diperbolehkan meliputi:
+1. kegiatan kepabeanan, imigrasi, karantina, dan keamanan, kegiatan pertahanan dan keamanan negara, kegiatan kelautan dan perikanan, kegiatan wisata bahari, kegiatan perlindungan ekosistem, kegiatan pertambangan minyak dan gas bumi, kegiatan pendirian bangunan pengamanan pantai, dan kegiatan pemasangan peralatan pendeteksi tsunami;
+2. perlindungan kawasan zona perairan dari kegiatan yang mengganggu kelestarian fungsi pantai sebagai titik-titik garis pangkal kepulauan;
+3. pemanfaatan ruang untuk pemertahanan PPKT; dan
+4. lintas damai kapal asing di Laut Teritorial Indonesia.
+b. kegiatan yang diperbolehkan dengan syarat meliputi kegiatan selain sebagaimana dimaksud pada huruf a yang tidak mengganggu fungsi kawasan pada zona A1;
+c. kegiatan yang tidak diperbolehkan meliputi kegiatan pembuangan limbah, kegiatan yang berpotensi merusak ekosistem dan biota laut, dan kegiatan yang mengganggu fungsi kawasan pada Zona A1;
+d. ketentuan khusus untuk Zona A1 meliputi:
+1. pendirian bangunan lepas pantai dan pemasangan peralatan pendeteksi tsunami mengikuti standar keselamatan pelayaran dan bangunan, tidak merusak estetika pantai, tidak berpotensi merusak ekosistem dan biota laut, serta mempertimbangkan karakteristik lingkungan, jalur lalu-lintas laut dan pelayaran serta kegiatan operasional pelabuhan;
+2. pemanfaatan ruang untuk kepabeanan, imigrasi, karantina, dan keamanan diatur sesuai ketentuan peraturan perundang-undangan; dan
+3. lintas damai kapal asing di Laut Teritorial Indonesia diatur sesuai ketentuan peraturan perundang-undangan.
