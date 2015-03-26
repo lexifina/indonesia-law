@@ -1,0 +1,2 @@
+# Pasal 7
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua Peraturan Perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Pemerintah Nomor 39 Tahun 2009 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Negara Pemuda dan Olahraga (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 82, Tambahan Lembaran Negara Republik Indonesia Nomor 5013) dinyatakan masih berlaku sepanjang tidak bertentangan dengan Peraturan Pemerintah ini.
