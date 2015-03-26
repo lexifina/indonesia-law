@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Selain jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal 1 ayat (1), Badan Pusat Statistik dapat menyelenggarakan pendidikan dan pelatihan Kepemimpinan Tingkat IV, dan Kepemimpinan Tingkat III bagi Pegawai Negeri Sipil, serta pendidikan dan pelatihan prajabatan golongan II dan prajabatan golongan III bagi Calon Pegawai Negeri Sipil sesuai dengan ketentuan peraturan perundang-undangan.
+(2) Tarif atas jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud pada ayat (1) mengacu pada Peraturan Pemerintah mengenai Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang berlaku pada Lembaga Administrasi Negara.
