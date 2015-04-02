@@ -1,0 +1,2 @@
+# Pasal 18
+Deputi Bidang Usaha Konstruksi dan Sarana dan Prasarana Perhubungan mempunyai tugas menyelenggarakan perumusan kebijakan serta koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang penyusunan inisiatif bisnis strategis, penguatan daya saing dan sinergi, penguatan kinerja, penciptaan pertumbuhan berkelanjutan badan usaha milik negara di sektor industri konstruksi, serta sarana dan prasarana transportasi darat, laut, dan udara.

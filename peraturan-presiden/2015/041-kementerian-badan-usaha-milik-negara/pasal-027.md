@@ -1,0 +1,2 @@
+# Pasal 27
+Deputi Bidang Infrastruktur Bisnis mempunyai tugas menyelenggarakan perumusan kebijakan serta koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang peningkatan kapasitas manajemen sumber daya manusia eksekutif, pengelolaan tanggung jawab sosial dan lingkungan, layanan hukum badan usaha milik negara, serta pengelolaan data dan teknologi informasi kementerian badan usaha milik negara.
