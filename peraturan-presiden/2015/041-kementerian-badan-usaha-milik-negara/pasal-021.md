@@ -1,0 +1,2 @@
+# Pasal 21
+Deputi Bidang Usaha Jasa Keuangan, Jasa Survei dan Konsultan mempunyai tugas menyelenggarakan perumusan kebijakan serta koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang penyusunan inisiatif bisnis strategis, penguatan … penguatan daya saing dan sinergi, penguatan kinerja, penciptaan pertumbuhan berkelanjutan badan usaha milik negara di sektor industri perbankan, asuransi, jasa pembiayaan, jasa survei, dan konsultan.
