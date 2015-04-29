@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang: a. bahwa di Bangkok, Thailand, pada tanggal 13 Agustus 2009 Pemerintah Republik Indonesia telah menandatangani Protocol to Amend the Framework Agreement on Comprehensive Economic Cooperation Between the Association of Southeast Asian Nations And the Republic of India (Protokol Perubahan Kerangka Kerja Persetujuan Kerja Sama Ekonomi Menyeluruh antara Asosiasi Bangsa-bangsa Asia Tenggara dan Republik India), sebagai hasil perundingan antara para wakil Pemerintah Negara-negara ASEAN dengan wakil Pemerintah Republik India;
+b. bahwa Protokol dimaksudkan untuk menetapkan penyesuaian jangka waktu pemberlakuan perdagangan barang, perdagangan jasa, penanaman modal, dan mekanisme penyelesaian sengketa antara Indonesia dengan Negara Anggota ASEAN lainnya dan India;
+c. bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a dan huruf b, perlu mengesahkan Persetujuan tersebut dengan Peraturan Presiden.
+Mengingat: 1. Pasal 4 ayat (1) dan Pasal 11 Undang-Undang Dasar Negara Republik Indonesia 1945;
+2. Undang-Undang Nomor 24 Tahun 2000 tentang Perjanjian Internasional (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 185, Tambahan Lembaran Negara Republik Indonesia Nomor 4012);
+3. Peraturan Presiden Nomor 69 Tahun 2004 tentang Pengesahan Framework Agreement on Comprehensive Economic Co-operation between the Association of Southeast Asian Nations and the Republic of India (Persetujuan Kerangka Kerja mengenai Kerja Sama Ekonomi Menyeluruh antara Asosiasi Bangsa-bangsa Asia Tenggara dan Republik India) (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 84);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG PENGESAHAN PROTOCOL TO AMEND THE FRAMEWORK AGREEMENT ON COMPREHENSIVE ECONOMIC COOPERATION BETWEEN THE ASSOCIATION OF SOUTHEAST ASIAN NATIONS AND THE REPUBLIC OF INDIA (PROTOKOL PERUBAHAN KERANGKA KERJA PERSETUJUAN KERJA SAMA EKONOMI MENYELURUH ANTARA ASOSIASI BANGSA-BANGSA ASIA TENGGARA DAN REPUBLIK INDIA).

@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Protocol to Amend the Framework Agreement on Comprehensive Economic Cooperation Between the Association of Southeast Asian Nations And the Republic of India (Protokol Perubahan Kerangka Kerja Persetujuan Kerja Sama Ekonomi Menyeluruh antara Asosiasi Bangsa-bangsa Asia Tenggara dan Republik India) yang telah ditandatangani pada tanggal 13 Agustus 2009 di Bangkok, yang naskah aslinya dalam Bahasa Inggris dan terjemahannya dalam Bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
