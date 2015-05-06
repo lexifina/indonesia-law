@@ -1,0 +1,2 @@
+# Pasal 64
+Pada saat Peraturan Presiden ini mulai berlaku, semua ketentuan pelaksanaan dari Peraturan Presiden Nomor 24 Tahun 2010 tentang Kedudukan, Tugas, dan Fungsi Kementerian Negara serta Susunan Organisasi, Tugas, dan Fungsi... Fungsi Eselon I Kementerian Negara sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Presiden Nomor 135 Tahun 2014 yang berkaitan dengan Kementerian Luar Negeri, dinyatakan tetap berlaku sepanjang tidak bertentangan dan/atau belum diubah dan/atau diganti dengan peraturan yang baru berdasarkan Peraturan Presiden ini.
