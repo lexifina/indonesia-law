@@ -1,0 +1,2 @@
+# Pasal 9
+Deputi Bidang Kelembagaan mempunyai tugas menyelenggarakan perumusan kebijakan serta koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang penyuluhan perkoperasian, pengesahan akta pendirian, perubahan anggaran dasar koperasi, dan pembubaran koperasi, peningkatan penerapan peraturan perundang-undangan, peningkatan tata laksana pengelolaan koperasi, serta peningkatan partisipasi anggota.
