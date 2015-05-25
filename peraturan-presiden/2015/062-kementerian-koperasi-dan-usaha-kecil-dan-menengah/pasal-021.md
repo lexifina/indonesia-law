@@ -1,0 +1,2 @@
+# Pasal 21
+Deputi Bidang Pengembangan Sumber Daya Manusia mempunyai tugas menyelenggarakan perumusan kebijakan serta koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang pengembangan kualitas sumber daya manusia, standardisasi sumber daya manusia, pendidikan dan pelatihan, penelitian dan pengkajian, pengembangan kewirausahaan dan pengembangan peran serta masyarakat di sektor usaha koperasi, usaha mikro, kecil dan menengah.
