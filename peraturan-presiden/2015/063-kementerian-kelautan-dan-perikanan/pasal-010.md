@@ -1,0 +1,9 @@
+# Pasal 10
+Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 9, Direktorat Jenderal Pengelolaan Ruang Laut menyelenggarakan fungsi:
+a. perumusan kebijakan di bidang penyelenggaraan tata ruang laut nasional, zonasi teluk, selat, laut, pesisir, dan pulau-pulau kecil, penataan dan pemanfaatan kawasan konservasi, perlindungan keanekaragaman hayati, pengelolaan pesisir terpadu, rehabilitasi, reklamasi, mitigasi bencana pesisir dan pulau-pulau kecil serta jasa kelautan;
+b. pelaksanaan kebijakan di bidang penyelenggaraan tata ruang laut nasional, zonasi teluk, selat, laut, pesisir, dan pulau-pulau kecil, penataan dan pemanfaatan kawasan konservasi, perlindungan keanekaragaman hayati, pengelolaan pesisir terpadu, rehabilitasi, reklamasi, mitigasi bencana pesisir dan pulau-pulau kecil serta jasa kelautan;
+c. penyusunan norma, standar, prosedur, dan kriteria di bidang penyusunan rencana zonasi wilayah pesisir dan pulau-pulau kecil, penataan dan pemanfaatan kawasan konservasi, perlindungan keanekaragaman hayati, pengelolaan pesisir terpadu, rehabilitasi, reklamasi, mitigasi bencana pesisir dan pulau-pulau kecil serta jasa kelautan;
+d. pemberian bimbingan teknis dan supervisi di bidang penyusunan rencana zonasi wilayah pesisir dan pulau-pulau kecil, penataan dan pemanfaatan kawasan konservasi, perlindungan keanekaragaman hayati, pengelolaan pesisir terpadu, rehabilitasi, reklamasi, mitigasi bencana pesisir dan pulau-pulau kecil serta jasa kelautan;
+e. pelaksanaan evaluasi dan pelaporan di bidang penyelenggaraan tata ruang laut nasional, zonasi teluk, selat, laut, pesisir, dan pulau-pulau kecil, penataan dan pemanfaatan kawasan konservasi, perlindungan keanekaragaman hayati, pengelolaan pesisir terpadu, rehabilitasi, reklamasi, mitigasi bencana pesisir dan pulau-pulau kecil serta jasa kelautan;
+f. pelaksanaan administrasi Direktorat Jenderal Pengelolaan Ruang Laut; dan
+g. pelaksanaan fungsi lain yang diberikan oleh Menteri.
