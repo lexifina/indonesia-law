@@ -1,0 +1,2 @@
+# Pasal 21
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan pelaksanaan dari Peraturan Pemerintah Nomor 58 Tahun 2013 tentang Bentuk dan Mekanisme Pendanaan Perguruan Tinggi Negeri Badan Hukum (Lembaran Negara Republik Indonesia Tahun 2013 Nomor 142, Tambahan Lembaran Negara Nomor 5438) dinyatakan masih tetap berlaku sepanjang tidak bertentangan atau belum diganti dengan peraturan yang baru berdasarkan Peraturan Pemerintah ini.
