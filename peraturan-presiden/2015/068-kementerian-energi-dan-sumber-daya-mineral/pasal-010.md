@@ -1,0 +1,9 @@
+# Pasal 10
+Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 9, Direktorat Jenderal Minyak dan Gas Bumi menyelenggarakan fungsi:
+a. perumusan kebijakan di bidang pembinaan, pengendalian, dan pengawasan kegiatan pengusahaan, keteknikan, keselamatan kerja, lingkungan, dan pembangunan sarana dan prasarana tertentu, serta pengelolaan Penerimaan Negara Bukan Pajak sektor minyak dan gas bumi sesuai dengan peraturan perundang-undangan;
+b. pelaksanaan kebijakan di bidang pembinaan, pengendalian, dan pengawasan kegiatan pengusahaan, keteknikan, keselamatan kerja, lingkungan, dan pembangunan sarana dan prasarana tertentu, pengelolaan Penerimaan Negara Bukan Pajak sektor minyak dan gas bumi sesuai dengan peraturan perundang-undangan;
+c. penyusunan norma, standar, prosedur, dan kriteria di bidang pembinaan, pengendalian, dan pengawasan kegiatan pengusahaan, keteknikan, keselamatan kerja, lingkungan, dan pembangunan sarana dan prasarana tertentu, … tertentu, serta pengelolaan Penerimaan Negara Bukan Pajak sektor minyak dan gas bumi sesuai dengan peraturan perundang-undangan;
+d. pelaksanaan pemberian bimbingan teknis dan supervisi di bidang pembinaan, pengendalian, dan pengawasan kegiatan pengusahaan, keteknikan, keselamatan kerja, lingkungan, dan pembangunan sarana dan prasarana tertentu, serta pengelolaan Penerimaan Negara Bukan Pajak sektor minyak dan gas bumi sesuai dengan peraturan perundang-undangan;
+e. pelaksanaan evaluasi dan pelaporan di bidang pembinaan, pengendalian, dan pengawasan kegiatan pengusahaan, keteknikan, keselamatan kerja, lingkungan, dan pembangunan sarana dan prasarana tertentu, serta pengelolaan Penerimaan Negara Bukan Pajak sektor minyak dan gas bumi sesuai dengan peraturan perundang-undangan;
+f. pelaksanaan administrasi Direktorat Jenderal Minyak dan Gas Bumi; dan
+g. pelaksanaan fungsi lain yang diberikan oleh Menteri.
