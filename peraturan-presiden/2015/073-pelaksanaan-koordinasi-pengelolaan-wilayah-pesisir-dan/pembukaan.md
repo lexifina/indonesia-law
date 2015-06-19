@@ -1,0 +1,6 @@
+# Pembukaan
+Menimbang: bahwa untuk melaksanakan ketentuan Pasal 53 ayat (3) Undang-Undang Nomor 27 Tahun 2007 tentang Pengelolaan Wilayah Pesisir dan Pulau-Pulau Kecil sebagaimana telah diubah dengan Undang-Undang Nomor 1 Tahun 2014 tentang Perubahan atas Undang-Undang Nomor 27 Tahun 2007 tentang Pengelolaan Wilayah Pesisir dan Pulau-Pulau Kecil, perlu menetapkan Peraturan Presiden tentang Pelaksanaan Koordinasi Pengelolaan Wilayah Pesisir dan Pulau-Pulau Kecil Tingkat Nasional;
+Mengingat: 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 27 Tahun 2007 tentang Pengelolaan Wilayah Pesisir dan Pulau-Pulau Kecil (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 84, Tambahan Lembaran Negara Republik Indonesia Nomor 4739) sebagaimana telah diubah dengan Undang-Undang Nomor 1 Tahun 2014 tentang Perubahan atas Undang-Undang Nomor 27 Tahun 2007 tentang Pengelolaan Wilayah Pesisir dan Pulau-Pulau Kecil (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 2, Tambahan Lembaran Negara Republik Indonesia Nomor 5490);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG PELAKSANAAN KOORDINASI PENGELOLAAN WILAYAH PESISIR DAN PULAU-PULAU KECIL TINGKAT NASIONAL.
