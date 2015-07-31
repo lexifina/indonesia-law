@@ -1,0 +1,4 @@
+# Pasal 7
+(1) Penetapan kelas jabatan dari para pemangku jabatan di lingkungan Kepolisian Negara Republik Indonesia ditetapkan oleh Kepala Kepolisian Negara Republik Indonesia sesuai dengan persetujuan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi.
+(2) Dalam hal terjadi perubahan terhadap kelas jabatan dari para pemangku jabatan di lingkungan Kepolisian Negara Republik Indonesia sebagaimana dimaksud pada ayat (1), kelas jabatan ditetapkan oleh Kepala Kepolisian Negara Republik Indonesia setelah mendapat persetujuan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi.
+(3) Dalam hal persetujuan Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi sebagaimana dimaksud pada ayat (2) akan berakibat terhadap perubahan anggaran, Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi berkoordinasi dengan Menteri Keuangan.
