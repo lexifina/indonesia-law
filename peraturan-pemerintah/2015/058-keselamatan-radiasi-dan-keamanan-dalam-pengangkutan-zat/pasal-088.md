@@ -1,0 +1,3 @@
+# Pasal 88
+(1) Setiap orang yang akan memasukkan Zat Radioaktif Daya Sebar Rendah ke dalam wilayah Negara Kesatuan Republik Indonesia untuk tujuan transit melalui dan/atau singgah di daerah pabean Negara Kesatuan Republik Indonesia dengan atau tanpa mengganti sarana pengangkutan wajib memiliki validasi terhadap sertifikat persetujuan Desain zat radioaktif.
+(2) Setiap orang untuk memperoleh validasi terhadap sertifikat persetujuan Desain zat radioaktif sebagaimana dimaksud pada ayat (1) harus mengajukan permohonan secara tertulis kepada Kepala BAPETEN sebelum memasuki daerah pabean Negara Kesatuan Republik Indonesia.

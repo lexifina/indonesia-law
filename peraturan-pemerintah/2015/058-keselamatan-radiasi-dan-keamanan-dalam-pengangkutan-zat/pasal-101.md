@@ -1,0 +1,2 @@
+# Pasal 101
+Validasi terhadap persetujuan pengiriman zat radioaktif yang diterbitkan oleh otoritas pengawas negara asal Pengangkutan Zat Radioaktif yang diterbitkan oleh Kepala BAPETEN sebagaimana dimaksud dalam Pasal 100 ayat (2) huruf a berlaku untuk 1 (satu) kali transit melalui dan/atau singgah di daerah pabean Negara Kesatuan Republik Indonesia dengan atau tanpa mengganti sarana pengangkutan dan tidak dapat diperpanjang.
