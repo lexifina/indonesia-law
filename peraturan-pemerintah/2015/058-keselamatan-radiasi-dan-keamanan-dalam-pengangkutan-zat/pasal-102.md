@@ -1,0 +1,2 @@
+# Pasal 102
+Setiap orang yang telah memiliki validasi terhadap persetujuan pengiriman zat radioaktif yang diterbitkan oleh otoritas pengawas negara asal Pengangkutan Zat Radioaktif wajib melakukan Pengangkutan Zat Radioaktif yang melalui dan/atau singgah di daerah pabean Negara Kesatuan Republik Indonesia dengan atau tanpa mengganti sarana pengangkutan sesuai dengan kewajiban yang tercantum dalam validasi terhadap persetujuan pengiriman zat radioaktif yang diterbitkan oleh otoritas pengawas negara asal Pengangkutan Zat Radioaktif dan peraturan perundang-undangan.

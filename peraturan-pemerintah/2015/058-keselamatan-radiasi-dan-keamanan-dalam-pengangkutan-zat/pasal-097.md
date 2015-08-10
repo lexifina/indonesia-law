@@ -1,0 +1,3 @@
+# Pasal 97
+(1) Validasi terhadap sertifikat persetujuan Desain Bungkusan yang diterbitkan oleh Kepala BAPETEN sebagaimana dimaksud dalam Pasal 96 ayat (2) huruf a untuk Pengirim sebagaimana dimaksud dalam Pasal 93 berlaku paling lama 3 (tiga) tahun sejak diterbitkan dan tidak dapat diperpanjang.
+(2) Validasi terhadap sertifikat persetujuan Desain Bungkusan yang diterbitkan oleh Kepala BAPETEN sebagaimana dimaksud dalam Pasal 96 ayat (2) huruf a untuk setiap orang sebagaimana dimaksud dalam Pasal 94 berlaku untuk 1 (satu) kali transit melalui dan/atau singgah di daerah pabean Negara Kesatuan Republik Indonesia dengan atau tanpa mengganti sarana pengangkutan dan tidak dapat diperpanjang.
