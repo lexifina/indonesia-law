@@ -1,0 +1,5 @@
+# Pasal 11
+(1) Bungkusan tipe A, Bungkusan tipe B(U), Bungkusan tipe B(M), dan Bungkusan tipe C sebagaimana dimaksud dalam Pasal 8 ayat (2) huruf b, huruf c, huruf d, dan huruf e digunakan untuk mengangkut Zat Radioaktif Bentuk Khusus, Zat Radioaktif Daya Sebar Rendah, Bahan Fisil, dan uranium heksafluorida (UF6).
+(2) Penggunaan Bungkusan tipe A, Bungkusan tipe B(U), Bungkusan tipe B(M), dan Bungkusan tipe C sebagaimana dimaksud pada ayat (1) mengacu pada nilai aktivitas A1 dan A2 dengan mempertimbangkan batas konsentrasi aktivitas zat radioaktif yang dikecualikan dan batas aktivitas untuk barang kiriman yang dikecualikan.
+(3) Nilai aktivitas A1 dan A2, batas konsentrasi aktivitas zat radioaktif yang dikecualikan, dan batas aktivitas untuk barang kiriman yang dikecualikan sebagaimana dimaksud pada ayat (2) merupakan nilai dasar radionuklida sebagaimana tercantum dalam Lampiran II yang merupakan bagian tidak terpisahkan dari Peraturan Pemerintah ini.
+(4) Ketentuan mengenai tata cara penggunaan Bungkusan tipe A, Bungkusan tipe B(U), Bungkusan tipe B(M), dan Bungkusan tipe C yang mengacu pada nilai dasar radionuklida diatur dengan Peraturan Kepala BAPETEN.

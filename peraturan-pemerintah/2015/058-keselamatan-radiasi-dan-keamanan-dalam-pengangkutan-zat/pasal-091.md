@@ -1,0 +1,3 @@
+# Pasal 91
+(1) Validasi terhadap sertifikat persetujuan Desain zat radioaktif yang diterbitkan oleh Kepala BAPETEN sebagaimana dimaksud dalam Pasal 90 ayat (2) huruf a untuk Pengirim sebagaimana dimaksud dalam Pasal 87 berlaku paling lama 3 (tiga) tahun sejak diterbitkan dan tidak dapat diperpanjang.
+(2) Validasi terhadap sertifikat persetujuan Desain zat radioaktif yang diterbitkan oleh Kepala BAPETEN sebagaimana dimaksud dalam Pasal 90 ayat (2) huruf a untuk setiap orang sebagaimana dimaksud dalam Pasal 88 berlaku untuk 1 (satu) kali transit melalui dan/atau singgah di daerah pabean Negara Kesatuan Republik Indonesia dengan atau tanpa mengganti sarana pengangkutan dan tidak dapat diperpanjang.
