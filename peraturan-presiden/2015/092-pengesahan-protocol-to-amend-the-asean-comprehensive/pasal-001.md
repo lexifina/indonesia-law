@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Protocol to Amend the ASEAN Comprehensive Investment Agreement (Protokol untuk Mengubah Persetujuan Penanaman Modal Menyeluruh ASEAN) yang telah ditandatangani pada tanggal 26 Agustus 2014 di Nay Pyi Taw, Myanmar, yang naskah aslinya dalam Bahasa Inggris dan terjemahannya dalam Bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
