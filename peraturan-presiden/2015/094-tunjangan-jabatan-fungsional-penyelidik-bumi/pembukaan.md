@@ -1,0 +1,11 @@
+# Pembukaan
+Menimbang: a. bahwa Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Penyelidik Bumi, perlu diberikan tunjangan jabatan fungsional yang sesuai dengan beban kerja dan tanggung jawab pekerjaannya;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, dan dalam rangka meningkatkan mutu, prestasi, produktivitas kerja, dan pengabdian Pegawai Negeri Sipil yang bersangkutan, perlu menetapkan Peraturan Presiden tentang Tunjangan Jabatan Fungsional Penyelidik Bumi;
+Mengingat: 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 5 Tahun 2014 tentang Aparatur Sipil Negara (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 6, Tambahan Lembaran Negara Republik Indonesia Nomor 5494);
+3. Peraturan Pemerintah Nomor 7 Tahun 1977 tentang Peraturan Gaji Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 1977 Nomor 11, Tambahan Lembaran Negara Republik Indonesia Nomor 3098) sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Pemerintah Nomor 30 Tahun 2015 (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 123);
+4. Peraturan Pemerintah Nomor 16 Tahun 1994 tentang Jabatan Fungsional Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 1994 Nomor 22, Tambahan Lembaran Negara Republik Indonesia Nomor 3547) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 40 Tahun 2010 (Lembaran Negara Republik Indonesia tahun 2010 Nomor 51, Tambahan Lembaran Negara Republik Indonesia Nomor 5121);
+5. Peraturan Pemerintah Nomor 9 Tahun 2003 tentang Wewenang Pengangkatan, Pemindahan dan Pemberhentian Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 15, Tambahan Lembaran Negara Republik Indonesia Nomor 4263) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 63 Tahun 2009 (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 164);
+6. Keputusan Presiden Nomor 87 Tahun 1999 tentang Rumpun Jabatan Fungsional Pegawai Negeri Sipil sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Presiden Nomor 116 Tahun 2014 (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 240);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG TUNJANGAN JABATAN FUNGSIONAL PENYELIDIK BUMI.
