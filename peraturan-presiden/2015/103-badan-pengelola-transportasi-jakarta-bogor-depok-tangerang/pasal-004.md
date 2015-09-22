@@ -1,0 +1,13 @@
+# Pasal 4
+Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 3, Badan Pengelola Transportasi Jakarta, Bogor, Depok, Tangerang, dan Bekasi menyelenggarakan fungsi:
+a. koordinasi dan sinkronisasi penyusunan rencana umum dan rencana program kegiatan Kementerian/Lembaga dan Pemerintah Daerah dalam rangka pengembangan dan peningkatan pelayanan transportasi yang terintegrasi di wilayah Jakarta, Bogor, Depok, Tangerang, dan Bekasi berdasarkan Rencana Induk Transportasi Perkotaan Jakarta, Bogor, Depok, Tangerang, dan Bekasi;
+b. koordinasi dan sinkronisasi perencanaan kebutuhan anggaran dalam rangka pelaksanaan rencana umum dan rencana program kegiatan dalam rangka pengembangan dan peningkatan pelayanan transportasi yang terintegrasi di wilayah Jakarta, Bogor, Depok, Tangerang, dan Bekasi;
+c. fasilitasi teknis, pembiayaan, dan/atau manajemen dalam rangka peningkatan penyediaan pelayanan angkutan umum perkotaan di wilayah Jakarta, Bogor, Depok, Tangerang, dan Bekasi;
+d. fasilitasi teknis, pembiayaan, dan/atau manajemen dalam rangka pengembangan serta peningkatan sarana dan prasarana penunjang penyediaan pelayanan angkutan umum perkotaan di wilayah Jakarta, Bogor, Depok, Tangerang, dan Bekasi;
+e. fasilitasi teknis, pembiayaan, dani atau manajemen dalam rangka pelaksanaan manajemen permintaan lalu lintas di wilayah Jakarta, Bogor, Depok, Tangerang, dan Bekasi;
+f. penyusunan rencana pelaksanaan, perencanaan kebutuhan anggaran, dan pelaksanaan program kegiatan transportasi dalam Rencana Induk Transportasi Jakarta, Bogor, Depok, Tangerang, dan Bekasi yang tidak termasuk dalam rencana umum dan rencana program kegiatan transportasi dari Kementerian/Lembaga dan Pemerintah Daerah;
+g. penyiapan usulan regulasi dan kebijakan dalam kaitannya dengan penyelenggaraan transportasi yang terintegrasi di wilayah Jakarta, Bogor, Depok, Tangerang, dan Bekasi;
+h. pemberian rekomendasi penataan ruang yang berorientasi angkutan umum massal;
+1. pemberian perizinan angkutan umum yang melampaui batas provinsi di wilayah Jakarta, Bogor, Depok, Tangerang, dan Bekasi, dan pemberian rekomendasi untuk angkutan terusan (feeder service); J. pemantauan, evaluasi, dan pelaporan terhadap pelaksanaan rencana umum dan program pengembangan dan pelayanan transportasi yang terintegrasi di wilayah Jakarta, Bogor, Depok, Tangerang, dan Bekasi;
+k. melakukan koreksi dan pemberian sanksi terhadap pelanggaran Rencana Induk Transportasi Jakarta, Bogor, Depok, Tangerang, dan Bekasi yang dilakukan oleh instansi, operator, dan pihak lainnya; dan
+1. pelaksanaan kegiatan lain yang ditetapkan oleh Menteri Perhubungan.
