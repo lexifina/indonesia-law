@@ -1,0 +1,2 @@
+# Pasal 6
+Terhitung sejak tanggal penggabungan Perusahaan Perseroan (Persero) PT Reasuransi Umum Indonesia ke dalam Perusahaan Perseroan (Persero) PT Reasuransi Indonesia Utama sebagaimana dimaksud dalam Pasal 1 mulai berlaku, Peraturan Pemerintah Nomor 45 Tahun 1970 tentang Pengalihan Bentuk Perusahaan Negara (PN) Reasuransi Umum Indonesia Menjadi Perusahaan Perseroan (Persero) (Lembaran Negara Republik Indonesia Tahun 1970 Nomor 63) dicabut dan dinyatakan tidak berlaku.
