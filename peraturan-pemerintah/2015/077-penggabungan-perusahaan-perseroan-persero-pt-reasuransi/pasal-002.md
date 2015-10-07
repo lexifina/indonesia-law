@@ -1,0 +1,4 @@
+# Pasal 2
+(1) Nilai sementara Perusahaan Perseroan (Persero) PT Reasuransi Umum Indonesia yang digabungkan ke dalam Perusahaan Perseroan (Persero) PT Reasuransi Indonesia Utama sejumlah Rp40.000.000.000,00 (empat puluh milyar rupiah) atau sejumlah 40.000 (empat puluh ribu) lembar saham dengan nilai nominal Rp1.000.000,00 (satu juta rupiah) per lembar saham.
+(2) Dengan penggabungan sebagaimana dimaksud dalam Pasal 1, jumlah sementara saham Negara pada Perusahaan Perseroan (Persero) PT Reasuransi Indonesia Utama menjadi bertambah dari semula 300.000 (tiga ratus ribu) lembar saham menjadi 340.000 (tiga ratus empat puluh ribu) lembar saham dengan nilai nominal Rp1.000.000,00 (satu juta rupiah) per lembar saham.
+(3) Nilai definitif Perusahaan Perseroan (Persero) PT Reasuransi Umum Indonesia yang digabung ke dalam modal saham Perusahaan Perseroan (Persero) PT Reasuransi Indonesia Utama ditetapkan oleh Menteri Keuangan berdasarkan usulan Menteri Badan Usaha Milik Negara.
