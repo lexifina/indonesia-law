@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan the International Convention for the Control and Management of Ships' Ballast Water and Sediments, 2004 (Konvensi Internasional untuk Pengendalian dan Manajemen Air Ballas dan Sedimen dari Kapal, 2004) yang naskah aslinya dalam bahasa Inggris, bahasa Arab, bahasa Mandarin, bahasa Perancis, bahasa Rusia, dan bahasa Spanyol serta terjemahannya dalam bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
