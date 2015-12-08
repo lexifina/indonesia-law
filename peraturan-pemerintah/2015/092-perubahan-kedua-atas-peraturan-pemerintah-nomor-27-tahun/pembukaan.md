@@ -1,0 +1,8 @@
+# Pembukaan
+Menimbang: a. bahwa ketentuan mengenai ganti kerugian dalam Peraturan Pemerintah Nomor 27 Tahun 1983 tentang Pelaksanaan Kitab Undang-Undang Hukum Acara Pidana sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 58 Tahun 2010 tentang Perubahan atas Peraturan Pemerintah Nomor 27 Tahun 1983 tentang Pelaksanaan Kitab Undang-Undang Hukum Acara Pidana sudah tidak sesuai dengan perkembangan hukum dalam masyarakat sehingga perlu dilakukan penyesuaian besaran jumlah ganti kerugian;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Pemerintah tentang Perubahan Kedua atas Peraturan Pemerintah Nomor 27 Tahun 1983 tentang Pelaksanaan Kitab Undang-Undang Hukum Acara Pidana;
+Mengingat: 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 8 Tahun 1981 tentang Hukum Acara Pidana (Lembaran Negara Republik Indonesia Tahun 1981 Nomor 76, Tambahan Lembaran Negara Republik Indonesia Nomor 3209);
+3. Peraturan Pemerintah Nomor 27 Tahun 1983 tentang Pelaksanaan Kitab Undang-Undang Hukum Acara Pidana (Lembaran Negara Republik Indonesia Tahun 1983 Nomor 36, Tambahan Lembaran Negara Republik Indonesia Nomor 3258) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 58 Tahun 2010 tentang Perubahan atas Peraturan Pemerintah Nomor 27 Tahun 1983 tentang Pelaksanaan Kitab Undang-Undang Hukum Acara Pidana (Lembaran Negara Republik Indonesia Tahun 2010 Nomor 90, Tambahan Lembaran Negara Republik Indonesia Nomor 5145);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PERUBAHAN KEDUA ATAS PERATURAN PEMERINTAH NOMOR 27 TAHUN 1983 TENTANG PELAKSANAAN KITAB UNDANG-UNDANG HUKUM ACARA PIDANA.
