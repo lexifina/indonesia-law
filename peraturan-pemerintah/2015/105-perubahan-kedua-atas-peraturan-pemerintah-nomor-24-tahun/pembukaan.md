@@ -1,0 +1,8 @@
+# Pembukaan
+Menimbang: a. bahwa dalam rangka percepatan pembangunan di luar kegiatan kehutanan di dalam kawasan hutan perlu mengubah pengaturan mengenai jenis kegiatan, kewajiban pemegang izin pinjam pakai kawasan hutan, dan prosedur penggunaan kawasan hutan;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a perlu menetapkan Peraturan Pemerintah tentang Perubahan Kedua Atas Peraturan Pemerintah Nomor 24 Tahun 2010 tentang Penggunaan Kawasan Hutan;
+Mengingat: 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 41 Tahun 1999 tentang Kehutanan (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 167, Tambahan Lembaran Negara Republik Indonesia Nomor 3888) sebagaimana telah diubah dengan Undang-Undang Nomor 19 Tahun 2004 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2004 tentang Perubahan Atas Undang-Undang Nomor 41 Tahun 1999 tentang Kehutanan Menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 86, Tambahan Lembaran Negara Republik Indonesia Nomor 4412);
+3. Peraturan Pemerintah Nomor 24 Tahun 2010 tentang Penggunaan Kawasan Hutan (Lembaran Negara Republik Indonesia Tahun 2010 Nomor 30, Tambahan Lembaran Negara Republik Indonesia Nomor 5112) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 61 Tahun 2012 tentang Perubahan Atas Peraturan Pemerintah Nomor 24 Tahun 2010 tentang Penggunaan Kawasan Hutan (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 140, Tambahan Lembaran Negara Republik Indonesia Nomor 5325);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PERUBAHAN KEDUA ATAS PERATURAN PEMERINTAH NOMOR 24 TAHUN 2010 TENTANG PENGGUNAAN KAWASAN HUTAN.
