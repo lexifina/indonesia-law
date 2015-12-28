@@ -1,0 +1,5 @@
+# Pasal 85
+Pada saat Peraturan Pemerintah ini mulai berlaku terhadap Wajib Pajak yang telah diberikan fasilitas Pajak Penghasilan berdasarkan:
+a. Peraturan Pemerintah Nomor 1 Tahun 2007 tentang Fasilitas Pajak Penghasilan Untuk Penanaman Modal di Bidang-bidang Usaha Tertentu dan/atau di Daerah-daerah Tertentu sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Pemerintah Nomor 52 Tahun 2011 tentang Perubahan Kedua Atas Peraturan Pemerintah Nomor 1 Tahun 2007 tentang Fasilitas Pajak Penghasilan Untuk Penanaman Modal di Bidang-bidang Usaha Tertentu dan/atau di Daerah-daerah Tertentu;
+b. Peraturan Pemerintah Nomor 18 Tahun 2015 tentang Fasilitas Pajak Penghasilan Untuk Penanaman Modal di Bidang-bidang Usaha Tertentu dan/atau di Daerah-daerah Tertentu;
+c. Ketentuan Pasal 29 Peraturan Pemerintah Nomor 94 Tahun 2010 tentang Penghitungan Penghasilan Kena Pajak dan Pelunasan Pajak Penghasilan Dalam Tahun Berjalan, sebelum berlakunya Peraturan Pemerintah ini, dinyatakan tetap berlaku sampai dengan berakhirnya atau dicabutnya pemberian fasilitas Pajak Penghasilan dimaksud.
