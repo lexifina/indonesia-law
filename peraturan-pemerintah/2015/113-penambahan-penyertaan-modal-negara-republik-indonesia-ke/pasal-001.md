@@ -1,0 +1,2 @@
+# Pasal 1
+Negara Republik Indonesia melakukan penambahan penyertaan modal ke dalam modal saham Perusahaan Perseroan (Persero) PT Dok dan Perkapalan Kodja Bahari yang didirikan berdasarkan Peraturan Pemerintah Nomor 59 Tahun 1990 tentang Penggabungan Perusahaan Perseroan (Persero) PT Dok dan Perkapalan Tanjung Priok, Perusahaan Perseroan (Persero) PT Pelita Bahari, dan Perusahaan Perseroan (Persero) PT Kodja.
