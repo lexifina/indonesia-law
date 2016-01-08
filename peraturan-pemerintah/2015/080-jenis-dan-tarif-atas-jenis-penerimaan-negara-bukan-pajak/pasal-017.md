@@ -1,0 +1,3 @@
+# Pasal 17
+(1) Terhadap jenis Penerimaan Negara Bukan Pajak yang berasal dari Sekolah Tinggi Multi Media berupa Pendidikan Strata I dan Diploma IV yang terdiri atas Sumbangan Pembinaan Pendidikan Tetap dan Sumbangan Pembinaan Pendidikan Variabel untuk mahasiswa berprestasi, mahasiswa kurang mampu, dan/atau mahasiswa yang terkena bencana alam dikenai tarif sebesar Rp0,00 (nol rupiah) atau 50% (lima puluh persen) dari tarif sebagaimana tercantum pada Lampiran I Peraturan Pemerintah ini.
+(2) Ketentuan mengenai persyaratan dan tata cara pengenaan tarif sebagaimana dimaksud pada ayat (1), diatur dengan Peraturan Menteri Komunikasi dan Informatika setelah mendapat persetujuan dari Menteri Keuangan.
