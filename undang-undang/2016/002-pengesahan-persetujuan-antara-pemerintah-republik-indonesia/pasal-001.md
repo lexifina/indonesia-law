@@ -1,0 +1,2 @@
+# Pasal 1
+Pasal 1 Mengesahkan Persetujuan antara pemerintah Repubrik Indonesia dan Pemerintah Republik polandia tentang Kerja Sama di Bidang Pertahanan (Agreement between the Gouernment of the Republic of Ind.onesia and" the polarud" concerning Co- Gouernment of the Republic of operation in the Field of Defence) yang telah ditandatangani pada tanggal 6 Juni 2006 di Jakarta yang salinan naskah aslinya dalam bahasa Indonesia, bahasa Polandia, dan bahasa Inggris sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Undang-Undang ini.
