@@ -1,0 +1,2 @@
+# Pasal 50
+Pada saat Undang-Undang ini mulai berlaku, keputusan Forum Koordinasi Stabilitas Sistem Keuangan yang ditetapkan berdasarkan Undang-Undang Nomor 21 Tahun 2011 tentang Otoritas Jasa Keuangan (Lembaran Negara Republik Indonesia Tahun 2011 Nomor 111, Tambahan Lembaran Negara Republik Indonesia Nomor 5253) dinyatakan tetap sah dan mengikat sepanjang tidak bertentangan dengan ketentuan dalam Undang-Undang ini atau tidak diatur secara khusus dalam Undang-Undang ini.
