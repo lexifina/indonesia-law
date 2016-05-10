@@ -1,0 +1,2 @@
+# Pasal 26
+(1) Pelayanan jasa kalibrasi Meteorologi, Klimatologi, dan Geofisika sebagaimana dimaksud dalam pasal 17 huruf b P_ertujuan menghasilkan peralatan pengamatan Meteorologi, Klimatologi, dan yang laik oferasi sesuai dengin -Geofisika spesifikasi yang ditentukan. (21 Laik operasi sebagaimana dimaksud pada ayat (1) untuk menjamin keberlangsungan fungsi dan akuiasi peralatan pengamatan termasuk penyediaan peralatan pengamatan cadangan.
