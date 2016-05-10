@@ -1,0 +1,4 @@
+# Pasal 38
+(1) Pelayanan Meteorologi, K1imatologi, dan Geofisika dilakukan sesuai dengan standar Pelayanan Meteorologi, Klimatologi, dan Geofisika. (2t Standar Pelayanan Meteorologi, Klimatologi, dan Geofisika sebagaimana dimaksud pada ayat (1) merupakan tolok ukur yang dipergunakan sebagai pedoman penyelenggara Pelayanan Meteorologi, Klimatologi, dan Geofisika dan acuan penilaian kualitas Pelayanan Meteorologi, Klimatologi, dan Geofisika.
+(3) Ketentuan mengenai standar Pelayanan Meteorologi, Klimatologi, dan Geofisika sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Kepala Badan.
+(4) Dalam penyusunan standar Pelayanan Meteorologi, Klimatologi, dan Geofisika sebagaimana dimaksud pada ayat (3), Kepala Badan berpedoman pada peraturan perundang-undangan. l.:,ltEslt)El,l l?EPUEll-ll( lInl)ol'lESlA
