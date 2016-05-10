@@ -1,0 +1,3 @@
+# Pasal 9
+(1) Pegawai di Lingkungan Sekretariat Jenderal Dewan Perwakilan Daerah Republik Indonesia yang mengalami penurunan penghasilan sebagai akibat dari pencabutan pemberian Uang Pelayanan Kegiatan, Uang Pelayanan Sidang, dan Uang Dukungan Pelaksanaan Fungsi Representatif Dewan, dapat diberikan Tunjangan Selisih Penghasilan.
+(2) Besaran tunjangan selisih penghasilan sebagaimana dimaksud pada ayat (1) ditetapkan oleh Sekretaris Jenderal Dewan Perwakilan Daerah Republik Indonesia setelah mendapatkan persetujuan menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan sesuai ketentuan peraturan perundang-undangan.
