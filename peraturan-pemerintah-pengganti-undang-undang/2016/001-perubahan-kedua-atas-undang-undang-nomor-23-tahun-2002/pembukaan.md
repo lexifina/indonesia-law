@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang: a. bahwa negara menjamin hak anak atas kelangsungan hidup, tumbuh, dan berkembang serta berhak atas perlindungan dari kekerasan dan diskriminasi sebagaimana tercantum dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+b. bahwa kekerasan seksual terhadap anak semakin meningkat secara signifikan yang mengancam dan membahayakan jiwa anak, merusak kehidupan pribadi dan tumbuh kembang anak, serta mengganggu rasa kenyamanan, ketentraman, keamanan, dan ketertiban masyarakat;
+c. bahwa sanksi pidana yang dijatuhkan bagi pelaku kekerasan seksual terhadap anak belum memberikan efek jera dan belum mampu mencegah secara komprehensif terjadinya kekerasan seksual terhadap anak, sehingga perlu segera mengubah Undang-Undang Nomor 23 Tahun 2002 tentang Perlindungan Anak sebagaimana telah diubah dengan Undang-Undang Nomor 35 Tahun 2014 tentang Perubahan atas Undang-Undang Nomor 23 Tahun 2002 tentang Perlindungan Anak;
+d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu menetapkan Peraturan Pemerintah Pengganti Undang-Undang tentang Perubahan Kedua atas Undang-Undang Nomor 23 Tahun 2002 tentang Perlindungan Anak;
+Mengingat: 1. Pasal 22 ayat (1) dan Pasal 28B ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 23 Tahun 2002 tentang Perlindungan Anak (Lembaran Negara Republik Indonesia Tahun 2002 Nomor 109, Tambahan Lembaran Negara Republik Indonesia Nomor 4235) sebagaimana telah diubah dengan Undang-Undang Nomor 35 Tahun 2014 tentang Perubahan atas Undang-Undang Nomor 23 Tahun 2002 tentang Perlindungan Anak (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 297, Tambahan Lembaran Negara Republik Indonesia Nomor 5606);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH PENGGANTI UNDANG-UNDANG TENTANG PERUBAHAN KEDUA ATAS UNDANG-UNDANG NOMOR 23 TAHUN 2002 TENTANG PERLINDUNGAN ANAK.
