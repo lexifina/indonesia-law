@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Nilai penambahan penyertaan modal Negara sebagaimana dimaksud dalam Pasal 1 sebesar Rp11.159.687.903.416,00 (sebelas triliun seratus lima puluh sembilan miliar enam ratus delapan puluh tujuh juta sembilan ratus tiga ribu empat ratus enam belas rupiah).
+(2) Penambahan penyertaan modal Negara sebagaimana dimaksud pada ayat (1) berasal dari pengalihan Barang Milik Negara pada Kementerian Energi dan Sumber Daya Mineral yang pengadaannya bersumber dari Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 1994/1995, 1995/1996, 1996/1997, 1997/1998, 1998/1999, 1999/2000, 2000, 2001, 2002, 2003, 2004, 2005, 2006, dan 2007 dengan rincian sebagaimana tercantum dalam Lampiran yang merupakan bagian tidak terpisahkan dari Peraturan Pemerintah ini.
