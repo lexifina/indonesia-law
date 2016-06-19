@@ -1,0 +1,4 @@
+# Pasal 109
+(1) Penyelenggara Pemerintahan Daerah menetapkan nomenklatur Perangkat Daerah dan unit kerja pada Perangkat Daerah yang melaksanakan Urusan Pemerintahan dengan memperhatikan pedoman dari kementerian/lembaga pemerintah nonkementerian yang membidangi Urusan Pemerintahan tersebut.
+(2) Kementerian/lembaga pemerintah nonkementerian menetapkan pedoman nomenklatur Perangkat Daerah dan unit kerja pada Perangkat Daerah sebagaimana dimaksud pada ayat (1), sesuai dengan kewenangannya berdasarkan pendekatan fungsi pada setiap sub urusan dan kewenangan dari Urusan Pemerintahan setelah berkoordinasi dengan Menteri.
+(3) Menteri menetapkan pedoman nomenklatur dan unit kerja sekretariat Daerah, sekretariat DPRD, inspektorat, unit pelayanan terpadu satu pintu, badan, serta nomenklatur dan unit kerja dinas yang melaksanakan Urusan Pemerintahan yang diselenggarakan oleh lebih dari 1 (satu) kementerian/lembaga pemerintah nonkementerian.
