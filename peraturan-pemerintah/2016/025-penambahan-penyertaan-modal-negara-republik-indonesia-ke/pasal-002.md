@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Nilai penambahan penyertaan modal negara sebagaimana dimaksud dalam Pasal 1 sebesar Rp255.096.706.122,60 (dua ratus lima puluh lima miliar sembilan puluh enam juta tujuh ratus enam ribu seratus dua puluh dua rupiah enam puluh sen).
+(2) Penambahan penyertaan modal negara sebagaimana dimaksud pada ayat (1) berasal dari pengalihan Barang Milik Negara pada Kementerian Perhubungan yang pengadaannya berasal dari Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2008, 2009, 2010, 2011, dan 2012, dengan rincian sebagaimana tercantum dalam Lampiran yang merupakan bagian yang tidak terpisahkan dari Peraturan Pemerintah ini.
