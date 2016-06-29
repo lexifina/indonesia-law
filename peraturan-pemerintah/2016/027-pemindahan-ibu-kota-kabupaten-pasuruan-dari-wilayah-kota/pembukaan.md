@@ -1,0 +1,10 @@
+# Pembukaan
+Menimbang: a. bahwa berdasarkan Undang-Undang Nomor 12 Tahun 1950 tentang Pemerintahan Daerah Kabupaten di Djawa Timur, Pemerintahan Daerah Kabupaten Pasuruan berkedudukan di Kota Pasuruan;
+b. bahwa dalam perkembangannya berdasarkan Undang-Undang Nomor 17 Tahun 1950 tentang Pemerintahan Daerah Kota Ketjil Djawa Timur/Tengah/Barat, Pemerintahan Daerah Kota Ketjil Pasuruan berkedudukan di Kota Pasuruan, dengan demikian sejak tahun 1950 pusat penyelenggaraan pemerintahan Kabupaten Pasuruan berada di luar wilayah administrasi Pemerintahan Daerah yang bersangkutan, sehingga perlu dipindahkan ke wilayah Kecamatan Bangil Kabupaten Pasuruan;
+c. bahwa pemindahan Ibu Kota Kabupaten Pasuruan dari wilayah Kota Pasuruan ke wilayah Kecamatan Bangil Kabupaten Pasuruan dimaksudkan untuk mendekatkan pelayanan kepada masyarakat, mempercepat pertumbuhan ekonomi dan pembangunan, dalam rangka mewujudkan kesejahteraan masyarakat di Kabupaten Pasuruan;
+d. bahwa berdasarkan ketentuan Pasal 48 ayat (3) Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah, pemindahan ibu kota ditetapkan dengan Peraturan Pemerintah;
+e. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, huruf c, dan huruf d, perlu menetapkan Peraturan Pemerintah tentang Pemindahan Ibu Kota Kabupaten Pasuruan dari Wilayah Kota Pasuruan ke Wilayah Kecamatan Bangil Kabupaten Pasuruan Provinsi Jawa Timur;
+Mengingat: 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah diubah beberapa kali, terakhir dengan Undang-Undang Nomor 9 Tahun 2015 tentang Perubahan Kedua atas Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 58, Tambahan Lembaran Negara Republik Indonesia Nomor 5679);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PEMINDAHAN IBU KOTA KABUPATEN PASURUAN DARI WILAYAH KOTA PASURUAN KE WILAYAH KECAMATAN BANGIL KABUPATEN PASURUAN PROVINSI JAWA TIMUR.
