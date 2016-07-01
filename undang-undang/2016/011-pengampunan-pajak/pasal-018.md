@@ -1,0 +1,7 @@
+# Pasal 18
+(1) Dalam hal Wajib Pajak telah memperoleh Surat Keterangan kemudian ditemukan adanya data dan/atau informasi mengenai Harta yang belum atau kurang diungkapkan dalam Surat Pernyataan, atas Harta dimaksud dianggap sebagai tambahan penghasilan yang diterima atau diperoleh Wajib Pajak pada saat ditemukannya data dan/atau informasi mengenai Harta dimaksud.
+(2) Dalam hal:
+a. Wajib Pajak tidak menyampaikan Surat Pernyataan sampai dengan periode Pengampunan Pajak berakhir; dan
+b. Direktur Jenderal Pajak menemukan data dan/atau informasi mengenai Harta Wajib Pajak yang diperoleh sejak tanggal 1 Januari 1985 sampai dengan 31 Desember 2015 dan belum dilaporkan dalam Surat Pemberitahuan Tahunan Pajak Penghasilan, atas Harta dimaksud dianggap sebagai tambahan penghasilan yang diterima atau diperoleh Wajib Pajak pada saat ditemukannya data dan/atau informasi mengenai Harta dimaksud, paling lama 3 (tiga) tahun terhitung sejak Undang-Undang ini mulai berlaku.
+(3) Atas tambahan penghasilan sebagaimana dimaksud pada ayat (1) dikenai Pajak Penghasilan sesuai dengan ketentuan peraturan perundang-undangan di bidang Pajak Penghasilan dan ditambah dengan sanksi administrasi perpajakan berupa kenaikan sebesar 200% (dua ratus persen) dari Pajak Penghasilan yang tidak atau kurang dibayar.
+(4) Atas tambahan penghasilan sebagaimana dimaksud pada ayat (2) dikenai pajak dan sanksi sesuai dengan ketentuan peraturan perundang-undangan di bidang perpajakan.
