@@ -1,0 +1,3 @@
+# Pasal 10
+(1) Pemegang lzir. Panas Bumi, pemegang kuasa perigusahaan sumber daya panas bumi, pemegang kontrak operasi bersama pengusahaan sumber daya panas bumi, dan pemegang izin pengusahaan sumber daya panas bumi wajib menyampaikan rencana tahunan, laporan penjualan uap panas bumi dan/atau listrik dari pembangkit listrik tenaga panas bumi, dan laporan penyetoran Bonus Produksi kepada Menteri. $-,D PRESIDEN REPUBLIK INDONESIA -t-
+(2) Ketentuan lebih lanjut mengenai rencana tahunan, laporan penjualan uap panas bumi dan/atau listrik dari pembangkit listrik tenaga panas bumi, dan laporan penyetoran Bonus Produksi sebagaimana dimaksud pada ayat (l) diatur dalam Peraturan Menteri.
