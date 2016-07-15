@@ -1,0 +1,10 @@
+# Pembukaan
+Menimbang: a. bahwa untuk memperkuat hubungan persahabatan kerja sama berdasarkan asas timbal balik, Pemerintah Indonesia perlu memberikan pembebasan visa bagi pemegang paspor diplomatik, paspor dinas, paspor konsuler, dan paspor khusus dari Republik Panama;
+b. bahwa Pemerintah Republik Indonesia telah menandatangani Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Republik Panama mengenai Pembebasan Visa bagi Pemegang Paspor Diplomatik, Dinas, Konsuler dan Khusus (Agreement between the Gouernment of the Republic of Indonesia and the Gouernment of the Republic of Panama on Visa Dxemption for Holders of Diplornatic, Seruice, Consular and Special Passports) pada tanggal 5 Juni 2015 di Panama City;
+c. bahwa
+c. bahwa berdasarkan Pasal 11 ayat (1) Undang-Undang Nomor 24 Tahun 2000 tentang Perjanjian Internasional, Pemerintah Indonesia perlu mengesahkan Persetujuan sebagaimana dimaksud dalam huruf b dengan Peraturan Presiden;
+d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu menetapkan Peraturan Presiden tentang Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Republik Panama mengenai Pembebasan Visa bagi Pemegang Paspor Diplomatik, Dinas, Konsuler dan Khusus (Agreement betueen the Gouernment of the Republic of Indonesia and the Gouerrtment of the Republic of Panama on Visa Exemption for Holders of Diplomatic, Seruice, Consular and Special Passporfs);
+Mengingat: 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun t945;
+2. Undang-Undang Nomor 24 Tahun 2000 tentang Perjanjian Internasional (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 185, Tambahan Lembaran Negara Republik Indonesia Nomor aODl;
+MEMUTUSKAN:
+Menetapkan: I3ffiY#J^*'Til?'J Hffi$'^""*$T#*X INDONESIA DAN PEMERINTAH REPUBLIK PANAMA MENGENAI PEMBEBASAN VISA BAGI PEMEGANG PASPOR DIPLOMATIK, DINAS, KONSULER DAN KHUSUS (AGREEMENT BETWEEN THE GOWRNMENT OF THE REPUBLIC OF INDONESIA AND TITE GOVERNMENT OF THE zT":i;:ffi;i::K:{,#:#;"vffi.1:.;"3:,::;i PASSPOR",S).
