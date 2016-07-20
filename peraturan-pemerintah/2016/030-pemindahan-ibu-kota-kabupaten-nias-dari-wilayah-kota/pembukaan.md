@@ -1,0 +1,10 @@
+# Pembukaan
+Menimbang: a. bahwa berdasarkan Undang-Undang Darurat Nomor 7 Tahun 1956 tentang Pembentukan Daerah Kabupaten-Kabupaten dalam Lingkungan Daerah Propinsi Sumatera Utara, Pemerintah Daerah Kabupaten Nias berkedudukan di Gunungsitoli;
+b. bahwa dalam perkembangannya berdasarkan Undang-Undang Nomor 47 Tahun 2008 telah dibentuk Kota Gunungsitoli di Provinsi Sumatera Utara yang berkedudukan di Gunungsitoli, sehingga Ibu Kota Kabupaten Nias perlu dipindahkan dari wilayah Kota Gunungsitoli ke wilayah Kecamatan Gido Kabupaten Nias;
+c. bahwa pemindahan Ibu Kota Kabupaten Nias dari wilayah Kota Gunungsitoli ke wilayah Kecamatan Gido Kabupaten Nias dimaksudkan untuk mendekatkan pelayanan kepada masyarakat, mempercepat pertumbuhan ekonomi dan pembangunan, dalam rangka mewujudkan kesejahteraan masyarakat di Kabupaten Nias;
+d. bahwa berdasarkan ketentuan Pasal 48 ayat (3) Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah, pemindahan ibu kota ditetapkan dengan Peraturan Pemerintah;
+e. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, huruf c, dan huruf d, perlu menetapkan Peraturan Pemerintah tentang Pemindahan Ibu Kota Kabupaten Nias dari Wilayah Kota Gunungsitoli ke Wilayah Kecamatan Gido Kabupaten Nias Provinsi Sumatera Utara;
+Mengingat: 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah diubah beberapa kali, terakhir dengan Undang-Undang Nomor 9 Tahun 2015 tentang Perubahan Kedua atas Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 58, Tambahan Lembaran Negara Republik Indonesia Nomor 5679);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PEMINDAHAN KABUPATEN NIAS DARI WILAYAH KOTA GUNUNGSITOLI KE WILAYAH KECAMATAN GIDO KABUPATEN NIAS PROVINSI SUMATERA UTARA.
