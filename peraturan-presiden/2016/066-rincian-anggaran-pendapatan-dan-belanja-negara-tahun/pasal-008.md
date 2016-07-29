@@ -1,0 +1,2 @@
+# Pasal 8
+REFIU BLIK INIDOI..I ESIA Pasal 8 Rincian Anggaran Belanja Pemerintah Pusat sebagaimana dimaksud dalam Pasal 4 ayat (2) dan ayat (3), rincian Anggaran Tralsfer ke Daerah dan Dana Desa sebagaimana dimaksud dalam Pasai 5 ayat (1), dan rincian Pembiayaan Anggaran sebagaimana dimaksud dalam Pasal 7 menjadi dasar penyusunan dan pengesahan masing-masing Daftar Isian Pelaksanaan Anggaran Tahun Anggaran 2016.
