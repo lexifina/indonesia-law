@@ -1,0 +1,2 @@
+# Pasal 11
+RFPI]BLII< INIDO N ES IA. - l0-Pasal 11 Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupalan peraturan pelaksanaan dari Peraturan Presiden Nomor 137 Tahun 20lS tentang Rincian Anggaran Pendapatan dan Belanja Negara Tahun Anggar an 2016 (Lembaran Negara Republik Indonesia Tahun 20 15 Nomor 288) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
