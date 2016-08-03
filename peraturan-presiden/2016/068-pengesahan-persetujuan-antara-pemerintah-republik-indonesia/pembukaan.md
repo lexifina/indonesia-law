@@ -1,0 +1,10 @@
+# Pembukaan
+Menimbang: a. bahwa untuk memperkuat hubungan persahabatan dan kerja sama berdasarkan asas timbal balik, pemerintah Indonesia perlu memberikan pembebasan visa bagi pemegang paspor diplomatik dan paspor dinas dari Republik Italia;
+b. bahwa Pemerintah Republik Indonesia telah menandatangani Persetujuan antara pemerintah Republik Indonesia dan Pemerintah Republik Italia mengenai Pembebasan Visa bagi Pemegang paspor Diplomatik dan Paspor Dinas (Agreement betraeen the Gouernment of the Republic of Indonesia and the Gouernment of the Italian Republic on tLrc Exemption of Visa Requirement for Holders of Diplomatic and Seruice passports) pada tanggal 9 November 2015 di Jakarta;
+c. bahwa a
+c. bahwa berdasarkan Pasal 11 ayat (1) Undang-Undang Nomor 24 Tahun 2000 tentang Perjanj ian Internasional, Pemerintah Indonesia perlu mengesahkan Persetujuan sebagaimana dimaksud dalam huruf b dengan Peraturan Presiden;
+d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu menetapkan Peraturan Presiden tentang Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Republik Italia mengenai Pembebasan Visa bagi Pemegang Paspor Diplomatik dan Paspor Dinas (Agreement between t?rc Gouemment of the Republic of Indonesia and the Gouentment of the ltalian Republic on the Exemption of Visa Diplomatic ond Service Requirement for Holders of Passporfs);
+Mengingat: 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 24 Tahun 2000 tentang Perjanjian Internasional (Lembaran Negara Republik Indonesia Tahun 20OO Nomor 185, Tambahan Lembaran Negara Republik Indonesia Nomor 4012);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG PENGESAHAN PERSETUJUAN ANTARA PEMERINTAH REPUBLIK INDONESIA DAN PEMERINTAH REPUBLIK ITALIA MENGENAI PEMBEBASAN VISA BAGI PEMEGANG PASPOR DIPLOMATIK DAN PASPOR DINAS (AGREEME]V? BETWEEN THE GOWRNMENT OF THE REPUBLIC OF INDONESIA AND THE GOVERNMENT OF THE ITALIAN REPUBLIC ON THE EXEMPTION OF VISA RDQUIREMENT FOR HOLDERS OF DIPLOMATTC AND SERWCE PASSPOR"q. Pasal I -.J-
