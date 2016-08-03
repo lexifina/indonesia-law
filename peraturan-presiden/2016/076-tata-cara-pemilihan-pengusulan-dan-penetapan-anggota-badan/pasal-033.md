@@ -1,0 +1,3 @@
+# Pasal 33
+(1) Presiden menetapkan anggota Dewan Pengawas terpilih sebagaimana dimaksud dalam Pasal 32 paling lama 30 (tiga puluh) hari kerja terhitung sejak surat dari pimpinan Dewan Perwakilan Rakyat diterima. (21 Penetapan anggota Dewan Pengawas dari unsur pemerintah dan anggota Badan Pelaksana dilakukan bersama-sama dengan penetapan anggota Dewan Pengawas sebagaimana dimaksud pada ayat (l) dengan Keputusan Presiden. (s) Presiden menetapkan salah seorang dari anggota Dewan Pengawas sebagaimana dimaksud pada ayat (2) sebagai ketua Dewan Pengawas.
+(4) Keputusan Presiden tentang penetapan ketua Dewan Pengawas sebagaimana dimaksud pada ayat (3), disampaikan kepada anggota Badan Pelaksana dan anggota Dewan Pengawas dengan tembusan disampaikan kepada Menteri.
