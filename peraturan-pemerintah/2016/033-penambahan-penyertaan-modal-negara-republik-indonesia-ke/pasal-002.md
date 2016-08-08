@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Nilai penambahan penyertaan modal Negara sebagaimana dimaksud dalam pasal I sebesar Rp10.580.623.267.581,OO (sepuluh triliun lima ratus delapan puluh miliar enam ratus dua puluh tiga juta dua ratus enam puluh tujuh ribu lima ratus aeUpan puluh satu rupiah).
+(2) Penambahan penyertaan modal Negara sebagaimana pada ayat (l) berasal dari pengalihan Barang 9ily\yd Milik Negara pada Kementerian Energi dan Sumber Daya Mineral yang pengadaannya bersumber dari Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2OO4, 2OOS, 2006, 2OOT, 2OO8,nOOg, 2OtO, 2oll, 2012, dan 20lS dengan rincian sebagaimana tercantum dalam Lampiran yang merupakan bagian tidak terpisahkan dari peraturan pimerintah ini.
