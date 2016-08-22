@@ -1,0 +1,6 @@
+# Pasal 3
+(1) T\rnjangan Kinerja sebagaimana dimaksud dalam Pasal 2, tidak diberikan kepada: Majelis a. Pegawai di Lingkungan Sekretariat Jenderal Permusyawaratan Rakyat Republik Indonesia yang tidak mempunyai jabatan tertentu; Jenderal Majelis b. Pegawai di Lingkungan Sekretariat Permusyawaratan Rakyat Republik Indonesia yang diberhentikan untuk sementara atau dinonaktifkan; Majelis c. Pegawai di Lingkungan Sekretariat Jenderal Permusyawaratan Rakyat Republik Indonesia yang diberhentikan dari jabatan organiknya dengan diberikan uang tunggu dan belum diberhentikan sebagai PNS;
+d. Pegawai R EPUJi[tl'358*.=,o -4
+d. Pegawai di Lingkungan Sekretariat Jenderal Majelis Permusyawaratan Rakyat Republik Indonesia yang diperbantukan/dipekerjakan pada badan/instansi lain di luar lingkungan Sekretariat Jenderal Majelis Permusyawaratan Rakyat Republik Indonesia; dan
+e. Pegawai di Lingkungan Sekretariat Jenderal Majelis Permusyawaratan Rakyat Republik Indonesia yang diberikan cuti di luar tanggungan negara atau dalam bebas tugas untuk menjalani masa persiapan pensiun.
+(2) Ketentuan lebih lanjut mengenai Pegawai di Lingkungan Sekretariat Jenderal Majelis Permusyawaratan Rakyat Republik Indonesia yang tidak diberikan T\.rnjangan Kinerja sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Sekretaris Jenderal Majelis Permusyawaratan Rakyat Republik Indonesia.
