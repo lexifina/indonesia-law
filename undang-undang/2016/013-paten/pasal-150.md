@@ -1,0 +1,3 @@
+# Pasal 150
+(1) Pemohon kasasi wajib menyampaikan memori kasasi kepada panitera dalam waktu paling lama 14 (empat belas) hari sejak tanggal permohonan kasasi didaftarkan sebagaimana dimaksud dalam Pasal 149 ayat (1). (21 Panitera wajib memberitahukan permohonan kasasi dan memori kasasi sebagaimana dimaksud pada ayat (1) kepada pihak termohon kasasi paling lama 2 (dua) hari sejak memori kasasi diterima.
+(3) Termohon kasasi dapat mengajukan kontra memori kasasi kepada panitera paling lama 14 (empat belas) hari sejak tanggal termohon kasasi menerima memori kasasi sebagaimana dimaksud pada ayat (2). (4t Panitera wajib menyampaikan kontra memori kasasi kepada pemohon kasasi paling larna 7 (tujuh) hari sejak kontra memori kasasi diterima.
