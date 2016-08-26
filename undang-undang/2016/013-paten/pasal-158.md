@@ -1,0 +1,7 @@
+# Pasal 158
+(1) Dalam ha1 Pengadilan Niaga menerbitkan surat penetapan sementara sebagaimana dimaksud dalam Pasal 157 ayat (41, Pengadilan Niaga memanggil pihak yang dikenai penetapan sementara dalam waktu paling lama 7 (tujuh) hari sejak tanggal diterbitkannya surat penetapan sementara untuk dimintai keterangan.
+(2) Pihak q,# PRESIDEN REPU BLII( INDONESIA (21 Pihak yang dikenai penetapan sementara dapat menyampaikan keterangan dan bukti mengenai paten dalam waktu paling lama 7 (tu.1uh) hari terhitung sejak tanggal diterimanya surat panggilan sebagaimana dimaksud pada ayat (1).
+(3) Dalam waktu paling lama 30 (tiga puluh) hari terhitung sejak tanggal diterbitkannya surat penetapan sementara, hakim Pengadilan Niaga harus memutuskan untuk menguatkan atau membatalkan penetapan sementara. (4t Dalam hal penetapan sementara pengadilan dikuatkan, maka:
+a. uang jaminan yang telah dibayarkan harus dikembalikan kepada pemohon penetapan;
+b. pemohon penetapan dapat mengajukan gugatan ganti rugi atas pelanggaran Paten; dan/atau
+c. pemohon penetapan dapat melaporkan pelanggaran Paten kepada pejabat penyidik Kepolisian Negara Republik Indonesia atau pejabat penyidik pegawai negeri sipil. (s) Dalam hal penetapan sementara pengadilan dibatalkan, uang jaminan yang telah dibayarkan harus segera diserahkan kepada pihak yang dikenai penetapan sementara sebagai ganti rugi akibat penetapan sementara dimaksud.
