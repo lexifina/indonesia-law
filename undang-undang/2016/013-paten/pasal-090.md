@@ -1,0 +1,2 @@
+# Pasal 90
+(1) Menteri dapat menunda atau menolak pemberian Lisensi-wajib jika berdasarkan rekomendasi tim ahli dan keterangan Pemegang Paten, Paten dimaksud memerlukan waktu lebih lama dari 36 (tiga puluh enam) bulan untuk pelaksanaannya secara komersial di Indonesia. (21 Keterangan Pemegang Paten sebagaimana dimaksud pada ayat (1) harus disertai dengan bukti bahwa jangka waktu selama 36 (tiga puluh enam) bulan belum cukup untuk melaksanakan Patennya secara komersial di Indonesia.

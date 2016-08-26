@@ -1,0 +1,3 @@
+# Pasal 26
+(1) Jika Invensi berkaitan dengan dan/atau berasal dari sumber daya genetik dan/atau pengetahuan tradisional, harus disebutkan dengan jelas dan benar asal sumber daya genetik dan/atau pengetahuan tradisional tersebut dalam deskripsi. (21 Informasi tentang sumber daya genetik dan/atau pengetahuan tradisional sebagaimana dimaksud pada ayat (1) ditetapkan oleh lembaga resmi yang diakui oleh pemerintah.
+(3) Pembagian hasil dan/ atau akses pemanfaatan sumber daya genetik dan/atau pengetahuan tradisional sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan peraturan perundang-undangan dan perjanjian internasional di bidang sumber daya genetik dan pengetahuan tradisional.
