@@ -1,0 +1,2 @@
+# Pasal 3
+(1) Tarif atas jenis Penerimaan Negara Bukan Pajak pada Pusat Penelitian Oseanografi berupa penggunaan kapal Baruna Jaya VIII dan pada Pusat Penelitian Laut Dalam berupa penggunaan kapal Baruna Jaya VII sebagaimana tercantum dalam Lampiran Peraturan Pemerintah ini, tidak termasuk biaya bahan bakar. (21 Tarif atas Jenis Penerimaan Negara Bukan Pajak berupa biaya bahan bakar minyak sebagaimana dimaksud pada ayat (1) ditetapkan sebesar nilai harga pasar.
