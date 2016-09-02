@@ -1,0 +1,2 @@
+# Pasal 8
+#D PRES IDEN REPU BLIK INDONESIA Pasal 8 Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Pemerintah Nomor 106 Tahun 2OL2 tentarrg Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Lrmbaga Ilmu Pengetahuan Indonesia (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 275, Tambahan l,embaran Negara Republik Indonesia Nomor 5379) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan Peraturan Pemerintah ini.
