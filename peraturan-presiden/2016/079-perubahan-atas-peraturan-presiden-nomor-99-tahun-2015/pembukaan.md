@@ -1,0 +1,14 @@
+# Pembukaan
+Menimbang: a. bahwa dalam rangka penyelenggaraan perkeretaapian umum di wilayah Provinsi Daerah Khusus Ibukota Jakarta, terutama untuk memperkuat dan meningkatkan pendanaan kepada Badan Usaha Milik Daerah Provinsi Daerah Khusus Ibukota Jakarta yang ditugaskan oleh Gubernur Daerah Khusus Ibukota Jakarta serta meningkatkan pengawasan melalui pemeriksaan terhadap pencapaian pekerjaan pembangunan prasarana yang dilakukan oleh Badan Usaha Milik Daerah Provinsi Daerah Khusus Ibukota Jakarta yang ditugaskan;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Presiden tentang Perubahan atas Peraturan Presiden Nomor 99 Tahun 2015 tentang Percepatan Penyelenggaraan Perkeretaapian Umum di Wilayah Provinsi Daerah Khusus Ibukota Jakarta;
+Mengingat: 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 23 Tahun 2007 tentang Perkeretaapian (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 65, Tambahan Lembaran Negara Republik Indonesia Nomor 4722);
+3. Undang-Undang Nomor 29 Tahun 2007 tentang Pemerintahan Provinsi Daerah Khusus Ibukota Jakarta sebagai Ibukota Negara Kesatuan Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 93, Tambahan Lembaran Negara Republik Indonesia Nomor 4744);
+4. Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-Undang Nomor 9 Tahun 2015 tentang Perubahan Kedua atas Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 58, Tambahan Lembaran Negara Republik Indonesia Nomor 5679);
+5. Peraturan Pemerintah Nomor 58 Tahun 2005 tentang Pengelolaan Keuangan Daerah (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 140, Tambahan Lembaran Negara Republik Indonesia Nomor 4578);
+6. Peraturan Pemerintah Nomor 56 Tahun 2009 tentang Penyelenggaraan Perkeretaapian (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 129, Tambahan Lembaran Negara Republik Indonesia Nomor 5048);
+7. Peraturan Pemerintah Nomor 72 Tahun 2009 tentang Lalu Lintas dan Angkutan Kereta Api (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 176, Tambahan Lembaran Negara Republik Indonesia Nomor 5086);
+8. Peraturan Presiden Nomor 99 Tahun 2015 tentang Percepatan Penyelenggaraan Perkeretaapian Umum di Wilayah Provinsi Daerah Khusus Ibukota Jakarta (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 206);
+9. Peraturan Presiden Nomor 3 Tahun 2016 tentang Percepatan Pelaksanaan Proyek Strategis Nasional (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 4);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG PERUBAHAN ATAS PERATURAN PRESIDEN NOMOR 99 TAHUN 2015 TENTANG PERCEPATAN PENYELENGGARAAN PERKERETAAPIAN UMUM DI WILAYAH PROVINSI DAERAH KHUSUS IBUKOTA JAKARTA.
