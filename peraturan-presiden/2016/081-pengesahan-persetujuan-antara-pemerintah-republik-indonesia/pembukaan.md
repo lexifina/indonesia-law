@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang: a. bahwa untuk memperkuat hubungan kerja sama berdasarkan asas timbal balik, Pemerintah Indonesia perlu memberikan pembebasan visa bagi pemegang paspor diplomatik dan paspor dinas dari Rumania;
+b. bahwa Pemerintah Republik Indonesia telah menandatangani Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Rumania mengenai Pembebasan Visa bagi Pemegang Paspor Diplomatik dan Paspor Dinas (Agreement betueen the Gouemment of the Republic of Indonesia and the Gouemment of Romania on Diplomatic and Seruice Visa Exemption for Holders of Passports) pada tanggal 24 September 2015 di New York;
+c. bahwa o C. bahwa berdasarkan Pasal 11 ayat (1) Undang-Undang Nomor 24 Tahun 2OOO tentang Perjanjian Internasional, Pemerintah Indonesia perlu mengesahkan Persetujuan sebagaimana dimaksud dalam huruf b dengan Peraturan Presiden;
+d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu menetapkan Peraturan Presiden tentang Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Rumania mengenai Pembebasan Visa bagi Pemegang Paspor Diplomatik dan Paspor Dinas (Agreement betueen tLre Gouernment of the Republic of Indonesia and the Gouernment of Romania on Visa Exemption for Holders of Diplomatic and Seruice Passports);
+Mengingat: 1. Pasal 4 ayal (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 24 Tahun 2000 tentang Perjanjian (Lembaran Internasional Negara Indonesia Republik Tahun I 2000 Nomor 185, Tambahan Negara Republik Lembaran Indonesia Nomor 4012);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG PENGESAHAN PERSETUJUAN ANTARA PEMERINTAH REPUBLIK INDONESIA DAN PtrMERINTAH RUMANIA MENGENAI PEMBEBASAN VISA BAGI PEMEGANG PASPOR DIPLOMATIK DAN PASPOR DINAS (AGREEMENT BETWEEN THE GOVERNMENT OF THE REPUBLIC OF INDONESIA AND THE GOWRNMENT OF ROMANIA ON WSA EXEMPTION FOR HOLDERS OFDIPLOMATIC AND SERVICE,PASS-PORrq.
