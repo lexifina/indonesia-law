@@ -1,0 +1,11 @@
+# Pasal 4
+Laporan Perubahan Saldo Anggaran Lebih Tahun Anggaran 2015 sebagaimana dimaksud dalam Pasal 2 ayat (1) huruf b memberikan informasi keuangan sebagai berikut:
+a. Saldo Anggaran Lebih (SAL) Awal Tahun Anggaran 2015 sebesar Rp86.136.993.583.586 (delapan puluh enam triliun seratus tiga puluh enam miliar sembilan ratus sembilan puluh tiga juta lima ratus delapan puluh tiga ribu lima ratus delapan puluh enam rupiah);
+b. penyesuaian SAL Awal Tahun Anggaran 2015 sebesar minus Rp560.002.491.758 (lima ratus enam puluh miliar dua juta empat ratus sembilan puluh satu ribu tujuh ratus lima puluh delapan rupiah);
+c. berdasarkan SAL Awal sebagaimana dimaksud dalam huruf a dan penyesuaian SAL Awal Tahun Anggaran 2015 sebagaimana dimaksud dalam huruf b, terdapat SAL Awal Tahun Anggaran 2015 Setelah penyesuaian sebesar Rp85.576.991.091.828 (delapan puluh lima triliun lima ratus tujuh puluh enam miliar sembilan ratus sembilan puluh satu juta sembilan puluh satu ribu delapan ratus dua puluh delapan rupiah);
+d. Sisa Lebih Pembiayaan Anggaran (SiLPA) Tahun Anggaran 2015 sebagaimana dimaksud dalam Pasal 3 huruf e sebesar Rp24.613.179.586.977 (dua puluh empat triliun enam ratus tiga belas miliar seratus tujuh puluh sembilan juta lima ratus delapan puluh enam ribu sembilan ratus tujuh puluh tujuh rupiah);
+e. berdasarkan SAL Awal Tahun Anggaran 2015 setelah penyesuaian sebagaimana dimaksud dalam huruf c dan
+2016, No.189
+SiLPA Tahun Anggaran 2015 sebagaimana dimaksud dalam huruf d, terdapat SAL sebelum penyesuaian sebesar Rp110.190.170.678.805 (seratus sepuluh triliun seratus sembilan puluh miliar seratus tujuh puluh juta enam ratus tujuh puluh delapan ribu delapan ratus lima rupiah);
+f. penyesuaian SAL Tahun Anggaran 2015 sebesar minus Rp2.276.621.156.240 (dua triliun dua ratus tujuh puluh enam miliar enam ratus dua puluh satu juta seratus lima puluh enam ribu dua ratus empat puluh rupiah);
+g. berdasarkan SAL sebelum penyesuaian sebagaimana dimaksud dalam huruf e dan penyesuaian SAL Tahun Anggaran 2015 sebagaimana dimaksud dalam huruf f, terdapat SAL Akhir Tahun Anggaran 2015 sebesar Rp107.913.549.522.565 (seratus tujuh triliun sembilan ratus tiga belas miliar lima ratus empat puluh sembilan juta lima ratus dua puluh dua ribu lima ratus enam puluh lima rupiah).
