@@ -1,0 +1,9 @@
+# Pasal 6
+Laporan Operasional Tahun Anggaran 2015 sebagaimana dimaksud dalam Pasal 2 ayat (1) huruf d memberikan informasi keuangan sebagai berikut:
+a. pendapatan operasional Tahun Anggaran 2015 sebesar Rp1.577.677.827.701.885 (satu kuadriliun lima ratus tujuh puluh tujuh triliun enam ratus tujuh puluh tujuh miliar delapan ratus dua puluh tujuh juta tujuh ratus satu ribu delapan ratus delapan puluh lima rupiah);
+b. beban operasional Tahun Anggaran 2015 sebesar Rp1.714.258.353.475.760 (satu kuadriliun tujuh ratus empat belas triliun dua ratus lima puluh delapan miliar tiga ratus lima puluh tiga juta empat ratus tujuh puluh lima ribu tujuh ratus enam puluh rupiah);
+c. berdasarkan pendapatan operasional sebagaimana dimaksud dalam huruf a dan beban operasional sebagaimana dimaksud dalam huruf b, terdapat defisit dari kegiatan operasional sebesar Rp136.580.525.773.875 (seratus tiga puluh enam triliun lima ratus delapan puluh miliar lima ratus dua puluh lima juta tujuh ratus tujuh puluh tiga ribu delapan ratus tujuh puluh lima rupiah);
+d. defisit dari kegiatan non operasional sebesar Rp106.695.334.827.375 (seratus enam triliun enam ratus sembilan puluh lima miliar tiga ratus tiga puluh empat juta delapan ratus dua puluh tujuh ribu tiga ratus tujuh puluh lima rupiah);
+e. defisit dari Pos Luar Biasa sebesar Rp6.612.473.000 (enam miliar enam ratus dua belas juta empat ratus tujuh puluh tiga ribu rupiah);
+f. berdasarkan defisit dari kegiatan operasional sebagaimana dimaksud dalam huruf c, defisit dari kegiatan non operasional sebagaimana dimaksud dalam huruf d, dan defisit dari Pos Luar Biasa sebagaimana dimaksud dalam huruf e, terdapat Defisit Laporan Operasional Tahun Anggaran 2015 sebesar Rp243.282.473.074.250 (dua ratus empat puluh tiga
+2016, No.189 triliun dua ratus delapan puluh dua miliar empat ratus tujuh puluh tiga juta tujuh puluh empat ribu dua ratus lima puluh rupiah).
