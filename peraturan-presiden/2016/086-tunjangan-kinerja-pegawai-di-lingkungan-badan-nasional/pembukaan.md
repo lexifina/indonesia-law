@@ -1,0 +1,12 @@
+# Pembukaan
+Menimbang a. bahwa dengan adanya peningkatan kinerja pegawai dalam pelaksanaan reformasi birokrasi yang telah dilakukan di lingkungan Badan Nasional Penanggulangan Bencana, maka tunjangan kinerja yang selama ini telah diberikan berdasarkan Peraturan Presiden Nomor 112 Tahun 2014 lentar,g T\rnjangan Kinerja Pegawai di Lingkungan Badan Nasional Penanggulangan Bencana perlu disesuaikan;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Presiden tentang Trrnj angan Kinerja Pegawai di Lingkungan Badan Nasional Penanggulangan Bencana;
+Mengingat 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 17 Tahun 2OO3 tentang Keuangan Negara (Lembaran Negara Republik Indonesia Tahun 2OO3 Nomor 47, Tambahan Lembaran Negara Republik Indonesia Nomor 4286);
+3. Undang-Undang EEQ PRESIDEN R EPUBL IK INDONES IA J. Undang-Undang Nomor 1 Tahun 2OO4 tentang Perbendaharaan Negara (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 5, Tambahan Lembaran Negara Republik Indonesia Nomor 4355);
+4. Undang-Undang Nomor 5 Tahun 2OI4 tentang Aparatur Sipil Negara (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 6, Tambahan Lembaran Negara Republik Indonesia Nomor 5494);
+5. Peraturan Pemerintah Nomor 7 Tahun 1977 tentang Peraturan Gaji Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 1977 Nomor 11, Tambahan Lembaran Negara Republik Indonesia Nomor 3O98) sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Pemerintah Nomor 30 Tahun 2015 tentang Perubahan Ketujuh Belas atas Peraturan Pemerintah Nomor 7 Tahun 1977 tentang Peraturan Gaji Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 123);
+6. Peraturan Pemerintah Nomor 23 Tahun 2005 tentang Pengeloiaan Keuangan Badan Layanan Umum (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 48, Tambahan Lembaran Negara Republik Indonesia Nomor 4502) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 74 Tahun 2Ol2 tentang Perubahan atas Peraturan Pemerintah Nomor 23 Tahun 2005 tentang Pengelolaan Keuangan Badan Layanan Umum (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 171, Tambahan Lembaran Negara Republik Indonesia Nomor 534O);
+7. Peraturan -.)-
+7. Peraturan Presiden Nomor 8 Tahun 2008 tentang Badan Nasional Penanggulangan Bencana; MEMUTUSI{AN:
+Menetapkan: PERATURAN PRESIDEN TENTANG TUNJANGAN KINERJA PEGAWAI DI LINGKUNGAN BADAN NASIONAL PENANGGULANGAN BENCANA.
