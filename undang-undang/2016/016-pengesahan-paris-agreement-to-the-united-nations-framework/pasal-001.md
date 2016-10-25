@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Pais Agreement to the United Nations Framework Conuention on Climate Change (persetujuan Paris atas Konvensi Kerangka Kerja perserikatan Bangsa-Bangsa mengenai Perubahan Iklim) yang telah ditandatangani oleh Pemerintah Indonesia pada tanggal 22 Aprrl 2016 di New York, Amerika Serikat yang salinan naskah aslinya dalam bahasa Inggris dan terjemahannya dalam bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Undang_ Undang ini.
