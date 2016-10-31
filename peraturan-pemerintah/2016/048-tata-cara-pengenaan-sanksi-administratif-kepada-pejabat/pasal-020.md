@@ -1,0 +1,6 @@
+# Pasal 20
+(1) Masyarakat dapat menyampaikan pengaduan atas dugaan Pelanggaran Administratif yang dilakukan oleh Pejabat Pemerintahan kepada aparat penegak hukum.
+(2) Dalam.. DISTRIBUSI II _t9_
+(2) Dalam jangka waktu paling lama 5 (lima) hari kerja sejak pengaduan dari masyarakat diterima, aparat penegak hukum melakukan pemeriksaan atas pengaduan yang disampaikan oleh masyarakat sebagaimana dimaksud pada ayat (1), setelah terlebih dahulu berkoordinasi dengan aparat pengawasan intern pemerintah.
+(3) Dalam hal hasil pemeriksaan sebagaimana dimaksud pada ayat (21 ditemukan bukti adanya penyimpangan yang bersifat administratif, proses pemeriksaan lebih lanjut diserahkan kepada aparat pengawasan intern pemerintah.
+(4) Apabila dalam waktu 5 (lima) hari kerja aparat penegak hukum tidak menyerahkan proses pemeriksaan lebih lanjut kepada aparat pengawasan intern pemerintah sebagaimana dimaksud pada ayat (3) tanpa alasan yang sah, aparat penegak hukum diberikan sanksi sesuai dengan ketentuan peraturan perundang-undangan. (s) Dalam hal hasil pemeriksaan sebagaimana dimaksud pada ayat (2) ditemukan bukti adanya penyimpangan yang bersifat pidana, proses pemeriksaan lebih lanjut ditindaklanjuti oleh aparat penegak hukum sesuai dengan ketentuan peraturan perundang-undangan.
