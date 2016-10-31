@@ -1,0 +1,3 @@
+# Pasal 19
+(1) Apabila dari hasil pemeriksaan atas pengaduan masyarakat sebagaimana dimaksud dalam Pasal L7 ayat (1) dan Pasal 18 ayat (2) ditemukan unsur pidana, Atasan Pejabat dan aparat pengawasan intern pemerintah dalam waktu 5 (lima) hari kerja wajib menyerahkan pengaduan masyarakat tersebut kepada aparat penegak hukum yang berwenang.
+(2) Apabila dalam waktu 5 (lima) hari kerja Atasan Pejabat dan aparat pengawasan intern pemerintah tidak menyerahkan pengaduan masyarakat yang ditemukan unsur pidana kepada aparat penegak hukum sebagaimana dimaksud pada ayat (1), Pejabat Yang Berwenang Mengenakan Sanksi Administratif wajib menjatuhkan Sanksi Administratif kepada Atasan Pejabat dan aparat pengawasan intern pemerintah sesuai dengan tingkat kesalahannya.
