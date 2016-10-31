@@ -1,0 +1,5 @@
+# Pasal 12
+(1) Atasan Pejabat merupakan Pejabat yang Berwenang Mengenakan Sanksi Administratif kepada Pejabat Pemerintahan yang diduga melakukan Pelanggaran Administratif. (2t Dalam hal Pelanggaran Administratif dilakukan oleh pejabat daerah maka Pejabat yang berwenang mengenakan Sanksi Administratif yaitu kepala daerah.
+(3) Dalam hal Pelanggaran Administratif dilakukan oleh pejabat di lingkungan kementerian/lembaga maka Pejabat yang berwenang mengenakan Sanksi Administratif yaitu menteri/pimpinan lembaga.
+(4) Dalam hal Pelanggaran Administratif dilakukan oleh bupati/walikota maka Pejabat yang berwenang mengenakan Sanksi Administratif yaitu gubernur. (s) Dalam hal Pelanggaran Administratif dilakukan oleh gubernur maka Pejabat yang berwenang mengenakan Sanksi Administrasi yaitu menteri yang men5rclengarakan urusan pemerintahan dalam negeri.
+(6) Dalam hal Pelanggaran Administratif dilakukan oleh menteri/pimpinan lembaga maka Pejabat yang berwenang mengenakan Sanksi Administratif yaitu Presiden.
