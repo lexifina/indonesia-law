@@ -1,0 +1,3 @@
+# Pasal I
+35 Ketentuan Pasal 2 dalam Peraturan Pemerintah Nomor Tahun 2009 tentang Penyertaan Modal Negara Republik Indonesia untuk Pendirian Perusahaan Perseroan (Persero) di Bidang Penjaminan Infrastruktur (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 72) diubah sehingga berbunyi sebagai berikut: Pasal 2
+(1) Maksud dan tujuan penyertaan modal negara untuk pendirian Persero adalah untuk memberikan penjaminan pemerintah di bidang infrastruktur. (21 Ketentuan lebih lanjut mengenai ruang lingkup dan tata cara pemberian penjaminan pemerintah di bidang infrastruktur oleh Persero sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Menteri Keuangan.
