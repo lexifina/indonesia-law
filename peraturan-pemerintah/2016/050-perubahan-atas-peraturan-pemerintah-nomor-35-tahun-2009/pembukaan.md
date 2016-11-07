@@ -1,0 +1,7 @@
+# Pembukaan
+Menimbang: a. bahwa ketersediaan infrastruktur yang memadai dan berkesinambungan merupakan hal yang penting dan menjadi kebutuhan. yang mendesak dalam rangka mendukung pelaksanaan pembangunan nasional;
+b. bahwa untuk mempercepat pembangunan infrastruktur, perlu memperluas mandat kepada Badan Usaha Milik Negara yang melaksanakan penjaminan infrastruktur yang khusus bergerak di bidang penjaminan infrastruktur; C. berdasarkan pertimbangan sebagaimana dimaksud daiam huruf a dan huruf b, perlu menetapkan Peraturan Pemerintah tentang Perubahan atas Peraturan Pemerintah Nomor 35 Tahun 2009 tentang Penyertaan Modal Negara Republik Indonesia untuk Pendirian Perusahaan Perseroan (Persero) di Bidang Penjaminan Infrastruktur;
+Mengingat: 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang.Nomor 19 Tahun 2O03 tentang Badan Usaha Milik Negara (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 70, Tambahan Lembaran Negara Republik Indonesia Nornor 4297\;
+3. Peraturan a
+3. Peraturan Pemerintah Nomor 35 Tahun 2009 tentang Penyertaan Modal Negara Republik Indonesia untuk Pendirian Perusahaan Perseroan (Persero) di Bidang Penjaminan Infrastruktur (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 72); MEMUTUSI(AN: MenetapKan: PERATURAN PEMERINTAH TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 35 TAHUN 2OO9 TENTANG PENYERTAAN MODAL NEGARA REPUBLIK INDONESIA UNTUK PENDIRIAN PERUSAHAAN PERSEROAN (PERSERO) DI BIDANG PENJAMINAN INFRASTRUKTUR.
