@@ -1,0 +1,2 @@
+# Pasal 1
+Negara Republik Indonesia melakukan penambahan perusahaanpenyertaan modal ke dalam modal saham Perseroan (Persero) PT Jasa Marga Tbk yang didirikan berdasarkan Peraturan Pemerintah Nomor 4 Tahun 197g tentang Penyertaan Modal Negara Republik Indonesia Dalam Pendirian Perusahaan Perseroan (persero) di Bidang Pengelolaan, Pemeliharaan, dan Pengadaan Jaringan Jalan To1, serta Ketentuan-Ketentuan Pengusahaannya.
