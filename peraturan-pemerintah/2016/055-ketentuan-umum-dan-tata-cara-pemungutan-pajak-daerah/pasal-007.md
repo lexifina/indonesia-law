@@ -1,0 +1,6 @@
+# Pasal 7
+(1) Kepala Daerah atau Pejabat yang ditunjuk menetapkan Pajak terutang atas jenis Pajak yang dipungut berdasarkan penetapan Kepala Daerah sebagaimana dimaksud dalam Pasal 3 ayat (1) dan ayat (3) huruf a dan huruf b berdasarkan surat pendaftaran obyek Pajak sebagaimana dimaksud dalam Pasal 5 ayat (1) huruf a dengan menggunakan SKPD. (2t Kepala Daerah secara jabatan dapat menerbitkan SKPD berdasarkan data yang diperoleh atau dimiliki oleh Daerah dalam hal Wajib Pajak tidak melakukan pendaftaran sebagaimana dimaksud dalam Pasal 5 ayat ( 1).
+(3) Kepala Daerah menetapkan Pajak terutang atas PBB-P2 sebagaimana dimaksud dalam Pasal 3 ayat (3) huruf c berdasarkan SPOP sebagaimana dimaksud dalam Pasal 5 ayat (1) huruf b dengan menggunakan SPPT.
+(4) Kepala Daerah dapat menerbitkan SKPD dalam hal sebagai berikut:
+a. SPOP SPOP tidak disampaikan oleh Wajib Pajak dan setelah Wajib Pajak ditegur secara tertulis oleh Kepala Daerah atau oleh Pejabat yang ditunjuk sebagaimana ditentukan dalam Surat Teguran; dan/atau
+b. berdasarkan hasil Pemeriksaan atau keterangan lain ternyata jumlah Pajak yang terutang lebih besar dari jumlah Pajak yang dihitung berdasarkan SPOP yang disampaikan oleh Wajib Pajak.
