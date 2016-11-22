@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan T\rnjangan Jabatan Fungsional Mediator Hubungan Industrial yang selanjutnya disebut dengan T\rnjangan Mediator Hubungan Industrial adalah tunjangan jabatan fungsional yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Mediator Hubungan Industrial sesuai dengan ketentuan peraturan perundang-undangan.
