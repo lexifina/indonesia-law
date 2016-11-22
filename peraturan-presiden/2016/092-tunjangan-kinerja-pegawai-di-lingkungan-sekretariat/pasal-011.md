@@ -1,0 +1,2 @@
+# Pasal 11
+Ketentuan lebih lanjut mengenai T\:njangan Kinerja di lingkungan Sekretariat Jenderal dan Badan Keahlian Dewan Perwakilan Rakyat Republik Indonesia sebagaimana dimaksud dalam Pasal 2, diatur dengan Peraturan Sekretaris Jenderal Dewan Perwakilan Ralryat Republik Indonesia setelah berkoordinasi dengan menteri yang menyelenggarakan urusan pemerintahan di bidang pendayagunaan aparatur yangnegara dan reformasi birokrasi, dan menteri menyelenggarakan urusan pemerintahan di bidang keuangan.
