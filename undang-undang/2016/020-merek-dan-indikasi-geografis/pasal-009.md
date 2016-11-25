@@ -1,0 +1,2 @@
+# Pasal 9
+Permohonan dengan menggunakan Hak pricritas harus diajukan dalam_waktu paling lama 6 (enam) bulan terhitung sejak Tanggal Penerimaan permohonan pendafcaran Meref yang pertama kali diterima di negara lain yang merupakan anggota Konvensi Paris tentang pelindungan Kekayaan Industri th.e protection of lidustriat irropertg) atau (Paris conuention for anggota Persetujuan Pembentukan organisasi perdagangan Dunia (Agreement Establishing the world. Trad.e orgonizattonl.

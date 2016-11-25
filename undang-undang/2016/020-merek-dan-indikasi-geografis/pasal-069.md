@@ -1,0 +1,2 @@
+# Pasal 69
+(1) Pemegang Hak atas Indikasi Geografis dapat mengajukan gugatan terhadap Pemakai Indikasi Geografis yang tanpa hak berupa permohonan ganti rugi dan penghentian penggunaan serta pemusnahan label Indikasi Geografis yang digunakan secara tanpa hak. (21 Untuk mencegah kerugian yang lebih besar pada pihak yang haknya dilanggar, hakim dapat memerintahkan pelanggar untuk menghentikan kegiatan pembuatan, perbanyakan, serta memerintahkan pemusnahan label Indikasi Geografis yang digunakan secara tanpa hak.

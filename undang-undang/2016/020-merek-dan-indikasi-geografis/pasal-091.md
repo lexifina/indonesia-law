@@ -1,0 +1,2 @@
+# Pasal 91
+(1) Pelaksanaan pembatalan berdasarkan putusan pengadilan dilakukan setelah Menteri menerima salinan resmi putusan yang telah mempunyai kekuatan hukum tetap dan diumumkan dalam Berita Resmi Merek. (21 Ketentuan lebih lanjut mengenai pelaksanaan pembatalan sebagaimana dimaksud pada ayat (1) dan penghapusan oleh Menteri sebagaimana dimaksud dalam Pasal 72 sampai dengan Pasal 75 diatur dengan Peraturan Pemerintah.

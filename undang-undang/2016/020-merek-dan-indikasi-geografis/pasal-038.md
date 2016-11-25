@@ -1,0 +1,3 @@
+# Pasal 38
+t,'i?S|n, R E P u JrTo-. r, o Pasal 38
+(1) Perpanjangan Merek terdaftar yang berupa logo atau lambang perusahaan atau badan hukum, tidak memerlukan prosedur sebagaimana dimaksud dalam pasal 35 sampai dengan Pasal 37, akan tetapi cukup dengan melakukan pembayaran biaya perpanjangan Merek terdaftar dalam jangka waktu 6 (enam) bulan sebelum berakhirnya jangka waktu pelindungan bagi Merek ' terdaftar, sepanjang tidak terjadi sengketa terhadap perpanjangan Merek dimaksud. (21 Dalam hal terjadi sengketa sebagaimana dimaksud pada ayat (1), penetapan pendaftaran permohonan perpanjangan Me:ek ditetapkan setelah memiliki purusan yang berkekuatan hukum tetap.
