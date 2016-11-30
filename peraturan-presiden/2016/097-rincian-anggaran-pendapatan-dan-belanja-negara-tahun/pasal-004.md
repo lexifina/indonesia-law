@@ -1,0 +1,5 @@
+# Pasal 4
+Pasal 4
+(1) Rincian Anggaran Betanja Pemerintah Pusat sebagaimana dimaksud dalam Pasal 3 huruf a terdiri atas: pada a. rincian Anggaran Belanja Pemerintah hrsat Bagian Anggaran Kementerian Negara/kmbaga; dan pada b. rincian Anggaran Belanja Pemerintatr Pusat Bagran Anggaran Bendahara Umum Negara.
+(2) Rincian Anggaran Belanja Pemerintah Pusat pada Bagian Anggaran Kementerian Negara/Lembaga selcgaimana dimaksud pada ayat (1) huruf a, dirinci menurut fungsi, organisasi/bagian anggaran, unit organisasi, subfungsi, program, kegiatan, jenis belanja, sumber dana, dan prakiraan maju sebagaimana tercantum dalam Lampiran III yang merupakan bagian tidak terpisahkan dari Peraturan Presiden ini.
+(3) Rincian Anggaran Belanja Pemerintah hrsat pada Bagan Anggaran Bendahara Umum Negara sebagaimana dimaksud pada ayat (1) huruf b, dirinci menurut organisasi, unit organisasi, fungsi, progr€rm, kegiatan, jenis belanja, dan sumber dana, termasuk anggaran program pengelolaan subsidi, sebagaimana tercantum dalam lampiran IV yang menrpakan bagan tidak terpisahkan dari Peraturan Presiden ini.
