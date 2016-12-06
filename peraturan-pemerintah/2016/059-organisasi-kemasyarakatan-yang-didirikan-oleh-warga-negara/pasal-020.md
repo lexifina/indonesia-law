@@ -1,0 +1,2 @@
+# Pasal 20
+*riu$' ';i:li:i.. "''*hr i'ifl A if,ffi).}},]l+.1.,1.,r,i,+ -' ',, i{?ri'}_.:.-=. I;.-, PRES IDEI.I RElrUBl-.1 l( ll\lDt)l'lESlA -t2_ Pasal 20 Berdasarkan hasil pembahasan dalam rapat antarkementerian ( 1),sebagaimana dimaksud dalam Pasal 19 ayat menteri/pimpinan lembaga pemerintah nonkementerian yang menjadi mitra dan Pemerintah Daerah terkait menyampaikan keputusan mengenai pemberian atau penolaka n izin operasional kepada ormas badan hukum yayasan asing atau sebutan lain.
