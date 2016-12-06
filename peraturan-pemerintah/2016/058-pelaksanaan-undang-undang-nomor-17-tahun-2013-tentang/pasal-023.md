@@ -1,0 +1,2 @@
+# Pasal 23
+(1) Pemberdayaan Ormas yang dilakukan dengan cara bekerja sama dengan Ormas lainnya, masyarakat, atau swasta sebagaimana dimaksud dalam Pasal 22 ayat 12) dapat berupa pemberian penghargaan, program, bantuan, dan dukungan operasional organisasi. {2) Pemberdayaan Ormas sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan prinsip kemitraan, kesetaraan, kebersamaan, dan saling menguntungkan.
