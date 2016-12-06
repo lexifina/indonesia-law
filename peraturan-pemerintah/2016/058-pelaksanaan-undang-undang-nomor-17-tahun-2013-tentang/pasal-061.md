@@ -1,0 +1,3 @@
+# Pasal 61
+(1) Setiap peringatan tertulis yang diberikan oleh Menteri sebagaimana dimaksud dalam Pasal 60 ayat (4) diberitahukan kepada gubernur yang menjadi tempat terjadinya pelanggaran dan/atau kepada menteri yang menyelenggarakan urusan pemerintahan di bidang hukum dan hak asasi rnanusia bagi Orrnas yang berbadan hukum.
+(2) Setiap -2t-(2t Setiap peringatan tertulis yang diberikan oleh bupati/walikota dan gubernur sebagaimana dimaksud dalam Pasal 60 ayat (2) dan ayat (3) dilaporkan kepada Menteri dan/atau kepada menteri yang menyelenggarakan urusan pemerintahan di bidang hukum dan hak asasi manusia bagi Ormas yang berbadan hukum.

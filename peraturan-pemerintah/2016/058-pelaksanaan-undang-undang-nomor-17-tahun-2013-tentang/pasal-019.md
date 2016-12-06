@@ -1,0 +1,3 @@
+# Pasal 19
+(1) Permohonan yang telah memenuhi kelengkapan sebagaimana dimaksud dalam Pasal 18 ayat (1) dicatat dalam daftar registrasi permohonan perutbahan SKT. (21 Dalam jangka waktu paling lama 14 (empat belas) hari sejak permohonan perubahan SKT dicatat sebagaimana dimaksud pada ayat (1) Menteri menerbitkan atau menolak pembahan SKT.
+(3) Dalam penerbitan atau penolakan perubahan SKT, Menteri dapat berkoordinasi dengan kementerian/lembaga terkait sesuai dengan bidang Ormas. {41 Keputusan penerbitan atau penolakan perubahan SKT sebagaimana dimaksud pada ayat (2) disampaikan oleh Menteri melalui petugas unit layanan administrasi kepada pemohon.
