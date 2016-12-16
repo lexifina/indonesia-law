@@ -1,0 +1,2 @@
+# Pasal 9
+(1) Pada saat Peraturan Presiden ini mulai berlaku, Pegawai di Lingkungan Kementerian Komunikasi dan Informatika wajib melaksanakan agenda reformasi birokrasi sesuai ketentuan peraturan perundang-undangan. (21 Pelaksanaan agenda reformasi birokrasi sebagaimana dimaksud pada ayat (1) dimonitor dan dievaluasi secara berkala oleh menteri yang menyelenggaralan urusan pemerintahan di bidang komunikasi dan informatika dan Tim Reformasi Birokrasi Nasional, baik secara sendiri-sendiri maupun bersama-sama.
