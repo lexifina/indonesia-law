@@ -1,0 +1,2 @@
+# Pasal 8
+(1) B"gi Pegawai di lingkungan Kementerian Komunikasi dan Informatika yang diangkat sebagai pejabat fungsional dan mendapatkan tunjangan profesi, maka tunjangan kinerja dibayarkan sebesar selisih antara tunjangan kinerja pada kelas jabatan dengan tunjangan profesi pada jenjangnya. (2t Apabila tunjangan profesi yang diterima sebagaimana dimaksud pada ayat (1) lebih besar daripada tunjangan kinerja pada kelas jabatan, maka yang dibayarkan adalah tunjangan profesi pada jenjangnya.
