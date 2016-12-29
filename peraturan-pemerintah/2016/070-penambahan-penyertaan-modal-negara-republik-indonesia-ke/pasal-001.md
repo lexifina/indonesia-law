@@ -1,0 +1,2 @@
+# Pasal 1
+Negara Republik Indonesia melakukan penambahan penyertaan modal ke dalam modal Perusahaan Umum (Perum) BULOG yang didirikan berdasarkan Peraturan Pemerintah Nomor 7 Tahun 2003 tentang Pendirian Perusahaan Umum (Perum) BULOG sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 61 Tahun 2003 tentang Perubahan Atas Peraturan Pemerintah Nomor 7 Tahun 2003 tentang Pendirian Perusahaan Umum (Perum) BULOG yang selanjutnya diatur kembali dengan Peraturan Pemerintah Nomor 13 Tahun 2016 tentang Perusahaan Umum (Perum) BULOG.
