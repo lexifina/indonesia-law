@@ -1,0 +1,2 @@
+# Pasal 10
+(1) Badan Hukum mengajukan pengesahan site plan dan pendaftaran surat pernyataan kesanggupan pengelolaan dan pemantauan lingkungan secara bersamaan dalam rangka pembangunan Perumahan MBR kepada PTSP. (21 PTSP menerbitkan tanda bukti pendaftaran surat pernyataan kesanggupan pengelolaan dan pemantauan lingkungan sebagaimana dimaksud pada ayat (1) paling lambat 1 (satu) Hari sejak pengajuan diterima secara lengkap dan benar oleh PTSP.
