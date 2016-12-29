@@ -1,0 +1,2 @@
+# Pasal 13
+(1) Badan Hukum mengajukan permohonan kepada Kantor Pertanahan untuk penerbitan sertifikat induk hak guna bangu.nan atas pembangunan Perumahan MBR sesuai ketentuan peraturan perundang-undangan di bidang pertanahan. f,,D PRESIDEN REPU BLIK INDONESIA (21 Kantor Pertanahan melakukan penyelesaian penerbitan Hak Guna Bangunan sebagaimana dimaksud pada ayat (1) paling lama 3 (tiga) Hari sejak permohonan diterima secara lengkap dan benar oleh Kantor Pertanahan.

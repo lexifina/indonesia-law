@@ -1,0 +1,3 @@
+# Pasal 21
+(1) Badan Hukum mengajukan kepada satuan kerja perangkat daerah yang menyelenggarakan urusan pemerintahan di bidang pendapatan daerah untuk pemecahan dokumen pajak bumi dan bangunan atas nama Badan Hukum menjadi atas nama masyarakat yang membeli Rumah MBR. (2t Pengajuan pemecahan pajak bumi dan bangunan sebagaimana dimaksud pada ayat (1) dilampiri dengan dokumen pemecahan sertifikat dan dokumen Pajak Bumi dan Bangunan atas nama Badan Hukum.
+(3) Satuan kerja perangkat daerah yang menyelenggarakan urusan pemerintahan di bidang pendapatan daerah melakukan penyelesaian pemecahan pajak bumi dan bangunan sebagaimana dimaksud pada ayat (1) paling lama 3 (tiga) Hari sejak pengajuan diterima secara lengkap dan benar oleh satuan kerja perangkat daerah.
