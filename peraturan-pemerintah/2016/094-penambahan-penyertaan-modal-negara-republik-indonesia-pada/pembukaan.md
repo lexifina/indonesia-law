@@ -1,0 +1,10 @@
+# Pembukaan
+Menimbang: a. bahwa Negara Republik Indonesia merupakan anggota dari Islamic Development Bank yang memiliki kewajiban untuk menyetor sejumlah dana sebagai penyertaan modal negara;
+b. bahwa dalam rangka mempertahankan besaran persentase modal Negara Republik Indonesia pada Islamic Development Bank dan untuk melaksanakan kewajiban sebagaimana dimaksud dalam huruf a, perlu melak-ukan penambahan penyertaan modal negara pada Islamic Development Bank yang bersumber dari Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2016;
+c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b serta untuk melaksanakan ketentuan Pasal 28 ayat (3) Undang-Undang Nomor 14 Tahun 2OIS tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2Ot6 sebagaimana telah diubah dengan Undang-Undang Nomor 12 Tahun 2016 tentang perubahan Atas Undang-Undang Nomor 14 Tahun 2O1S tentang Anggaran Pendapatan dan Belanja Negara Tahun Ang-garan-2Ot6, perlu menetapkan Peraturan pemerintah tentang Penarnbahan Penyertaan Modal Negara Republik Indonesia pada Islamic Development Bank;
+Mengingat:. REFUBLIK II..IT]ONIESIA
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun L945;
+2. Undang-Undang Nomor 1 Tahun 2OO4 tentang Perbendaharaan Negara (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor 5, Tambahan Lembaran Negara Republik Indonesia Nomor a355);
+3. Undang-Undang Nomdr 14 Tahun 2015 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2016 (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 278, Tambahan Lembaran Negara Republik Indonesia Nomor 5767) sebagaimana telah diubah dengan Undang-Undang Nomor 12 Tahun 2016 tentang Perubahan Atas Undang-Undang Nomor 14 Tahun 2015 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2016 (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 146, Tambahan Lembaran Negara Republik Indonesia Nomor 5907);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PENAMBAHAN PENYERTAAN MODAL NEGARA REPUBLIK INDONESIA PADA ISLAMIC DEVELOPMENT BANK.
