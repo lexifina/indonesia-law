@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan Trrnjangan Jabatan Fungsional Pengawas Kemetrologian, yang selanjutnya disebut dengan T\rnjangan Pengawas Kemetrologian adalah tunjangan jabatan fungsional yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Pehgawas Kemetrologial sesuai dengan ketentuan peratu-ran perundang-undangan.
