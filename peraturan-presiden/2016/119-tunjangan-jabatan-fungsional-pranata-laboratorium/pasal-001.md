@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan T\rnjangan Jabatan Fungsional Pranata Laboratorium Kemetrologian, yang selanjutnya disebut dengan T\rnjangan Pranata Laboratorium Kemetrologian adalah tunjangan jabatan fungsional yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Pranata Laboratorium Kemetrologian sesuai dengan ketentuan peraturan perrrndang-undangan.
