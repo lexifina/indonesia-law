@@ -1,0 +1,11 @@
+# Pembukaan
+Menimbang: a. bahwa untuk memperbaiki struktur permodalan Perusahaan Perseroan (Persero) PT Perikanan Nusantara, perlu melakukan penambahan penyertaan modal Negara Republik Indonesia ke dalam modal saham Perusahaan Perseroan (Persero) PT Perikanan Nusantara yang bersumber dari Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2016 melalui konversi utang pokok Rekening Dana Investasi (RDI) dan Subsidiary Loan' Agreement (SLA) Perusahaan Perseroan (Persero) PT Perikanan Nusantara kepada Negara Republik Indonesia;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan untuk melaksanakan 19 ketentuan Pasal 4 ayat (4) Undang-Undang Nomor Tahun 2OO3 tentang Badan Usaha Milik Negara, perlu menetapkan Peraturan Pemerintah tentang Penambahan Per-ryertaan Modal Negara Republik Indonesia ke Dalam Modal Saharn Perusahaan Perseroan (Persero) PT Perikanan Nusantara;
+Mengingat
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 19 Tahun 2003 tentang Badan Usaha Milik Negara (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 70, Tamtahan Lembaran Negara Republik Indonesia Nomor 4297):
+3. Undang-Undang Nomor I Tahun 2OO4 tentang Perbendaharaan Negara (Lembaran Negara Republik Indonesia Tahun 2004 Nomor 5, Tambahan Lembaran Negara Republik Indonesia Nomor 4355):
+4. Undang-Undang Nomor 74 Tahun 2OtS tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2016 (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 278, Tambahan Lembaran Negara Republik Indonesia Nomor 5767) sebagaimana telah diubah dengan Undang-Undang Nomor 12 Tahun 2O16 tentang Perubahan Atas Undang-Undang Nomor 14 Tahun 2015 tentang Anggaran Pendapa--an dan Belanja Negara Tahun Anggaran 2016 (Ler:rbaran Negara Republik Indonesia Tahun 2016 Nomor 146, Tambahan Lembaran Negara Republik Indonesia Non:or 5907);
+5. Peraturan Pemerintah Nomor 44 Tahun 2005 tentang Tata Cara Penyertaan dan Penatausahaan Modal Negara pada Badan Usaha Milik Negara dan Perseroan Terbatas (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 116, Tambahan Lembaran Negara Republik Indonesia Nomor 4555);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PENAMBAHAN PENYERTAAN MODAL NEGARA REPUBL:K INDONESIA KE DALAM MODAL SAHAM PERUSAHAAN PERSEROAN (PERSERO) PT PERIKANAN NUSANTARA.
