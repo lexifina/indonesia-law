@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan T\:njangan Jabatan Fungsional Pembimbing Kesehatan Kerja yang selanjutnya disebut dengan Tunjangan Pembimbing Kesehatan Kerja adalah tunjangan jabatan fungsional yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Pembimbing Kesehatan Kerja sesuai dengan ketentuan peraturan perundang-undangan.
