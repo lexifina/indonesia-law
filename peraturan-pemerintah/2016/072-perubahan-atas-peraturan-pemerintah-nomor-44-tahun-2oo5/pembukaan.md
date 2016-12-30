@@ -1,0 +1,10 @@
+# Pembukaan
+Menimbang: a. bahwa dalam rangka meningkatkan nilai dan mengoptimalkan peran Badan Usaha Milik Negara sebagai agen pembangunan nasional dalam mendukung dan mempercepat program Pemerintah serta meningkatkan tertib administrasi, perlu melakukan pengaturan kembali mengenai sumber penyertaan modal negara dari Anggaran Pendapatan dan Belanja Negara yang dapat dijadikan penyertaan ke dalam modal Badan Usaha Milik Negara dan Perseroan Terbatas dan menyempurnakan proses penatausahaan, sehingga perlu mengubah Peraturan Pemerintah Nomor 44 Tahun 2005 tentang Tata Cara Penyertaan dan Penatausahaan Modal Negara pada Badan Usaha Milik Negara dan Perseroan Terbatas;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Pemerintah tentang Perubahan atas Peraturan Pemerintah Nomor 44 Tahun 2005 tentang Tata Cara Penyertaan dan Penatausahaan Modal Negara pada Badan Usaha Milik Negara dan Perseroan Terbatas;
+Mengingat: 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 17 Tahun 2OO3 tentang Keuangan Negara (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 47, Tambahan Lembaran Negara Republik Indonesia Nomor a286);
+3. Undang I""EPI.J ELI I( INDONESIA
+3. Undang-Undang Nomor lg Tahun 2OO3 tentang Badan Usaha Mitik Negara (Lembaran Negara Republik Indonesia Tahun 2OO3 Nomor 70, Tambahan Lembaran Negara Republik Indonesia Nomor a2971;
+4. Undang-Undang Nomor 40 Tahun 2OOT tentang Perseroan Terbatas (Lembaran Negara Republik Indonesia Tahun 2OOT Nomor 106, Tambahan Lembaran Negara Republik Indonesia Nomor a756\;
+5. Peraturan Pemerintah Nomor 44 Tahun 2005 tentang Tata Cara Penyertaan dan Penatausahaan Modal Negara pada Badan Usaha Milik Negara dan Perseroan Terbatas (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 116, Tambahan Lembaran Negara Republik Indonesia Nomor a555);
+MEMUTUSKAN: MenetapKan: PERATURAN PEMERINTAH TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 44 TAHUN 2OO5 TENTANG TATA CARA PENYERTAAN DAN PENATAUSAHAAN MODAL NEGARA PADA BADAN USAHA MILIK NEGARA DAN PERSEROAN TERBATAS.
