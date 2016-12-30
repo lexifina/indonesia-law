@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan T\rnjangan Jabatan Fungsional Assessor Sumber Daya Manusia Aparatur yang selanjutnya disebut dengan T\rnjangan Assessor SDM Aparatur adalah tunjangan pegawai jabatan fungsional yang diberikan kepada Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Assessor SDM Aparatur sesuai dengan ketentuan peraturan perundang-undangan.
