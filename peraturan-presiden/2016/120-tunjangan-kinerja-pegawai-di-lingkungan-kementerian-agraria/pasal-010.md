@@ -1,0 +1,2 @@
+# Pasal 10
+Ketentuan lebih lanjut mengenai teknis pelaksanaan yangPeraturan Presiden ini, diatur oleh menteri menyelenggarakan urusan pemerintahan di bidang agraria dan tata ruang/badan pertanahan nasional setelah berkoordinasi dengan menteri yang menyelenggarakan urusan pemerintahan di bidang pendayagunaan aparatur negara dan reformasi birokrasi, dan menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan.
