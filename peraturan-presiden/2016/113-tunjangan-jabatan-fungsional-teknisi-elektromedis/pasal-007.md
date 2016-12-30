@@ -1,0 +1,2 @@
+# Pasal 7
+Pada saat Peraturan Presiden ini mulai berlaku, ketentuan mengenai T\rnjangan Jabatan Fungsional Teknisi Elektromedis sebagaimana diatur dalam Peraturan Presiden Nomor 54 Tahun 2OO7 tentang T\rnjangan Jabatan Fungsional Dokter, Dokter Gigi, Apoteker, Asisten Apoteker, pranata Laboratorium Kesehatan, Epidemiolog Kesehatan, Entomolog Kesehatan, Sanitarian, Administrator Kesehatan, Penyuluh Kesehatan Masyarakat, perawat Gigi, perekamNutrisionis, Bidan, Perawat, Radiografer, Medis, dan Teknisi Elektromedis, dicabut dan dinyatakan tidak berlaku.

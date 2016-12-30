@@ -1,0 +1,2 @@
+# Pasal 1
+Pasal 1 Dalam Peraturan Presiden ini yang dimaksud dengan T[njangan Jabatan Fungsional Teknisi Elektromedis yang selanjutnya disebut dengan Tunjangan Teknisi Elektromedis adalah tunjangan jabatan fungsional yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Teknisi Elektromedis sesuai dengan ketentuan peraturan perundang-undangan.
