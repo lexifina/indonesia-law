@@ -1,0 +1,4 @@
+# Pasal 30
+(i) Setiap Pengungsi wajib mematuhi tata tertib di tempat penampungan sebagaimana dimaksud dalam Pasal 25 huruf h, adat istiadat yang berlaku dalam masyarakat setempat, dan ketentuan peraturan perundang-undangan, (2t Setiap orang asing sebagai pengungsi yang tidak mematuhi tata tertib di tempat penampungan dan adat istiadat sebagaimena dimaksud pada ayat (1) dikenai tindakan berupa penempatan secara khusus. PtlEStDEr.r ftlr-Frt-lI]l-ll( I I.l D O l.l l'. 'i I /-\ _16_
+(3) Tindakan berupa penempatan secara khusus sebagaimana dimaksud pada ayat (2) ditentukan dalam tata tertib di tempat penampungan sebagaimana dimaksud dalam Pasal 25 huruf h.
+(4) Setiap Pengungsi yang melanggar ketentuan peraturan perundang-undangan sebagaimana dimaksud pada ayat (i) diproses sesuai dengan ketentuan peraturan perundang-undangan.

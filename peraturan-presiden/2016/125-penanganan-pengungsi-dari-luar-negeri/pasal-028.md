@@ -1,0 +1,3 @@
+# Pasal 28
+(1) Pengungsi dapat dipindahkan dari satu tempat penampungan ke tempat penampungan lain dalam rangka penyatuan keluarga, berobat ke rumah sakit, dan penempatan ke negara ketiga. PRL--SttJEt..l REPUBT_.[( tN tr O H [:3 t/\ (2t Pemindahan Pengungsi gslagaimana dimaksud pada ayat (1) dikoordinasikan oleh Rumah Detensi Imigrasi.
+(3) Pemindahan Pengungsi geSqgaimana dimaksud pada ayat (1) dapat difasilitasi oleh organisasi intemasional di bidang urusan migrasi setelah mendapat inn dari menteri yang menyelenggarakan urusan pemerintahan di bidang hukum dan hak asasi manusia melalui Kantor Imigrasi.
