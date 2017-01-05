@@ -1,0 +1,2 @@
+# Pasal 5
+(1) Tar:f atas jenis Penerimaan Negara Bukan pajak yang berasal dari pendidikan dan pelatihan sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf o sampai dengan huruf t dikelompokkan dalam wilayah-wilayah sebagaimana Lampiran Peraturan Pemerintah ini. (21 Ketentuan mengenai pengelompokan wilayah pendidikan dan pelatihan sebagaimana dimaksud pada ayat (1) diatur lebih lanjut dengan Keputusan Kepala Kepolisian Negara Republik Indonesia.
