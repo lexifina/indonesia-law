@@ -1,0 +1,3 @@
+# Pasal 4
+(1) Selain jenis Penerimaan Negara Bukan Pajak sebagaimana Paj ak dimaksud dalam Pasal 1, Penerimaan Negara Bukan kementerian/ lembaga di luar negeri yang dipungut oleh Perwakilan Republik Indonesia di Luar Negeri ditetapkan sebagai Penerimaan Negara Bukan Paj ak Kementerian Luar Negeri.
+(2) Tarif,*+u\=\, +.x,p usay-_':!" ItrRE:irDfl\l REFlJlll llr. I N DOi.lF:Sl/\ Pajak(2) Tarif atas jenis Penerimaan Negara Bukan pada sebagaimana dimaksud pada ayat (1) mengacu Peraturan Pemerintah tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada kementerian/ lembaga bersangkutan.
