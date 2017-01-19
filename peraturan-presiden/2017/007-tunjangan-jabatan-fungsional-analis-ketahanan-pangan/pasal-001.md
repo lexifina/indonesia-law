@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan Tunjangan Jabatan Fungsional Analis Ketahanan pangan, yang selanjutnya disebut dengan T\rnjangan Analis Ketahanan Pangan adalah tunjangan jabatan fungsional yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Analis Ketahanan Pangan sesuai dengan ketentuan peraturan perundang-undangan.
