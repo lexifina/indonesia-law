@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan T\rnjangan Jabatan Fungsional pemeriksa perlindungan Varietas Tanaman, yang selanjutnya disebut dengan T\rnjangan Pemeriksa perlindungan Varietas Tanaman adalah tunjangan jabatan yang diberikan kepada pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional pemeriksa perlindungan Varietas Tanaman sesuai dengan ketentuan peraturan perundang-undangan.
