@@ -1,0 +1,2 @@
+# Pasal 18
+(l) Untuk mendukung penyelenggaraan tugas dan fungsi Dewan SDA Nasional, Ketua Dewan SDA Nasional dapat membentuk kelompok kerja yang terdiri dari tenaga ahli, pakar, dan tenaga profesional di bidang pengelolaan sumber daya air.;\ PRESIDEN PT.-PURLII( INDONESIA (21 Ketentuan mengenai pembentukan dan tugas kelompok kerja sebagaimana dimaksud pada ayat (1) diatur dengan peraturan menteri yang mempunyai tugas menyelenggarakan koordinasi, sinkronisasi, dan pengendalian urusan kementerian dalam penyelenggaraan pemerintahan di bidang perekonomian.
