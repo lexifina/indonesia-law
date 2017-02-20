@@ -1,0 +1,2 @@
+# Pasal 2
+Kawasan Ekonomi Khusus Arun Lhokseumawe sebagaimana dimaksud dalam Pasal 1 memiliki l:uas 2.622,48 ha (dua ribu enam ratus dua puluh dua koma empat puluh delapan hektar) yang terletak dalam Kawasan Kilang Arun Kota Lhokseumawe Provinsi Aceh seluas 1.840,8 ha (seribu delapan ratus empat puluh koma delapan hektar), Kawasan Dewantara Kabupaten Aceh Utara Provinsi Aceh seluas 582,08 ha (lima ratus delapan puluh dua koma nol delapan hektar), dan Kawasan Jamuan Kabupaten Aceh Utara Provinsi Aceh seluas L99,6 ha (seratus sembilan puluh sembilan koma enam hektar).
