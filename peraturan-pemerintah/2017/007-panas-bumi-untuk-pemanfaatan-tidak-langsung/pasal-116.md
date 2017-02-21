@@ -1,0 +1,2 @@
+# Pasal 116
+Pembinaan dan pengawasan terhadap pelaksanaan keselamatan dan kesehatan kerja sebagaimana dimaksud dalam Pasal 114 huruf d dan Pasal 115 huruf f, perlindungan dan pengelolaan lingkungan hidup sebagaimana dimaksud dalam Pasal 115 huruf g, dan penerapan kaidah keteknikan yang baik dan benar sebagaimana dimaksud dalam pasal 114 huruf a dan Pasal 115 huruf I dilaksanakan oleh inspektur yang menangani Panas Bumi sesuai dengan ketentuan peraturan perundang-undangan.
