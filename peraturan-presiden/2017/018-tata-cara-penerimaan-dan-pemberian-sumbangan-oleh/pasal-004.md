@@ -1,0 +1,5 @@
+# Pasal 4
+(1) Ormas Penerima Sumbangan melakukan identilikasi sebagaimana dimaksud dalam Pasal 3 melalui pengumpulan informasi Pemberi Sumbangan. (21 Pengumpulan informasi mengenai Pemberi Sumbangan sebagaimana dimaksud pada ayat (l) paling sedikit mencakup:
+a. bagi orang perseorangan: 1) nama lengkap; 2) tempat dan tanggal lahir; 3) nomor identitas diri; 4) alamat tempat tinggal; 5) pekerjaan; 6) kewarganegaraan; 7) jenis kelamin; 8) tujuan pemberian Sumbangan; dan 9) bentuk dan nilai Sumbangan.
+b. bagi Korporasi: l) nama Korporasi; 2l susunan pengurus Korporasi; 3) identitas pengurus Korporasi; 4l Nomor Pokok Wajib Pajak atau Dokumen sejenis bagi Korporasi asing; 5) alamat kedudukan Korporasi; 6) status Korporasi; 7) tqiuan 7) tujuan pemberian Sumbangan; dan 8) bentuk dan nilai Sumbangan.
+(3) Dalam hal Sumbangan berasal dari lembaga internasional, organisasi internasional, atau perwakilan negara asing, Ormas wajib meminta informasi mengenai nama dan alamat kedudukan lembaga internasional, organisasi internasional, atau perwakilan negara asing.
