@@ -1,0 +1,2 @@
+# Pasal 2
+(1) Selain jenis Penerimaan Negara Bukan Pajak sebagaimana ditetapkan dalam Lampiran, jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf b, huruf c, dan huruf d berasal dari kontrak kerja sama dengan pihak lain. (21 Tarif atas jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud pada ayat (1) sebesar nilai nominal atau persentase yang tercantum dalam kontrak kerja sama.
