@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan I\rnjangan Jabatan Fungsional Analis Keimigrasian, yang selanjutnya disebut dengan T\rnjangan Analis Keimigrasian adalah tunjangan jabatan fungsional yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Analis Keimigrasian sesuai dengan ketentuan peraturan perundang-undangan. Pasal 2,..
