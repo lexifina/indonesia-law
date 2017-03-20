@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan T\rnjangan Jabatan Fungsional pemeriksa Desain Industri, yang selanjutnya disebut dengan Tunjangan Pemeriksa Desain Industri adalah tunjangan jabatan fungsional yang diberikan kepada pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Pemeriksa Desain Industri sesuai dengan ketentuan peraturan perundang-undangan. W PRES IDEN REPUBLIK INOONESIA
