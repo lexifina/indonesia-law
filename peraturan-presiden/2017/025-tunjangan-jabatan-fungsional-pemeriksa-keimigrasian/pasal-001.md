@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan Tunjangan Jabatan Fungsional pemeriksa Keimigrasian, yang selanjutnya disebut dengan T\rnjangan pemeriksa Keimigrasian adalah tunjangan jabatan fungsional yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan F.ungsional Perneriksa Keimigrasian sesuai dengan ketcntuan peraturan perundang-undangan.
