@@ -1,0 +1,11 @@
+# Pembukaan
+Menimbang: a. bahwa Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Penyuluh Hukum, perlu diberikan tunjangan jabatan fungsional yang sesuai beban kerja dan tanggungiawab pekerjaannya;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, dan dalam rangka meningkatkan mutu, prestasi, pengabdian, dan produktivitas kerja Pegawai Negeri Sipil yang bersangkutan, perlu menetapkan Peraturan Presiden tentang T\rnjangan Jabatan Fungsional Penyuluh Hukum;
+Mengingat l. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 5 Tahun 2014 tentang Aparatur Sipil Negara (kmbaran Negara Republik IndonesiaTahun2Ol4 Nomor 6, Tambahan kmbaran Negara Republik Indonesia Nomor 5494);
+3. Peraturan Pemerintah Nomor 7 Tahun L977 @nfang Peraturan Gaji Pegawai Negeri Sipil (kmbaran Negara Republik Indonesia Tahun 1977 Nomor 11, Tambahan kmbaran Negara Republik Indonesia Nomor 3098) sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Pemerintah Nomor 30 Tahun 2015 tentang perubahan Ketujuh Belas Atas Peraturan Pemerintah Nomor 7 Tahun 1977 tentang Peraturan Gaji Pegawai Negeri Sipil (Iembaran Negara Republik Indonesia Tahun 2O15 Nomor 123);
+4. Peraturan.
+4. Peraturan Pemerintah Nomor 16 Tahun 1994 tentang Jabatan F'ungsional Pegawai Negeri Sipit (Irmbaran Negara Republik Indonesia Tahun L994 Nomor 22, Tambahan Lembaran Negara Republik Indonesia Nomor 3547) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 40 Tahun 2010 tentang Perubahan Atas Peraturan Pemerintah Nomor 16 Tahun 1994 tentang Jabatan Fungsional pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2010 Nomor 51, Tambahan Iembaran Negara Republik Indonesia Nomor 5121);
+5. Keputusan Presiden Nomor 87 Tahun L999 tentang Rumpun Jabatan Fungsional Pegawai Negeri Sipil sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Presiden Nomor 116 Tahun 2Ol4 tentang Perubahan Kedua Atas Keputusan Presiden Nomor 87 Tahun 1999 tentang Rumpun Jabatan Fungsional Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 240);
+MEMUTUSKAN:
+Menetapkan PERATURAN PRESIDEN TENTANG TUNJANGAN JABATAN FUNGSIONAL PENYULUH HUKUM.
