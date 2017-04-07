@@ -1,0 +1,2 @@
+# Pasal 1
+(1) Dengan Peraturan Presiden ini didirikan Universitas Islam Negeri Imam Bonjo1 Padang sebagai perubahan bentuk dari Institut Agama Islam Negeri Imam Bonjol Padang. (21 Universitas Islam Negeri Imam Bonjol Padang merupakan pergunran tinggi di lingkungan kementerian yang menyelenggarakan urusan pemerintahan di bidang agama yang berada di bawah dan bertanggung jawab kepada menteri yang menyelenggarakan urusan pemerintahan di bidang agama.
