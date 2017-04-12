@@ -1,0 +1,2 @@
+# Pasal 6
+Pendanaan dalam rangka penugasan pembangunan dan pengoperasian Terminal Kijing Pelabuhan Pontianak di Kalimantan Barat sebagaimana dimaksud dalam Pasal 2, bersumber dan diusahakan oleh PT Pelabuhan Indonesia II (Persero) sesuai dengan ketentuan peraturan perundang-undangan dan tidak bersumber dari Anggaran Pendapatan Belanja Negara/Anggaran Pendapatan Belanja Daerah. REPUBLI^PRESIDENINDONESIA
