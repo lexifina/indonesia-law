@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang: a. bahwa dalam rangka pemenuhan kebutuhan dasar, peningkatan pertumbuhan, dan pemerataan pembangunan guna meningkatkan kesejahteraan masyarakat dan pembangunan daerah, perlu percepatan pelaksanaan Proyek Strategis Nasional; bahwa Terminal Kijing Pelabuhan Pontianak di Kalimantan Barat merupakan salah satu Proyek Strategis Nasional yang perlu segera dilakukan percepatan pembangunan dan pengoperasiannya melalui penugasan Badan Usaha Milik Negara; bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Presiden tentang Percepatan Pembangunan dan Pengoperasian Terminal Kijing Pelabuhan Pontianak di Kalimantan Barat;
+Mengingat Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 19 Tahun 2003 tentang Badan Usaha Milik Negara (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 70, Tambahan Lembaran Negara Republik Indonesia Nomor 4297);
+3. Undang-Undang Nomor 17 Tahun 2008 tentang Pelayaran (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 64, Tambahan Lembaran Negara Republik Indonesia Nomor 4849);
+4. Peraturan Pemerintah Nomor 61 Tahun 2009 tentang Kepelabuhanan (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 151, Tambahan Lembaran Negara Republik Indonesia Nomor 5070) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 64 Tahun 2015 tentang t Kepelabuhanan (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 193, Tambahan Lembaran Negara Republik Indonesia Nomor 5731);
+5. Peraturan Presiden Nomor 3 Tahun 2016 tentang Percepatan Pelaksanaan Proyek Strategis Nasional (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 4); REPUBL^KPRESIDENINDONESIA
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG PERCEPATAN PEMBANGUNAN DAN PENGOPERASIAN TERMINAL KIJING PELABUHAN PONTIANAK DI KALIMANTAN BARAT.
