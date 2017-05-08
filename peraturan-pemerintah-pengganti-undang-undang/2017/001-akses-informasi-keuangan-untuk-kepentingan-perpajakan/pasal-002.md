@@ -1,0 +1,18 @@
+# Pasal 2
+(1) Direktur Jenderal Pajak berwenang mendapatkan akses informasi keuangan untuk kepintingan- perpajakan srslegairnan4 dimaksud dalam pasal 1 dari lembaga jasa keuangan yang melaksanakan kegiatan di sektor perbankan, pasar modal, perasuransian, lembaga jasa lainnya, dan/atau entitas lain- yang f9]*g.r, dikategorikan sebagai lembaga keuangan sesuai standar pertukaran informasi keuangan berdasarkan perjanjian internasional di bidang perpajakan. (21 jasa keuangan, lembaga jasa keuangan lainnya, fmlaSa dan/atau entitas lain sebagaimana dimaksud pada wajib menyampaikan kepada Direktur Jenderal pajali:"y"i1fi
+a. laporan yang berisi informasi keuangan sesuai standar pertukaran informasi keuangan berdasarkan pe{anjian internasional di bidang perpajakan untuk setiap rekening keuangan yang diidentifikasikan sebagai rekening keuangan yang wajib dilaporkan; dan
+b. yang berisi informasi keuangan untuk faporan kepentingan perpajakan, yang dikelola oleh lembaga jasa keuangan, lembaga jasa keuangan lainnya, dan/atau entitas lain dimaksud selama satu tahun kalender. keuangan seb^g4imana(3) Bpol* yang berisi informasi dimaksud pada ayat (2) paling sedikit memuat:
+a. identitas pemegang rekening keuangan;
+b. nomor rekening keuangan;
+c. identitas lembaga jasa keuangan;
+d. saldo atau nilai rekening keuangan; dan
+e. penghasilan yang terkait dengan rekening keuangan. gslagaimana(4) Dalam rangka penyampaian laporan dimaksud pada ayat (2) huruf a, lembaga jasa keuangan, lembaga jasa keuangan lainnya, dan/atau entitas lain sebagaimaaa dimaksud pada ayat (1) wajib melakukan prosedur identilikasi rekening keuangan sesuai standar pertukaran informasi keuangan berdasarkan perjanjian internasional di bidang perpajakan. (s) Prosedur identifikasi rekening keuangan sebagaimana dimaksud pada ayat (4) paling sedikit meliputi kegiatan:
+a. melakukan verifikasi untuk menentukan negara domisili untuk kepentingan perpajakan bagi pemegang rekening keuangan, baik orang pribadi rnaupun entitas;
+b. melakukan verifikasi untuk menentukan pemegang rekening keuangan sebagaimana dimaksud dalam huruf a merupakan pemegang rekening keuangan yang wajib dilaporkan;
+c. melakukan verifikasi untuk menentukan rekening keuangan yang dimiliki oleh pemegang rekening keuangan sebagaimana dimaksud dalam huruf a merupakan rekening keuangan yang wajib dilaporkan;
+d. melakukan verilikasi terhadap entitas pemegang rekening keuangan untuk menentukan pengendali entitas dimaksud merupakan orang pribadi yang wajib dilaporkan; dan REPU BLrS _TNDoNESTA
+e. melakukan dokumentasi atas kegiatan yang dilakukan dalam rangka prosedur identifrkasi rekening keuangan, termasuk menyimpan dokumen yang diperoleh atau digunakan.
+(6) L€mbaga jasa keuangan, lembaga jasa keuangan lainnya, dan/atau entitas lain sebagaimana dimaksud pada ayat (1), tidak diperbolehkan melayani:
+a. pembukaan rekening keuangan baru bagi nasabah baru; atau
+b. transaksi baru terkait rekening keuangan bag nasabah lama, yang menolak untuk mematuhi ketentuan identifikasi rekening keuangan sebagaimana dimaksud pada ayat (4). (71 Dalam hal diminta oleh Direktur Jenderal Pajak, lembaga jasa keuangan, lembaga jasa keuangan lainnya, dan/atau entitas lain sebag"imgla dimaksud pada ayat (1) yang memperoleh atau menyelenggarakan dokumentasi dalam bahasa lain selain Bahasa Indonesia, harus memberikan terjemahan dokumentasi dimaksud ke dalam Bahasa Indonesia.
+(8) Dalam hal lembaga jasa keuangan, lembaga jasa keuangan lainnya, dan/ atau entitas lain sebagaimana dimaksud pada ayat (1) terikat oleh kewajiban merahasiakan berdasarkan ketentuan peraturan perundang-undangan, kewajiban merahasiakan tersebut tidak berlaku dalam melaksanakan Peraturan Pemerintah Pengganti Undang-Undang ini.
