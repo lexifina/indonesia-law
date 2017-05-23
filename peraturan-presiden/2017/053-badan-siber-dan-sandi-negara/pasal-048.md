@@ -1,0 +1,2 @@
+# Pasal 48
+(1) Jabatan pimpinan tinggi utama, jabatan pimpinan tinggi madya, dan jabatan pimpinan tinggi pratama sebagaimana dimaksud dalam Pasal 45, diisi oleh Pegawai Negeri Sipil, prqiurit Tentara Nasional Indonesia dan anggota Kepolisian Negara Republik Indonesia sesuai dengan ketentuan peraturan perundang-undangan. (2t Ketentuan lebih lanjut mengenai pengangkatan dan pemberhentian prajurit Tentara Nasional Indonesia dan anggota Kepolisian Negara Republik Indonesia dilaksanakan sesuai dengan kompetensi dan ketentuan peraturan perundang-undangan.
