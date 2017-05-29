@@ -1,0 +1,3 @@
+# Pasal 17
+(t) Menteri Perencanaan pembangunan Nasional menetapkan rancangan RKp berdasarkan hasil koordinasi sebagaimana dimaksud dalam pasal 13 dan pertemuan tiga pihak sebagaimana dimaksud dalam Pasal 16 ayat (l ). (2t Rancangan RKP sebagaimana dimaksud pada ayat (l) digunakan sebagai bahan pembicaraan pendahuluan rancangan Anggaran Pendapatan dan Belanja Negara oleh Pemerintah dengan Dewan perwalilan natcyat paaa bulan Mei.
+(3) Menteri REPUBLIK INOONESIA _15_ perencanaan (3) Menteri Keuangan bersama Menteri Pembangunan Nasional mengoordinasikan menteri/ pimpinan lembaga, dan pimpinan instansi terkait dalam rangka pembicaraan pendahuluan rancangan Anggaran Pendapatan dan Belanja Negara.

@@ -1,0 +1,2 @@
+# Pasal 11
+(1) Menteri Perencanaan Pembangunan Nasional menyampaikan rencana Prioritas Nasional, program Prioritas, Kegiatan Prioritas, Proyek prioritas, lokasi dan Keluaran (Output) sebagaimana dimaksud dalam pasal 10 ayat (2) beserta indikasi pendanaannya kepada Menteri Keuangan. (21 Menteri Keuangan dan Menteri Perencanaan Pembangunan Nasional bersama-sama mengalokasikan ketersediaan anggaran ke dalam program dalam rangka penrusunan rancangan pagu indikatif kementerian/ Iembaga.

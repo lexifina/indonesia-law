@@ -1,0 +1,2 @@
+# Pasal 19
+(1) Berdasarkan pembicaraan pendahuluan rancangan Anggaran Pendapatan dan Belanja Negara sebagaimana perencanaan dimaksud dalam Pasal 18, Menteri Pembangunan Nasional melakukan pemutakhiran rancangan RKP. (21 Pemutakhiran rancangan RKP sebagaimana dimaksud pada ayat (1) dilakukan terhadap rencana prioritas Nasional, Program Prioritas, Kegiatan prioritas, proyek Prioritas, dan penetapan lokasi dan Keluaran pupuq beserta indikasi pendanaannya berdasarkan besaran ketersediaan anggaran hasil pemutakhiran.
