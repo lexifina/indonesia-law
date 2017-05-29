@@ -1,0 +1,3 @@
+# Pasal 33
+(1) Menteri Koordinator sesuai dengan bidangnya, perencanaan bersama-sama dengan Menteri Pembangunan Nasional, Menteri Keuangan dan menteri/pimpinan lembaga serta instansi terkait melakukan koordinasi pengendalian dan pemantauan pelaksalaan program dan kegiatan pembangunan. (21 Menteri Perencanaan Pembangu.nan Nasional melakukan pengendalian dan pemantauan pelaksanaan program tahun bedalan bersama Menteri Keuangan.
+(3) Menteri/pimpinan lembaga menyampaikan hasil pelaksanaan program dan kegiatan RKP tahun berjalan kepada Menteri Perencanaan Pembangunan Nasional dan Menteri Keuangan setiap 3 (tiga) bulan.

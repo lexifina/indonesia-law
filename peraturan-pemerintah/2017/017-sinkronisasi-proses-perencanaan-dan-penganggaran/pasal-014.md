@@ -1,0 +1,6 @@
+# Pasal 14
+(1) perencanaan Menteri Keuangan dan Menteri Pembangunan Nasional bersama-sama menyampaikan kepada Presiden Rancangan Kerangka Ekonomi Makro, Pokok-Pokok Kebijakan Fiskal, ketersediaan anggaran, rancangan awal RKP dan rancangan pagu indikatif pada bulan Maret melalui Menteri Koordinator Bidang Perekonomian.
+(2) Rancangan awal RKP sebagaimana dimaksud pada ayat (1) yang telah disetujui oleh Presiden disampaikan oleh Menteri Perencanaan Pembangu.nan Nasional kepada kementerian/lembaga, pemerintah daerah, dan insiansi terkait lainnya.
+(3) Pagu REPUBLIK INDONESIA _13_
+(3) Pagu Indikatif sebagaimana dimaksud pada ayat (l) disampaikan kepada kementerian/lembaga melalui Surat Bersama Menteri Keuangan dan Menteri Perencanaan Pembangunan Nasional tentang pagu indikatif kementerian / lembaga.
+(4) Berdasarkan rancangan awal RKP dan pagu indikatif kementerian/lembaga sebagaimana dimaksud pada ayat (2) dan ayat (3), Menteri Perencanaan pembangunan Nasional melaksanakan rapat koordinasi pembangunan pusat bersama kementerian/lembaga, pemerintah daerah dan instansi terkait lainnya dalam rangka mensinergikan program pembangunan. (s) Rancangan awal RKP dan pagu indikatif kementerian/ lembaga dimaksud pada ayat (1) menjadi dasar penJrusunan rancang€rn Renja-K/ L.
