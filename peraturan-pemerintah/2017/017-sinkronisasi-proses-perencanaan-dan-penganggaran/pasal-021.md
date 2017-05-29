@@ -1,0 +1,5 @@
+# Pasal 21
+1: PRESIOEN REPUBLIK INDONESIA Pasal 21
+(1) perencanaan Menteri Keuangan dan Menteri Pembangunan Nasional bersama-sama menyampaikan kepada Presiden pemutakhiran Kerangka Ekonomi Makro, Pokok-Pokok Kebijakan Fiskal, ketersediaan anggaran, rancangan akhir RKp, dan rancangan pagu anggaran kementerian/lembaga pada bulan Juni melalui Menteri Koordinator Bidang perekonomian. (2t Rancangan akhir RKP sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan presiden paling lambat bulan Juni.
+(3) pagu anggaran kementerian/lembaga yang !3ncangan disetqiui oleh Presiden sebagaimana dimaksud pada ayat (1) disampaikan kepada kementerian/lembaga melalui Surat Bersama Menteri Keuangan dan Menteri Perencanaan Pembangunan Nasional paling 1ambat pada akhir bulan Juni.
+(4) RKP sebagaimana dimaksud pada ayat (21 digunakan sebagai pedoman penJrusunan Rancangan Undang-Undang tentang Anggaran Pendapatan dan Belanja Negara dan Nota Keuangan, serta sebagai dasar dalam pemutalhiran rancangan Renja-K/L menjadi Renja-K/L.
