@@ -1,0 +1,2 @@
+# Pasal 3
+(1) Lokasi penyelesaian pembangunan rumah susun diusulkan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang riset, teknologl, dan pendidikan tinggr kepada menteri yang menyelenggarakan urusan pemerintahan di bidang pekerjaan umum dan perumahan rakyat. (2t Berdasarkan usulan sebagaimana dimaksud pada ayat (1), menteri yang menyelenggarakan urusan pemerintahan di bidang pekerjaan umum dan perumahan rakyat menetapkan lokasi penyelesaian pembangunan rumah susun.
