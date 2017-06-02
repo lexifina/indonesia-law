@@ -1,0 +1,2 @@
+# Pasal 30
+Ketentuan dalam Peraturan Pemerintah ini berlaku secara mutatis mutandis terhadap hak keuangan dan administratif Pimpinan dan Anggota Dewan Perwakilan Rakyat papua, Dewan Perwakilan Ralryat Papua Barat, Dewan perwakilan Rakyat Aceh, dan Dewan Perqrakilan Rakyat Daerah Daerah Istimewa Yoryakarta serta Dewan Perwakilan Rakyat Ihbupaten/Kota di wilayah Provinsi papua, provinsi papua Barat, Provinsi Aceh, dan Provinsi Daerah Istimewa Yogakarta sepanjang tidak diatur secara khusus dalam Undang-Undang yang mengatur keistimewaan dan kekhususan daerah tersebut.

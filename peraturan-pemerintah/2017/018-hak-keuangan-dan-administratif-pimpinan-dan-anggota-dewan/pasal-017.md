@@ -1,0 +1,6 @@
+# Pasal 17
+(1) Besaran tunjangan perumahan sebagaimana dimaksud dalam Pasal 15 harus memperhatikan asas kepatutan, kewajaran, rasionalitas, standar harga setempat yang berlaku, dan standar luas bangunan dan lahan rumah negara sesuai dengan ketentuan peraturan perundang-undangan.
+(2) Besaran tunjangan transportasi sebegaimsl4 dimaksud dalam Pasal 15 harus memperhatikan asas kepatutan, kewqjaran, rasionditas, standar harga setempat yang berlaku sesuai dengan ketentuan peraturan perundang-undangan. _12_
+(3) Besaran tunjangan perumahan yang dibayarkan harus sesuai dengan standar satuan harga sewa rumah yang berlalru untuk standar rumah negara bagi Pimpinan dan Anggota DPRD, tidak termasuk mebel, belanja listrik, air, gas, dan telepon.
+(4) Besaran tunjangan transportasi yang dibayarkan harus sesuai dengan standar satuan harga sewa kendaraan yang berlaku untuk standar kendaraan dinas jabatan bagi Pimpinan dan Anggota DPRD, tidak termasuk biaya perawatan dan biaya operasional kendaraan dinas jabatan. (s) Besaran tunjangan perumahan dan tunjangan transportasi Pimpinan dan Anggota DPRD kabupaten/kota tidak boleh melebihi besaran tunjangan perumahan dan tunjangan transportasi Pimpinan dan Anggota DPRD provinsi.
+(6) Ketentuan lebih lanjut mengenai besaran tunjangan perumahan dan tunjangan transportasi diatur dalam Perkada.
