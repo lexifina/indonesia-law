@@ -1,0 +1,3 @@
+# Pasal 26
+(1) Penghasilan, tunjangan kesejahteraan, uarrg jasa pengabdian Pimpinan dan Anggota DPRD, serta belanja penunjang kegiatan DPRD merupakan anggaran belanja DPRD yang diformulasikan ke dalam rencana kerja dan anggaran satuan kerja perangkat daerah sekretariat DPRD serta diuraikan ke dalam jenis belanja sesuai dengan ketentuan peraturan perundang-undangan. (21 Pengelolaan anggaran belanja DPRD sebagaimana dimaksud pada ayat (l) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.
+(3) Anggaran belaqja DPRD selqgaimans dimaksud pada ayat (1) merupakan bagran yang tidak terpisahkan dari APBD.
