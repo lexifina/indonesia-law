@@ -1,0 +1,3 @@
+# Pasal 36
+(1) Dalam melaksanakan Operasi Pencarian dan Pertolongan terhadap Kondisi Membahayakan Manusia yang terjadi di kawasan perkotaan dapat dilakukan oleh satuan keda perangkat daerah yang bertanggung jawab di bidang pemadaman kebakaran atau yang disamakan dengan itu. m PRE S IO EN REPUBLIK INDONESIA
+(2) Satuan kerja perangkat daerah yang bertanggungiawab di bidang pemadaman kebakaran atau yang disamakan dengan ihr sebagaimana dimaksud pa.da ayat (1) harus memiliki sumber daya manusia yang telah memenuhi standar kompetensi di bidang Pencarian dan Pertolongan sebagaimana dimaksud dalam Pasal 35 ayat (1).
