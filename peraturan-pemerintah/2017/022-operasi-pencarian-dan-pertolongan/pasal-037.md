@@ -1,0 +1,2 @@
+# Pasal 37
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Perattrran Pemerintah Nomor 36 Tahun 2006 tentang Pencarian dan Pertolongan (Irmbaran Negara Republik Indonesia Tahun 2006 Nomor 89, Tambahan kmbaran Negara Republik Indonesia Nomor 4658), dinyatakan masih tetap berlaku sepanjang belum dicabut atau diganti yang baru.
