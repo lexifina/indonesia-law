@@ -1,0 +1,3 @@
+# Pasal 4
+(1) Penghasilan ketiga belas sebagaimana dimaksud dalam Pasal 2 adalah sebesar penghasilan bulan Juni sesuai dengan peraturan perundang-undangan yang mengatur pegawai mengenai penghasilan bagi Pimpinan dan nonpegawai negeri sipil pada LNS yang bersangkutan. sebagaimana(2) Dalam hal penghasilan bulan Juni dimaksud pada ayat (1) lebih besar dari besaran penghasilan sebagaimana tercantum dalam lampiran Peraturan Pemerintatr ini, maka penghasilan ketiga belas bagi pimpinan dan pegawai nonpegawai negeri sipil pada LNS, dibayarkan sesuai ketentuan dalam lampiran yang merupakan bagian tidak terpisahkan dari Peraturan Pemerintah ini.
+(1) (3) Penghasilan sebagaimana dimaksud pada ayat merupakan penghasilan yang dibebankan pada Anggaran Pendapatan dan Belanja Negara.
