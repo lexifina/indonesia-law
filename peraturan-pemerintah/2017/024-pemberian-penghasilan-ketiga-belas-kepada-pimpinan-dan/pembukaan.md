@@ -1,0 +1,6 @@
+# Pembukaan
+Menimbang: a. bahwa dalam rangka meningkatlan kesejahteraan pimpinan dan pegawai nonpegawai negeri sipil pada lembaga nonstruktural sebagai wujud apresiasi pemerintah atas pengabdian pada bangsa dan Negara, pemerintah perlu memberikan penghasilan ket'ga belas; bahwa ketentuan dalam Peraturan pemerintah Nomor 2l Tahun 2O16 tentang Pemberian penghasilan Ketiga Belas Kepada pimpinan dan pegawai nonpegawai negeri sipil pada Lembaga Non Struktural dipandang sudah tidak sesuai dalam pengaturan dan kebutuhan, sehingga perlu diganti; bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan peraturan Pemerintah tentang Pemberian penghasilan Ketiga Belas Kepada Pimpinan dan pegawai Non pegawai Negeri Sipil Pada kmbaga Nonstruktural;
+Mengingat: 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang. -z-Undang-Undang Nomor 17 Tahun 2003 tentang Keuangan Negara (kmbaran Negara Republik Indonesia Tahun 2003 Nomor 47, Tambahan Lembaran Negara Republik Indonesia Nomor 4286);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PEMBERIAN PENGHASII,AN KETIGA BEI,AS KEPADA PIMPINAN DAN PEGAWAI NON PEGAWAI NEGERI SIPIL PADA LEMBAGA NONSTRUKTURAL.
