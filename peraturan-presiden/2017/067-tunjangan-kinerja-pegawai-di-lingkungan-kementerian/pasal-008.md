@@ -1,0 +1,2 @@
+# Pasal 8
+(1) n,t8i pegawai di tingkungan IGmenterian lGtenagakerjaan yang diangkat sebrg4i pejabat fungsional dan mendapatlan tunjangan profesi, maka tunjangan kinerja dibayarkan sebesar selisih antara tunjangan kinerja pada kelasjabatannya dengan tunjangan profesi padajenjangnya. (21 Apabila tunjangan profesi yang diterima sebagaimana dimaksud pada ayat (1) lebih besar daripada tunjangan kinerja pada kelas jabatannya, maka yang dibayarkan adalah tunjangan profesi pada jenjangnya.
