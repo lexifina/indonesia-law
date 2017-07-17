@@ -1,0 +1,2 @@
+# Pasal 10
+Ketentuan lebih lanjut mengenai teknis pelaksanaan tunjangan kineq'a di lingkungan Kementerian Ketenagake{aan sebagaimana dimaksud dalam pasal 2 diatur dengan Peraturan Menteri yang menyelenggarakan urusan pemerintahan di bidang ketenagakedaan setelah berkoordinasi dengan menteri yang menyelenggarakan urusan pemerintahan di bidang pendayagunaan aparatur negara dan reformasi birokrasi, dan menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan.
