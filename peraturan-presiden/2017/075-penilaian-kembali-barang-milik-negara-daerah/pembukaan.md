@@ -1,0 +1,8 @@
+# Pembukaan
+Menimbang: a. bahwa dalam hal terdapatnya kondisi tertentu sebagaimana dimaksud dalam Pasal 52 ayat (1) Peraturan Pemerintah Nomor 27 Tahun 2014 tentang Pengelolaan Barang Milik Negara/Daerah'berupa perbedaan nilai yang material antara nilai tercatat Barang Milik Negara/ Daerah dengan nilai wajarnya, Pengelola Barang dapat melakukan penilaian kembali atas nilai Barang Milik Negara/Daerah yang telah ditetapkan dalam neraca Pemerintah hrsat/ Daerah;
+b. bahwa dalam rangka mewujudkan penyajian nilai Barang Milik Negara/Daerah pada laporan Keuangan Pemerintah Pusat/ Daerah yang akuntabel sesuai dengan nilai wajarnya, serta dalam rangka mewujudkan pengelolaan Barang Milik Negara /Daeruh yang berhasil gu.na, perlu dilakukan penilaian kembali Barang Milik Negara/Daerah; bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, serta untuk melaksanakan ketentuan Pasal 52 ayat (2) dan ayat (3) Peraturan Pemerintah Nomor 27 Tahut 2Ol4 tentang Pengelolaan Barang Milik Negara/ Daerah, perlu menetapkan Peraturan Presiden tentang Penilaian Kembali Barang Milik Negara/Daerah;
+Mengingat.
+Mengingat r l. Pasal 4 ayat (f) Undang-Undang Dasar Negara Republik IndonesiaTahun 1945;
+2. Undang-Undang Nomor 1 Tahun 2OO4 tentang Perbendaharaan Negara (Lcmbaran Negara Republik Indonesia Tahun 20O4 Nomor 5, Tambahan kmbaran Negara Republik Indonesia Nomor 4355);
+3. Peraturan Pemerintah Nomor 27 Tahun 2Ol4 tentang Pengelolaan Barang Milik Negara/ Daerah (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 92, Tambahan kmbaran Negara Republik Indonesia Nomor 5533); MEMUTUSI(AN:
+Menetapkan: PERATUMN PRESIDEN TEMANG PENILAIAN KEMBALI BARANG MILIK NEGAM/ DAEMH.
