@@ -1,0 +1,13 @@
+# Pembukaan
+Menimbang: a. bahwa pengawasan Obat dan Makanan berfungsi strategis nasional dalam upaya perlindungan dan peningkatan kualitas hidup masyarakat Indonesia dan untuk mendukung daya saing nasional;
+b. bahwa dalam rangka meningkatkan efektivitas pengawasan Obat dan Makanan perlu didukung penguatan kelembegaan di bidang pengawasan Obat dan Makanan;
+c. bahwa Keputusan Presiden Nomor 103 Tahun 2OOl tentang Kedudukan, T\rgas, Fungsi, Kewenangan, Susunan Organisasi, dan Tata Kerj a Lembaga Pemerintah Non Departemen sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Presiden Nomor 145 Tahun 2015 tentang Perubahan Kedelapan atas Keputusan Presiden Nomor 103 Tahun 2001 tentang Kedudukan, Tugas, Fungsi, Kewenangan, Susunan Organisasi, dan Tata Kerja Lembaga Pemerintah Non Departemen dan Keputusan Presiden Nomor 110 Tahun 2001 tentang Unit Organisasi dan l\gas Eselon I Lembaga Pemerintah Non Departemen sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Presiden Nomor 4 Tahun 2O13 tentang Perubahan Kedelapan atas Keputusan Presiden Nomor llO Tahun 2O01 tentang Unit Organisasi dan Tugas Eselon I Lembaga.. kmbaga Pemerintah Non Departemen sepanjang yang mengatur mengenai Badan Pengawas Obat dan Makanan sudah tidak sesuai lagi dengan perkembangan hukum dan kebutuhan masyarakat sehingga perlu diganti dengan Peraturan Presiden yang baru;
+d. bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a, huruf b, dan huruf c, perlu menetapkan Peraturan Presiden tentang Badan Pengawas Obat dan Makanan;
+Mengingat: 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 5 Tahun 1997 tentang Psikotropika (Lembaran Negara Republik Indonesia Tahun 1997 Nomor 10, Tambahan kmbaran Negara Republik Indonesia Nomor 3671);
+3. Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara (kmbaran Negara Republik Indonesia Tahun 2008 Nomor 166, Tambahan Lembaran Negara Republik Indonesia Nomor 4916);
+4. Undang-Undang Nomor 35 Tahun 2009 tentang Narkotika (Lembaran Negara Republik Indonesia Tahun 2OO9 Nomor 143, Tambahan kmbaran Negara Republik Indonesia Nomor 5062);
+5. Undang-Undang Nomor 36 Tahun 2009 tentang Kesehatan (kmbaran Negara Republik Indonesia Tahun 2009 Nomor 144, Tambahan l,embaran Negara Republik Indonesia Nomor 5063); Undang-Undang Nornor 18 Tahun 2012 tentang Pangan (kmbaran Negara Republik Indonesia Tahun 2OL2 Nomor 227, Tar$ahan Lembaran Negara Republik lndonesia Nomor 536O);
+MEMUTUSKAN
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG BADAN PENGAWAS OBAT DAN MAKANAN. BAB I KEDUDUKAN, TUGAS, FUNGSI, DAN KEWENANGAN Bagian Kesatu Kedudukan
