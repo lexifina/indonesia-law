@@ -1,0 +1,7 @@
+# Pasal 17
+- ll - Pasal 17 Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 16, Deputi Bidang Pengawasan Obat Ttadisional, Suplemen Kesehatan, dan Kosmetik menyelenggarakan fungsi: penyusunan kebijakan di bidang Pengawasan^. Sebelum Beredar dan Pengawasan Selama Beredar meliputi standardisasi, registrasi, pengawasan produksi dan pengawasan distribusi obat tradisional, suplemen kesehatan, dan kosmetik;
+b. pelaksanaan kebiiakan di bidang Pengawasan Sebelum Beredar dan Pengawasan Selama Beredar meliputi standardisasi, registrasi, pengawasan produksi dan pengawasan distribusi obat tradisional, suplemen kesehatan, dan kosmetik;
+c. pen5rusunan norrna, standar, prosedur, dan kriteria di bidang Pengawasan Sebelum Beredar dan Pengawasan Selama Beredar meliputi standardisasi, registrasi, pengawasan produksi dan pengawasan distribusi obat tradisional, suplemen kesehatan, dan kosmetik;
+d. pemberian bimbingan teknis dan supervisi dalam rangka Pengawasan Sebelum Beredar dan Pengawasan Selama Beredar meliputi standardisasi, registrasi, pengawasan produksi dan pengawasan distribusi obat tradisional, suplemen kesehatan, dan kosmetik;
+e. pelaksanaan evaluasi dan pelaporan di bidang Pengawasan Sebelum Beredar dan Pengawasan Selama Beredar meliputi standardisasi, registrasi, pengawasan produksi dan pengawasan distribusi obat tradisional, suplemen kesehatan, dan kosmetik; dan -L2-
+f. pelaksanaan fungsi lain yang diberikan oleh Kepala.
