@@ -1,0 +1,8 @@
+# Pasal 81
+Arahan peraturan zonasi untuk Kawasan Perkotaan Inti sebagaimana dimaksud dalam Pasal 80 huruf a terdiri atas:
+a. kegiatan yang diperbolehkan meliputi kegiatan pusat pemerintahan provinsi, kegiatan pusat pemerintahan kota, kegiatan perdagangan dan jasa skala internasional, nasional, dan regional, kegiatan pelayanan pendidikan tinggi, kegiatan pelayanan olahraga skala internasional, nasional, dan regional, kegiatan pelayanan kesehatan skala internasional, nasional, dan regional, kegiatan pelayanan sistem angkutan umum penumpang dan angkutan barang regional, kegiatan pelayanan transportasi laut nasional, kegiatan pelayanan transportasi udara internasional dan nasional, kegiatan pertahanan dan keamanan negara, kegiatan pariwisata, serta kegiatan pertemuan, pameran, dan sosial budaya;
+b. kegiatan yang diperbolehkan dengan syarat meliputi kegiatan selain sebagaimana dimaksud dalam huruf a yang memenuhi persyaratan teknis dan tidak mengganggu fungsi Kawasan Perkotaan Inti;
+c. kegiatan yang tidak diperbolehkan meliputi kegiatan pertambangan dan kegiatan selain yang dimaksud dalam huruf a dan huruf b yang mengganggu fungsi Kawasan Perkotaan Inti;
+d. pemanfaatan ruang untuk bangunan gedung dengan intensitas tinggi, baik ke arah horizontal maupun vertikal sesuai dengan ketentuan peraturan perundang-undangan terkait keselamatan penerbangan;
+e. pengembangan Kawasan Perkotaan Inti diarahkan sebagai kawasan yang memiliki kualitas daya dukung lingkungan sangat tinggi, tinggi, dan sedang serta kualitas pelayanan prasarana dan sarana tinggi; dan
+f. penyediaan RTH kota paling sedikit 30% (tiga puluh persen) dari luas Kawasan Perkotaan Inti.
