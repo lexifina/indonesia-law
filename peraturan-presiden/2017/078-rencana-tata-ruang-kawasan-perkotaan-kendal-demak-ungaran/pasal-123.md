@@ -1,0 +1,2 @@
+# Pasal 123
+Pada saat Peraturan Presiden ini berlaku, peraturan daerah tentang rencana tata ruang wilayah provinsi, peraturan daerah tentang rencana tata ruang wilayah kabupaten/kota, dan peraturan daerah tentang rencana rinci tata ruang beserta peraturan zonasi yang bertentangan dengan Peraturan Presiden ini harus disesuaikan pada saat revisi peraturan daerah tentang rencana tata ruang wilayah provinsi, peraturan daerah tentang rencana tata ruang wilayah kabupaten, peraturan daerah tentang rencana rinci tata ruang beserta peraturan zonasinya.
