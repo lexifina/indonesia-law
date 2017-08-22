@@ -1,0 +1,4 @@
+# Pasal 13
+Pada saat Peraturan Presiden ini mulai berlaku:
+1. Keputusan Presiden Nomor 28 Tahun 2005 tentang Pembentukan Tim Nasional untuk Perundingan Perdagangan Internasional sebagaimana telah diubah dengan Keputusan Presiden Nomor 6 Tahun 2Ol3 tentang Perubahan Atas Keputusan Presiden Nomor 28 Tahun 2005 tentang Pembentukan Tim Nasional untuk Perundingan Perdagangan Internasional, dicabut dan dinyatakan tidak berlaku.
+2. Semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Keputusan Presiden Nomor 28 Tahun 2005 tentang Pembentukan Tim Nasional untuk Perundingan Perdagangan Internasional sebagaimana telah diubah dengan Keputusan Presiden Nomor 6 Tahun 2Ot3 tentang Perubahan Atas Keputusan Presiden Nomor 28 Tahun 2005 tentang Pembentukan Tim Nasional untuk Perundingan Perdagangan Internasional dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
