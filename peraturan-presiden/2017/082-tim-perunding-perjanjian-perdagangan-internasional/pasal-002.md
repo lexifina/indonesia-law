@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Untuk meningkatkan akses pasar serta melindungi dan mengamankan kepentingan nasional, Pemerintah dapat melakukan kerja sama perdagangan dengan negara lain dan/atau lembaga/organisasi internasional. (2t Kerja sama perdagangan sebagaimana dimaksud pada ayat (1) dapat dilakukan melalui Pedanjian Perdagangan Internasional.
+(3) Perjanjian Perdagangan Intemasional sebagaimana dimaksud pada ayat (2) selain dilakukan dengan negara lain dan/ atau lembaga/ organisasi internasional, juga dapat dilakukan dengan subjek hukum internasional lainnya sesuai dengan ketentuan peraturan perundang-undangan.
