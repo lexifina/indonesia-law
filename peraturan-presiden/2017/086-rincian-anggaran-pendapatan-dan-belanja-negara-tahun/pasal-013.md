@@ -1,0 +1,2 @@
+# Pasal 13
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 97 Tahun 2016 tentang Rincian Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2Ol7 (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 253), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
