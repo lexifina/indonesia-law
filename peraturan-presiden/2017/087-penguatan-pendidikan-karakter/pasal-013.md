@@ -1,0 +1,14 @@
+# Pasal 13
+(1) Menteri Koordinator Bidang Pembangunan Manusia jawab untuk: dan Kebudayaan bertanggung pelaksanaan a. mengoordinasikan kebijakan dan PPK; pelaksanaan PPK; dan b. mengevaluasi evaluasi c. melaporkan hasil koordinasi dan pelaksanaan PPK sebagaimana dimaksud pada huruf a dan huruf b kepada Presiden' (2\ Menteri Pendidikan dan Kebudayaan bertanggung jawab untuk: kebijakan dan penyelenggaraan PPK a. merumuskan pada Satuan Pendidikan jalur Pendidikan Formal di bawah kewenangannYa; mengevaluasi b. mengoordinasikan dan penyelenggaraan PPK pada Satuan Pendidikan di bawah kewenangannya; kerjasama antar kementerian/lembaga c. melakukan yang mendukung pelaksanaan PPK; dan evaluasi penyelenggaraan PPK d. melaporkan hasil bawah pada Satuan Pendidikan di kewenangannya sebagaimana dimaksud pada Presiden huruf a, huruf b, dan huruf c kepada melalui Menteri Koordinator Bidang Pembangunan Manusia dan KebudaYaan.. (3) Menteri Agama
+(3) Menteri Agama bertanggung jawab untuk: penyelenggaraan PPK a. merumuskan kebijakan dan pada Satuan Pendidikan baik jalur Pendidikan Formal maupun Pendidikan Nonformal di bawah kewenangannya; dan b. melaksanakan, mengoordinasikan, mengevaluasi penyelenggaraan PPK pada Satuan Pendidikan di bawah kewenangannya;
+c. melakukan kerjasama antar kementerian/ lembaga yang mendukung pelaksanaan PPK; dan
+d. melaporkan hasil evaluasi penyelenggaraan PPK bawah pada Satuan Pendidikan di kewenangannya sebagaimana dimaksud pada Presiden huruf a, huruf b, dan huruf c kepada melalui Menteri Koordinator Bidang Pembangunan Manusia dan KebudaYaan. jawab untuk:(4) Menteri Dalam Negeri bertanggung
+a. mengoordinasikan gubernur, bupati, dan/atau kebijakan' walikota dalam Penyusunan daya penganggaran, dan penyediaan sumber dalam pelaksanaan PPK; mengevaluasi b. mengoordinasikan dan penyelenggaraan PPK sesuai dengan tanggung jawab dan kewenangannYa;
+c. memfasilitasi kerjasama antar kementerian/lembaga dalam pelaksanaan PPK; dan penyelenggaraan PPK d. melaporkan hasil evaluasi sebagaimana dimaksud pada huruf a dan huruf b kepada Presiden melaiui Menteri Koordinator Bidang Pembangunan Manusia dan Kebudayaan.
+(5) Pemerintah Daerah bertanggung jawab untuk: aksi a. menJrusun kebijakan dan rencana pelaksanaan PPK sesuai dengan kewenangannya; dan b. mensosialisasikan, melaksanakan, mengoordinasikan penyelenggaraan PPK;
+c. melakukan. q,D FRES IDEN REPUBLIK IN DO N ESIA
+c. melakukan kerjasama antar kementerian/lembaga yang mendukung penyelenggaraan PPK;
+d. menjamin terlaksananya penyelenggaraan PPK sesuai dengan kewenangannya;
+e. menyiapkan sumber daya manusia yang kompeten dalam penyelenggaraan PPK;
+f. memantau dan mengevaluasi penyelenggaraan PPK; dan
+g. melaporkan penyelenggaraan PPK kepada Menteri Dalam Negeri dengan tembusan kepada Menteri Koordinator Bidang Pembangunan Manusia dan Kebudayaan.

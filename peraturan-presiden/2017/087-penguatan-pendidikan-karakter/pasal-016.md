@@ -1,0 +1,2 @@
+# Pasal 16
+(1) Satuan Pendidikan yang belum melaksanakan PPK atau yang sudah melaksanakan PPK namun belum sesuai dengan Peraturan Presiden ini, dalam jangka waktu paling lama 2 (dua) tahun harus menyesuaikan dengan Peraturan Presiden ini. t2l Satuan Pendidikan Formal yang telah melaksanakan PPK melalui 5 (iima) hari sekolah yang telah ada sebelum beriakunya Peraturan Presiden ini masih tetap berlangsung.
