@@ -1,0 +1,4 @@
+# Pasal 10
+Pasal 10 Pola penyelesaian untuk bidang tanah yang dikuasai dan dimanfaatkan yang berada pada wilayah yang telah ditunjuk sebagai kawasan hutan dengan fungsi lindung pada provinsi dengan luas kawasan hutan sama dengan atau kurang dari 30% (tiga puluh perseratus) dari luas daerah aliran sungai, pulau, dan/ atau provinsi:
+a. dalam hal bidang tanah tersebut digunakan untuk permukiman, fasilitas umum dan/ atau fasilitas sosial dan memenuhi kriteria sebagai hutan lindung dilalrukan melalui resettlcment;
+b. dalam hal bidang tanah tersebut digunakan untuk permukiman, fasilitas umum dan/ atau fasilitas sosial dan tidak memenuhi kriteria sebagai hutan lindung dilakukan melalui tukar menukar kawasan hutan sesuai ketentuan peraturan perundang-undangan; lahanc. dalam hat bidang tanah tersebut digunakan untuk garapan dilakukan dengan memberikan akses pengelolaan hutan melalui program perhutanan sosial.

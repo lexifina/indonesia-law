@@ -1,0 +1,2 @@
+# Pasal 20
+Prosedur Penyelesaian Penguasaan Tanatr dalam Kawasan Hutan dilakukan berdasarkan tahapan: penguasaan tanah dalam kawasan hutan; a. inventarisasi penyampaian b. verifikasi penguasaan tanah dan rekomendasi; dan c. penetapan pola penyelesaian penguasaan pemanfaatan tanah dalam kawasan hutan; penyelesaian penguasaan dan d. penerbitan keputusan pemanfaatan tanah dalam kawasan hutan; dan tanah. e. penerbitan sertipikat hak atas
