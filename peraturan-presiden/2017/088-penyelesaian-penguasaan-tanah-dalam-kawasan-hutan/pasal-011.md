@@ -1,0 +1,6 @@
+# Pasal 11
+(1) Pola penyelesaian untuk bidang tanah yang dikuasai dan dimanfaatkan yang berada pada wilayah yang telah ditunjuk sebagai kawasan hutan dengan fungsi lindung pada provinsi dengan luas kawasan hutan lebih dari 3Oo/o (tiga puluh perseratus) dari luas daerah aliran sungai, pulau, dan/atau provinsi:
+a. dalam hal bidang tanah tersebut digunakan untuk permukiman, fasilitas umum dan/atau fasilitas sosial dan memenuhi kriteria sebagai hutan lindung dilakukan melalui resetiLeme nt
+b. datam hal bidang tanah tersebut digunakan untuk permukiman, fasilitas umum dan/atau fasilitas sosial dan tidak memenuhi lrriteria sebagai hutan lindung dilakukan dengan mengeluarkan bidang tanah dari dalam kawasan hutan melalui perubahan batas kawasan hutan;
+c. dalam haf bidang tanah tersebut digunakan untuk lahan garapan dan telah dikuasai lebih dari 20 (dua puluh) tahun secara berturut-turut dilakukan dengan mengeluarkan bidang tanah dari dalam kawasan hutan melalui perubahan batas kawasan hutan;
+d. dalam hal bidang tanah tersebut digunakan untuk lahan garapan dan telah dikuasai kurang dari 2O (dua puluh) tahun secara berturut-turut dilakukan dengan memberikan akses pengelolaan hutan melalui program perhutanan sosial, (21 Perubahan batas kawasan hutan sebagaimana dimaksud pada ayat (1) huruf c, harus berada dalam sumber tanah obyek reforma agraria dari kawasan hutan.
