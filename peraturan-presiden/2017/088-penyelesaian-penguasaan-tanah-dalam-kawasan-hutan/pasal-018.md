@@ -1,0 +1,2 @@
+# Pasal 18
+(1) Dalam rangka melakukan inventarisasi dan verifikasi penguasaan tanah dalam kawasan hutan, Gubernur membentuk Tim Inventarisasi dan Verilikasi Penguasaan Tanatr dalam Kawasan Hutan yang selanjutnya disebut Tim Inver PTKH. Gubernur melaporkan pelaksanaan tugas Tim Inver PTKH l2l sebagaimana dimaksud pada ayat (1) kepada Ketua Tim Percepatan PPTKH secara berkala setiap 3 (tiga) bulan atau sewaktu-waktu diperlukan.

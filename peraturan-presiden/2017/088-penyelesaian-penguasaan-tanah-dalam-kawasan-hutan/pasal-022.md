@@ -1,0 +1,5 @@
+# Pasal 22
+(1) Tirn lnver PTKH rnelakukan verifikasi penguasa€rn tanah berdasarkan hasil inventarisasi sebagaimEura dimaksud datam Pasal 21 ayat (1) dengan memanfaatkan sistem informasi geografis. l2l Verilikasi Verifikasi penguasaan tanah sebagaimana dimaksud padal2l ayat (1) dilakukan dengan tahapan:
+a. pelaksanaan analisis data fisik dan data yrridis bidang-bidang tanah yang berada di dalam Kawasan Hutan, serta analisis lingkungan hidup;
+b. pelaksanaan verilikasi lapangan jika diperlukan; Penguasaan c. perumusan rekomendasi Penyelesaian Tanah dalam Kawasan Hutan berdasarkan hasil analisis; dan Penguasaan d. penyampaian rekomendasi Penyelesaian Tanatr dalam Kawasan Hutan kepada gubernur dengan melampirkan:
+1. Peta Penguasaan, Pemilikan, Penggunaan dan Pemanfaatan Tanatr dalam Kawasan Hutart (P4TKH) Non Kadastral; Bidang Tanah 2. Surat Pernyataan Penguasaan Fisik (SP2FBT) yang ditandatangani oleh masing-masing pemohon; lainnya; 3. salinan bukti-bukti penguasaan tanah dan 4. Pakta Integritas Tim Inver PIKH; penguasa€rn tanah dalam 5. usulan pola penyelesaian kawasan hutan.

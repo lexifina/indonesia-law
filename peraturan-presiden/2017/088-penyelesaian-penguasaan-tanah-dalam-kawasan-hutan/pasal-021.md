@@ -1,0 +1,3 @@
+# Pasal 21
+penguasaan (1) Tim Inver PTKH melakukan inventarisasi tanah dalam kawasan hutan berdasarkan pendaftaran permohonan inventarisasi dan verifikasi yang diajukan oleh Pihak melalui bupati/walikota. (21 Inventarisasi penguasaan tanah dalam kawasan hutan sebagaimana dimaksud pada ayat (1) meliputi kegiatan pendataan penguasa€rn, pemilikan, penggunaan, atau pemanfaatan tanah. Verifrkasi (3) Pelaksanaan kegiatan Inventarisasi dan Penguasaan Tanah dalam Kawasan Hutan meliputi satuan wilayah administrasi Kabupaten/ Kota. pada ayat (4) Pelaksanaan ketentuan sebagaimana dimaksud
+(1) dilakukan I (satu) kali untuk setiap satuan wilayah.
