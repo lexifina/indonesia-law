@@ -1,0 +1,5 @@
+# Pasal 34
+(1) Pembinaan dan pengawasan pelaksanaan Inovasi Daerah secara umum dilaksanakan oleh Menteri. (2\ Pembinaan dan pengawasan pelaksanaan Inovasi menteri Daerah secara teknis dilaksanakan oleh pemerintah terkait atau pimpinan lembaga nonkementerian terkait.
+(3) Pembinaan dan pengawasan pelaksanaan Inovasi Daerah oleh Perangkat Daerah provinsi dilaksanakan oleh gubernur. 14) Pembinaan dan pengawasan pelaksanaan Inovasi Daerah oleh kabupaten/kota secara umum dan teknis dilaksanakan oleh gubernur sebagai wakil Pemerintah Pusat. (s) Pembinaan dan pengawasan pelaksanaan Inovasi Daerah sebagaimana dimaksud pada ayat (2) dan ayat (4) dikoordinasikan oleh Menteri.
+(6) Pembinaan dan pengawasan pelaksanaan Inovasi Daerah oleh Perangkat Daerah kabupaten/kota dilaksanakan oleh bupati/wali kota.
+(7) Pembinaan (7t Pembinaan dan pengawasan sebagaimana dimaksud pada ayat (1) sampai dengan ayat (6) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan yang mengatur mengenai pembinaan dan pengawasan penyeienggaraan Pemerintahan Daerah.
