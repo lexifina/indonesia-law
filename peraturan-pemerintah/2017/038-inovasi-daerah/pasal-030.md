@@ -1,0 +1,3 @@
+# Pasal 30
+(1) Kegiatan Inovasi Daerah yang sudah ditetapkan oleh kepala Daerah sebagaimana dimaksud dalam Pasal 14 dan Pasal 20 dituangkan dalam rencana kerja Pemerintah Daerah dan dianggarkan dalam anggaran pendapatan dan belanja Daerah serta pendanaan lain sesuai dengan ketentuan peraturan perundang-undangan.
+(2) Dalam hal kegiatan Inovasi Daerah belum tertuang dalam rencana kerja Pemerintah Daerah dan belum dianggarkan dalam anggaran pendapatan dan belanja Daerah tahun berjalan, kegiatan Inovasi Daerah kerja dituangkan dalam perubahan rencana Pemerintah Daerah dan dianggarkan dalam anggaran pendapatan dan belanja Daerah perubahan tahun berjalan.
