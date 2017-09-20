@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Minamata Conuention on Meranry (Konvensi Minamata mengenai Merkuri) yang telah ditandatangani oleh Pemerintah Indonesia pada tanggal 10 Oktober 2013 di Kumamoto, Jepang yang salinan naskah aslinya dalam bahasa Arab, bahasa Cina, bahasa Inggris, bahasa Perancis, bahasa Rusia, dan bahasa Spanyol, dan terjemahannya dalam bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Undang-Undang ini.
