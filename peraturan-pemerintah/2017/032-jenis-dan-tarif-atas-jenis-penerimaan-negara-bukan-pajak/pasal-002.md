@@ -1,0 +1,2 @@
+# Pasal 2
+(1) Tarif atas jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf b dan berupa Kalibrasi insitu sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf e tidak termasuk biaya transportasi, akomodasi, dan konsumsi. (21 Biaya transportasi, akomodasi, dan konsumsi sebagaimana dimaksud pada ayat (l) dibebankan kepada wajib bayar sesuai ketentuan peraturan perundang-undangan.
