@@ -1,0 +1,4 @@
+# Pasal 3
+Pasal 3
+(1) Terhadap jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal I ayat (1) huruf a, khusus untuk pemohon usaha mikro, kecil, dan Industri Rumah Tangga Pangan (IRTP) dapat dikenai tarif sebesar 50 % (lima puluh persen) dari tarif yang ditetapkan dalam Lampiran Peraturan Pemerintah ini. (2t Terhadap jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf a dan huruf c untuk kebutuhan donasi dapat dikenai tarif sebesar Rp0,00 (nol rupiah).
+(3) Terhadap jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal I ayat (1) huruf d yang berkaitan dengan kejadian luar biasa atau bencana dapat dikenai tarif sebesar Rp0,00 (nol rupiah). t4l Ketentuan mengenai syarat dan tata cara pengenaan tarif atas jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud pada ayat (1), ayat (2), dan ayat (3) diatur oleh Kepala Badan Pengawas Obat dan Makanan setelah mendapatkan persetujuan dari Menteri Keuangan.
