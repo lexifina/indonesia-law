@@ -1,0 +1,2 @@
+# Pasal 44
+(1) Bimbingan teknis sebagaimana dimaksud dalam Pasal 40 huruf d dimaksudkan agar pengurus Lembaga Asuhan Anak dan Lembaga Pengasuhan Anak memiliki kemampuan dalam proses pelaksanaan Pengasuhan Anak. (21 Bimbingan teknis sebagaimana dimaksud pada ayat (1) dilakukan dengan cara: mengenal a. meningkatkan Pengetahuan Pengasuhan Anak; Pengasuhan b. meningkatkan keterampilan dalam Anak; dan dan etika Pengasuhan Anak. c. menerapkan prinsip
