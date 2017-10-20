@@ -1,0 +1,2 @@
+# Pasal 12
+(1) Pelatihan performa tinggi Atlet Berprestasi dilakukan Induk Organisasi Cabang Olahraga dan NPC dengan menerapkan metodologi dan sistem pelatihan performa tinggi dengan prinsip paling sedikit adaptasi dan individualisasi, peningkatan beban latihan, dan spesifikasi. (21 Pelatihan performa tinggi Atlet Berprestasi sebagairnana dirnaksud pada ayat (1) untuk menghasilkan Atlet Berprestasi sesuai target prestasi.
