@@ -1,0 +1,2 @@
+# Pasal 14
+(1) Dalam melaksanakan pemonitoran dan pengevaluasian pembangunan daerah, Masyarakat dapat ikut serta dalam pengawasan untuk memastikan kesesuaian antara jenis kegiatan, volume dan kualitas pekerjaan, waktu pelaksanaan dan penyelesaian kegiatan, dan/ atau spesifikasi dan mutu hasil pekerjaan dengan rencana pembangunan daerah yang telah ditetapkan. (21 Keikutsertaan Masyarakat dalam pengawasan sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.
