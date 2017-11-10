@@ -1,0 +1,2 @@
+# Pasal 3
+(1) Tarif atas jenis Penerimaan Negara Bukan pajak yang berasal dari penerimaan jasa sebagaimana dimaksud dalam Pasal I ayat (1) huruf b, huruf c, huruf d, huruf e, huruf f, huruf g, huruf j, dan huruf k yang ditetapkan dalam Lampiran Peraturan Pemerintah ini untuk kegiatan di luar kantor Kementerian Perdagangan tidak termasuk biaya akomodasi, uang harian, dan transportasi. (2)Biaya. l2l Biaya akomodasi, uang harian, dan transportasi sebagai64la dimaksud pada ayat (1) dibebankan kepada wajib bayar sesuai dengan ketentuan peraturan perundang-undangan.
