@@ -1,0 +1,13 @@
+# Pembukaan
+Menimbang d. bahwa dalam rangka mencapai tujuan Negara Republik Indonesia untuk melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia, dan untuk memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi dan keadilan sosial, Pemerintah Republik Indonesia sebagai bagian dari masyarakat internasional melakukan hubungan dan kerja sama internasional yang diwujudkan dalam perjanjian internasional;
+b. bahwa kemajuan ilmu pengetahuan dan teknologi khususnya teknologi transportasi, komunikasi, dan informasi yang memudahkan lalu lintas manusia dari satu negara ke negara lain, selain mempunyai dampak positif juga mempunyai dampak negatif yang bersifat transnasional, yaitu memberikan peluang yang lebih besar bagi pelaku kejahatan untuk meloloskan diri dari penyidikan, penuntutan, pemeriksaan di sidang pengadilan, dan pelaksanaan pidana dari negara tempat kejahatan dilakukan;
+c. bahwa
+c. bahwa untuk mencegah dampak negatif sebagaimana dimaksud dalam huruf b, diperlukan hubungan dan kerja sama yang efektif antarnegara yang dilakukan melalui perjanjian bilateral, khususnya dalam pencegahan dan pemberantasan kej ahatan;
+d. bahwa untuk meningkatkan hubungan dan kerja sama yang efektif sebagaimana dimaksud dalam huruf c, pemerintah Republik Indonesia dan Pemerintah Republik Rakyat China telah menandatangani Persetujuan Ekstradisi di Beijing pada tanggal 1 Juli 2OO9;
+e. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a) huruf b, huruf c, dan huruf d, perlu membentuk Undang-Undang tentang Pengesahan Persetujuan antara Republik Indonesia dan Republik Rakyat China tentang Ekstradisi (Treaty between the Republic of Indonesia and the People's Republic of China on Extraditionl;
+Mengingat 1. Pasal 5 ayat (1), Pasal 11, dan Pasal 20 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 1 Tahun 1979 tentang Ekstradisi (Lembaran Negara Republik Indonesia Tahun 1979 Nomor 2, Tambahan Lembaran Negara Republik Indonesia Nomor 3130);
+3. Undang-Undang Nomor 24 Tahun 2000 tentang Perjanjian Internasional (Lembaran Negara Republik Indonesia Tahun 2O0O Nomor 185, Tambahan Lembaran Negara Republik Indonesia Nomor aOD); Dengan -J-
+Dengan persetujuan Bersama DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA
+MEMUTUSKAN:
+Menetapkan UNDANG-UNDANG TENTANG PENGESAHAN PERSETUJUAN ANTARA REPUBLIK INDONESIA DAN REPUBLIK RAKYAT CHINA TENTANG EKSTRADISI (TREATY BETWEEN THE REPUBLIC OF INDONESIA AND THE PEOPLE'S REPTJBLIC OF CHINA ON EXTRADITTON).
