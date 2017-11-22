@@ -1,0 +1,2 @@
+# Pasal I
+Peratura' Pemerintah penggan[i Undang-Und.ang--ura*g_undangNomor 2 Tahun 2otr tentang pe-riruarra' at""" Nomor 17 Tahun 2ora tentang organisa"i r.**"yarakatan (Lembaran Neg3r? Republili Indonesia Tahun *OLT Nomor 138, Tambahan Lembaran rv"g*" ir"oruiil. Indonesia Nomor 6094) d'itetapkan *".r3"ai undang-undang dan yelampilkannya.sebagai bagian yang tidak te"rpisahkan dari Undang-Undang ini. Pasa-l 2 undang-Undang ini mulai berlaku pada tanggal diundangkan Agar REPUBLI K I trtDOt..tE$t/\
