@@ -1,0 +1,13 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan:
+1. Kawasan Sains dan Teknologi (Sci.ence and Technologg Park), yang selanjutnya disingkat KST adalah wahana yang dikelola secara profesional untuk mengembangkan dan mendorong pertumbuhan ekonomi secara berkelanjutan melalui pengembangan, penerapan ilmu pengetahuan dan teknologi, dan penumbuhan perusahaan pemula berbasis teknologi.
+2. Penelitian adalah kegiatan yang dilakukan menurut kaidah dan metode ilmiah se cara sistematis untuk memperoleh informasi, data, dan keterangan yang berkaitan dengan pemahaman dan pembuktian kebenaran atau ketidakbenaran suatu asumsi dan/atau hipotesis di bidang ilmu pengetahuan dan teknologi serta menarik kesimpulan ilmiah bagi keperluan kemajuan ilmu pengetahuan dan teknologi.
+3. Inovasi
+3. Inovasi adalah kegiatan Penelitian, pengembangan, dan/atau perekayasaan yang bertujuan mengembangkan penerapan praktis nilai dan konteks ilmu pengetahuan yang baru, atau cara dan baru untuk menerapkan ilmu pengetahuan teknologi yang telah ada ke dalam produk atau proses produksi.
+4. Spin Off adalah proses penciptaan organisasi, objek, atau entitas baru yang merupakan hasil pemisahan atau pemecahan dari bentuk yang lebih besar. pembinaan,5. Inkubasi adalah suatu proses pendampingan, dan pengembangan yang diberikan oleh inkubator wirausaha kepada peserta inkubasi.
+6. Perusahaan Pemula Berbasis Teknologi adalah usaha mikro, kecil, dan menengah berbasis teknologi yang berada pada tahap awal kelahirannya dan memerlukan berbagai dukungan untuk tumbuh.
+7. Maturitas adalah tingkatan tahapan kinerja dari Kawasan Sains dan Teknologi yang mencerminkan operasionalisasi tingkat keberhasilan atas pengelolaan sesuai dengan rencana induk dan rencana aksi sehingga menghasilkan kinerja awal dan secara berkesinambungan diharapkan dapat terus mencapai kinerja yang mandiri. berbadan8. Badan Usaha adalah badan atau lembaga hukum yang melakukan kegiatan usaha sesuai dengan peraturan perundang-undangan.
+9. Perguruan
+9. Perguruan Tinggi adalah satuan pendidikan yang menyelenggarakan Pendidikan Tinggi.
+10. Pemerintah Pusat adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan negara Republik Indonesia yang dibantu oleh Wakil Presiden dan menteri sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
+11. Pemerintah Daerah adalah kepala daerah sebagai unsur penyelenggara Pemerintahan Daerah yang memimpin pelaksanaan urusan pemerintahan yang menjadi kewenangan daerah otonom. L2. Menteri adalah menteri yang menyelenggarakan urusan pemerintahan di bidang ilmu pengetahuan dan teknologi.
