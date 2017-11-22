@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Protocol Amending the Manrakesh Agreement Establishing the world rrade organization (protokol perubahan Persetujuan Marrakesh mengenai pembentukan organisasi Perdagangan Dunia) yang salinan naskah asrinya daram bahasa Inggris, bahasa Perancis, bahasa Spanyol dan terjemahannya dalam bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Undang-Undang ini.
