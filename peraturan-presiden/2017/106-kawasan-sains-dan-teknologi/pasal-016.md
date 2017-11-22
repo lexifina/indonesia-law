@@ -1,0 +1,2 @@
+# Pasal 16
+Pasal 16 Pemerintah Pusat dan/atau Pemerintah Daerah menyediakan, mengelola, dan mengembangkan sarana dan prasarana dasar KST khususnya jalan akses, jalan kawasan, drainase, dan pengelolaan limbah, infrastruktur air bersih, listrik, dan teknologi informasi dan komunikasi, serta akses transportasi, baik orang maupun barang menuju KST sesuai dengan tugas dan fungsinya berdasarkan ketentuan peraturan perundang-undangan.
