@@ -1,0 +1,4 @@
+# Pembukaan
+Menimbang i bahwa untuk melaksanakan ketentuan Pasal 4 ayat (11), Pasal 5 ayat (7), Pasal 8 ayat (4), Pasal 15 ayat (1), Pasal 16 ayat (4), Pasal 18 ayat (1), ayat (2]r, ayat (3), dan ayat (4), Pasal 20 ayat (4), dan Pasal 21 ayat (3) Undang-Undang Nomor 15 Tahun 2017 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2018, perlu menetapkan Peraturan Presiden tentang Rincian Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2018;
+Mengingat 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 15 Tahun 2Ol7 terrtang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2018 (Lembaran Negara Republik Indonesia Tahun 2017 Nomor 233, Tambahan Lembaran Negara Republik Indonesia Nomor 6138); MEMUTUSI(AN: MenetapKan: PERATURAN PRESIDEN TENTANG RINCIAN ANGGARAN PENDAPATAN DAN BELANJA NEGARA TAHUN ANGGARAN 2018.
