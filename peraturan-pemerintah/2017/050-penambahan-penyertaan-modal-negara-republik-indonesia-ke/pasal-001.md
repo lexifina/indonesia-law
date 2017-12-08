@@ -1,0 +1,2 @@
+# Pasal 1
+Negara Republik Indonesia melakukan penambahan penyertaan modal ke dalam modal saham Perusahaan Perseroan (Persero) PT Rajawali Nusantara Indonesia yang statusnya sebagai Perusahaan Perseroan (Persero) ditetapkan berdasarkan Peraturan Pemerintah Nomor 5 Tahun 1974 tentang Penyertaan Modal Negara Republik Indonesia dalam Perseroan Terbatas Perusahaan Perkembangan Ekonomi Nasional Rajawali Nusantara Indonesia ('P.T. Rajawali Nusantara Indonesia").
