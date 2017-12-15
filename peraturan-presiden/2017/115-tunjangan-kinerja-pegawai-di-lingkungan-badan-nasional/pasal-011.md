@@ -1,0 +1,2 @@
+# Pasal 11
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 119 Tahun 2or2 tentang Tunjangan Kinerja Pegawai di Lingkungan Badan Nasional Penanggulangan Terorisme (Lembaran Negara Republik Indonesia Tahun 2Ol2 Nomor 2STl dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
