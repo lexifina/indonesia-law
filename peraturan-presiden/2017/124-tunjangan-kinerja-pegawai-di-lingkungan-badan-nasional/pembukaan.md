@@ -1,0 +1,11 @@
+# Pembukaan
+Menimbang: a. bahwa dengan adanya peningkatan kinerja dalam pelaksanaan reformasi birokrasi yang dicapai Badan Nasional Pengelola Perbatasan, perlu menyesuaikan Peraturan Presiden Nomor 119 Tahun 2015 tentang T\rnjangan Kinerja Pegawai di Lingkungan Badan Nasional Pengelola Perbatasan; sebagaimana b. bahwa berdasarkan pertimbangan dimaksud dalam huruf a, perlu menetapkan Peraturan Presiden tentang Tunjangan Kinerja Pegawai di Lingkungan Badan Nasional Pengelola Perbatasan; NegaraMengingat: 1. Pasal 4 ayat (1) Undang-Undang Dasar Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 17 Tahun 2003 tentang Keuangan Negara (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 47, Tambahan Lembaran Negara Republik Indonesia Nomor a286);
+3. Undang-Undang Nomor 1 Tahun 2OO4 tentang Perbendaharaan Negara (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor 5, Tambahan l,embaran Negara Republik Indonesia Nomor a355);
+4. Undang-Undang
+4. Undang-Undang Nomor 5 Tahun 2Ol4 tentang Aparatur Sipil Negara (Lembaran Negara Republik Indonesia Tahun 2Ol4 Nomor 6, Tambahan Lembaran Negara Republik Indonesia Nomor 5a9\;
+5. Peraturan Pemerintah Nomor 7 Tahun 1977 tentang Peraturan Gaji Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 1977 Nomor 11, Tambahan Lembaran Negara Republik Indonesia Nomor 3098) sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Pemerintah Nomor 3O Tahun 2015 tentang Perubahan Ketujuh Belas atas Peraturan Pemerintah Nomor 7 Tahun 1977 tentang Peraturan Gaji Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 123);
+6. Peraturan Pemerintah Nomor 11 Tahun 2017 tentang Manajemen Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2Ol7 Nomor 63, Tambahan Lembaran Negara Republik Indonesia Nomor 60371;
+7. Peraturan Presiden Nomor 12 Tahun 2OlO tentang Badan Nasional Pengelola Perbatasan sebagaimana telah diubah dengan Peraturan Presiden Nomor 44 Tahun 2017 tentang Perubahan Atas Peraturan Presiden Nomor 12 Tahun 2OlO tentang Badan Nasional Pengelola Perbatasan (Lembaran Negara Republik Indonesia Tahun 2Ol7 Nomor 79);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG TUNJANGAN KINERJA PEGAWAI DI LINGKUNGAN BADAN NASIONAL PENGELOLA PERBATASAN.
