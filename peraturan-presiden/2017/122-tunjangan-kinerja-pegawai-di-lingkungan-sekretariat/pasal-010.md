@@ -1,0 +1,2 @@
+# Pasal 10
+Pada saat Peraturan Presid.en ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 156 Tahun 2015 tentang Tunjangan Kinerja Pegawai di Lingkungan Sekretariat Jenderal Badan Pengawas Pemilihan Umum (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 382) tidakdinyatakan masih tetap berlaku sepanjang bertentangan dengan ketentuan dalam Peraturan Presiden ini.
