@@ -1,0 +1,2 @@
+# Pasal 11
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 114 Tahun 2015 tentang T\rnjangan Kinerja Pegawai di Lingkungan Kementerian Badan Usaha Milik Negara (Lembaran Negara Republik Indonesia Tahun 2Ol5 Nomor 234) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
