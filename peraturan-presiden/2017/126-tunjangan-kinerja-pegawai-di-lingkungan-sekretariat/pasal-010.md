@@ -1,0 +1,2 @@
+# Pasal 10
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 157 Tahun 2015 tentang Tunj angan Kinerj a Pegawai di Lingkungan Sekretariat Jenderal Komisi Pemilihan Umum (Lembaran Negara Republik Indonesia Tahun 2Ol5 Nomor 383) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
