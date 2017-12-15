@@ -1,0 +1,12 @@
+# Pembukaan
+Menimbang: a. bahwa dengan adanya peningkatan kinerja pegawai dalam pelaksanaan reformasi birokrasi yang dicapai Sekretariat Jenderal Badan Pengawas Pemilihan Umum, perlu menyesuaikan Peraturan Presiden Nomor 156 Tahun 2015 tentang Tunjangan Kinerja Pegawai di Lingkungan Sekretariat Jenderal Badan Pengawas Pemilihan Umum;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Presiden tentang Tunjangan Kinerja Pegawai di Lingkungan Sekretariat Jenderal Badan Pengawas Pemilihan Umum;
+Mengingat 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 17 Tahun 2003 tentang Keuangan Negara (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 47, Tambahan Lembaran Negara Republik Indonesia Nomor a286\;
+3. Undang-Undang Nomor 1 Tahun 2OO4 tentang Perbendaharaan Negara (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor 5, Tambahan Lembaran Negara Republik Indonesia Nomor a355);
+4. Undang-Undang FtrR ESIDE N REPUBLIK INDONESIA 2
+4. Undang-Undang Nomor 5 Tahun 2Ol4 tentang Aparatur Sipil Negara (Lembaran Negara Republik Indonesia Tahun 2Ol4 Nomor 6, Tambahan Lembaran Negara Republik Indonesia Nomor 5a9a\
+5. Peraturan Pemerintah Nomor 7 Tahun 1977 tentang Peraturan Gaji Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 1977 Nomor 1 1, Tambahan Lembaran Negara Republik Indonesia Nomor 3098) sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Pemerintah Nomor 30 Tahun 2Ol5 tentang Perubahan Ketujuh Belas atas Peraturan Pemerintah Nomor 7 Tahun 1977 tentang Peraturan Gaji Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2015 Nomor t23\;
+6. Peraturan Pemerintah Nomor 11 Tahun 2017 tentang Manajemen Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2Ol7 Nomor 63, Tambahan Lembaran Negara Republik Indon'esia Nomor 60371;
+7. Peraturan Presiden Nomor 80 Tahun 2Ol2 tentang Organisasi, Tugas, Fungsi, Wewenang, dan Tata Kerja Sekretariat Jenderal Badan Pengawas Pemilihan Umum, Sekretariat Badan Pengawas Pemilihan Umum Provinsi, Sekretariat Panitia Pengawas Pemilihan Umum KabupatenfKota, dan Sekretariat Panitia Pengawas Pemilihan Umum Kecamatan (Lembaran Negara Republik Indonesia Tahun 2Ol2 Nomor 181);
+MEMUTUSKAN: KINERJAMenetapKaN: PERATURAN PRESIDEN TENTANG TUNJANGAN PEGAWAI DI LINGKUNGAN SEKRETARIAT JENDERAL BADAN PENGAWAS PEMILIHAN UMUM.
