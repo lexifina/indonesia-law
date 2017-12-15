@@ -1,0 +1,3 @@
+# Pasal 8
+(1) Kelas jabatan pada setiap jabatan di ringkungan Kementerian perencanaan pembangunan NasionltT Badan Perencanaan pembangunan Nasional sebagaimana tercantum dalam Lampiran yang merupakan bagian tidak terpisahkan dari Peraturan presiden ini, ditetapkan oleh Menteri Perencanaan pembangunan Nasional/Kepala Badan Perencanaan pembangunan Nasional.
+(2) Perubahan kelas jabatan yang mengakibatkan per-ubahan anggaran pada setiap jabatan sebagaimana dimaksud pada ayat (1) dapat dilakukan setelah mendapat persetujuan dari menteri yang menyelenggarakan,*""., pemerintahan di bidang pendayagunaan aparatur negara dan reformasi birokrasi dan menteri ylng menyelenggarakan urLlsan pemerintahan di bidan[ keuangan.
