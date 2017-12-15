@@ -1,0 +1,2 @@
+# Pasal 10
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merrrpakan peraturan pelaksanaan dari Peraturan Presiden Nomor 128 Tahun 2015 tentang T\rnjangan Kinerja Pegawai di Lingkungan Badan Meteorologi, Klimatologi, dan Geofisika (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 249) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
