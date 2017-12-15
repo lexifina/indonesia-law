@@ -1,0 +1,2 @@
+# Pasal 11
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 106 Tahun2Ol4 tentang Tunjangan Kinerja Pegawai di Lingkungan Badan Pengawasan Keuangan dan Pembangunan (Lembaran Negara Republik Indonesia Tahun 2Ol4 Nomor 23O) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
