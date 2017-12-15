@@ -1,0 +1,2 @@
+# Pasal 2
+(1) Pegawai di Lingkungan Kementerian Koordinator Bidang Politik, Hukum, dan Keamanan, selain diberikan penghasilan sesuai dengan ketentuan peraturan perundang-undangan, diberikan tunjangan kinerja setiap bulan. (21 Tunjangan kinerja sebagaimana dimaksud pada ayat (1) diberikan setelah mempertimbangkan penilaian reformasi birokrasi, capaian kinerja organisasi, dan capaian kinerja individu.
