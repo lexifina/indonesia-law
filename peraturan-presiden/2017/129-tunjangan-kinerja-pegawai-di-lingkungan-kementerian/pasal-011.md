@@ -1,0 +1,2 @@
+# Pasal 11
+Pada saat Peraturan presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan presiden Nomor 103 Tahun 2ol4 tentang TUnjangan Kinerja pegawai di Lingkungan Kementerian Perencanaan pembangunan Nasional/Badan Perencanaan Pembangunan Nasional (Lembaran Negara Republik Indonesia Tahun 2or4 Nomor 227) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan presiden ini.

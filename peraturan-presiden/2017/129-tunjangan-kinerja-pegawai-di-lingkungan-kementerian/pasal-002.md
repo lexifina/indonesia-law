@@ -1,0 +1,2 @@
+# Pasal 2
+perencanaan(1) Pegawai di Lingkungan Kementerian Pembangunan Nasional/Badan perenc€uxaan pembangunan Nasional, selain diberikan penghasilan sesuai dengan ketentuan peraturan perundang-undangan, diberikan tunjangan kinerja setiap bulan. (2t T\:njangan kinerja sebagaimana dimaksud pada ayat (l) diberikan setelah mempertimbangkan penilaian reformasi birokrasi, capaian kinerja organisasi, dan capaian kinerja individu.
