@@ -1,0 +1,2 @@
+# Pasal 11
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 102 Tahun 2Ol4 tentang T\rnjangan Kinerja Pegawai di Lingkungan Kementerian Koordinator Bidang Perekonomian (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 226) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
