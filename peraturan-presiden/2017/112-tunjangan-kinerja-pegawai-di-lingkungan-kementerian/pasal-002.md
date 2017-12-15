@@ -1,0 +1,2 @@
+# Pasal 2
+(1) Pegawai di Lingkungan Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan, selain diberikan penghasilan sesuai ketentuan peraturan perundang-undangan, diberikan tunjangan kineda setiap bulan. (21 T\rnjangan kinerja sebagaimana dimaksud pada ayat (1) diberikan setelah mempertimbangkan penilaian reformasi birokrasi, capaian kinerja organisasi, dan capaian kinerja individu.
