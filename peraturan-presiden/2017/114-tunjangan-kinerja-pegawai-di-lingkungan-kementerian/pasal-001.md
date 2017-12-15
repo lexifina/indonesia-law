@@ -1,0 +1,4 @@
+# Pasal 1
+Pasal 1 Dalam Peraturan Presiden ini yang dimaksud dengan: pNS 1. Pegawai Negeri Sipil, yang selanjutnya disingkat adalah warga negara Indonesia yang memenuhi syarat tertentu, diangkat sebagai pegawai aparatur sipil negara secara tetap oleh pejabat pembina kepegawaian untuk menduduki jabatan pemerintahan.
+2. Pegawai di Lingkungan Kementerian pendayagunaan Aparatur Negara dan Reformasi Birokrasi adalah pNS dan Pegawai Lainnya yang berdasarkan keputusan pejabat yang berwenang diangkat dalam suatu jabatan dan bekerja secara penuh pada satuan organisasi di lingkungan Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi.
+3. Pegawai Lainnya adalah pegawai yang diangkat pada jabatan yang telah mendapat persetujuan dari Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi.
