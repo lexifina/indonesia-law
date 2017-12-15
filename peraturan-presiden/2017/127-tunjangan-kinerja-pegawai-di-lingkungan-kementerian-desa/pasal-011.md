@@ -1,0 +1,2 @@
+# Pasal 11
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 14l Tahun 2015 tentang T\rnjangan Kinerja pegawai di Lingkungan Kementerian Desa, Pembangunan Daerah Tertinggal, dan Transmigrasi (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 301) dinyatakan masih tetap berlaku sepanjang peraturantidak bertentangan dengan ketentuan dalam Presiden ini.
