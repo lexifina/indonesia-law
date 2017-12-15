@@ -1,0 +1,2 @@
+# Pasal 10
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 103 Tahun 2Ol3 tentang Tunj angan Kinerj a Pegawai di Lingkungan Sekretariat Jenderal Ombudsman Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 2OL3 Nomor 2221 dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
