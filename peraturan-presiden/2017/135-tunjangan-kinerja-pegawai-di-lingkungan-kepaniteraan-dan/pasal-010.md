@@ -1,0 +1,2 @@
+# Pasal 10
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 163 Tahun 2015 tentang T\rnjangan Kinerja Pegawai di Lingkungan Kepaniteraan dan Sekretariat Jenderal Mahkamah Konstitusi (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 389) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
