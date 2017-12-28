@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang: a. bahwa untuk mendukung program ekspor nasional dan melaksanakan Penugasan Khusus Pemerintah kepada Lembaga Pembiayaan Ekspor Indonesia, perlu meningkatkan kapasitas usaha dan memperkuat struktur permodalan Lembaga Pembiayaan Ekspor Indonesia melalui penambahan penyertaan modal Negara Republik Indonesia ke dalam modal Lembaga Pembiayaan Ekspor Indonesia;
+b. bahwa penambahan penyertaan modal Negara Republik Indonesia ke dalam modal Lembaga Pembiayaan Ekspor Indonesia sebagaimana dimaksud dalam huruf a dilakukan sesuai dengan alokasi pembiayaan anggaran dalam Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2OL7;
+c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Pemerintah tentang Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Lembaga Pembiayaan Ekspor Indonesia;
+Mengingat: 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 1 Tahun 2OO4 tentang Perbendaharaan Negara (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor 5, Tambahan Lembaran Negara Republik Indonesia Nomor a355);
+3. Undang-Undang
+3. Undang-Undang Nomor 18 Tahun 2016 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2Ol7 (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 24O, Tambahan Lembaran Negara Republik Indonesia Nomor 5948) sebagaimana telah diubah dengan Undang-Undang Nomor 8 Tahun 2OL7 tentang Perubahan Atas Undang-Undang Nomor 18 Tahun 2016 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2Ol7 (Lembaran Negara Republik Indonesia Tahun 2Ol7 Nomor 186, Tambahan Lembaran Negara Republik Indonesia Nomor 61 1 1);
+MEMUTUSKAN: MenetapKan: PERATURAN PEMERINTAH TENTANG PENAMBAHAN PENYERTAAN MODAL NEGARA REPUBLIK INDONESIA KE DALAM MODAL LEMBAGA PEMBIAYAAN EKSPOR INDONESIA.
