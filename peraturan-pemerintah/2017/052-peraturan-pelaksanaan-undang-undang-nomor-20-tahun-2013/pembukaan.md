@@ -1,0 +1,3 @@
+# Pembukaan
+Menimbang: bahwa untuk melaksanakan ketentuan Pasal 6 ayat ayat (2), dan Pasal 7 ayat (9), Pasal 2l ayat (4), Pasal 37 pasal 45 Undang-undang Nomor 20 Tahun 2Ol3 tentang Pendidikan Kedokteran, perlu menetapkan Peraturan Pemerintah tentang Peraturan Pelaksanaan Undang-Pendidikan undang Nomor 20 Tahun 2ol3 tentang Kedokteran; NegaraMengingat 1. Pasal 5 ayat (21 Undang-Undang Dasar Republik Indonesia Tahun 1945; tentang 2. Undang-Undang Nomor 20 Tahun 2OL3 Pendidikan Kedokteran (Lembaran Negara Republik Tambahan Indonesia Tahun 2Ol3 Nomor 132, Lembaran Negara Republik Indonesia Nomor 5a3al;
+MEMUTUSKAN: PERATURANMenetapkan: PERATURAN PEMERINTAH TENTANG PELAKSANAAN UNDANG-UNDANG NOMOR 20 TAHUN 2OI3 TENTANG PENDIDIKAN KEDOKTERAN.
