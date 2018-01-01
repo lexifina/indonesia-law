@@ -1,0 +1,3 @@
+# Pasal 41
+pemerintah (1) setelah Tahun Anggaran 201g berakhir, men]rusun pertanggungjawaban atas pelaksanaan APBN Tahun Anggaran 2oLB berupa Liporan Keuangan Pemerintah Pusat. (21 Laporan Keuangan pemerintah pusat sebagaimana dimaksud pada ayat (1) disusun berdasarkan standar Akuntansi Pemerintahan.
+(3) Pemerintah mengajukan Rancangan Undang-Undang tentang Pertanggungiawaban atas pelaksanaan APBN Tahun Anggaran 2or9, setelah Laporan Keuangan Pemerintah Pusat sebagaimana dimaksud pada ayat (1) diperiksa oleh Badan pemeriksa Keuangan, paling iambai 6 (enam) bulan setelah Tahun Anggaran 2otg berakhir untuk mendapatkan persetujuan Dewan perwakilan Ralryat.

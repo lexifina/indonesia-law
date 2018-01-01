@@ -1,0 +1,3 @@
+# Pasal 36
+(1) Menteri Keuangan diberikan wewenang untuk menyelesaikan piutang instansi Pemerintah yang piutang diurus/dikelola oleh Panitia Urusan Negara/Direktorat Jenderal Kekayaan Negara, khususnya piutang terhadap Usaha Mikro, Kecil, dan Menengah, dan piutang berupa Kredit pemilikan Rumah Sederhana/Rumah Sangat Sederhana, meliputi dan tidak terbatas pada restrukturisasi dan pemberian keringanan utang pokok sampai dengan l}Oo/o (seratus persen). (21 Ketentuan.. _40_
+(2) Ketentuan lebih lanjut mengenai tata cara penyelesaian piutang instansi Pemerintah sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Menteri Keuangan.
