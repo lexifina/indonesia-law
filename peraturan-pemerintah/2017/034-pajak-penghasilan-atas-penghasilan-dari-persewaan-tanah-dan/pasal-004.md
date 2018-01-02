@@ -1,0 +1,5 @@
+# Pasal 4
+(1) Besarnya Paj ak Penghasilan sebagaimana dimaksud dalam Pasal 2 ayat (11 sebesar 10olo (sepuluh persen) dari jumlah bruto nilai persewaan tanah dan/atau Bangunan.
+(2) Jumlah q,D PRESIDEN REPUBLIK IN DO N ESIA (2t Jumlah bruto nilai persewaan tanah dan/atau Bangunan sebagaimana dimaksud pada ayat (1) merupakan semua jumlah yang dibayarkan atau yang diakui sebagai utang oleh Penyewa dengan nama dan dalam bentuk apapun yang berkaitan dengan tanah dan/atau Bangunan yang disewa termasuk biaya perawatan, biaya pemeliharaan, biaya keamanan, biaya layanan, dan biaya fasilitas lainnya, baik yang perjanjiannya dibuat secara terpisah maupun yang disatukan.
+(3) Jumlah bruto nilai persewaan tanah dan/atau Bangunan sebagaimana dimaksud pada ayat (l) atas penghasilan yang diterima atau diperoleh orang pribadi atau badan dalam bentuk Bangunan sebagaimana dimaksud dalam Pasal 2 ayat (21 huruf b dan huruf c merupakan nilai Bangunan yang diterima oleh pemegang hak atas tanah dari Investor.
+(4) Nilai Bangunan sebagaimana dimaksud pada ayat (3) ditentukan berdasarkan nilai yang tertinggi antara nilai pasar dan nilai jual objek pajak Bangunan.
