@@ -1,0 +1,2 @@
+# Pasal 4
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 35 Tahun 2Ol3 tentang Honorarium Ketua, Wakil Ketua, dan Anggota Komisi Pengawas Persaingan Usaha (Lembaran Negara Republik Indonesia Tahun 2Ol3 Nomor 87), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
