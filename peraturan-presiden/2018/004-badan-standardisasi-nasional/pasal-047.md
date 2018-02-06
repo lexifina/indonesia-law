@@ -1,0 +1,2 @@
+# Pasal 47
+(1) Pendanaan yang diperlukan untuk pelaksanaan tugas dan fungsi Badan Standardisasi Nasional dibebankan kepada anggaran pendapatan dan belanja negara. (2t Selain pendanaan sebagaimana dimaksud pada ayat (i), pendanaan yang diperlukan untuk pelaksanaan tugas dan fungsi Badan Standardisasi Nasional dapat diperoleh dari sumber lain yang sah dan tidak mengikat sesuai dengan ketentuan peraturan perundang-undangan.
