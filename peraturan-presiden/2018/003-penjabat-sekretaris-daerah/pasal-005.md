@@ -1,0 +1,4 @@
+# Pasal 5
+(1) Gubernur sebagai wakil Pemerintah Pusat mengangkat penjabat sekretaris daerah provinsi untuk melaksanakan tugas sekretaris daerah provinsi setelah mendapat persetujuan menteri yang menyelenggarakan urusan pemerintahan dalam negeri. (21 Bupati/wali kota mengangkat penjabat sekretaris daerah kabupatenlkota untuk melaksanakan tugas sekretaris daerah setelah mendapat persetujuan gubernur sebagai wakil Pemerintah Pusat.
+(3) Masa jabatan penjabat sekretaris daerah sebagaimana dimaksud pada ayat (1) dan ayat (2) paling lama 6 (enam) bulan dalam hal sekretaris daerah tidak bisa melaksanakan tugas dan paling lama 3 (tiga) bulan dalam hal terjadi kekosongan sekretaris daerah.
+(4) Penjabat sekretaris daerah yang diangkat karena sekretaris daerah tidak bisa melaksanakan tugas meneruskan jabatannya paling lama 3 (tiga) bulan berikutnya apabila terjadi kekosongan sekretaris daerah.
