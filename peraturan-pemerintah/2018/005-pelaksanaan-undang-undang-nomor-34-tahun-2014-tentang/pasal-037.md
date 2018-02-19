@@ -1,0 +1,4 @@
+# Pasal 37
+(1) Pengeluaran pembayaran nilai manfaat setoran BPIH dan/atau BPIH Khusus sebagaimana dimaksud dalam Pasal 19 huruf f dilakukan oleh BPKH secara berkala ke rekening virtual Jemaah Haji pada BPS BPIH.
+(2) Besaran pengeluaran sebagaimana dimaksud pada ayat (1) ditentukan berdasarkan persentase dari nilai manfaat Keuangan Haji tahun berjalan.
+(3) Penghitungan besaran persentase pengeluaran sebagaimana dimaksud pada ayat (2) dilakukan oleh BPKH dengan mempertimbangkan aspek rentabiiitas, likuiditas, dan solvabilitas Keuangan Haji. (4t Hasil penghitungan besaran persentase pengeluaran sebagaimana dimaksud pada ayat (3) disampaikan oleh BPKH kepada Dewan Perwakilan Rakyat untuk mendapat persetujuan. (s) BPKH menetapkan besaran persentase pengeluaran yang telah mendapat persetujuan sebagaimana dimaksud pada ayat (4) setiap tahun.
