@@ -1,0 +1,6 @@
+# Pembukaan
+Menimbang: a. bahwa untuk melaksanakan ketentuan Pasal 15 ayat (2) Undang-Undang Nomor 15 Tahun 2Ol7 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2018, perlu dilakukan penyesuaian terhadap petunjuk teknis dana alokasi khusus sebagaimana telah diatur dalam Peraturan Presiden Nomor 123 Tahun 2076 tentang Petunjuk Teknis Dana Alokasi Khusus Fisik;
+b. bahwa berdasarkan pertimbangan sebagaimanadimaksud pada huruf a, perlu menetapkan Peraturan Presiden tentang Perubahan atas Peraturan Presiden Nomor 123 Tahun2016 tentang Petunjuk Teknis Dana Alokasi Khusus Fisik;
+Mengingat: 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 15 Tahun 2OL7 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2OLS (Lembaran Negara Republik Indonesia Tahun 2OL7 Nomor 233,Tarnbahan Lembaran Negara Republik Indonesia Nomor 6138); REPuJ'T,lt,.,i55*rr,^
+3. Peraturan Presiden Nomor 123 Tahun 2016 tentang Petunjuk Teknis Dana Alokasi Khusus Fisik (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 36a); MEMUTUSI(AN: MenetapKan: PERATURAN PRESIDEN TENTANG PERUBAHAN ATAS PERATURAN PRESIDEN NOMOR 123 TAHUN 2016 TENTANG PETUNJUK TEKNIS DANA ALOKASI KHUSUS FISIK.
