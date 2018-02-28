@@ -1,0 +1,7 @@
+# Pembukaan
+Menimbang: a. bahwa Pancasila sebagai dasar dan ideologi 1945, sejak kelahirannya pada tanggal 1 Juni sebagaimana ditetapkan melaiui Keputusan Presiden Nomor 24 Tahun 2016 tentang Hari Lahir Pancasila, harus ditegakkan dan diamalkan dalam berbagai sendi kehidupan bermasyarakat, berbangsa dan bernegara; dan b. bahwa dalam rangka menegakkan mengimplementasikan nilai-nilai Pancasila perlu dilakukan pembinaan ideotogi Pancasila melalui program yang disusun secara terencana, sistematis, dan terpadu sehingga menjadi panduan bagi selumh penyelenggara negara, komponen bangsa, dan warga negara Indonesia; Ideologi c. bahwa Unit Kerja Presiden Pembinaan pembinaan Pancasila yang selama ini melakukan dan ideologi Pancasila perlu disempurnakan direvitalisasi organisasi, tugas dan fungsinya sehingga menjadi Badan Pembinaan Ideologi Pancasila yang dapat efektif menjalankan tugas dan fungsinya;
+d. bahwa Peraturan Presiden Nomor 54 Tahun 2077 Ideologi tentang Unit Keda Presiden Pembinaan Pancasila perlu diganti dalam rangka penguatan pembinaan ideologi Pancasila dalam kehidupan bermasyarakat, berbangsa, dan bernegara;
+e. bahwa
+e. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, huruf c, dan huruf d, perlu menetapkan Peraturan Presiden tentang Badan Pembinaan Ideologi Pancasila;
+Mengingat Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; MEMUTUSI(AN:
+Menetapkan: PERATURAN PRESIDEN TENTANG BADAN PEMBINAAN IDBOLOGI PANCASILA,
