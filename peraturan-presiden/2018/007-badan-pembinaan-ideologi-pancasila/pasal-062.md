@@ -1,0 +1,3 @@
+# Pasal 62
+(1) Dewan Pengarah dan Kepala yang sedang menjabat tetap melaksanakan tugasnya sampai berakhirnya masa jabatannya sebagaimana dimaksud dalam Pasal 46 Ideologi(2t Deputi Unit Kerja Presiden Pembinaan Pancasila yang diangkat berdasarkan Peraturan Presiden Nomor 54 Tahun 2Ol7 tentang Unit Kerja Presiden Pembinaan Ideotogi Pancasila tetap melaksanakan tugas sampai dengan diangkat Deputi baru berdasarkan Peraturan Presiden ini.
+(3) Sekretariat Unit Kerja Presiden Pembinaan Ideologi Pancasila yang dibentuk berdasarkan Peraturan Presiden Nomor 54 Tahun 2Ol7 tentang Unit Kerja Presiden Pembinaan Ideologi Pancasila tetap melaksanakan tugas sarnpai dengan terbentuknya Sekretariat Utama berdasarkan Peraturan Presiden ini.
