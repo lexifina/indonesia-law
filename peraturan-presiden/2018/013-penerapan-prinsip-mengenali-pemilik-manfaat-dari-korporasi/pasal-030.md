@@ -1,0 +1,2 @@
+# Pasal 30
+Pada saat Peraturan Presiden ini mulai berlaku, Korporasi yang telah mendapatkan atau masih dalam proses pendaftaran, pengesahan, persetujuan, pemberitahuan, dan perizinan usaha berdasarkan ketentuan peraturan perundang-undangan, wajib mengikuti penerapan prinsip mengenali Pemilik Manfaat sebagaimana dimaksud dalam ketentuan Peraturan Presiden ini paling lambat 1 (satu) tahun terhitung sejak Peraturan Presiden ini berlaku.
