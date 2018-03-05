@@ -1,0 +1,2 @@
+# Pasal 20
+(1) Presiden mengangkat seorang Komisioner dan 4 (empat) orang Deputi Komisioner berdasarkan usulan Komite Tapera sebagaimana dimaksud dalam Pasal 19. Komisioner (2t Pengangkatan Komisioner dan Deputi sebagaimana dimaksud pada ayat (1) ditetapkan dengan Keputusan Presiden. sebagaimana (3) Komisioner dan Deputi Komisioner 5 dimaksud pada ayat (1) diangkat untuk masa jabatan (lima) tahun.
