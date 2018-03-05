@@ -1,0 +1,2 @@
+# Pasal 1
+(1) Dengan Peraturan Presiden ini, didirikan Institut Agama Kristen Negeri Manado sebagai perubahan bentuk dari Sekolah Tinggi Agama Kristen Negeri Manado. (21 Institut Agama Kristen Negeri Manado merupakan yang perguruan tinggi di lingkungan kementerian menyelenggarakan urusan pemerintahan di bidang agama, yang berada di bawah dan bertanggung jawab kepada menteri yang menyelenggarakan urusan pemerintahan di bidang agama.
