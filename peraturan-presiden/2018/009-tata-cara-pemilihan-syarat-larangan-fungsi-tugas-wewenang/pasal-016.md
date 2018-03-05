@@ -1,0 +1,4 @@
+# Pasal 16
+(1) Seleksi Kompetensi dan Integritas sebagaimana dimaksud dalam Pasal 15 dilakukan oleh Panitia seleksi paling lama 15 (lima belas) hari kerja. (21 Seleksi dilaksanakan dengan melakukan penilaian terhadap kompetensi dan integritas melalui uji kelayakan dan kepatutan serta melakukan tes kesehatan terhadap calon Komisioner dan Deputi Komisioner.
+(3) Uji kelayakan dan kepatutan sebagaimana dimaksud tes pada ayat {2) meliputi pemaparan makalah, kompetensi bidang, tes psikologi, dan wawancara serta penelusuran rekam jejak. (41 Dalam pelaksanaan uji kelayakan dan kepatutan sebagaimana dimaksud pada ayat (3), panitia seleksi dapat bekerjasama dengan ahli, perguruan tinggi, atau lembaga yang berkompeten.
+(5) Tes kesehatan sebagaimana dimaksud pada ayat (2) dilakukan melalui kegiatan pemeriksaan umum kesehatan (general check up) oleh rumah sakit yang ditunjuk oleh panitia seleksi.
