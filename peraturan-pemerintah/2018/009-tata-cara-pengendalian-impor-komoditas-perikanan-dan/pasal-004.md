@@ -1,0 +1,3 @@
+# Pasal 4
+(l) Tempat pemasukan Komoditas Perikanan sebagaimana dimaksud dalam Pasal 3 ayat (3) huruf a ditetapkan dengan mempertimbangkan lokasi Industri sesuai dengan kebutuhan. (21 Jenis, volume, dan waktu pemasukan Komoditas Perikanan sebagaimana dimaksud dalam Pasal 3 ayat (3) huruf b, huruf c, dan huruf d ditetapkan berdasarkan hasil rapat koordinasi yang diselenggarakan oleh kementerian yang menyelenggarakan urusan pemerintahan di bidang koordinasi perekonomian.
+(3) Standar mutu sebagaimana dimaksud dalam Pasal 3 ayat (3) huruf e sesuai dengan ketentuan mengenai s anitary and phgto s anitary me asures. REPU BL.IK IN DO N ESIA
