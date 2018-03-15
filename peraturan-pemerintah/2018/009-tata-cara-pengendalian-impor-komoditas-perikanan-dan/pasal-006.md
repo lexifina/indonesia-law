@@ -1,0 +1,2 @@
+# Pasal 6
+Persetujuan Impor Komoditas Perikanan dan Komoditas Pergaraman diterbitkan oleh menteri yang menyelenggarakan urLrsan pemerintahan di bidang perdagangan untuk Bahan Baku dan bahan penolong Industri sesuai Rekomendasi menteri yang menyelenggarakan urusan pemerintahan di bidang perindustrian setelah memenuhi persyaratan administratii sesuai dengan ketentuan peraturan perundang-undangan. FRE!,II)T N REPUELIK ll\iDoNESlA
