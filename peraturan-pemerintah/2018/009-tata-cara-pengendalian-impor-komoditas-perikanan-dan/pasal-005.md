@@ -1,0 +1,4 @@
+# Pasal 5
+(1) Tempat pemasukan Komoditas Pergaraman ssfagaimana dimaksud dalam Pasal 3 ayat (3) huruf a ditetapkan dengan mempertimbangkan lokasi Industri sesuai dengan kebutuhan. (2\ Jenis Komoditas Pergaraman sebagaimana dimaksud dalam Pasal 3 ayat (3) huruf b merupakan jenis Komoditas Pergaraman yang digunakan sebagai Bahan Baku dan bahan penolong Industri.
+(3) Volume dan waktu pemasukan Komoditas Pergaraman sebagaimana dimaksud dalam Pasal 3 ayat (3) huruf c dan huruf d, ditetapkan berdasarkan hasil rapat koordinasi yang diseienggarakan oleh kementerian yang menyelenggarakan urusan pemerintahan di bidang koordinasi perekonomian.
+(4) Standar mutu Komoditas Pergaraman sebagaimana dimaksud daiam Pasal 3 ayat (3) huruf e memiliki kandungan natrium klorida 970lo (sembilan puluh tujuh persen) atau lebih tetapi kurang dari 1OO% (seratus persen) dihitung dari basis kering.

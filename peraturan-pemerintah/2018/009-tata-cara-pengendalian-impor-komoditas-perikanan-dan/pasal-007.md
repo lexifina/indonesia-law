@@ -1,0 +1,4 @@
+# Pasal 7
+Pada saat Peraturan Pemerintah ini mulai berlaku:
+a. izin Impor Komoditas Pergaraman sebagai Bahan Baku dan bahan penolong Industri yang telah diterbitkan pada tahun 2018 oleh menteri yang menyelenggarakan urusan pemerintahan di bidang perdagangan berdasarkan jumlah yang telah ditetapkan sebesar 2.370.054,45 Ton (dua juta tiga ratus tujuh puluh ribu lima puluh empat koma empat puluh lima Ton) dapat dilaksanakan dan dinyatakan berlaku mengikat; dan
+b. penerbitan izin Impor Komoditas Pergaraman sebagai Bahan Baku dan bahan penolong Industri pada tahun 2018 oleh menteri yang menyelenggarakan urusan pemerintahan di bidang perdagangan berdasarkan jumlah yang telah ditetapkan dalam rapat koordinasi kementerian/lembaga dilaksanakan sesuai dengan ketentuan dalam Peraturan Pemerintah ini.
