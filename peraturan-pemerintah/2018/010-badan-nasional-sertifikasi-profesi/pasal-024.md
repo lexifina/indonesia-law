@@ -1,0 +1,2 @@
+# Pasal 24
+Semua peraturan pelaksanaan dari Peraturan Pemerintah Nomor 23 Tahun 2OO4 tentang Badan Nasional Sertifikasi Profesi (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor 78, Tambahan Lembaran Negara Republik Indonesia Nomor 4408) sepanjang tidak bertentangan dengan Peraturan Pemerintah ini, tetap berlaku sampai dengan dikeluarkarrnya peraturan pelaksanaan berdasarkan Peraturan Pemerintah ini.
