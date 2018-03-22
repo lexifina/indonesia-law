@@ -1,0 +1,2 @@
+# Pasal 93
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan pelaksanaan dari Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Presiden Nomor 4 Tahun 2015 tentang Perubahan Keempat atas Peraturan Presiden Nomor 54 Tahun 2010 tentang Pengadaan Barang/Jasa Pemerintah, dinyatakan masih tetap berlaku sepanjang tidak bertentangan dan/atau belum diganti dengan ketentuan dalam Peraturan Presiden ini.
