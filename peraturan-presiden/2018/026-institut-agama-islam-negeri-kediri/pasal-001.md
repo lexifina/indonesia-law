@@ -1,0 +1,2 @@
+# Pasal 1
+(1) Dengan Peraturan Presiden ini, didirikan Institut Agama Islam Negeri Kediri sebagai perubahan bentuk dari Sekolah Tinggi Agama Islam Negeri Kediri. (21 Institut Agama Islam Negeri Kediri sebagaimana dimaksud pada ayat (1) merupakan perguruan tinggi di tingkungan kementerian yang menyelenggarakan urusan pemerintahan di bidang agam4 yang berada di bawah dan bertanggung jawab kepada menteri yang menyelenggarakan urusan pemerintahan di bidang agama.
