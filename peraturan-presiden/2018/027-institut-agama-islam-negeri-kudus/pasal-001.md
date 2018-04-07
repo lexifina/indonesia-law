@@ -1,0 +1,2 @@
+# Pasal 1
+(1) Dengan Peraturan Presiden ini, didirikan Institut Agama Islam Negeri Kudus sebagai perubahan bentuk dari Sekolah Tinggi Agama Islam Negeri Kudus. (2t Institut Agama Islam Negeri Kudus sebagaimana dimaksud pada ayat (1) merupakan perguruan tinggi di lingkungan kementerian yang menyelenggarakan urusan pemerintahan di bidang agama, yang berada di bawah dan bertanggung jawab kepada menteri yang menyelenggarakan urusan pemerintahan di bidang agama.
