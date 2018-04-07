@@ -1,0 +1,2 @@
+# Pasal 2
+Pada saat Peraturan Presiden ini mulai berlaku: pegawai, hak, dan kewajiban dari a. semua kekayaan, Syaikh Sekolah Tinggi Agama Islam Negeri Abdurrahman Siddik Bangka Belitung dialihkan menjadi kekayaan, pegawai, hak, dan kewajiban Institut Agama Islam Negeri Syaikh Abdurrahman Siddik Bangka Belitung; dan Sekolah Tinggi Agama Islam b. semua mahasiswa dari Negeri Syaikh Abdurrahman Siddik Bangka Belitung dialihkan menjadi mahasiswa Institut Agama Islam Negeri Syaikh Abdurrahman Siddik Bangka Belitung'
