@@ -1,0 +1,2 @@
+# Pasal 1
+(1) Dengan Peraturan Presiden ini, didirikan Institut Agama Islam Negeri Curup sebagai penrbahan bentuk dari Sekolah Tinggi Agama Islam Negeri Curup. (21 Institut Agama Islam Negeri Curup sebagaimana dimaksud pada ayat (1) merupakan perguruan tinggi di lingkungan kementerian yang menyelenggarakan urusan pemerintahan di bidang agama, yang berada menteri di bawah dan bertanggung jawab kepada yang menyelenggarakan urusErn pemerintahan di bidang agama.
