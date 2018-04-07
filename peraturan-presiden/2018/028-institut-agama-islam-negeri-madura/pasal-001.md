@@ -1,0 +1,2 @@
+# Pasal 1
+(1) Dengan Peraturan Presiden ini, didirikan Institut Agama Islam Negeri Madura sebagai perubahan Negeri bentuk dari Sekolah Tinggi Agama Islam Pamekasan. (2t Institut Agama Islam Negeri Madura sebagaimana dimaksud pada ayat (1) merupakan perguruan tinggi di lingkungan kementerian yang menyelenggarakan urusan pemerintahan di bidang agarrra, yang berada di bawah dan bertanggung jawab kepada menteri yang menyelenggarakan urLlsan pemerintahan di bidang agama.
