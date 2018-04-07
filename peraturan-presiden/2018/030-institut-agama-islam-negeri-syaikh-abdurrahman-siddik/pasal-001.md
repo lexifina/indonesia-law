@@ -1,0 +1,2 @@
+# Pasal 1
+(i) Dengan Peraturan Presiden ini, didirikan Institut Agama Islam Negeri Syaikh Abdurrahman Siddik Bangka Belitung sebagai pen:.bahan bentuk dari Syaikh Sekolah Tinggi Agama Islam Negeri Abdurrahman Siddik Bangka Belitung. (21 Institut Agama Islam Negeri Syaikh Abdurrahman Siddik Bangka Belitung sebagaimana dimaksud pada ayat (1) merupakan perguruan tinggi di lingkungan urusan kementerian yang menyelenggarakan pemerintahan di bidang agama, yang berada di bawah dan bertanggung jawab kepada menteri yang bidang menyelenggarakan urusan pemerintahan di agama.
