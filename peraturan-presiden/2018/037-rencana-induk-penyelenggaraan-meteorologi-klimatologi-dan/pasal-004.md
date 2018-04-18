@@ -1,0 +1,2 @@
+# Pasal 4
+(1) Kepala Badan yang membidangi urusan pemerintahan di bidang penyelenggaraan meteorologi, klimatologi, dan geofisika melakukan pemantauan dan evaluasi terhadap pelaksanaan Renduk Meteorologi, Klimatologi, dan Geofisika 2Ol7-2O41. (21 Hasil pemantauan dan evaluasi sebagaimana dimaksud pada ayat (1) dilaporkan kepada Presiden melalui Menteri yang menyelenggarakan uruszln pemerintahan di bidang transportasi.
