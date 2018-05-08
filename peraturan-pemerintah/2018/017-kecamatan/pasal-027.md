@@ -1,0 +1,2 @@
+# Pasal 27
+(1) Pemberdayaan dan pendampingan masyarakat Kelurahan dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan. (2t L,embaga kemasyarakatan Kelurahan dibentuk oleh masyarakat sesuai dengan kebutuhan dan merupakan mitra lurah yang membantu pelaksanaan tugas dalam penyelenggaraan pemerintahan Kelurahan. lembaga(3) Ketentuan lebih lanjut mengenai kemasyarakatan Kelurahan diatur dengan Peraturan Menteri.
