@@ -1,0 +1,4 @@
+# Pembukaan
+Menimbang: bahwa untuk melaksanakan ketentuan Pasal 228 dan Pasal 230 Undang-Undang Nomor 23 Tahun 2014 tentang Peraturan Pemerintahan Daerah, perlu menetapkan Pemerintah tentang Kecamatan;: Undang-Undang Dasar NegaraMengingat 1. Pasal 5 ayat {21 Republik Indonesia Tahun 1945; tentang 2. Undang-Undang Nomor 23 Tahun 2Ol4 Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2Ol4 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 9 Tahun 2015 tentang Perubahan Kedua atas Undang-Undang Nomor 23 Tahun 2OL4 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 58, Tambahan Lembaran Negara Republik Indonesia Nomor 56791;
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG KECAMATAN.
