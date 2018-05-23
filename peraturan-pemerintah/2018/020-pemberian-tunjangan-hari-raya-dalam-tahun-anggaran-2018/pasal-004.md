@@ -1,0 +1,3 @@
+# Pasal 4
+Pasal 4
+(1) Tunjangan hari raya sebagaimana dimaksud dalam Pasal 2 yaifit sebesar penghasilan bulan Mei sesuai dengan ketentuan peraturan perundang-undangan yang mengatur mengenai penghasilan bagi pimpinan dan pegawai nonpegawai negeri sipil pada LNS yang bersangkutan. (21 Dalam hal penghasilan bulan Mei sebagaimana dimaksud pada ayat (1) lebih besar dari besaran penghasilan sebagaimana tercantum dalam Lampiran yang tidak terpisahkan dari Peraturan Pemerintah ini maka tunjangan hari raya bagi pimpinan dan pegawai nonpegawai negeri sipil pada LNS, dibayarkan sesuai ketentuan dalam Lampiran yang merupakan bagian tidak terpisahkan dari Peraturan Pemerintah ini.
