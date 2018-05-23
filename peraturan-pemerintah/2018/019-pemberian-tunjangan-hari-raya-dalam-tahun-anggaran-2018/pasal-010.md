@@ -1,0 +1,2 @@
+# Pasal 10
+peraturanKetentuan mengenai teknis pelaksanaan Pemerintah ini diatur dengan Peraturan Menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan. Pasal I I Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan. Agar.. Hlru*#lyr@ FR ESID E N EPUBLII( INIDONESIA orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.
