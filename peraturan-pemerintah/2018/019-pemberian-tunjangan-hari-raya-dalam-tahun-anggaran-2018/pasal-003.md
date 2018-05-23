@@ -1,0 +1,8 @@
+# Pasal 3
+(1) T\rnjangan Hari Raya bagi PNS, Pra.iurit TNI, Anggota POLRI, Pejabat Negara, Penerima Pensiun, dan Penerima T\rnjangan sebagaimana dimaksud dalam Pasal 1 dan Pasal 2 diberikan sebesar penghasilan pada bulan Mei.
+(2) Dalam hal penghasilan pada bulan Mei sebagaimana dimaksud ayat (1) belum dapat dibayarkan sebesar penghasilan yang seharusnya diterima karena berubahnya penghasilan, kepada yang bersangkutan tetap diberikan selisih kekurangan Tunjangan Hari Raya.
+(3) Penghasilan
+(3) Penghasilan sebagaimana dimaksud pada ayat (1) diberikan bagi:
+a. PNS, Pr4juritTNI, Anggota POLRI, dan Pejabat Negara meliputi gaji pokok, tunjangan keluarga, tunjangan jabatan atau tunjangan umum, dan tunjangan kinerja; pokok, tunjangan b. Penerima Pensiun meliputi pensiun keluarga, dan/atau tunjangan tambahan penghasilan; dan sesuai c. Penerima T\rnjangan menerima tunjangan dengan ketentuan peraturan perundang-undangan.
+(4) Besaran penghasilan sebagaimana dimaksud pada ayat (1) tidak termasuk jenis tunjangan bahaya, tunjangan resiko, tunjangan pengamanan, tunjangan profesi atau tunjangan khusus guru dan dosen atau tunjangan kehormatan, tambahan penghasilan bagi guru PNS, insentif khusus, tunjangan selisih penghasilan, dan tunjangan lain yang sejenis dengan tunjangan kompensasi atau tunjangan bahaya serta tunjangan atau insentif yang ditetapkan berdasarkan ketentuan peraturan perundang-undangan atau kebdakan internal kementerian/lembaga. (s) Penghasilan sebagaimana dimaksud pada ayat (l) tidak dikenakan potongan iuran dan/atau potongan lain berdasarkan ketentuan peraturan perundang-undangan.
+(1) (6) Penghasilan sebagaimana dimaksud pada ayat dikenakan pajak penghasilan sesuai dengan ketentuan peraturan perundang-undangan dan ditanggung pemerintah.
