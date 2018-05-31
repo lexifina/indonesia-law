@@ -1,0 +1,10 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan:
+1. Sistem Elektronik adalah serangkaian perangkat dan prosedur elektronik yang berfungsi mempersiapkan, mengumpulkan, mengolah, menganalisis, menyimpan, menampilkan, mengumumkan, mengirimkan, dan/atau menyebarkan Informasi Elektronik. selanjutnya 2. Ind"onesia National single window yang secara disingkat INSW adalah integrasi sistem dilakukannya nasional yang memungkinkan tunggal, penyampaian data dan informasi secara pemrosesan data dan informasi secara tunggal dan -i.,k.o.r, dan penyampaian keputusan secara tunggal pengeluaran untuk pemberian izin kepabeanan dan barang sesuai dengan ketentuan peraturan perundang-undangan'. 3. sistem..
+3. Sistem INSW yang selanjutnya disingkat SINSW adalah Sistem Elektronik yang mengintegrasikan sistem dan/atau informasi berkaitan dengan proses penanganan dokumen kepabeanan, dokumen kekarantinaan, dokumen perizinan, dokumen kepelabuhananl kebandarudaraan, dan dokumen lain, yang terkait dengan ekspor dan/atau impor, yang menjamin keamanan data dan informasi serta memadukan alur dan proses informasi antar sistem internal secara otomatis.
+4. Akses adalah kegiatan melakukan interaksi dengan Sistem Elektronik yang berdiri sendiri atau dalam jaringan.
+5. Informasi Elektronik adalah satu atau sekumpulan data elektronik, termasuk tetapi tidak terbatas pada tulisan, suara, gambar, peta, rancangan, foto, electronic data interchange, surat elektronik, telegram, teleks, telecopy atau sejenisnya, huruf, tanda, angka, kode Akses, simbol, atau perforasi yang telah diolah yang memiliki arti atau dapat dipahami oleh orang yang mampu memahaminya.
+6. Jejak Audit adalah hasil dari sistem pengamanan proses elektronik yang digunakan untuk menjamin dapat dilakukannya penelusuran jejak pelaksanaan SINSW.
+7. Pengelolaan INSW adalah rangkaian kegiatan fasilitasi dalam rangka mencapai tujuan INSW.
+8. Penyelenggaraan SINSW adalah proses yang dilakukan dalam rangka operasional dan pengembangan SINSW.
+9. Menteri adalah menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan negara.
