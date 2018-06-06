@@ -1,0 +1,4 @@
+# Pasal 16
+(1) Dalam hal Pendaftaran Internasional berupa Merek Kolektil Pemegang harus menyampaikan salinan ketentuan penggunaan Merek Kolektif tersebut dan terjemahannya ke dalam bahasa Indonesia. (21 Salinan ketentuan penggunaan Merek Kolektif dan terjemahannya dalam bahasa Indonesia sebagaimana dimaksud pada ayat (1) disampaikan kepada Menteri dalam jangka waktu paling lambat 3 (tiga) bulan terhitung sejak tanggal pemberitahuan Pendaftaran Internasional.
+(3) Dalam hal Pemegang tidak menyampaikan salinan sebagaimana dimaksud pada ayat (2) dalam jangka waktu paling lambat 3 (tiga) bulan terhitung sejak tanggal pemberitahuan Pendaftaran Internasional, maka Pendaftaran Internasional ditolak.
+(4) Ketentuan mengenai pemeriksaan substantif sebagaimana dimaksud dalam Pasal 12, Pasal 13, Pasal 14, dan Pasal 15 berlaku secara mutatis mutandis terhadap Merek Kolektif. Bagian Bagran Ketiga Pelindungan Hukum Terhadap Merek Berdasarkan Pendaftaran Internasional
