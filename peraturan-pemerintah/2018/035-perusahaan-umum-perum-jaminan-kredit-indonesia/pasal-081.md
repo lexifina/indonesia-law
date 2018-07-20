@@ -1,0 +1,2 @@
+# Pasal 81
+Atas permintaan tertulis Dewan Pengawas, Direksi wajib memberikan laporan hasil Pemeriksaan atau hasil tugas Satuan Pengawasan Intern sebagaimana dimaksud dalam Pasal 79 huruf b.

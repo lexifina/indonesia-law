@@ -1,0 +1,2 @@
+# Pasal 102
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Pemerintah Nomor 4L Tahun 2OO8 tentang Perusahaan Umum (Perum) Jaminan Kredit Indonesia (Lembaran Negara Republik Indonesia Tahun 2OO8 Nomor 81), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini.

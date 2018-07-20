@@ -1,0 +1,14 @@
+# Penutup
+Ditetapkan di Jakarta pada tanggal 20 JuIi 2018
+PRESIDEN REPUBLIK INDONESIA,
+ttd
+JOKO WIDODO
+Diundangkan di Jakarta pada tanggal 2O JuIi 2018
+MENTERI HUKUM DAN HAKASASI MANUSIA
+REPUBLIK INDONESIA,
+ttd.
+YASONNA H. LAOLY
+LEMBARAN NEGARA REPUBLIK INDONESTA TAHUN 2018 NOMOR 11I
+Salinan sesuai dengan aslinya
+KEMENTERIAN SEKRETARIAT NEGARA RI
+Hukum dan Perundang-undangan,
