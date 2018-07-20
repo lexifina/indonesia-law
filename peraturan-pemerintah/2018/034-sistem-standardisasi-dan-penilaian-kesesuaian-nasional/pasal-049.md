@@ -1,0 +1,5 @@
+# Pasal 49
+(1) Tanda SNI dan/atau Tanda Kesesuaian digunakan sebagai bukti kesesuaian untuk Barang, Jasa, Sistem, Proses, dan/atau Personal yang telah memenuhi Persyaratan (21 Acuan sebagaimana dimaksud dalam Pasal 39 ayat huruf a, huruf b, dan huruf d. (21 Dalam memberikan persetujuan penggunaan Tanda SNI dan/atau Tanda Kesesuaian sebagaimana dimaksud dalam Pasal 22 ayat (4), BSN bekerja sama dengan LPK yang telah diakreditasi oleh KAN.
+(3) Dalam memberikan persetujuan penggunaan Tanda SNI dan/atau Tanda Kesesuaian sebagaimana dimaksud dalam Pasal 29 ayat (3) dan Pasal 31, kementerian/ lembaga pemerintah nonkementerian bekerja sama dengan LPK yang telah diakreditasi oleh KAN atau ditunjuk oleh menteri/kepala lembaga pemerintah nonkementerian yang memberlakukan SNI secara wajib.
+(4) Ketentuan mengenai tata cara pemberian persetujuan penggunaan Tanda SNI dan/atau Tanda Kesesuaian sebagaimana dimaksud pada ayat (21 diatur dengan Peraturan Kepala BSN.
+(5) Ketentuan mengenai tata cara pemberian persetujuan penggunaan Tanda SNI dan/atau Tanda Kesesuaian sebagaimana dimaksud pada ayat (3) diatur dengan peraturan menteri/kepala lembaga pemerintah nonkementerian.
