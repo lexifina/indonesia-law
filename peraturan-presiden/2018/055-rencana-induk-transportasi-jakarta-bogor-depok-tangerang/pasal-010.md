@@ -1,0 +1,2 @@
+# Pasal 10
+Untuk melaksanakan pembangunan dan pengembangan transportasi di wilayah perkotaan Jabodetabek, menteri yang menyelenggarakan urusan pemerintahan di bidang transportasi dapat melalnrkan koordinasi dan sinlrronisasi terhadap pemanfaatan dan/atau penggunaan Barang Milik Negara pada Kementerian/kmbaga, Barang Milik Daerah pada Pemerintah Daerah, dan/atau pendayagunaan Aset Badan Usaha, sesuai dengan ketentuan peraturan perundang-undangan.
