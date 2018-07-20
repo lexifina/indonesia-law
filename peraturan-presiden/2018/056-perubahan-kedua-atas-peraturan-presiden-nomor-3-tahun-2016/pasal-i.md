@@ -1,0 +1,2 @@
+# Pasal I
+Lampiran Peraturan Presiden Nomor 3 Tahun 2016 tentang Percepatan Pelaksanaan Proyek Strategis Nasional (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 4) sebagaimana telah diubah dengan Peraturan Presiden Nomor 58 Tahun 2017 tentang Perubahan atas Peraturan Presiden Nomor 3 Tahun 2016 tentang Percepatan Pelaksanaan Proyek Strategis Nasional (Lembaran Negara Republik Indonesia Tahun 2017 Nomor 119) diubah sebagaimana tercantum dalam Lampiran yang merupakan bagian tidak terpisahkan dari Peraturan Presiden ini.
