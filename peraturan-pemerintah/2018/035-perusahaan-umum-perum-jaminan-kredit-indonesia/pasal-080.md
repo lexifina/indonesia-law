@@ -1,0 +1,2 @@
+# Pasal 80
+(1) Direktur Utama menyampaikan laporan hasil Perneriksaan Satuan Pengawasan Intern sebagaimana dimaksud dalam Pasal 79 huruf b kepada seluruh anggota Direksi, untuk selanjutnya ditindaklanjuti dalam rapat Direksi. (21 Direksi wajib memperhatikan dan segera mengambil langkah yang diperlukan atas segala sesuatu yang dikemukakan dalam setiap laporan hasil Pemeriksaan yang dibuat oleh Satuan Pengawasan Intern.
