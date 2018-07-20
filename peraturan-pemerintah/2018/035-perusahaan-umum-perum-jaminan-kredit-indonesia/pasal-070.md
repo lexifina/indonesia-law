@@ -1,0 +1,3 @@
+# Pasal 70
+(1) Direksi wajib menyiapkan laporan berkala yang memuat pelaksanaan Rencana Kerja dan Anggaran Perusahaan, (21 Laporan berkala sebagaimana dimaksud pada ayat (1) meliputi laporan triwulanan, laporan semesteran, dan laporan tahunan.
+(3) Selain laporan berkala sebagaimana dimaksud pada ayat (21, Direksi sewaktu-waktu dapat memberikan laporan khusus kepada Dewan Pengawas dan/atau Menteri. Laporan berkala sebagaimana dimaksud pada ayat (1)l+l dan laporan khusus sebaeaimana dimaksud pada ayat (3), disampaikan dengan bentuk, isi, dan tata cara penJrusunan sesuai dengan ketentuan peraturan perundang-undangan.
