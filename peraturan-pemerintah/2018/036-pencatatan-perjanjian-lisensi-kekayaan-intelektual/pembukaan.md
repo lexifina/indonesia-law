@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang bahwa untuk melaksanakan ketentuan Pasal 83 ayat (4) Undang-Undang Nomor 28 Tahun 2014 tentang Hak Cipta dan untuk menjalankan ketentuan mengenai pencatatan perjanjian Lisensi sebagaimana diatur dalam Undang-Undang Nomor 30 Tahun 2000 tentang Rahasia Dagang, Undang-Undang Nomor 31 Tahun 2000 tentang Desain Industri, Undang-Undang Nomor 32 Tahun 2000 tentang Desain Tata Letak Sirkuit Terpadu, Undang-Undang Nomor 13 Tahun 2016 tentang Paten, dan Undang-Undang Nomor 20 Tahun 2016 tentang Merek dan Indikasi Geografis, perlu menetapkan Peraturan Pemerintah tentang Pencatatan Perjanjian Lisensi Kekayaan Intelektual;
+Mengingat 1. Pasal 5 ayat (21 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 3O Tahun 2000 tentang Rahasia Dagang (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 242, Tambahan Lembaran Negara Republik Indonesia Nomor aoaa\
+3. Undang-Undang Nomor 31 Tahun 2000 tentang Desain Industri (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 243, Tambahan Lembaran Negara Republik Indonesia Nomor a0a5);
+4. Undang-Undang Nomor 32 Tahun 2OOO tentang Desain Tata Letak Sirkuit Terpadu (Lembaran Negara Republik Indonesia Tahun 2OOO Nomor 244, Tarnbahan Lembaran Negara Republik Indonesia Nomor aOa6l;
+5. Undang-Undang Nomor 28 Tahun 2014 tentang Hak Cipta ([,embaran Negara Republik Indonesia Tahun 2O14 Nomor 266, Tambahan Lembaran Negara Republik Indonesia Nomor 5599); paten 6. Undang-Undang Nomor 13 Tahun 2016 tentang (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 176, Tambahan Lembaran Negara Republik Indonesia Nomor 5922);
+7. Undang-Undang Nomor 20 Tahun 2016 tentang Merek dan Indikasi Geografis (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 252, Tambahan Lembaran Negara Republik Indonesia Nomor 5953); MEMUTUSI(AN:
+Menetapkan PERATURAN PEMERINTAH TENTANG PENCATATAN PERJANJIAN LISENSI KEKAYAAN INTELEKTUAL,
