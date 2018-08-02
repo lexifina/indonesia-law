@@ -1,0 +1,2 @@
+# Pasal 12
+Ketentuan mengenai persyaratan besarnya nilai sumbangan dan/atau biaya yang dapat dikurangkan, pencatatan dan pelaporan sumbangan dan/atau biaya sebagaimana dimaksud dalam Pasal 11 yang dapat dikurangkan dari penghasilan bruto sesuai dengan ketentuan peraturan perundang-undangan mengenai sumbangan penanggulangan bencana nasional, sumbangan penelitian dan pengembangan, sumbangan fasilitas pendidikan, sumbangan pembinaan olahraga, dan biaya pembangunan infrastruktur sosial yang dapat dikurangkan dari penghasilan bruto.
