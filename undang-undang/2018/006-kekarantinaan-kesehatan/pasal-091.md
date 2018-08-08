@@ -1,0 +1,2 @@
+# Pasal 91
+Kapten Penerbang yang menurunkan atau menaikkan orang dan/atau Barang sebelum memperoleh Persetujuan Karantina Kesehatan berdasarkan hasit pengawasan Kekarantinaan Kesehatan sebagaimana dimaksud dalam Pasal 30 ayat (1) dengan maksud menyebarkan penyakit dan/atau faktor risiko kesehatan yang menimbulkan Kedaruratan Kesehatan Masyarakat dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun atau denda paling banyak Rp15.0O0.0O0.000,0O (lima belas miliar rupiah).
