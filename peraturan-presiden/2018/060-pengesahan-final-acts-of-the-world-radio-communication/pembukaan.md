@@ -1,0 +1,8 @@
+# Pembukaan
+Menimbang: a. bahwa penggunaan spektrum frekuensi radio dan orbit satelit oleh suatu negara dapat menimbulkan interferensi ke negara lainnya, oleh karena itu negara berkewajiban untuk melindungi penggunaan spektrum frekuensi radio dan orbit satelit agar tidak terjadi interferensi yang merugikan;
+b. bahwa Pemerintah Indonesia telah menandatangani Conference Final Acts of the World Radiocommunication (Akta-Akta Akhir Konferensi Radiokomunikasi Sedunia) pada tanggal 27 November 2015 di Jenewa, Swiss sebagai wujud peraturan peran aktif Indonesia untuk mematuhi penggunaan spektrum frekuensi radio dan orbit satelit yang berlaku secara internasional; Konferensi c. bahwa pengesahan Akta-Akta Akhir Radiokomunikasi Sedunia sebagaimana dimaksud dalam huruf b bertujuan untuk memberikan kepastian hukum dalam penggunaan spektrum frekuensi radio dan orbit satelit;
+d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu menetapkan Peraturan Presiden tentang Pengesahan Final Acts of tLrc World Radiocommunication Conference, Geneua 2015 (Akta-Akta Akhir Konferensi Radiokomunikasi Sedunia, Jenewa 20 15);
+Mengingat: 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; Pi=i.!, ittt 11 REPIJELit( it tl,)(.)Nl_!;l/\
+2. Undang-Undang Nomor 24 Tahun 2000 tentang Perjanjian Internasional (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 185, Tambahan Lembaran Negara Republik Indonesia Nomor aOl2);
+MEMUTUSKAN:
+Menetapkan PERATURAN PRESIDEN TENTANG PENGESAHAN FINAL ACTS OF THE WORLD RADIOCOMMUNICATION CONFERENCE, GENEVA 2015 (AKTA-AKTA AKHIR KONFERENSI RADIOKOMUNIKASI SEDUNIA, JENEWA 20 15).
