@@ -1,0 +1,2 @@
+# Pasal 96
+(1) Pengadaan barang dan jasa oleh Perusahaan yang menggunakan dana langsung dari Anggaran Pendapatan dan Belanja Negara baik sebagian maupun seluruhnya dilaksanakan sesuai dengan ketentuan pelaksanaan Anggaran Pendapatan dan Belanja Negara. (21 Direksi Perusahaan menetapkan tata cara pengadaan barang dan jasa bagi Perusahaan selain pengadaan barang dan jasa sebagaimana dimaksud pada ayat (l), berdasarkan pedoman umum yang ditetapkan oleh Menteri. Bagian.
