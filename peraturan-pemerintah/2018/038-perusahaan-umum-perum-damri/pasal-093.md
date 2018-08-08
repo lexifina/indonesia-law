@@ -1,0 +1,2 @@
+# Pasal 93
+Dalam hal karyawan Perusahaan diangkat menjadi anggota Direksi Perusahaan, direksi pada badan usaha milik negara lain, atau direksi anak perusahaan yang dahulu berstatus badan usaha milik negara, yang bersangkutan pensiun sebagai karyawan Perusahaan dengan pangkat tertinggi dalam Perusahaan, terhitung sejak tanggal diangkat menjadi anggota Direksi, dan berhak atas hak pensiun tertinggi dalam Perusahaan.
