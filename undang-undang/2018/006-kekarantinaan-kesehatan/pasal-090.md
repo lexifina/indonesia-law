@@ -1,0 +1,2 @@
+# Pasal 90
+Nakhoda yang menurunkan atau menaikkan orang dan/atau Barang sebelum memperoleh persetujuan Karantina Kesehatan berdasarkan hasit pengawasan Kekarantinaan Kesehatan sebagaimana dimaksud dalam Pasal 19 ayat (3) dengan maksud menyebarkan penyakit dan/atau faktor risiko kesehatan yang menimbulkan Kedaruratan Kesehatan Masyarakat dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun atau denda paling banyak Rp15.000.000.000,00 (lima belas miliar rupiah).

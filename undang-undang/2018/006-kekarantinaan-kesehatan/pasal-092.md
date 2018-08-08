@@ -1,0 +1,2 @@
+# Pasal 92
+Pengemudi Kendaraan Darat yang menurunkan atau menaikkan orang dan/atau Barang sebelum dilakukan pengawasan Kekarantinaan Kesehatan sebagaimana dimaksud dalam Pasal 35 ayat (21 dengan maksud menyebarkan penyakit dan/atau faktor risiko kesehatan yang menimbulkan Kedaruratan Kesehatan Masyarakat dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun atau denda paling banyak Rp15.000.000.000,00 (lima belas miliar rupiah).
