@@ -1,0 +1,2 @@
+# Pasal 36
+Dalam melaksanakan tugasnya, sekretaris Jenderal Bawaslu, Deputi, Inspektur Utama, Inspektur, Kepala Biro, Kepala Pusat, Kepala Sekretariat Bawaslu provinsi, Kepala Bagian, Kepala Sekretariat Bawaslu Kabupatenf Kota, Kepala Subbagian, dan Kelompok Jabatan Fungsional wajib menerapkan prinsip koordinasi, integrasi, dan sinkronisasi, baik di lingkungan masing-masing maupun antar satuan organisasi dalam sekretariat Jenderal Bawaslu, sekretariat Bawaslu Provinsi, dan Sekretariat Bawaslu Kabupaten/Kota.
