@@ -1,0 +1,2 @@
+# Pasal 49
+(1) Pembinaan kepangkatan Aparatur sipit Negara pada sekretariat Jenderal Bawaslu, sekretariat Bawaslu Provinsi, dan Sekretariat Kabupate n / Kota dilakukan oleh Sekretaris Jenderal Bawaslu. (21 Pembinaan kepangkatan Aparatur Sipil Negara yang dipekerjakan pada sekretariat Jenderal Bawaslu, sekretariat Bawaslu provinsi, dan sekretariat Bawaslu Kabupaten/Kota dilakukan oleh instansi induknya.
