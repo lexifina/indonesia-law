@@ -1,0 +1,2 @@
+# Pasal 53
+(1) Untuk mendukung kelancaran tugas dan wewenang pengawasan Pemilu di luar negeri, kecamatan, kelurahan/desa, dan tempat pemungutan suara dibentuk Panitia pengawas pemilu Luar Negeri, Panitia Pengawas pemilu Kecamatan, panitia Pengawas Pemilu Kelurahan/Desa, dan pengawas Tempat Pemungutan Suara. panitia (21 Panitia Pengawas pemilu Luar Negeri, Pengawas Pemilu Kecamatan, panitia pengawas Pemilu Desa/Kelurahan, dan pengawas Tempat Pemungutan Suara sebagaimana dimaksud pada ayat (1) bersifat ad hoc.
