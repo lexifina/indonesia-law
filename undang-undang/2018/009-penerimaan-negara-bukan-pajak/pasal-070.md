@@ -1,0 +1,2 @@
+# Pasal 70
+Pada saat Undang-Undang ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaks€rnaan dari Undang-Undang Nomor 20 Tahun L997 tentang Penerimaan Negara gukan pajak (Lembaran Negara Republik Indonesia Tahun Lggr Nomor 43 dan Tambahan Lembaran Negara Repubtik Indonesia Nomor 36871, dinyatakan masih tetap berlaku sepanjang bertentangan dengan ketentuan dalam Undangl !td.-k Undang ini atau belum diganti berdasarkan Undan[_ Undang ini.

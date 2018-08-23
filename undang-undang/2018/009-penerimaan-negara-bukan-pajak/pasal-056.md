@@ -1,0 +1,4 @@
+# Pasal 56
+(1) Dalam hal berdasarkan laporan hasil pemeriksaan PNBP terhadap Wajib Bayar terdapat kekurangan pembayaran PNBP Terutang, pimpinan Instansi Pengelola PNBP atau pejabat kuasa pengelola pNBp menindaklanjuti dengan menerbitkan dan menyampaikan Surat Ketetapan pNBp Kurang Bayar dan Surat Tagihan pNBp kepada Wajib Bayar sebagaimana dimaksud dalam pasal SZ ayit 121.
+(2) Dalam hal hasil Pemeriksaan pNBp terhadap Wajib Bayar terdapat kelebihan pembayaran pNBp, Pimpinan Instansi Pengelola pNBp atau pejabat kuasa pengelola PNBP menerbitkan Surat Ketetapan pNBp Lebih Bayar dan menyampaikan surat pemberitahuan kepada Wajib Bayar.
+(3) Dalam hal hasil Pemeriksaan pNBp terhadap Wajib Bayar tidak terdapat kekurangan atau kelebihan pembayaran PNBP, Pimpinan Instansi pengelola pNBp atau pejabat kuasa pengelola pNBp menerbitkan surat Ketetapan PNBP Nihil dan menyampaikan surat pemberitahuan kepada Wajib Bayar.
