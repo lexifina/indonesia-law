@@ -1,0 +1,5 @@
+# Pasal 74
+(1) Tata Tempat, Tata Upacara, dan Tata Penghormatan dalam Acara Resmi yang diselenggarakan oleh Perwakilan Republik Indonesia berpedoman pada ketentuan yang diatur dalam Peraturan Pemerintah ini. (21 Tata Tempat, Tata Upacara, dan Tata Penghormatan dalam Acara Kenegaraan atau Acara Resmi yang diselenggarakan oleh Lembaga Negara diatur dalam peraturan pimpinan lembaga negara dengan berpedoman pada Peraturan Pemerintah ini.
+(3) Tata
+(3) Tata Tempat, Tata Upacara, dan Tata penghormatan di lingkungan Tentara Nasional Indone sia/ Kepolisian Negara Republik Indonesia diatur lebih lanjut oleh Panglima Tentara Nasional Indonesia /Kepala Kepolisian Negara Republik Indonesia dengan berpedoman pada Peraturan pemerintah ini. (41 Menteri Sekretaris Negara selaku Ketua panitia Negara mengatur lebih lanjut Acara Kenegaraan dengan memperhatikan kebiasaan yang berlaku di kalangan internasional.
+(5) Menteri/pimpinan lembaga dan pemerintah daerah mengatur lebih lanjut pelaksanaan Acara Resmi yang diselenggarakan masing-masing.
