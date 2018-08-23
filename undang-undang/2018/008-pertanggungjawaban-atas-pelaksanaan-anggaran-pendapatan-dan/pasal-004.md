@@ -1,0 +1,11 @@
+# Pasal 4
+Laporan Perubahan Saldo Anggaran Lebih Tahun Anggaran 2Ol7 sebagaimana dimaksud dalam Pasal 2 ayat (1) huruf b memberikan informasi keuangan sebagai berikut:
+a. Saldo Anggaran Lebih (SAL) Awal Tahun Anggaran 2OL7 sebesar Rp113.193.835.264.285 (seratus tiga belas triliun seratus sembilan puluh tiga miliar delapan ratus tiga puluh lima juta dua ratus enam puluh empat ribu dua ratus delapan puluh lima rupiah);
+b. tidak terdapat Penyesuaian SAL Awal Tahun Anggaran 2017;
+c. berdasarkan SAL Awal sebagaimana dimaksud pada huruf a dan Penyesuaian SAL Awal Tahun Anggaran 2Ol7 sebagaimana dimaksud pada huruf b, terdapat SAL Awal Tahun Anggaran 2Ol7 Setelah Penyesuaian sebesar Rp113.193.835.264.285 (seratus tiga belas triliun seratus sembilan puluh tiga miliar delapan ratus tiga puluh lima juta dua ratus enam puluh empat ribu dua ratus delapan puluh lima rupiah);
+d. tidak terdapat Penggunaan SAL sebagai Penerimaan Pembiayaan Tahun Berjalan;
+e. Sisa
+e. Sisa Lebih Pembiayaan Anggaran (SiLPA) Tahun Anggaran 2OI7 sebagaimana dimaksud dalam Pasal 3 huruf e sebesar Rp25.647.924.598.042 (dua puluh lima triliun enam ratus empat puluh tujuh miliar sembilan ratus dua puluh empat juta lima ratus sembilan puluh delapan ribu empat puluh dua rupiah);
+f. berdasarkan SAL Awal Tahun Anggaran 2Ol7 Setelah Penyesuaian sebagaimana dimaksud pada huruf c, Penggunaan SAL sebagai Penerimaan Pembiayaan Tahun Berjalan sebagaimana dimaksud pada huruf d, dan SiLPA Tahun Anggaran 2Ol7 sebagaimana dimaksud pada huruf e, terdapat SAL Sebelum Penyesuaian sebesar Rp138.841.759.862.327 (seratus tiga puluh delapan triliun delapan ratus empat puluh satu miliar tujuh ratus lima puluh sembilan juta delapan ratus enam puluh dua ribu tiga ratus dua puluh tujuh rupiah);
+g. penyesuaian SAL Tahun Anggaran 2Ol7 sebesar minus Rp488.744.OO8.729 (empat ratus delapan puluh delapan miliar tujuh ratus empat puluh empat juta delapan ribu tujuh ratus dua puluh sembilan rupiah);
+h. berdasarkan SAL Sebelum Penyesuaian sebagaimana dimaksud pada huruf f dan Penyesuaian SAL Tahun Anggaran 2Ol7 sebagaimana dimaksud pada huruf g, terdapat SAL Akhir Tahun Anggaran 2Ol7 sebesar Rp138.353.015.853.598 (seratus tiga puluh delapan triliun tiga ratus lima puluh tiga miliar lima belas juta delapan ratus lima puluh tiga ribu lima ratus sembilan puluh delapan rupiah).
