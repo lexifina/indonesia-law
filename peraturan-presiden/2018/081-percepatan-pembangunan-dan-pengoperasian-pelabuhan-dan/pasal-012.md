@@ -1,0 +1,5 @@
+# Pasal 12
+(1) Pelaksanaan pengadaan tanah untuk pembangunan dan pengoperasian Pelabuhan Hub Internasional Kuala Tanjung dan pembangunan, pengembangan, dan pengelolaan Kawasan Industri Kuala Tanjung sebagaimana dimaksud dalam Pasal 2 ayat (1) dilakukan sesuai dengan ketentuan peraturan perundang-undangan di bidang pengadaan tanah bagi pembangunan untuk kepentingan umum.
+(2) Pengadaan tanah sebagaimana dimaksud pada ayat (1) termasuk pengadaan tanah untuk fasilitas penujang Pelabuhan Hub Internasional Kuala Tanjung dan Kawasan Industri Kuala Tanjung.
+(3) Proses pengadaan tanah yang sedang dilaksanakan dan belum selesai sebelum berlakunya Peraturan Presiden ini, diselesaikan berdasarkan ketentuan peraturan perundang-undangan di bidang pengadaan tanah bagi pembangunan untuk kepentingan umum.
+(4) Seluruh dokumen yang telah ada untuk pengadaan tanah sebagaimana dimaksud pada ayat (3), menjadi dokumen pengadaan tanah sebagaimana diatur dalam peraturan perundang-undangan di bidang pengadaan tanah bagi pembangunan untuk kepentingan umum.
