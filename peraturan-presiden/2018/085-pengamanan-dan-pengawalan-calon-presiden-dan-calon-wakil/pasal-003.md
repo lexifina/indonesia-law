@@ -1,0 +1,3 @@
+# Pasal 3
+(1) Pengamanan dan pengawalan calon Presiden dan calon Wakil Presiden dilakukan sejak penetapan dan pengumuman pasangan calon Presiden dan Wakil Presiden sampai dengan penetapan pasangan calon Presiden dan Wakil Presiden terpilih.
+(2) Dalam hal belum ada pasangan calon Presiden dan Wakil Presiden terpilih dan diselenggarakan Pemilihan Umum Presiden dan Wakil Presiden putaran kedua, pengamanan dan pengawalan diberikan hanya kepada calon Presiden dan calon Wakil Presiden yang mengikuti Pemilihan Umum Presiden dan Wakil Presiden putaran kedua sampai dengan penetapan pasangan calon Presiden dan Wakil Presiden terpilih.
