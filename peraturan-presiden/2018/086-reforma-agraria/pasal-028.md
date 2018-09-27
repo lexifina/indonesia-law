@@ -1,0 +1,3 @@
+# Pasal 28
+(1) Pelaporan Penyelenggaraan Reforma Agraria oleh Gugus T\-rgas Reforma Agraria KabupatenlKota dan Gugus Tugas Reforma Agraria Provinsi kepada Gugus Tugas Reforma Agraria Pusat dilakukan secara berjenjang dari kabupaten/kota kepada provinsi selanjutnya kepada pusat dan berkala setiap 3 (tiga) bulan atau sewaktu-waktu diperlukan. (21 Gugus T\rgas Reforma Agraria Pusat melaporkan penyelenggaran Reforma Agraria kepada Tim Reforma Agraria Nasional secara berkala setiap 3 (tiga) bulan sekali atau sewaktu-waktu diperlukan.
+(3) Tim Reforma Agraria Nasional melaporkan Penyelenggaraan Reforma Agraria termasuk hasil pengendalian dan pengawasan kepada Presiden secara berkala setiap 6 (enam) bulan sekali atau sewaktu-waktu diperlukan.
