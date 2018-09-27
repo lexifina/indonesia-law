@@ -1,0 +1,2 @@
+# Pasal 3
+Penambahan penyertaan modal negara kepada perusahaan Umum (Perum) Lembaga Penyelenggara pelayanan Navigasi Penerbangan Indonesia sebagaimana dimaksud dalam pasal 1 sebesar Rp1.067.885.016.810,46 (satu triliun enam puluh tujuh miliar delapan ratus delapan puluh lima juta enam belas ribu delapan ratus sepuluh rupiah empat puluh enam sen), berdasarkan nilai wajar aset dengan rincian sebagaimana tercantum dalam Lampiran III yang merupakan bagian tidak terpisahkan dari Peraturan Pemerintah ini.
