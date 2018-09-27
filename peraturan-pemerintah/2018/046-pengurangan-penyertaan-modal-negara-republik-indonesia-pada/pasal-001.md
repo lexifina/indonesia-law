@@ -1,0 +1,4 @@
+# Pasal 1
+Negara Republik Indonesia melakukan pengurangan penyertaan modal pada:
+a. Perusahaan Perseroan (Persero) pT Angkasa pura I yang statusnya sebagai Perusahaan Perseroan (persero) ditetapkan berdasarkan Peraturan pemerintah Nomor 5 perusahaan Tahun 1992 tentang Pengalihan Bentuk Umum (PERUM) Angkasa Pura I menjadi perusahaan Perseroan (PERSERO); dan
+b. Perusahaan Perseroan (Persero) PT Angkasa pura II yang statusnya sebagai Perusahaan Perseroan (persero) ditetapkan berdasarkan Peraturan Pemerintah Nomor 14 perusahaan Tahun 1992 tentang Pengalihan Bentuk Umum (PERUM) Angkasa Pura II menjadi perusahaan Perseroan (PERSERO), untuk dijadikan penambahan penyertaan modal Negara Republik Indonesia ke dalam modal perusahaan Umum (Perum) Lembaga Penyelenggara pelayanan Navigasi Penerbangan Indonesia yang didirikan berdasarkan peraturan perusahaan Pemerintah Nomor 77 Tahun 2ol2 tentang Umum (Perum) Lembaga Penyelenggara pelayanan Navigasi Penerbangan Indonesia.
