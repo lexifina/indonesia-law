@@ -1,0 +1,5 @@
+# Pembukaan
+Menimbang: a bahwa tanah dalam wilayah Negara Kesatuan Republik Indonesia sebagai karunia Tuhan Yang Maha Esa bagi seluruh Bangsa Indonesia pada tingkatan tertinggi dikuasai oleh negara dipergunakan untuk sebesar-besar kemakmuran rak5rat; b bahwa saat ini pemerintah masih perlu mewujudkan pemerataan struktur penguasaan, pemilikan, penggunaan dan pemanfaatan tanah; c bahwa berdasarkan Ketetapan Majelis Permusyawaratan Ralryat Republik Indonesia Nomor IX/MPR/2OOI tentang Pembaruan Agraria dan Pengelolaan Sumber Daya Alam dan Undang-Undang Nomor 17 Tahun 2OOT tentang Rencana Pembangunan Jangka Panjang Nasional Tahun 2OO5-2O25, perlu pengaturan tentang pelaksanaan Reforma Agraria dalam rangka meningkatkan keadilan sosial dan kesejahteraan rakyat; d bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c perlu menetapkan Peraturan Presiden tentang Reforma Agraria;
+Mengingat: Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG REFORMA AGRARIA.

@@ -1,0 +1,2 @@
+# Pasal 23
+(1) Ketentuan mengenai mekanisme dan tata kerja Tim Reforma Agraria Nasional sebagaimana dimaksud dalam Pasal 18 diatur dengan Peraturan Menteri Koordinator Bidang Perekonomian. (21 Ketentuan mengenai mekanisme dan tata kerja Gugus Tugas Reforma Agraria Pusat sebagaimana dimaksud dalam Pasal 20, Gugus T\rgas Reforma Agraria Provinsi sebagaimana dimaksud dalam Pasal 21, dan Gugus Ttrgas Reforma Agraria Kabupaten/Kota sebagaimana dimaksud dalam Pasal 22 diatur dengan Peraturan Menteri.
