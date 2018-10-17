@@ -1,0 +1,3 @@
+# Pasal 3
+(1) Selain jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal 1 ayat (1), Kementerian Ketenagakerjaan dapat menyelenggarakan pendidikan dan pelatihan Kepemimpinan Tingkat III, Kepemimpinan Tingkat IV bagi Pegawai Negeri Sipil, dan pendidikan dan pelatihan prajabatan bagi Calon Pegawai Negeri Sipil di luar Kementerian Ketenagakerjaan berdasarkan ketentuan peraturan perundang-undangan.
+(2) Tarif atas jenis Penerimaan Negara Bukan Pajak sebagaimana yang dimaksud pada ayat (1) mengacu pada Peraturan Pemerintah mengenai Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang berlaku pada Lembaga Administrasi Negara.

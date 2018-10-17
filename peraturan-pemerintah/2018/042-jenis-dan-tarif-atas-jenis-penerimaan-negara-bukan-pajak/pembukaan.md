@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang a. bahwa dengan adanya perubahan organisasi Kementerian Tenaga Kerja dan Transmigrasi menjadi Kementerian Ketenagakerjaan serta untuk melakukan penyesuaian jenis dan tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Kementerian Ketenagakerjaan sebagaimana telah diatur dalam Peraturan Pemerintah Nomor 65 Tahun 2OI2 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Tenaga Kerja dan Transmigrasi, perlu mengatur kembali jenis dan tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Kementerian Ketenagakerjaan;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan untuk melaksanakan ketentuan Pasal 4 ayat (3) dan Pasal 8 ayat (3) Undang-Undang Nomor 9 Tahun 2Ol8 tentang Penerimaan Negara Bukan Pajak, perlu menetapkan Peraturan Pemerintah tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Ketenagakerjaan;
+Mengingat
+Mengingat 1. Pasal 5 ayat (21 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 9 Tahun 2Ol8 tentang Penerimaan Negara Bukan Pajak (Lembaran Negara Republik Indonesia Tahun 2Ol8 Nomor I47, Tambahan Lembaran Negara Republik Indonesia Nomor 62a$;
+3. Peraturan Pemerintah Nomor 22 Tahun 1997 tentang Jenis dan Penyetoran Penerimaan Negara Bukan Pajak (Lembaran Negara Republik Indonesia Tahun 1997 Nomor 57, Tambahan Lembaran Negara Republik Indonesia Nomor 3694) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 52 Tahun 1998 tentang Perubahan atas Peraturan Pemerintah Nomor 22 Tahun 1997 tentang Jenis dan Penyetoran Penerimaan Negara Bukan Pajak (Lembaran Negara Republik Indonesia Tahun 1998 Nomor 85, Tambahan Lembaran Negara Republik Indonesia Nomor 3760);
+MEMUTUSKAN:
+Menetapkan PERATURAN PEMERINTAH TENTANG JENIS DAN TARIF ATAS JENIS PENERIMAAN NEGARA BUKAN PAJAK YANG BERLAKU PADA KEMENTERIAN KETENAGAKERJAAN.

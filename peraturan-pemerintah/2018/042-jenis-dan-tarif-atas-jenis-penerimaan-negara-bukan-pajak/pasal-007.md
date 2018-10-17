@@ -1,0 +1,2 @@
+# Pasal 7
+Pasal 7 Pada saat Peraturan Pemerintah ini mulai berlaku, terhadap jenis dan tarif atas jenis Penerimaan Negara Bukan Pajak yang berasal dari Jasa Pengujian dan Pemeriksaan Keselamatan dan Kesehatan Keda sebagaimana dimaksud dalam Pasal I ayat (1) huruf c, yang permohonannya telah diajukan sebelum Peraturan Pemerintah ini mulai berlaku, berlaku ketentuan tarif sebagaimana dimaksud dalam Peraturan Pemerintah Nomor 65 Tahun 2Ol2 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Tenaga Kerja dan Transmigrasi.
