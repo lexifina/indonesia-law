@@ -1,0 +1,2 @@
+# Pasal 8
+Pada saat Peraturan Pemerintah ini mulai berlaku, terhadap jenis dan tarif atas jenis Penerimaan Negara Bukan Pajak di bidang tenaga kerja sebagaimana diatur dalam Peraturan Pemerintah Nomor 65 Tahun 2Ol2 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Tenaga Kerja dan Transmigrasi (Lembaran Negara Republik Indonesia Tahun 2Ol2 Nomor 154, Tambahan Lembaran Negara Republik Indonesia Nomor 4009), dicabut dan dinyatakan tidak berlaku.
