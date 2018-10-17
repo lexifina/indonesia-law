@@ -1,0 +1,2 @@
+# Pasal 8
+Pasal 8 Pada saat Peraturan Pemerintah ini mulai berlaku, terhadap jenis dan tarif atas jenis Penerimaan Negara Bukan Pajak yang layanannya telah diajukan oleh Wajib Bayar sebelum Peraturan Pemerintah ini mulai berlaku, berlaku ketentuan tarif sebagaimana diatur dalam Peraturan Pemerintah Nomor 62 Tahun 2OO7 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Standardisasi Nasional.
