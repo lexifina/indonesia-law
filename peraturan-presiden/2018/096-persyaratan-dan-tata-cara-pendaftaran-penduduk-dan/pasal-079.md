@@ -1,0 +1,3 @@
+# Pasal 79
+(1) Penerbitan KK karena perubahan data untuk perkawinan yang belum dicatatkan sebelum Peraturan Presiden ini berlaku tetapi status hubungan dalam KK menunjukkan sebagai suami istri dilaksanakan dengan persyaratan surat pernyataan tanggung jawab mutlak kebenaran data perkawinan yang ditandatangani kedua belah pihak dengan diketahui oleh 2 (dua) orang saksi.
+(2) Penerbitan KK karena perubahan data untuk perceraian yang belum dicatatkan sebelum Peraturan Presiden ini berlaku tetapi status hubungan dalam KK menunjukkan sebagai suami istri dilaksanakan dengan persyaratan surat pernyataan tanggung jawab mutlak kebenaran data perceraian yang ditandatangani kedua belah pihak dengan diketahui oleh 2 (dua) orang saksi.
