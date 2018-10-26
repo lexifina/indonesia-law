@@ -1,0 +1,7 @@
+# Pembukaan
+Menimbang: a bahwa untuk percepatan pengembangan wilayah Surabaya dan Madura dengan mengoptimalkan keberadaan Jembatan Surabaya - Madura sebagai pusat pengembangan perekonomian, perlu dilakukan perubahan pengoperasian Jembatan Surabaya - Madura dari jalan tol menjadi jalan umum tanpa tol; b bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Presiden tentang Jembatan Surabaya - Madura;
+Mengingat 1. Pasal 4 ayat (l) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Peraturan Pemerintah Nomor 15 Tahun 2005 tentang Jalan Tol (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 32, Tambahan Lembaran Negara Republik Indonesia Nomor 4489) sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Pemerintah Nomor 3O Tahun 2017 tentang Perubahan Ketiga atas Peraturan Pemerintah Nomor 15 Tahun 2005 tentang Jalan To1 (Lembaran Negara Republik Indonesia Tahun 2OlZ Nomor 183, Tambahan Lembaran Negara Republik Indonesia Nomor 6110);
+3. Peraturan Presiden Nomor 27 Tahun 2008 tentang Badan sebagaimana Pengembangan Wilayah Surabaya - Madura telah diubah dengan Peraturan Presiden Nomor 23 Tahun 2009 tentang Perubahan Atas Peraturan presiden Nomor 27 Tahlun 2008 tentang Badan pengembangan Wilayah Surabaya - Madura; t 'l\'l {, lt)[-N REPi_t Hi..il\ I I'tt)oNL Slt\
+MEMUTUSKAN:
+Menetapkan PERATURAN PRESIDEN TENTANG JEMBATAN SURABAYA _ MADURA.
