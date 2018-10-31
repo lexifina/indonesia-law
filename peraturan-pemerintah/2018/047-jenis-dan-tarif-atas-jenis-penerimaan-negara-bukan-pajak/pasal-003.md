@@ -1,0 +1,2 @@
+# Pasal 3
+(1) Tarif atas Jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf d tidak termasuk biaya asuransi, mobilisasi, dan demobilisasi peralatan yang digunakan. (21 Biaya.. prur5 tn[N RI"PUBLIK INDON[5I& (21 Biaya asuransi, mobilisasi, dan demobilisasi peralatan sebagaimana dimaksud pada ayat (1) dibebankan kepada Wajib Bayar sesuai dengan ketentuan Peraturan Perundang*undangan.
