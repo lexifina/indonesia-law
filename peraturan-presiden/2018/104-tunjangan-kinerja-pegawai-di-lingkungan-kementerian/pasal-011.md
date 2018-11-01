@@ -1,0 +1,2 @@
+# Pasal 11
+Pada saat Peraturan presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan presiden Nomor gg rahun 2015 tentang Tunjangan Kinerja pegawai di Lingkungan Kementerian Pertahanan (Lembaran. Negara Republik Indonesia Tahun 2015 Nomor rr7) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
