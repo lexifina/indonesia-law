@@ -1,0 +1,2 @@
+# Pasal 5
+pada (1) Pelaksanaan pembangunan Rumah Susun Khusus Perguruan Tinggi dan Lembaga Pendidikan Keagamaan yang Berasrama ditakukan oleh kementerian menyelenggarakan urusan pemerintahan di bidang perumahan dan kawasan permukiman, berkoordinasi dengan Perguruan Tinggi dan Lembaga Pendidikan Keagamaan Berasrama. sebagaimana dimaksud(2) Pelaksanaan pembangunan pada ayat (1) sesuai dengan ketentuan peraturan perundang-undangan.
