@@ -1,0 +1,3 @@
+# Pasal 21
+(1) Pusat sebagaimana dimaksud dalam Pasal 20 terdiri atas paling banyak 3 (tiga) Bidang dan/atau Kelompok Jabatan Fungsional serta Subbagian yang menangani fungsi ketatausahaan. (21 Bidang sebagaimana dimaksud pada ayat (1) terdiri atas paling banyak 2 (dua) Subbidang dan/atau Kelompok Jabatan Fungsional.
+(3) Pusat sebagaimana dimaksud pada ayat (1) yang tidak 1 (satu) lokasi dengan Sekretariat Jenderal KPU, fungsi yang menangani ketatausahaan dapat diwadahi dalam bentuk Bagian. (41 Bagian sebagaimana dimaksud pada ayat (3) terdiri atas paling banyak 2 (dua) Subbagian dan/atau Kelompok Jabatan Fungsional.
