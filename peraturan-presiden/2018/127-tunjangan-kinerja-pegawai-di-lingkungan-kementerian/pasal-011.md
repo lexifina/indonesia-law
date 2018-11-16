@@ -1,0 +1,2 @@
+# Pasal 11
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 110 rahun 2015 tentang Tunjangan Kinerja Pegawai di Lingkungan Kementerian Kesehatan (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 230l., dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
