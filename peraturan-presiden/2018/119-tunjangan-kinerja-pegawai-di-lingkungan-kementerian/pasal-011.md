@@ -1,0 +1,2 @@
+# Pasal 11
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 133 Tahun 2015 tentang T\.rnjangan Kinerja Pegawai di Lingkungan Kementerian Perhubungan (Lembaran Negara Republik Indonesia Tahun 2Ol5 Nomor 2601, dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
