@@ -1,0 +1,2 @@
+# Pasal 11
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 134 Tahun 2015 tentang T\rnjangan Kinerja Pegawai di Lingkungan Kementerian Pertanian (Lembaran Negara Republik Indonesia Tahun 2Ol5 Nomor 26L), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
