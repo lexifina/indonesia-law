@@ -1,0 +1,2 @@
+# Pasal 33
+Pada saat Undang-Undang ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Undang-Undang Nomor 4 Tahun 1990 tentang serah simpan Karya cetak dan Karya Rekam (Lembaran Negara Republik Indonesia Tahun l99o Nomor 48, Tambahan Lembaran Negara Republik Indonesia Nomor 3418), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam undan[-u.ra..rg i"i.
