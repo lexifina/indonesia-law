@@ -1,0 +1,3 @@
+# Pasal 8
+(1) Pegawai di Lingkungan Badan Tenaga Nuklir Nasional yang diangkat sebagai pejabat fungsional dan menerima tunjangan profesi maka tunjangan kinerja dibayarkan sebesar selisih antara tunjangan kinerja pada kelas jabatannya dengan tunjangan profesi pada jenjangnya.
+(2) Jika tunjangan profesi yang diterima sebagaimana dimaksud pada ayat (1) lebih besar dari tunjangan kinerja pada kelas jabatannya maka yang dibayarkan yaitu tunjangan profesi pada jenjangnya.
