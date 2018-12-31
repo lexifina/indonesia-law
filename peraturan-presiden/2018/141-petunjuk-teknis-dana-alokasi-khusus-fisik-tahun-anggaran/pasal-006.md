@@ -1,0 +1,2 @@
+# Pasal 6
+(1) Berdasarkan alokasi DAK Fisik yang dianggarkan dalam APBD dan/ atau perubahan APBD sebagaimana dimaksud dalam Pasal 4 ayat (1) dan dokumen rencana kegiatan sebagaimana dimaksud dalam Pasal 5 SKPD teknis men5rusun DPA-SKPD atau dokumen pelaksanaan anggaran sejenis lainnya. (21 Penlrusunan DPA-SKPD atau dokumen pelaksanaan anggaran sejenis lainnya sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan. Bagian,{ PRES IDEN REPUBLIK INDONESIA
