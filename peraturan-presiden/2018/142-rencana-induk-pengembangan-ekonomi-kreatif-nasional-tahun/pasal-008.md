@@ -1,0 +1,7 @@
+# Pasal 8
+(1) Menteri/kepala lembaga pemerintah non kementerian, gubernur, dan bupati/wali kota sesuai dengan kewenangannya melakukan pemantauan dan evalulsi terhadap penyelenggaraan Rindekraf. (21 Menteri/kepala lembaga pemerintah non kementerian menyampaikan hasil pemantauan dan evaluasi sebagaimana dimaksud pada ayat (1) kepada presiden paling sedikit 1 (satu) kati dalam 1 (satu) tahun dan ditembuskan kepada kepala lembaga yang membidangi urusan ekonomi kreatif.
+(3) Gubernur.
+(3) Gubernur menyampaikan hasil pemantauan dan evaluasi sebagaimana dimaksud pada ayat (1) kepada Presiden melalui Menteri Dalam Negeri sesuai dengan ketentuan peraturan perundang-undangan di bidang pemerintahan daerah dan ditembuskan kepada kepala lembaga yang membidangi urusan ekonomi kreatif.
+(4) Bupati/wali kota menyampaikan hasil pemantauan dan evaluasi sebagaimana dimaksud pada ayat (1) kepada Menteri Dalam Negeri melalui gubernur sebagai wakil Pemerintah Pusat sesuai dengan ketentuan peraturan perundang-undangan di bidang pemerintahan daerah dan ditembuskan kepada kepala lembaga yang membidangi urusan ekonomi kreatif.
+(5) Berdasarkan hasil pemantauan dan evaluasi sebagaimana dimaksud pada ayat (21, ayat (3), dan ayat (4), Rindekraf dapat diubah sesuai dengan ketentuan peraturan perundang-undangan.
+(6) Ketentuan mengenai mekanisme pemantauan dan evaluasi sebagaimana dimaksud pada ayat (1) diatur sesuai dengan ketentuan peraturan perundang_ undangan.
