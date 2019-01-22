@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan Tunjangan Jabatan Fungsional Analis Anggaran Pendapatan dan Belanja Negara, yang selanjutnya disebut Tunjangan Analis Anggaran Pendapatan dan Belanja Negara adalah tunjangan yang diberikan kepada pegawai negeri sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Analis Anggaran Pendapatan dan Belanja Negara sesuai dengan ketentuan peraturan perundang-undangan.
