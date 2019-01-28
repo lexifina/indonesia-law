@@ -1,0 +1,5 @@
+# Pasal 17
+Pada saat Peraturan Pemerintah ini mulai berlaku
+a. Semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan pemerintah Nomor 57 Tahun 2OO1 tentang Badan perlindungan Konsumen Nasional (Lembaran Negara Republik Indonesia Tahun 2OOl Nomor lO2, Tambahan Lembaran Negara Republik Indonesia Nomor 4125), dinyatakan masih tetap berraku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini.
+b. Peraturan Pemerintah Nomor sz rahun 2oor tentang Badan Perlindungan Konsumen Nasional (Lembaran Negara Republik Indonesia Tahun 2OOl Nomor LO2, Tambahan Lembaran Negara Republik Indonesia Nomor 4125) dicabut dan dinyatakan tidak berlaku.
+c. calon anggota BPKN yang tetah memenuhi persyaratan dan telah disampaikan oleh presiden kepada Dewan Perwakilan Rakyat Republik Indonesia sesuai dengan ketentuan yang diatur dalam peraturan pemerintah Nomor 57 Tahun 2oo1 tentang Badan perlindungan Konsumen Nasional tetap dilanjutkan untuk konsultasi dan pengangkatannya.
