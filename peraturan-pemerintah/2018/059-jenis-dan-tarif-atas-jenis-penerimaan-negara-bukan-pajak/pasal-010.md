@@ -1,0 +1,2 @@
+# Pasal 10
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan perundang-undangan yang merupakan pelaksanaan dari Peraturan Pemerintah Nomor 19 Tahun 2015 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang berlaku pada Kementerian Agama (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 78, Tambahan Lembaran Negara Republik Indonesia Nomor 5689) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan Peraturan Pemerintah ini.
