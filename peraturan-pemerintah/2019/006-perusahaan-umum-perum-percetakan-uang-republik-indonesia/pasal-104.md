@@ -1,0 +1,2 @@
+# Pasal 104
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Pemerintah Nomor 32 Tahun 2006 tentang Perusahaan Umum Percetakan Uang Republik lndonesia (PERUM PERURI) (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 68), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini.
