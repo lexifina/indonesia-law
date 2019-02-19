@@ -1,0 +1,5 @@
+# Pasal 41
+(1) Keputusan dalam rapat Direksi diambil dengan musyawarah untuk mufakat. keputusan tidak dapat diambil denganl2l Dalam hal musyawarah untuk mufakat, keputusan diambil dengan suara terbanyak biasa.
+(3) Setiap anggota Direksi berhak untuk mengeluarkan I (satu) suara, ditambah 1 (satu) suara untuk anggota Direksi yang diwakilinya. (41 Apabila jumlah suara yang setuju dan yang tidak setuju sama banyaknya, keputusan rapat diambil sesuai dengan pendapat ketua rapat dengan tetap memperhatikan ketentuan mengenai tanggung jawab sebagaimana dimaksud dalam Pasal 31.
+(5) Suara blanko atau abstain dianggap setuju terhadap usul yang diajukan dalam rapat.
+(6) Dalam hal anggota Direksi tidak menghadiri rapat, anggota Direksi tersebut wajib memberikan pendapat untuk menyetujui atau tidak menyetujui terhadap keputusan rapat dimaksud, dan apabila tidak memberikan pendapat dianggap menyetujui keputusan rapat. (71 Suara yang tidak sah dianggap tidak ada dan tidak dihitung dalam menentukan jumlah suara yang dikeluarkan dalam rapat. Paragraf
