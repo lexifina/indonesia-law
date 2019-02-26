@@ -1,0 +1,4 @@
+# Pasal 58
+(1) Pada saat Peraturan Pemerintah ini mulai berlaku, anggota Mahkamah Pelayaran yang diangkat berdasarkan Peraturan Pemerintah Nomor 1 Tahun 1998 tentang Pemeriksaan Kecelakaan Kapal sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 8 Tahun 2OO4 tentang Perubahan Atas Peraturan Pemerintah Nomor 1 Tahun 1998 tentang Pemeriksaan Kecelakaan Kapal tetap menjalankan tugas sebagai Anggota Panel Ahli berdasarkan Peraturan Pemerintah ini. (21 Segala keputusan yang telah dikeluarkan sebagai anggota Mahkamah Pelayaran sebagaimana dimaksud pada ayat (1) dinyatakan tetap berlaku.
+(3) Hak SK No 003563 A
+(3) Hak keuangan anggota Mahkamah Pelayaran sebagaimana dimaksud pada ayat (1), tetap diberikan sampai dengan diterbitkannya peraturan pelaksanaan terkait hak keuangan Anggota Panel Ahli.
