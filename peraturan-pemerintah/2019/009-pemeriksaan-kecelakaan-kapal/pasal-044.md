@@ -1,0 +1,2 @@
+# Pasal 44
+(1) Mahkamah Pelayaran berwenang melakukan pemeriksaan lanjutan terhadap tubrukan yang terladi antara Kapal Niaga dengan Kapal Niaga, Kapal Niaga dengan Kapal Negara, atau Kapal Niaga dengan Kapal Perang. (21 Dalam hal tedadi tubrukan antara Kapal Niaga dengan Kapal Negara atau Kapal Niaga dengan Kapal perang sebagaimana dimaksud pada ayat (1), Mahkamah Pelayaran dalam melakukan pemeriksaaatt lanjutan Kecelakaan Kapal berkoordinasi dengan instansi yang bertanggung jawab terhadap Kapal Negara atau Kapal Perang.
