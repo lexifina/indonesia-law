@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang a. bahwa dalam rangka meningkatkan daya guna dan hasil guna serta kesejahteraan Anggota Kepolisian Negara Republik Indonesia, perlu menaikkan gaji pokok Anggota Kepolisian Negara Republik Indonesia;
+b. bahwa besaran gaji pokok Anggota Kepolisian Negara Republik Indonesia sebagaimana tercantum dalam Lampiran Peraturan Pemerintah Nomor 29 Tahun 2OO1 tentang Peraturan Gaji Anggota Kepolisian Negara Republik Indonesia yang telah beberapa kali diubah terakhir dengan Peraturan Pemerintah Nomor 32 Tahun 2015 tentang Perubahan Kesebelas Atas Peraturan Pemerintah Nomor 29 Tahun 2OOl tentang Peraturan Gaji Anggota Kepolisian Negara Republik Indonesia perlu diubah;
+c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Pemerintah tentang Perubahan Kedua Belas Atas Peraturan Pemerintah Nomor 29 Tahun 2OOI tentang Peraturan Gaji Anggota Kepolisian Negara Republik Indonesia;
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 2 Tahun 2OO2 tentang Kepolisian Negara Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 2OO2 Nomor 2, Tambahan Lembaran Negara Republik Indonesia Nomor a168); 3.Peraturan... SK No 000899 A
+3. Peraturan Pemerintah Nomor 29 Tahun 2OOI tentang Peraturan Gaji Anggota Kepolisian Negara Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 2001 Nomor 52, Tambahan Lembaran Negara Republik Indonesia Nomor 40941 sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Pemerintah Nomor 32 Tahun 2015 tentang Perubahan Kesebelas Atas Peraturan Pemerintah Nomor 29 Tahun2OOl tentang Peraturan Gaji Anggota Kepolisian Negara Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 2OLS Nomor l25l1'
+MEMUTUSKAN
+Menetapkan PERATURAN PEMERINTAH TENTANG PERUBAHAN KEDUA BELAS ATAS PERATURAN PEMERINTAH NOMOR 29 TAHUN 2OOI TENTANG PERATURAN GAJI ANGGOTA KEPOLISIAN NEGARA REPUBLIK INDONESIA.
