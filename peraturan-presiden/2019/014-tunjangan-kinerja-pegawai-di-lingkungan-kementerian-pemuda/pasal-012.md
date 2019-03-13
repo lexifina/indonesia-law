@@ -1,0 +1,2 @@
+# Pasal 12
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 110 Tahun 2Ol4 tentang Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pemuda dan Olahraga (Lembaran Negara Republik Indonesia Tahun 2OL4 Nomor 234) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
