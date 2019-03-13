@@ -1,0 +1,7 @@
+# Pembukaan
+Menimbang a bahwa besaran tunjangan Perintis Pergerakan Kebangsaan/Kemerdekaan sebagaimana ditetapkan dalam Peraturan Pemerintah Nomor 14 Tahun f985 tentang Pemberian Tunjangan Perintis Pergerakan Kebangsaan/Kemerdekaan, yang telah beberapa kali diubah terakhir dengan Peraturan Pemerintah Nomor 37 Tahun 20l5 tidak sesuai dengan perkembangan keadaan; b bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Pemerintah tentang Perubahan Keempat Belas Atas Peraturan Pemerintah Nomor 14 Tahun 1985 tentang Pemberian Tlrnjangan Perintis Pergerakan Kebangsaan/ Kemerdekaan;
+Mengingat: 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; 2 Undang-Undang Nomor 5 Prps Tahun L964 tentang Pemberian Penghargaan/Tunjangan Kepada Perintis Pergerakan Kebangsaanf Kemerdekaan (Lembaran Negara Republik Indonesia Tahun 1964 Nomor 79, Tambahan Lembaran Negara Republik Indonesia Nomor 2636]';
+3. Peraturan SK No 000958 A
+3. Peraturan Pemerintah Nomor 14 Tahun 1985 tentang Pemberian T\rnjangan Perintis Pergerakan Kebangsaan/ Kemerdekaan (Lembaran Negara Republik Indonesia Tahun 1985 Nomor 20) sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Pemerintah Nomor 37 Tahun 2015 (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 130);
+MEMUTUSKAN:
+Menetapkan PERATURAN PEMERINTAH TENTANG PERUBAHAN KEEMPAT BELAS ATAS PERATURAN PEMERINTAH NOMOR 14 TAHUN 1985 TENTANG PEMBERIAN TUNJANGAN PERINTIS PERGERAKAN KEBANGSAAN/ KEMERDEKAAN.
