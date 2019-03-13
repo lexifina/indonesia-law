@@ -1,0 +1,2 @@
+# Pasal 25
+(1) Menteri melakukan EPPD berdasarkan LPPD provinsi dengan melibatkan kementerian teknis dan/atau lembaga pemerintahan nonkementerian terkait untuk menilai Kinerja Penyelenggaraan Pemerintahan Daerah provinsi. (21 Gubernur sebagai wakil pemerintah pusat melakukan EPPD berdasarkan LPPD kabupaten/kota dengan melibatkan perangkat daerah dan instansi vertikal terkait untuk menilai Kinerja Penyelenggaraan Pemerintahan Daerah kabupaten / kota.
