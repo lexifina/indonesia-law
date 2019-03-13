@@ -1,0 +1,4 @@
+# Pasal 8
+(l) Menteri Pemuda dan Olahraga menetapkan kelas jabatan pada setiap jabatan di Lingkungan Kementerian Pemuda dan Olahraga sesuai dengan persetujuan dari menteri yang menyelenggarakan urusan pemerintahan di bidang pendayagunaan aparatur negara dan reformasi birokrasi.
+(2) Perubahan kelas jabatan pada setiap jabatan di Lingkungan Kementerian Pemuda dan Olahraga ditetapkan oleh Menteri Pemuda dan Olahraga setelah mendapat persetujuan dari menteri yang menyelenggarakan urusan pemerintahan di bidang pendayagunaan aparatur negara dan reformasi birokrasi.
+(3) Dalam hal perubahan kelas jabatan sebagaimana dimaksud pada ayat (21 mengakibatkan perubahan alokasi anggaran, penetapan perubahan kelas jabatan dilakukan oleh Menteri Pemuda dan Olahraga setelah mendapat persetujuan dari menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan.
