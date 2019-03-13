@@ -1,0 +1,3 @@
+# Pasal 8
+(1) Capaian akuntabilitas kinerja Pemerintah Daerah sebagaimana dimaksud dalam Pasal 5 huruf c merupakan pertanggungjawaban Pemerintah Daerah dalam pelaksanaan program dan kegiatan untuk mencapai visi dan misi Pemerintah Daerah secara terukur dengan sasaran dan target kinerja yang telah ditetapkan melalui sistem pertanggungjawaban yang disusun secara periodik.
+(2) Capaian akuntabilitas kinerja Pemerintah Daerah sebagaimana dimaksud pada ayat (1) dihasilkan dari sistem manajemen kinerja sesuai dengan ketentuan peraturan perundang-undangan mengenai sistem akuntabilitas kinerja instansi pemerintah.
