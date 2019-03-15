@@ -1,0 +1,5 @@
+# Pasal 56
+(1) Pelaksanaan tugas dalam keadaan keterbatasan tertentu sebagaimana dimaksud dalam Pasal 46 ayat (1) huruf e merupakan penugasan pemerintah yang dilaksanakan pada keadaan tidak adanya tenaga medis dan/atau tenaga kesehatan lain di suatu wilayah tempat Bidan bertugas.
+(2) Keadaan tidak adanya tenaga medis dan/atau tenaga kesehatan lain sebagaimana dimaksud pada ayat (1) ditetapkan oleh Pemerintah Daerah. SK No 004103 A (3) Pelaksanaan.
+(3) Pelaksanaan tugas dalam keadaan keterbatasan tertentu sebagaimana dimaksud pada ayat (1) dilaksanakan oleh Bidan yang telah mengikuti pelatihan dengan memperhatikan Kompetensi Bidan. (41 Pelatihan sebagaimana dimaksud pada ayat (3) dilakukan oleh Pemerintah Pusat dan/atau Pemerintah Daerah.
+(5) Dalam rrrenyelenggarakan pelatihan sebagaimana dimaksud pada ayat (4), Pemerintah Pusat dan/atau Pemerintah Daerah dapat melibatkan Organisasi Profesi Bidan dan/atau organisasi profesi terkait yang diselenggarakan oleh lembaga yang telah terakreditasi.
