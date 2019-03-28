@@ -1,0 +1,2 @@
+# Pasal 8
+Pada saat Peraturan Pemerintah ini mulai berlaku, terhadap jenis dan tarif atas jenis Penerimaan Negara Bukan Pajah yang berlaku pada Badan Tenaga Nuklir Nasional yang permohonan layanannya telah diajukan oleh Wajib Bayar dan telah dinyatakan diterima oleh Badan Tenaga Nuklir Nasional sebelum Peraturan Pemerintah ini mulai berlaku, berlaku ketentuan tarif sebagaimana diatur dalam Peraturan Pemerintah Nomor 29 Tahun 20ll tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Tenaga Nuklir Nasional.
