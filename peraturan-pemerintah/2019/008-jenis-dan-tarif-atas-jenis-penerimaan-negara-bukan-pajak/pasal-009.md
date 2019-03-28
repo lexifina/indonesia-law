@@ -1,0 +1,2 @@
+# Pasal 9
+Pada saat Peraturan Pemerintah ini mulai berlaku, peraturan pelaksanaan Peraturan Pemerintah Nomor 29 Tahun 2OLL tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Tenaga Nuklir Nasional (l,embaran Negara Republik Indonesia Tahun 2OLL Nomor 58, Tambahan Lembaran Negara Republik Indonesia Nomor 5218) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini.
