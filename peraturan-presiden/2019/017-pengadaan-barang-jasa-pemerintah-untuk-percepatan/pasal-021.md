@@ -1,0 +1,3 @@
+# Pasal 21
+(1) Penyelenggaraan Pengadaan Barang/Jasa di Provinsi Papua dan. Provinsi Papua Barat dilakukan secara elektronik menggunakan sistem informasi yang terdiri atas Sistem Pengadaan Secara Elektronik dan sistem pendukung sesuai ketentuan peraturan perundang-undangan di bidang pengadaan barang/jasa pemerintah.
+(2) Dalam hal penyelenggaraan Pengadaan Barang/Jasa di Provinsi Papua dan Provinsi Papua Barat secara elektronik sebagaimana dimaksud pada ayat (1) tidak dapat dilaksanakan, UKPBJ berkonsultasi dengan Aparat Pengawas Intern Pemerintah dan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah untuk melaksanakan Pengadaan Barang/Jasa secara manual. BAB..
