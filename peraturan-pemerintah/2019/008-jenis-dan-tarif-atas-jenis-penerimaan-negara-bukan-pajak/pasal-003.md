@@ -1,0 +1,2 @@
+# Pasal 3
+(1) Tarif atas jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf a, huruf b, huruf c, huruf e, huruf f, huruf i, huruf j, huruf k, huruf m, dan Pasal 2 ayat (1) tidak termasuk biaya transportasi, akomodasi, dan/atau asuransi. (21 Biaya transportasi, akomodasi, dan/atau asuransi sebagaimana dimaksud pada ayat (1) dibebankan kepada Wajib Bayar sesuai dengan ketentuan peraturan perundang-undangan.
