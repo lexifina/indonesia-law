@@ -1,0 +1,2 @@
+# Pasal 5
+Pada saat Peraturan Pemerintah ini mulai berlaku, terhadap jenis dan tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Mahkamah Agung dan Badan Peradilan yang berada di bawahnya yang perkaranya telah terdaftar sebelum Peraturan Pemerintah ini mulai berlaku, berlaku ketentuan tarif sebagaimana diatur dalam Peraturan Pemerintah Nomor 53 Tahun 2008 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Mahkamah Agung dan Badan Peradilan yang Berada di Bawahnya.
