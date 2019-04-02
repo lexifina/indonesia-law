@@ -1,0 +1,2 @@
+# Pasal 10
+(1) Pelaksanaan Pemberian Insentif dan/atau Pemberian Kemudahan kepada Masyarakat dan/atau Investor ditetapkan dengan keputusan kepala daerah sesuai dengan kewenangannya. (21 Keputusan kepala daerah sebagaimana dimaksud pada ayat (1) paling sedikit memuat nama, alamat pemohon, bidang usaha atau kegiatan investasi, bentuk insentif dan/atau kemudahan, jangka waktu insentif serta hak dan kewajiban penerima insentif dan/atau kemudahan investasi.
