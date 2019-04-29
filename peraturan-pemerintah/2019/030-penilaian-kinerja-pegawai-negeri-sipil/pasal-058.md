@@ -1,0 +1,6 @@
+# Pasal 58
+(1) Pejabat Administrasi atau Pejabat Fungsional yang mendapatkan penilaian kinerja dengan predikat Kurang atau Sangat Kurang diberikan kesempatan selama 6 (enam) bulan untuk memperbaiki kinerjanya.
+(2) DalamSK No011028 A (21 Dalam hal pejabat administrasi atau pejabat fungsional sebagaimana dimaksud pada ayat (1) tidak menunjukan perbaikan kinerja maka PNS yang bersangkutan harus mengikuti uji kompetensi kembali.
+(3) Berdasarkan uji kompetensi sebagaimana dimaksud pada ayat (2), pejabat administrasi atau pejabat fungsional yang tidak memenuhi standar kompetensi jabatan dapat dipindahkan pada jabatan lain yang sesuai dengan kompetensi yang dimiliki atau ditempatkan pada jabatan yang lebih rendah sesuai dengan ketentuan peraturan perundang-undangan.
+(4) Dalam hal tidak tersedia jabatan lain yang sesuai dengan kompetensi yang dimiliki atau jabatan lebih rendah yang lowong, pejabat administrasi atau pejabat fungsional sebagaimana dimaksud pada ayat (3) ditempatkan sementara pada jabatan tertentu dalam waktu paling lama 1 (satu) tahun.
+(5) Dalam hal setelah 1 (satu) tahun sebagaimana dimaksud pada ayat (4), tidak tersedia lowongan jabatan sesuai dengan kompetensinya, pejabat administrasi atau pejabat fungsional yang bersangkutan diberhentikan dengan hormat.
