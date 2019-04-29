@@ -1,0 +1,4 @@
+# Pasal 39
+(1) Menteri wajib menyediakan akomodasi bagi Jemaah Haji Reguler tanpa memungut biaya tambahan dari Jemaah Haji di luar Bipih yang telah ditetapkan. (21 Akomodasi bagi Jemaah Haji Reguler harus memenuhi standar kelayakan dengan memperhatikan aspek kesehatan, keamanan, kenyamanan, dan kemudahan Jemaah Haji beserta barang bawaannya serta memiliki akses yang mudah ke Masjidil Haram di Makkah dan Masjid Nabawi di Madinah.
+(3) Penyediaan... SK No 004274 A
+(3) Penyediaan akomodasi bagi Jemaah Haji sebagaimana dimaksud pada ayat (21 dapat dilakukan menggunakan mekanisme tahun jamak dengan memperhatikan hasil evaluasi penyediaan akomodasi tahun sebelumnya. (41 Ketentuan lebih lanjut mengenai penyediaan akomodasi sebagaimana dimaksud pada ayat (2) dan ayat (3) diatur dengan Peraturan Menteri.
