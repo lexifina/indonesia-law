@@ -1,0 +1,4 @@
+# Pasal 8
+(1) Kepala Badan Ekonomi Kreatif menetapkan kelas jabatan pada setiap jabatan di Lingkungan Badan Ekonomi Kreatif sesuai dengan persetujuan dari menteri yang menyelenggarakan urusan pemerintahan di bidang pendayagunaan aparatur negara dan reformasi birokrasi. (21 Perubahan kelas jabatan pada setiap jabatan di Lingkungan Badan Ekonomi Kreatif ditetapkan oleh Kepala Badan Ekonomi Kreatif setelah:
+a. mendapat persetujuan dari menteri yang menyelenggarakan urusan pemerintahan di bidang pendayagunaan aparatur negara dan reformasi birokrasi, jika tidak mengakibatkan perubahan alokasi anggaran tunjangan kinerja; atau
+b. mendapat persetujuan dari menteri yang menyelenggarakan urusan pemerintahan di bidang pendayagunaan aparatur negara dan reformasi birokrasi dan menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan, jika mengakibatkan perubahan alokasi anggaran tunjangan kinerja.
