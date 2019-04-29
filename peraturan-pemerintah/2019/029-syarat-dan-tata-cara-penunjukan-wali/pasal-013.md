@@ -1,0 +1,2 @@
+# Pasal 13
+Panitera Pengadilan wajib menyampaikan salinan penetapan/putusan Pengadilan mengenai penunjukan Wali kepada dinas yang menyelenggarakan urusan pemerintahan di bidang administrasi kependudukan dan pencatatan sipil kabupaten/kota setempat, dinas yang menyelenggarakan urusan pemerintahan di bidang sosial kabupaten/kota setempat, dan instansi pemerintah pusat atau unit kerja di lingkungan instansi pemerintah pusat yang menyelenggarakan urusan pemerintahan di bidang harta penin ggalan setempat. Pasarl 14 SK No A04433 A
