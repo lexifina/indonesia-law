@@ -1,0 +1,4 @@
+# Pasal 57
+(1) Pejabat pimpinan tinggi yang tidak memenuhi Target kinerja yang diperjanjikan selama 1 (satu) tahun pada suatu jabatan, yang diberikan penilaian kinerja Cukup, Kurang, atau Sangat Kurang sebagaimana dimaksud dalam Pasal 4l ayat (5) diberikan kesempatan selama 6 (enam) bulan untuk memperbaiki kinerjanya.
+(2) Penilaian kinerja sebagaimana dimaksud pada ayat (1) diberikan pada kondisi normal dan tidak ada kondisi force majeur.
+(3) Dalam hal pejabat pimpinan tinggi sebagaimana dimaksud pada ayat (1) tidak menunjukkan perbaikan kinerja maka pejabat yang bersangkutan harus mengikuti uji kompetensi kembali. (41 Berdasarkan hasil uji kompetensi sebagaimana dimaksud pada ayat (3) pejabat pimpinan tinggi dimaksud dapat dipindahkan pada jabatan lain sesuai dengan kompetensi yang dimiliki atau ditempatkan pada jabatan yang lebih rendah sesuai dengan ketentuan peraturan perundang-undangan.
