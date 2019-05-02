@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan T\rnjangan Jabatan Fungsional Pembimbing Kemasyarakatan dan T\-rnjangan Jabatan Fungsional Asisten Pembimbing Kemasyarakatan, yang selanjutnya disebut dengan T\rnjangan Pembimbing Kemasyarakatan dan T\rnjangan Asisten Pembimbing Kemasyarakatan adalah tunjangan jabatan yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Pembimbing Kemasyarakatan atau Jabatan Fungsional Asisten Pembimbing Kemasyarakatan sesuai dengan ketentuan peraturan perundang-undangan.
