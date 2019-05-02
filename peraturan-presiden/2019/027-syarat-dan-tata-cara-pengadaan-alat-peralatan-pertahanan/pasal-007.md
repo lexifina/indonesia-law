@@ -1,0 +1,3 @@
+# Pasal 7
+(1) Ketua harian KKIP melalui mekanisme pengambilan keputusan KKIP melakukan evaluasi dan sinkronisasi usulan Pengadaan Alpalhankam sebagaimana dimaksud dalam Pasal 6 ayat (1). (21 Evaluasi dan sinkronisasi sebagaimana dimaksud pada ayat (1) berupa evaluasi kemampuan Industri Pertahanan, kebutuhan pengguna, dan kemampuan keuangan negara.
+(3) Hasil evaluasi dan sinkronisasi sebagaimana dimaksud pada ayat (21 disampaikan kepada Menteri, menteri, atau pimpinan lembaga. (41 Dalam hal usulan Pengadaan Alpalhankam disetujui, Menteri, menteri, atau pimpinan lembaga mengajukan program dan penganggaran Pengadaan Alpalhankam dengan Kontrak Jangka Panjang sesuai dengan ketentuan peraturan perundang-undangan.
