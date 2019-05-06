@@ -1,0 +1,10 @@
+# Pasal 3
+(1) T\rnjangan Hari Raya bagi PNS, Prajurit TNI, Anggota POLRI, Pejabat Negara, Penerima Pensiun, dan Penerima Tunjangan sebagaimana dimaksud dalam Pasal 2 ayat (1) yaitu sebesar penghasilan 1 (satu) bulan pada 2 (dua) bulan sebelum bulan Hari Raya.
+(2) Dalam hal penghasilan 1 (satu) bulan pada 2 (dua) bulan sebelum bulan Hari Raya sebagaimana dimaksud pada ayat (1) belum dibayarkan sebesar penghasilan yang seharusnya diterima karena berubahnya penghasilan, kepada yang bersangkutan tetap diberikan selisih kekurangan Tunjangan Hari Raya.
+SK No 000766 A
+(3) Penghasilan sebagaimana dimaksud pada ayat (1) diberikan bagi:
+a. PNS, Prajurit TNI, Anggota POLRI, dan Pejabat Negara paling sedikit meliputi gaji pokok, tunjangan keluarga, dan tunjangan jabatan atau tunjangan umum, dan paling banyak meliputi gaji pokok, tunjangan keluarga, tunjangan jabatan atau tunjangan umum, dan tunjangan kinerja;
+b. Penerima Pensiun meliputi pensiun pokok, tunjangan keluarga, danf atau tunjangan tambahan penghasilan; dan
+c. Penerima Tunjangan sebesar tunjangan sesuai peraturan perundang-undangan. (41 Besaran penghasilan sebagaimana dimaksud pada ayat (1) tidak termasuk jenis tunjangan bahaya, tunjangan resiko, tunjangan pengamanan, tunjangan profesi atau tunjangan khusus guru dan dosen atau tunjangan kehormatan, tambahan penghasilan bagi guru PNS, insentif khusus, tunjangan selisih penghasilan, tunjangan penghidupan luar negeri, dan tunjangan lain yang sejenis dengan tunjangan kompensasi atau tunjangan bahaya serta tunjangan atau insentif yang ditetapkan dengan peraturan perundang-undangan atau peraturan internal kementerian/lembaga dan penghasilan lain di luar sebagaimana dimaksud pada ayat (3).
+(5) Penghasilan sebagaimana dimaksud pada ayat (3) tidak dikenakan potongan iuran dan/atau potongan lain berdasarkan ketentuan peraturan perundang-undangan.
+(6) Penghasilan sebagaimana dimaksud pada ayat (3) dikenakan pajak penghasilan sesuai dengan ketentuan peraturan perundang-undangan dan ditanggung pemerintah.
