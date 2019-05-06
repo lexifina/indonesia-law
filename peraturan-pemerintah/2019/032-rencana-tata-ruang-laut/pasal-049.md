@@ -1,0 +1,2 @@
+# Pasal 49
+(1) Kebijakan dan strategi penataan ruang Laut di Wilayah Yurisdiksi meliputi kebijakan dan strategi pengembangan Struktur Ruang Laut dan Pola Ruang Laut. (21 Dalam (21 Dalam pelaksanaan kebijakan dan strategi penataan ruang Laut di Wilayah Yurisdiksi sebagaimana dimaksud pada ayat (1), Pemerintah Pusat memperhatikan hak dan kewajiban negara lain sesuai dengan ketentuan hukum internasional.
