@@ -1,0 +1,8 @@
+# Pasal 33
+(1) Kawasan suaka pesisir dan suaka Pu1au Kecil sebagaimana dimaksud dalam Pasal 32 ayat (2) huruf a dan huruf b ditetapkan dengan kriteria:
+a. merupakan
+a. merupakan wilayah pesisir atau Pulau Kecil yang menjadi tempat hidup dan berkembang biaknya suatu jenis atau sumber daya alam hayati yang khas, unik, langka, dan dikhawatirkan akan punah, dan/atau merupakan tempat kehidupan bagi jenis biota migrasi tertentu yang keberadaannya memerlukan upaya perlindungan, dan/atau pelestarian; b mempunyai keterwakilan dari satu atau beberapa ekosistem di wilayah pesisir atau Pulau Kecil yang masih asli dan/atau alami;
+c. mempunyai luas wilayah pesisir atau Pulau Kecil yang cukup untuk menjamin kelangsungan habitat jenis Sumber Daya Ikan yang perlu dilakukan upaya konservasi dan dapat dikelola secara efektif; dan d mempunyai kondisi fisik wilayah pesisir atau Pulau Kecil yang rentan terhadap perubahan dan/atau mampu mengurangi dampak bencana. (21 Kawasan taman pesisir dan taman Pulau Kecil sebagaimana dimaksud dalam Pasal 32 ayat (2) huruf c dan huruf d ditetapkan dengan kriteria:
+a. merupakan wilayah pesisir atau Pulau Kecil yang mempunyai daya tarik sumber daya alam hayati, formasi geologi, dan/atau bentang alam yang dapat dikembangkan untuk kepentingan pemanfaatan pengembangan ilmu pengetahuan, penelitian, pendidikan dan peningkatan kesadaran konservasi sumber daya alam hayati, Wisata Bahari, serta rekreasi;
+b. mempunyai luas wilayah pesisir atau Pulau Kecil yang cukup untuk menjamin kelestarian potensi dan daya tarik serta pengelolaan pesisir yang berkelanjutan; dan
+c. kondisi lingkungan di sekitarnya mendukung upaya pengembangan Wisata Bahari dan rekreasi.
