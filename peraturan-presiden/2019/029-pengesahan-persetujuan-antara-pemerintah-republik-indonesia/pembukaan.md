@@ -1,0 +1,10 @@
+# Pembukaan
+Menimbang a. bahwa untuk memperluas akses dalam mendapatkan informasi berkenaan dengan perpajakan, Pemerintah Republik Indonesia perlu melakukan keda sama pertukaran informasi di bidang perpajakan dengan Pemerintah Persemakmuran Bahama;
+b. bahwa di Nassau, Bahama pada tanggal 25 Juni 2015, Pemerintah Republik Indonesia dan Pemerintah Persemakmuran Bahama telah menandatangani Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Persemakmuran Bahama untuk Pertukaran Informasi Berkenaan dengan Keperluan Perpajakan (Agreement between the Government of tlrc Republic of Indonesia and tlrc Gouemment of the Commonutealth of the Bahamas for the Exchnnge of Information relating to Tax Mattersl;
+c. bahwa Persetujuan sebagaimana dimaksud dalam huruf b, perlu disahkan sebagai dasar hukum pertukaran informasi di bidang perpajakan dalam rangka mencegah pengelakan atau penghindaran pajak di kedua negara;
+d. bahwa
+d. bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a, huruf b, dan huruf c, perlu menetapkan Peraturan Presiden tentang Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Persemakmuran Bahama untuk Pertukaran Informasi Berkenaan dengan Keperluan Perpajakan (Agreement betueen the Gouerutment of the Republic of Indonesia and t?rc Gouernment of the Commonwealth of the Bahamas for the Exchange of Information relating to Tax Mattersl;
+Mengingat 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 24 Tahun 2000 tentang Perjanjian Internasional (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 185, Tambahan Lembaran Negara Republik Indonesia Nomor aO2l;
+MEMUTUSKAN
+Menetapkan PERATURAN PRESIDEN TENTANG PENGESAHAN PERSETUJUAN ANTARA PEMERINTAH REPUBLIK INDONESIA DAN PEMERINTAH PERSEMAKMURAN BAHAMA UNTUK PERTUKARAN INFORMASI BERKENAAN DENGAN KEPERLUAN PERPAJAKAN (AGREEMENT BETWEEN THE CIOVE,RNMENT OF THE REPUBLIC OF INDONESIA AND THE GOVERNME,NT OF THE COMMONWEALTH OF THE BAHAMAS FOR THE EXCHANGE OF INFORMATION RELATING TO TAX MATTERI.
