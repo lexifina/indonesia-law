@@ -1,0 +1,2 @@
+# Pasal 23
+(1) Pelaksanaan kewenangan penugasan kepada desa atau yang disebut dengan nama lain untuk menyelenggarakan sebagian urusan Administrasi Kependudukan sebagaimana dimaksud dalam Pasal 18 ayat (21 huruf f sesuai dengan ketentuan peraturan perundang-undangan. (21 Ketentuan lebih lanjut mengenai penugasan kepada desa atau yang disebut dengan nama lain untuk menyelenggarakan sebagian urusan Administrasi Kependudukan diatur dengan Peraturan Bupati/Wali Kota.

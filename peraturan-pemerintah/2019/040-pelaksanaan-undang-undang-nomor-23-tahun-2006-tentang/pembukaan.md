@@ -1,0 +1,7 @@
+# Pembukaan
+Menimbang: bahwa untuk melaksanakan ketentuan pasal 1O, Pasal 13 ayat (4), Pasal 24 ayat (3), pasal 82 ayat (3), Pasal 84 ayat (2), Pasal 85 ayat (2i1, dan pasal l0S Undang-Undang Nomor 23 Tahun 2006 tentang Administrasi Kependudukan sebagaimana telah diubah dengan Undang-Undang Nomor 24 Tahun 2olg tentang Perubahan atas Undang-Undang Nomor 23 Tahun 2006 tentang Administrasi Kependudukan, perlu menetapkan Peraturan Pemerintah tentang Pelaksanaan Undang-Undang Nomor 23 Tahun 2006 tentang Administrasi Kependudukan sebagaimana telah diubah dengan Undang-Undang Nomor 24 Tahun 2013 tentang perubahan atas Undang-Undang Nomor 23 Tahun 2006 tentang Administrasi Kependudukan;
+Mengingat
+Mengingat: 1. Pasal 5 ayat (21 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 23 Tahun 2006 tentang Administrasi Kependudukan (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 124, Tambahan Lembaran Negara Republik Indonesia Nomor 4674) sebagaimana telah diubah dengan Undang-Undang Nomor 24 Tahun 2Ol3 tentang Perubahan atas Undang-Undang Nomor 23 Tahun 2006 tentang Administrasi Kependudukan (Lembaran Negara Republik Indonesia Tahun 2Ol3 Nomor 232, Tambahan Lembaran Negara Republik Indonesia Nomor 5a7fl;
+MEMUTUSKAN
+Menetapkan: PERATURAN PEMERINTAH TENTANG PELAKSANAAN UNDANG-UNDANG NOMOR 23 TAHUN 2006 TENTANG ADMINISTRASI KEPENDUDUKAN SEBAGAIMANA TELAH DIUBAH DENGAN UNDANG-UNDANG NOMOR 24 TAHUN 2OI3 TENTANG PERUBAHAN ATAS UNDANG-UNDANG NOMOR 23 TAHUN 2006 TENTANG ADMINISTRASI KEPENDUDUKAN.
