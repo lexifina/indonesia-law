@@ -1,0 +1,2 @@
+# Pasal 43
+(1) Perangkat teknologi informasi dan komunikasi sebagaimana dimaksud dalam Pasal 4l ayat (3) huruf b disediakan untuk mengakomodasi penyelenggaraan pelayanan urusan Administrasi Kependudukan yang dilakukan secara manual atau daring. (21 Penyelenggaraan pelayanan urusan Administrasi Kependudukan secara manual hanya dapat dilakukan oleh Dinas Kependudukan dan Pencatatan Sipil Kabupaten/Kota bagi wilayah tertentu yang memiliki keterbatasan fasilitas komunikasi data.
