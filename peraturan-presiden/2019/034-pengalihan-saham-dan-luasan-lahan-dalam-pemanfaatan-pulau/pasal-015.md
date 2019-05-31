@@ -1,0 +1,2 @@
+# Pasal 15
+Ketentuan pelaksanaan kegiatan penanaman modal di pulau-pulau kecil dan Perairan di Sekitarnya yang diatur dalam Peraturan Presiden 1111 tidak berlaku bagi penanaman modal yang telah disetujui sebelum Peraturan Presiden ini diundangkan, sebagaimana yang tercantum dalam 12111 penanaman modal dan/ atau 12111 usaha perusahaan kecuali ketentuan tersebut lebih menguntungkan bagi penanam modal dimaksud.
