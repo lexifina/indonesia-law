@@ -1,0 +1,11 @@
+# Penutup
+Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Presiden ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.
+Ditetapkan di Jakarta pada tanggal l2 Juni 2Ol9
+PRESIDEN REPUBLIK INDONESIA,
+ttd
+JOKO WIDODO
+Diundangkan di Jakarta pada tanggal 17 Juni 2Ol9
+MENTERI HUKUM DAN HAK ASASI MANUSIA
+REPUBLIK INDONESIA,
+ttd
+YASONNA H. LAOLY
