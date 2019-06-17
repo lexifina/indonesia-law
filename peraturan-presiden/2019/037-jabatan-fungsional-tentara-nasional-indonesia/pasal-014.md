@@ -1,0 +1,2 @@
+# Pasal 14
+(1) Jenjang pemula sebagaimana dimaksud dalam Pasal 6 ayat (3) huruf d merupakan jenjang jabatan fungsional keterampilan yang tugas dan fungsi utamanya sebagai pelaksana dasar, dan mensyaratkan pengetahuan dan pengalaman teknis operasional penunjang yang didasari suatu cabang ilmu pengetahuan tertentu. (21 Prajurit Tentara Nasional Indonesia yang menduduki jabatan pemula sebagaimana dimaksud pada ayat (1) berpangkat paling rendah Sersan Dua dan berpangkat paling tinggi Sersan Satu.
