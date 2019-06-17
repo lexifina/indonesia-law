@@ -1,0 +1,2 @@
+# Pasal 10
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 94 Tahun 2Ol7 tentang Tunjangan Kinerja Pegawai di Lingkungan Badan Informasi Geospasial (Lembaran Negara Republik Indonesia Tahun 2Ol7 Nomor 218) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
