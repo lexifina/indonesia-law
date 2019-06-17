@@ -1,0 +1,2 @@
+# Pasal 8
+(1) Ahli madya sebagaimana dimaksud dalam Pasal 6 ayat (21 huruf b merupakan jenjang jabatan fungsional keahlian yang tugas dan fungsi utamanya bersifat strategis sektoral, yang mensyaratkan kualifikasi profesional tingkat tinggi. (21 Prajurit Tentara Nasional Indonesia yang menduduki jabatan ahli madya sebagaimana dimaksud pada ayat (1) berpangkat paling rendah Letnan Kolonel dan berpangkat paling tinggi Kolonel.
