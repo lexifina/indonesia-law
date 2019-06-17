@@ -1,0 +1,2 @@
+# Pasal 11
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 13 Tahun 2OI7 tentang Tunjangan Kinerja Pegawai di Lingkungan Sekretariat Jenderal Lernbaga Perlindungan Saksi dan Korban (Lembaran Negara Republik Indonesia Tahun 2Ol7 Nomor 25) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
