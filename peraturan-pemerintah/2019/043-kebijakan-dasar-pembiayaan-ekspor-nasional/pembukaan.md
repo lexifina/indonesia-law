@@ -1,0 +1,5 @@
+# Pembukaan
+Menimbang a. bahwa untuk mendukung perekonomian nasional melalui sektor perdagangan luar negeri yang berorientasi pada pengembangan Ekspor nasional, diperlukan kebijakan yang mendukung program Pemerintah dalam meningkatkan Ekspor nasional; b bahwa dalam upaya meningkatkan Ekspor nasional sebagaimana dimaksud dalam huruf a perlu disusun Kebijakan Dasar Pembiayaan Ekspor Nasional; c bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, serta untuk melaksanakan ketentuan Pasal 4 Undang-Undang Nomor 2 Tahun 2OO9 tentang Lembaga Pembiayaan Ekspor Indonesia, perlu menetapkan Peraturan Pemerintah tentang Kebijakan Dasar Pembiayaan Ekspor Nasional;
+Mengingat: 1 Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; 2 Undang-Undang Nomor 2 Tahun 2OO9 tentang Lembaga Pembiayaan Ekspor lndonesia (Lembaran Negara Republik lndonesia Tahun 2OO9 Nomor 2, Tambahan Lembaran Negara Republik Indonesia Nomor a9571;
+MEMUTUSKAN
+Menetapkan PERATURAN PI'MERINTAH TENTANG KEBIJAKAN DASAR PEMBIAYAAN EKSPOR NASIONAI.. BAB... SK No 002632 A -'2 -
