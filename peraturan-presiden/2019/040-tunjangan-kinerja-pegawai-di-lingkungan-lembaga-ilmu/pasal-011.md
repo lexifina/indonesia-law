@@ -1,0 +1,2 @@
+# Pasal 11
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 123 Tahun 2015 tentang Tunjangan Kinerja Pegawai di Lingkungan Lembaga Ilmu Pengetahuan Indonesia (Lembaran Negara Republik Indonesia Tahun 2Ol5 Nomor 2431 dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
