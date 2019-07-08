@@ -1,0 +1,2 @@
+# Pasal 7
+Dalam hal terdapat lokasi pembangunan, rehabilitasi, atau renovasi pasar ralqyat, prasarana perguruan tinggi negeri, perguruan tinggi keagamaan Islam negeri, sekolah ya.rg diselenggarakan oleh pemerintah daerah, dan madrasah.rlg.rI selain tercantum dalam Lampiran peraturan presiden Ini, penetapan lokasi ditetapkan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang petei.laai umum sesuai arahan presiden.
