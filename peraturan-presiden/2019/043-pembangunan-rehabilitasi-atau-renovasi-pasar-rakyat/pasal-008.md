@@ -1,0 +1,2 @@
+# Pasal 8
+(1) Menteri yang menyelenggarakan urusan pemerintahan di bidang pekerjaan umum menyerahkan bangunan pasar ralgrat, bangunan prasarana pendidikan dasar dan menengah, bangunan pergurLlan tinggi, dan/atau bangunan perguruan tinggi keagamaan Isram yang telah selesai dibangun, direhabilitasi, atau direnovasi fepada kementerian atau pemerintah daerah terkait. (21 Penyerahan bangunan sebagaimana dimaksud pada ayat (1), dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan di bidang pengelolaan barang milik negara/daerah. Pasal9... SK No 003745 A
