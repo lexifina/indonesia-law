@@ -1,0 +1,6 @@
+# Pembukaan
+Menimbang bahwa untuk melaksanakan ketentuan Pasal 413 ayat (1) Undang-Undang Nomor 17 Tahun 2Ol4 tentang Majelis Permusyawaratan Ralryat, Dewan Perwakilan Ralryat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Ralryat Daerah, perlu menetapkan Peraturan Presiden tentang Sekretariat Jenderal Majelis Permusyawaratan Ralryat Republik Indonesia;
+Mengingat 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 17 Tahun 2Ol4 tentang Majelis Permusyawaratan Ralryat, Dewan Perwakilan Ralqyat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Ralryat Daerah (Lembaran Negara Republik Indonesia Tahun 2Ol4 Nomor 182, Tambahan Lembaran Negara Republik Indonesia Nomor 5568) sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 2 Tahun 2OI8 tentang Perubahan Kedua Atas Undang-Undang Nomor 17 Tahun 2Ol4 tentang Majelis Permusyawaratan Ralryat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Ralryat Daerah (Lembaran Negara Republik Indonesia Tahun 2Ol8 Nomor 29, Tambahan Lembaran Negara Republik Indonesia Nomor 6187l.;
+MEMUTUSKAN... SK No 011284 A MEMUTUSI(AN:
+Menetapkan PERATURAN PRESIDEN TENTANG SEKRETARIAT JENDERAL MAJELIS PERMUSYAWARATAN RAKYAT REPUBLIK INDONESIA.. BABI KEDUDUKAN, TUGAS, DAN FUNGSI

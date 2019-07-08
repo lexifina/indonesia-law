@@ -1,0 +1,5 @@
+# Pasal 20
+(1) Staf Khusus Pimpinan Majelis Permusyawaratan Ralryat Republik Indonesia mempunyai tugas memberikan saran dan pertimbangan kepada Pimpinan Majelis Permusyawaratan Ralryat Republik Indonesia dan melaksanakan tugas tertentu sesuai penugasan Pimpinan Majelis Permusyawaratan Rakyat Republik Indonesia di luar tugas yang sudah dicakup dalam susunan organisasi Sekretariat Jenderal.
+(2) Staf Khusus Pimpinan Majelis Permusyawaratan Ralryat Republik Indonesia sebagaimana dimaksud pada ayat (1) dapat diangkat paling banyak 3 (tiga) orang Staf Khusus untuk Ketua Majelis Permusyawaratan Ralryat Republik Indonesia dan paling banyak 2 (dua) orang Staf Khusus untuk masing-masing Wakil Ketua Majelis Permusyawaratan Ralryat Republik Indonesia.
+(3) Staf... SK No 01129? A
+(3) Staf Khusus Pimpinan Majelis Permusyawaratan Ralryat Republik Indonesia sebagaimana dimaksud pada ayat (21 bertanggung jawab kepada Ketua dan Wakil Ketua Majelis Permusyawaratan Ralryat Republik Indonesia sesuai dengan penugasannya.
