@@ -1,0 +1,14 @@
+# Pembukaan
+Menimbang a. bahwa dalam rangka percepatan penyediaan air minum bagi penduduk dan untuk mendorong pencapaian akses aman lOOo/o (seratus persen) air minum, perlu diberikan akses pembiayaan bagi Perusahaan Daerah Air Minum (PDAM) untuk memperoleh kredit investasi dari perbankan nasional;
+b. bahwa untuk mendorong perbankan nasional dalam memberikan kredit investasi kepada PDAM, masih diperlukan pemberian jaminan dan subsidi bunga oleh Pemerintah h.rsat atas kewajiban pembayaran kredit investasi PDAM kepada bank;
+c. bahwa Pemerintah hrsat dalam rangka pemberian jaminan dan subsidi bunga diperlukan adanya komitmen dari PDAM untuk memenuhi target indikator kinerja utama dan adanya upaya Pemerintah Daerah untuk melakukan perbaikan manajemen PDAM;
+d. bahwa Peraturan Presiden Nomor 29 tahun 2OO9 tentang Pemberian Jaminan dan Subsidi Bunga oleh Pemerintah Pusat dalam Rangka Percepatan Penyediaan Air Minum tidak mengatur tentang ketentuan sebagaimana dimaksud dalam pertimbangan huruf c, sehingga perlu diganti;
+e. bahwa SK No 002888 A e bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, huruf c, dan huruf d, perlu menetapkan Peraturan Presiden tentang Pemberian Jaminan dan Subsidi Bunga oleh Pemerintah Pusat dalam rangka Percepatan Penyediaan Air Minum;
+Mengingat 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 17 Tahun 2003 tentang Keuangan Negara (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 47, Tambahan Lembaran Negara Republik Indonesia Nomor a2861;
+3. Undang-Undang Nomor 1 Tahun 2OO4 tentang Perbendaharaan Negara (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor 5, Tambahan Lembaran Negara Republik Indonesia Nomor a355);
+4. Undang-Undang Nomor 33 Tahun 2OO4 tentang Perimbangan Keuangan Antara Pemerintah Pusat dan Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor 126, Tambahan Lembaran Negara Republik Indonesia Nomor aa3$;
+5. Undang-Undang Nomor 23 Tahun 2Ol4 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2Ol4 Nomor 244, Tambahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah diubah beberapa kali terakhir dengan Undang-Undang Nomor 9 Tahun 2015 tentang Perubahan kedua atas Undang-Undang Nomor 23 Tahun 2Ol4 Tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 58, Tambahan Lembaran Negara Republik Indonesia Nomor 5679);
+6. Peraturan Pemerintah Nomor 122 Tahun 2015 tentang Sistem Penyediaan Air Minum (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 345, Tambahan Lembaran Negara Republik Indonesia Nomor 5802). MEMUTUSI(AN... SK No 002889 A
+MEMUTUSKAN:
+Menetapkan PERATURAN PRESIDEN TENTANG PEMBERIAN JAMINAN DAN SUBSIDI BUNGA OLEH PEMERINTAH PUSAT DALAM RANGKA PERCEPATAN PEI\TYEDIAAN AIR MTNUM.

@@ -1,0 +1,10 @@
+# Pasal 6
+(1) Setiap pemberian jaminan Pemerintah Pusat didahului dengan perjanjian induk (umbrella agreement) yang ditandatangani oleh menteri yang menyelenggarakan urusan pemerintah di bidang keuangan, gubernur atau bupati/wali kota, dan direksi PDAM. (2)Perjanjian... SK No 002892 A
+(1) (2) Perjanjian Induk sebagaimana dimaksud pada ayat paling sedikit memuat:
+a. komitmen Pemerintah Pusat melaksanakan pembayaran sebanyak 7oo/o (tujuh puluh persen) dari seluruh kewajiban pembayaran kembali pokok kredit investasi PDAM yang gagal bayar;
+b. setiap pelaksanaan pembayaran jaminan Pemerintah persen) Pusat sebanyak 7Oo/o (tujuh puluh sebagaimana dimaksud pada huruf a, menjadi pinjaman PDAM;
+c. kesediaan PDAM untuk memenuhi target Indikator Kineda Utama (lKU) PDAM dalam menggunakan pinjaman perbankan yang mendapat penjaminan dan subsidi bunga dari Pemerintah Pusat;
+d. kesediaan gubernur atau bupati/wali kota melakukan perbaikan manajemen PDAM sesuai rekomendasi Pemerintah Pusat, baik finansial maupun non finansial dalam hal PDAM tidak memenuhi target indikator kinerja utama yang ditetapkan sebagaimana dimaksud pada hurr-f c;
+e. kesediaan gubernur atau bupati/wali kota memberikan dukungan kepada PDAM untuk memastikan penyelesaian utang kepada Pemerintah Pusat dalam bentuk penyertaan inodal Pemerintah Daerah dan/atau bentuk dukungan lainnya sesuai dengan peraturan perundang-undangan, termasuk mengambil alih kewajiban PDAM kepada Pemerintah Pusat; dan
+f. kesediaan gubernur atau bupati/wali kota untuk dilakukan pemotongan DAU dan/atau DBH dalam rangka penyelesaian kewajiban PDAM kepada Pemerintah Pusat yang dialihkan menjadi kewajiban Pemerintah Daerah.
+(3) Gubernur atau bupati/wali kota dalam menandatangani perjanjian induk (umbrella agreement) sebagaimana dimaksud pada ayat (1) wajib mendapatkan persetujuan Dewan Perwakilan Rakyat Daerah mengenai dukungan Pemerintah Daerah dalam program pinjaman bersubsidi dan penjaminan serta pemotongan DAU dan/atau DBH. Pasal7... SK No 002893 A
