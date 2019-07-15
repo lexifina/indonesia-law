@@ -1,0 +1,2 @@
+# Pasal II
+1 Pada saat Peraturan Pemerintah ini mulai berlaku, terhadap pemberitahuan pabean yang telah mendapatkan nomor dan tanggal pendaftaran sebelum berlakunya Peraturan Pemerintah ini yang akan dikenakan denda, pengenaan sanksi administrasi berupa denda dilaksanakan sesuai ketentuan Pasal 6 ayat (1) Peraturan Pemerintah Nomor 28 Tahun 2008 tentang Pengenaan Sanksi Administrasi Berupa Denda di Bidang Kepabeanan. 2 Peraturan Pemerintah ini mulai berlaku setelah 60 (enam puluh) hari terhitung sejak tanggal diundangkan. Agar
