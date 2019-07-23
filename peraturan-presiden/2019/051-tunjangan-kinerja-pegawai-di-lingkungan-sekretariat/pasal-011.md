@@ -1,0 +1,2 @@
+# Pasal 11
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 114 Tahun 2Ol4 tentang Tunjangan Kinerja Pegawai di Lingkungan Sekretariat Jenderal Komisi Nasional Hak Asasi Manusia (Lembaran Negara Republik Indonesia Tahun 2Ol4 Nomor 238ll dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
