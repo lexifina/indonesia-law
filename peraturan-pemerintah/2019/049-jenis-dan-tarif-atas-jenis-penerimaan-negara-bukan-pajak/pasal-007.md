@@ -1,0 +1,2 @@
+# Pasal 7
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan perundang-undangan yang merupakan pelaksanaan dari Peraturan Pemerintah Nomor 64 Tahun2OL4 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Informasi Geospasial (Lembaran Negara Republik Indonesia Tahun 2Ol4 Nomor 176, Tambahan Lembaran Negara Republik Indonesia Nomor 5566), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini.
