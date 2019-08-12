@@ -1,0 +1,2 @@
+# Pasal 4
+(1) Percepatan pengembangan industri KBL Berbasis Baterai dalam negeri sebagaimana dimaksud dalam Pasal 3 huruf a dibahas dalam forum Tim Koordinasi percepatan program KBL Berbasis Baterai yang mengacu pada peta jalan pengembangan industri kendaraan bermotor nasional. (21 Peta jalan pengembangan industri kendaraan bermotor nasional sebagaimana dimaksud pada ayat (1) ditetapkan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang perindustrian.

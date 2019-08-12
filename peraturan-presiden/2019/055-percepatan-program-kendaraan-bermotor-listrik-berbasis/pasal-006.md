@@ -1,0 +1,4 @@
+# Pasal 6
+(1) Perusahaan industri KBL Berbasis Baterai dan/atau perusahaan industri komponen KBL Berbasis Baterai dalam melakukan kegiatan industri KBL Berbasis Baterai dan/atau industri komponen KBL Berbasis Baterai sebagaimana dimaksud dalam Pasal 5 wajib membangun fasilitas manufaktur KBL Berbasis Baterai di dalam negeri. (2lKegiatan... SK No 008556 A
+(2) Kegiatan industri KBL Berbasis Baterai dan/atau industri komponen KBL Berbasis Baterai sebagaimana dimaksud pada ayat (1) dapat dilakukan sendiri atau melalui kerja sama produksi dengan perusahaan industri lain.
+(3) Dalam rangka percepatan pengembangan industri KBL Berbasis Baterai dalam negeri sebagaimana dimaksud pada ayat (2), perusahaan industri komponen kendaraan bermotor dan/atau perusahaan industri komponen KBL Berbasis Baterai dalam negeri wajib mendukung dan melakukan kerja sama dengan industri KBL Berbasis Baterai dalam negeri.
