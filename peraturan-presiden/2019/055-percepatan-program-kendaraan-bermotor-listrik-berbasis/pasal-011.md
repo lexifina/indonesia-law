@@ -1,0 +1,5 @@
+# Pasal 11
+(1) Dalam hal industri komponen KBL Berbasis Baterai sebagaimana dimaksud dalam Pasal 1O belum mampu memproduksi komponen utama dan/atau komponen pendukung KBL Berbasis Baterai, industri KBL Berbasis Baterai dapat melakukan pengadaan komponen yang berasal dari impor jenis:
+a. keadaan terurai tidak lengkap (Incompletelg Knock Dounl IKD); dan/atau
+b. keadaan terurai lengkap (Completely Knock DownlCKD) (21 Dalam hal industri komponen KBL Berbasis Baterai sebagaimana dimaksud dalam Pasal 10 belum mampu memproduksi komponen utama dan/atau komponen pendukung KBL Berbasis Baterai, industri komponen KBL Berbasis Baterai dapat melakukan pengadaan komponen yang berasal dari impor jenis keadaan terurai tidak lengkap (Incompletely Knock Downl IKD).
+(3) Ketentuan mengenai keadaan terurai tidak lengkap (Incompletely Knock Dounl IKDI dan keadaan terurai lengkap (Completely Knock Dounf CKDI sebagaimana dimaksud pada ayat (1) ditetapkan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang perinclustrian.
