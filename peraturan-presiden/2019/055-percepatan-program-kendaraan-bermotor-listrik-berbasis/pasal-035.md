@@ -1,0 +1,2 @@
+# Pasal 35
+Pada saat Peraturan Presiden ini berlaku, semua jenis dan tipe KBL Berbasis Baterai yang diimpor dan belum didaftarkan dan belum dilakukan pengujian tipe sebelum berlakunya Peraturan Presiden ini, importir KBL Berbasis Baterai yang melakukan importasi kendaraan bermotor wajib mendaftarkan tipe dan melakukan pengujian tipe serta melakukan registrasi dan identifikasi sesuai dengan ketentuan Peraturan Presiden ini paling lama 12 (dua belas) bulan sejak berlakunya Peraturan Presiden ini.

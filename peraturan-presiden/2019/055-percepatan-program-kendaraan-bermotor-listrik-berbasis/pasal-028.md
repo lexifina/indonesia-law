@@ -1,0 +1,2 @@
+# Pasal 28
+(1) Setiap KBL Berbasis Baterar yang diimpor, dibuat, dan/atau dirakit di dalam negeri yang akan dioperasikan di jalan wajib didaftarkan tipenya dan memenuhi ketentuan NIK. (21 Untuk melakukan Uji Tipe KBL Berbasis Baterai, terlebih dahulu harus mendapatkan tanda pendaftaran tipe untuk kendaraan yang diimpor dan pendaftaran NIK untuk kendaraan yang dibuat dan/atau dirakit di dalam negeri.
