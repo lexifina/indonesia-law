@@ -1,0 +1,3 @@
+# Pasal 11
+(1) Produsen atau Importir wajib mulai menghentikan kegiatan perdagangan dan menarik Barang dari distribusi sebagaimana dimaksud dalam pasal 9 ayat (1) dalam jangka waktu 3 (tiga) hari kerja setelah mlnerima surat perintah penghentian kegiatan perdagangan Barang dan penarikan Barang dari distribusi.
+(2) D.alam jangka waktu paling lama 30 (tiga puluh) hari sejak diterimanya surat perintah p.rrg=h.rrtia.r' kegiaian perdagangan Barang dan penarikan Barang- dari distribusi sebagaimana dimaksud pada ayat (1), pr-odusen atau Importir harus telah selesai melakukan penarikan Barang sebagaimana dimaksud dalam pasal 9 ayat(1) dari distribusi.

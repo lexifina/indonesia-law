@@ -1,0 +1,2 @@
+# Pasal 3
+(1) Jenis Barang dan/atau parameter pengujian sebagaimana dimaksud dalam pasal 2 dapat aiuua[ atas usulan Menteri, berdasarkan hasil kooidinasi dengan menteri/kepala lembaga pemerintah nonkementer'lan terkait. (21 Usulan Menteri sebagaimana dimaksud pada ayat (l) dapat dilakukan sepanjang tidak termasuk.rr"k"rr".r, minuman, obat, kosmetik, perbekalan kesehatan rumah tangga, alat kesehatan, Barang kena cukai dan Barang yang pendaftarannya telah diatur berdasarkan ketentuai peraturan perundang-undangan lain.
