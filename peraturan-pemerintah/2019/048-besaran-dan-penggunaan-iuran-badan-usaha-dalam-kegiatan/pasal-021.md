@@ -1,0 +1,2 @@
+# Pasal 21
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Pemerintah Nomor 1 Tahun 2006 tentang Besaran dan Penggunaan Iuran Badan Usaha Dalam Kegiatan Usaha Penyediaan dan Pendistribusian Bahan Bakar Minyak dan Pengangkutan Gas Bumi melalui Pipa (Lembaran Negara Republik Indonesia Tahun 2006 Nomor 2, Tambahan Lembaran Negara Republik Indonesia Nomor 45961, dinyatakan masih berlaku sepanjang tidak bertentangan dengan Peraturan Pemerintah ini.
