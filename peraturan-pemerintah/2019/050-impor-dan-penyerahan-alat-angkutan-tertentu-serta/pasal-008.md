@@ -1,0 +1,2 @@
+# Pasal 8
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan pelaksanaan Peraturan Pemerintah Nomor 69 Tahun 2015 tentang tentang Impor dan Penyerahan Alat Angkutan Tertentu dan Penyerahan Jasa Kena Pajak Terkait Alat Angkutan Tertentu yang Tidak Dipungut Pajak Pertambahan Nilai (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 2ll, Tambahan Lembaran Negara Republik Indonesia Nomor 5739), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini.
