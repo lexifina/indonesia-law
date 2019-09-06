@@ -1,0 +1,2 @@
+# Pasal 20
+Pada saat Peraturan Pemerintah ini mulai berlaku, terhadap kewajiban Badan Usaha yang belum diselesaikan sebelum Peraturan Pemerintah ini mulai berlaku, penyelesaiannya diberlakukan ketentuan Peraturan Pemerintah Nomor 1 Tahun 2006 tentang Besaran dan Penggunaan Iuran Badan Usaha dalam Kegiatan Usaha Penyediaan dan Pendistribusian Bahan Bakar Minyak dan Pengangkutan Gas Bumi melalui Pipa. BAB X... SK No 002973 A
