@@ -1,0 +1,2 @@
+# Pasal 59
+Pada saat Peraturan Pemerintah ini mulai berlaku, Peraturan Pemerintah Nomor 1 Tahun 2008 tentang Investasi Pemerintah (Lembaran Negara Republik Indonesia Tahun 2OO8 Nomor 14, Tambahan Lembaran Negara Republik Indonesia Nomor 4812) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 49 Tahun 2oll tentang Perubahan Atas Peraturan Pemerintah Nomor 1 Tahun 2OO8 tentang Investasi Pemerintah (Lembaran Negara Republik Indonesia Tahun 2Oll Nomor 124, Tambahan Lembaran Negara Republik Indonesia Nomor 5261), dicabut dan dinyatakan tidak berlaku.
