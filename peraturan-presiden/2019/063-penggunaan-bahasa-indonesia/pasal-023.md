@@ -1,0 +1,3 @@
+# Pasal 23
+(1) Bahasa Indonesia wajib digunakan sebagai bahasa pengantar dalam pendidikan nasional. (21 Bahasa Indonesia sebagai bahasa pengantar dalam pendidikan nasional sebagaimana dimaksud pada jenjang ayat (1) digunakan dalam seluruh pendidikan.
+(3) Selain Bahasa Indonesia sebagaimana dimaksud pada ayat (1), Bahasa Daerah dapat digunakan sebagai bahasa pengantar di sekolah dasar, madrasah ibtidaiyah, atau bentuk lain yang sederajat pada tahun pertama dan kedua untuk mendukung pembelajaran. (41 Selain Bahasa Indonesia sebagaimana dimaksud pada ayat (1), Bahasa Asing dapat digunakan sebagai bahasa pengantar untuk mendukung kemampuan berbahasa asing peserta didik.
