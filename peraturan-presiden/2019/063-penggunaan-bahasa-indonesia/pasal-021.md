@@ -1,0 +1,2 @@
+# Pasal 21
+(1) Dalam hal diperlukan, Presiden dan/atau Wakil Presiden dapat menyampaikan pidato resmi dalam bahasa tertentu selain Bahasa Indonesia pada forum internasional. (21 Bahasa SK No OO7323 A -t2-(21 Bahasa tertentu sebagaimana dimaksud pada ayat (1) meliputi bahasa resmi Perserikatan Bangsa-Bangsa yang terdiri atas bahasa Inggris, Prancis, Cina, Rusia, Spanyol, dan Arab, serta bahasa lain sesuai dengan hukum dan kebiasaan internasional.
