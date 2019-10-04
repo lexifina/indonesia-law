@@ -1,0 +1,2 @@
+# Pasal 10
+Perencanaan terhadap Penghormatan, Pelindungan, dan Pemenuhan hak Penyandang Disabilitas jangka pendek sebagaimana dimaksud dalam Pasal 4 ayat (4) disusun dalam program dan kegiatan kementerian/lembaga dan perangkat daerah provinsi dan kabupaten/kota terkait Penghormatan, Pelindungan, dan Pemenuhan hak Penyandang Disabilitas dalam dokumen perencanaan dan penganggaran pembangunan tingkat pusat dan tingkat daerah. Pasal 11... SK No 006167 A
