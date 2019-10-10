@@ -1,0 +1,2 @@
+# Pasal 33
+Untuk keperluan proses peradilan pidana, Penyelenggara Sistem Elektronik wajib memberikan Informasi Elektronik dan/atau Data Elektronik yang terdapat di dalam Sistem Elektronik atau Informasi Elektronik dan/ atau Data Elektronik yang dihasilkan oleh Sistem Elektronik atas permintaan yang sah dari penyrdik untuk tindak pidana tertentu sesuai dengan kewenangan yang diatur dalam undang-undang. Bagian... SK No011703 A
