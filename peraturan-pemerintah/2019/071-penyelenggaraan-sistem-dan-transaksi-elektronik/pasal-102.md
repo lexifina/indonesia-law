@@ -1,0 +1,2 @@
+# Pasal 102
+(1) Pada saat Peraturan Pemerintah ini mulai berlaku, Penyelenggara Sistem Elektronik yang telah beroperasi sebelum diundangkannya Peraturan Pemerintah ini, wajib menyesuaikan diri dengan ketentuan Pasal 6 ayat (1) dalam jangka waktu 1 (satu) tahun. (21 Pada saat Peraturan Pemerintah ini mulai berlaku, Penyelenggara Sistem Elektronik Lingkup Publik yang telah beroperasi sebelum diundangkannya Peraturan Pemerintah ini, wajib menyesuaikan diri dengan ketentuan Pasal 20 ayat (21 dalam jangka waktu 2 (dua) tahun.
