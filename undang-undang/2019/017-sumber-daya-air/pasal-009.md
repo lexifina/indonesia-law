@@ -1,0 +1,3 @@
+# Pasal 9
+(1) Atas dasar penguasaan negara terhadap Sumber Daya Air sebagaimana dimaksud dalam Pasal 5 Pemerintah Pusat dan/atau Pemerintah Daerah diberi tugas dan wewenang untuk mengatur dan mengelola Sumber Daya Air. (21 Penguasaan Sumber Daya Air sebagaimana dimaksud pada ayat (l) diselenggaralan oleh Pemerintah Pusat dan/atau Pemerintah Daerah dengan tetap mengakui Hak Ulayat Masyarakat Adat setempat dan hak yang serupa dengan itu, sepanjang tidak bertentangan dengan kepentingan nasional dan ketentuan peraturan perundang-undangan. (s) Hak... SK No 011508 A
+(3) Hak Ulayat dari Masyarakat Adat atas Sumber Daya Air sebagaimana dimaksud pada ayat (2) tetap diakui sepanjang kenyataannya masih ada dan telah diatur dengan Peraturan Daerah.

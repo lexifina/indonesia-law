@@ -1,0 +1,3 @@
+# Pasal 28
+(1) Pendayagunaan Sumber Daya Air ditujukan untuk memanfaatkan Sumber Daya Air secara berkelanjutan dengan prioritas utama untuk pemenuhan Air bagi kebutuhan pokok sehari-hari masyaralat. Daya Air l2l Dalam hal masih terdapat ketersediaan Sumber yang mencukupi untuk kebutuhan sebagaimana dimaksud pada ayat (1), prioritas pemenuhan kebutuhan Air selanjutnya dilakukan untuk pemenuhan Air bagi kebutuhan irigasi untuk pertanian rakyat.
+(3) Urutan prioritas pemenuhan kebutuhan Air ditetapkan dalam Pola Pengelolaan Sumber Daya Air dan Rencana Pengelolaan Sumber Daya Air yang mencakup prioritas pemenuhan Air bagi kebutuhan sebagaimana dimaksud pada ayat (1) dan ayat (21dan urutan pemenuhan Air bagi kebutuhan kegiatan bukan usaha dan kegiatan usaha.
