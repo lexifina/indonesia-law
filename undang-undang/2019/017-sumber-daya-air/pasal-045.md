@@ -1,0 +1,4 @@
+# Pasal 45
+Izin penggunaan Sumber Daya Air untuk kebutuhan bukan usaha terdiri atas:
+a. izin penggunaan Sumber Daya Air untuk pemenuhan kebutuhan pokok seharihari diperlukan jika: 1) cara penggunaannya dilakukan dengan mengubah kondisi alami Sumber Air; dan/atau 2l penggunaannya ditqjukan untuk keperluan kelompok yang memerlukan Air dalam jumlah yang besar.
+b. izin penggunaan Sumber Daya Air untuk pemenuhan kebutuhan pertanian ralryat diperlukan jika: 1) cara penggunannya dilakukan dengan mengubah kondisi alami Sumber Air; dan/atau 2) penggunaannya... SK No 011529 A 2l penggunaa.nnya untuk pertanian ralqrat di luar sistem irigasi yang sudah ada. c izin penggunaan Sumber Daya Air untuk pemenuhan kebutuhan bagi kegiatan selain untuk memenuhi kebutuhan pokok sehari-hari dan pertanian ralqrat yang bukan merupakan kegiatan usaha.
