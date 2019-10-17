@@ -1,0 +1,4 @@
+# Pasal 2
+(1) Penambahan penyertaan modal negara sebagaimana dimaksud dalam Pasal I sebanyak:
+a. 4.999.999.999 (empat miliar sembilan ratus sembilan puluh sembilan juta sembilan ratus sembilan puluh sembilan ribu sembilan ratus sembilan puluh sembilan) saham Seri B pada Perusahaan Perseroan (Persero) PT Kimia Farma Tbk; dan
+b. 2.499.999.999 (dua miliar empat ratus sembilan puluh sembilan juta sembilan ratus sembilan puluh sembilan ribu sembilan ratus sembilan puluh sembilan) saham Seri B pada Perusahaan Perseroan (Persero) PT Indonesia Farma Tbk, yang telah ditempatkan dan disetor penuh oleh negara. (21 Nilai penambahan penyertaan modal negara sebagaimana dimaksud pada ayat (1) ditetapkan oleh Menteri Keuangan berdasarkan usulan dari Menteri Badan Usaha Milik Negara. Pasal... SK No 004871 A
