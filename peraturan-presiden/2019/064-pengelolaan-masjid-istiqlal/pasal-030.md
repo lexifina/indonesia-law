@@ -1,0 +1,2 @@
+# Pasal 30
+(1) Pengelolaan, pertanggungiawaban, dan pelaporan pendanaan yang bersumber dari bantrran pemerintah dan Anggaran Pendapatan dan Belanja Daerah dilaksanakan sesuai ketentuan peraturan perundang-undangan di bidang keuangan negara. (21 Pengelolaan, pertanggungjawaban, dan pelaporan pendanaan yang berasal dari sumber lain yang sah, tidak mengikat, dan tidak bertentangan dengan ketentuan peraturan perundang-undangan dilaksanakan sesuai Peraturan Badan Pengelola Masjid Istiqlal.
