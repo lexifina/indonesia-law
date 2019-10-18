@@ -1,0 +1,2 @@
+# Pasal 132
+(1) Dinas Administrasi Personel TNI Angkatan Laut bertugas menyelenggarakan pembinaan fungsi dan pelaksanaan kegiatan administrasi personel meliputi penyediaan, penggunaan, dan pemisahan personel TNI Angkatan Laut dalam rangka mendukung tugas TNI Angkatan Laut. (21 Dinas Administrasi Personel TNI Angkatan Laut dipimpin oleh Kepala Dinas Administrasi Personel TNI Angkatan Laut yang berkedudukan di bawah dan bertanggung jawab kepada Kepala Staf Angkatan Laut, dalam pelaksanaan tugas sehari-hari dikoordinasikan oleh Wakil Kepala Staf Angkatan Laut.

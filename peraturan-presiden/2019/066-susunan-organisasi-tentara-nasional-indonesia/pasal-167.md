@@ -1,0 +1,5 @@
+# Pasal 167
+(1) Pusat Kelaikan, Keselamatan Terbang dan Kerja TNI Angkatan Udara bertugas menyelenggarakan pembinaan kelaikan udara yang meliputi kelaikan kualifikasi personel, alutsista, dan fasilitas pemeliharaan serta instalasi dan pembinaan keselamatan terbang dan kerja yang meliputi pembinaan keselamatan terbang, keselamatan kerja, pencarian dan penyelamatan (search and rescue), bertahan hidup (suruiuat).
+(2) Pusat... SK No 009401 A
+(2) Pusat Kelaikan, Keselamatan Terbang dan Kerja TNI Angkatan Udara dipimpin oleh Kepala Pusat Kelaikan, Keselamatan Terbang dan Kerja TNI Angkatan Udara yang berkedudukan di bawah dan bertanggung jawab kepada Kepala Staf Angkatan Udara, dalam pelaksanaan tugas sehari-hari dikoordinasikan oleh Wakil Kepala Staf Angkatan Udara.
+(3) Kepala Pusat Kelaikan, Keselamatan Terbang dan Kerja TNI Angkatan Udara dibantu oleh Wakil Kepala Pusat Kelaikan, Keselamatan Terbang dan Kerja TNI Angkatan Udara, 2 (dua) Direktur Pusat Kelaikan, Keselamatan Terbang dan Keda TNI Angkatan Udara.

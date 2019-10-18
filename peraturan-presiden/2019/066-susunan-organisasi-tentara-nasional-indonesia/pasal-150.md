@@ -1,0 +1,2 @@
+# Pasal 150
+Fusat Hidro-Oseanografi TNI Angkatan Laut disamping sebagai Kotama Ops sebagaimana dimaksud dalam Pasal 59, juga sebagai Kotama Bin bertugas sebagai penyelenggara pembinaan hidro-oseanografi meliputi fungsi militer, fungsi pelayanan umum, fungsi penerapan lingkungan laut, dan fungsi diplomasi bidang hidrografi dan batas maritim yang berkedudukan di bawah dan bertanggung jawab kepada Kepala Staf Angkatan Laut.

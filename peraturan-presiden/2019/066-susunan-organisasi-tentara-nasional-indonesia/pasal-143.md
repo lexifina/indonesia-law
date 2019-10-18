@@ -1,0 +1,3 @@
+# Pasal 143
+SK No 009388 A Pasal 143
+(1) Dinas Penelitian dan Pengembangan TNI Angkatan Laut bertugas menyelenggarakan pembinaan penelitian dan pengembangan yang meliputi penelitian, pengembangan, pengujian dan evaluasi perangkat keras dan lunak serta pengkajian dan penerapan ilmu pengetahuan dan teknologi termasuk pelaksanaan presentasi, demonstrasi dan uji coba pembinaan kekuatan dan kemampuan dalam rangka mendukung tugas TNI Angkatan Laut. (21 Dinas Penelitian dan Pengembangan TNI Angkatan Laut dipimpin oleh Kepala Dinas Penelitian dan Pengembangan TNI Angkatan Laut yang b'erkedudukan di bawah dan bertanggung jawab kepada Kepala Staf Angkatan Laut, dalam pelaksanaan tugas sehari-hari dikoordinasikan oleh Wakil Kepala Staf Angkatan Laut.

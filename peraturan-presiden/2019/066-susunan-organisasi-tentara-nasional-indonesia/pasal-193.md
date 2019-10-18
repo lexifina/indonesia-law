@@ -1,0 +1,2 @@
+# Pasal 193
+Komando Operasi Udara Nasional disamping sebagai Kotama Ops sebagaimana dimaksud dalam Pasal 58, juga sebagai Kotama Bin yang bertugas menyelenggarakan pembinaan kemampuan dan kesiapan operasional satuan dalam jajarannya, serta melaksanakan pemberdayaan wilayah pertahanan udara guna mendukung tugas TNI Angkatan Udara yang berkedudukan di bawah dan bertanggung jawab kepada Kepala Staf Angkatan Udara.

@@ -1,0 +1,2 @@
+# Pasal 126
+(1) Dinas Pengamanan dan Persandian TNI Angkatan Laut bertugas menyelenggarakan pembinaan pengamanan, intelijen maritim, penelitian personel, operasi intelijen, intelijen teknik dan persandian dalam rangka mendukung tugas TNI Angkatan Laut. (21 Dinas Pengamanan dan Persandian TNI Angkatan Laut dipimpin oleh Kepala Dinas Pengamanan dan Persandian TNI Angkatan Laut yang berkedudukan di bawah dan bertanggung jawab kepada Kepala Staf Angkatan Laut, dalam pelaksanaan tugas sehari-hari dikoordinasikan oleh Wakil Kepala Staf Angkatan Laut.

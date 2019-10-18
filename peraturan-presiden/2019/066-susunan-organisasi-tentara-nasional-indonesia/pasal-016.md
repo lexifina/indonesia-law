@@ -1,0 +1,2 @@
+# Pasal 16
+(1) Kepala Staf Umum TNI merupakan koordinator pembinaan kekuatan Markas Besar TNI yang berkedudukan di bawah dan bertanggung jawab kepada Panglima. (21Kepala SK No OO9323 A -t2-(21 Kepala Staf Umum TNI bertugas membantu Panglima mengoordinasikan tugas Balakpus Markas Besar TNI dan Unsur Pelayanan Markas Besar TNI, memberikan pertimbangan dan saran kepada Panglima mengenai segala sesuatu yang berkaitan dengan bidang tugasnya.

@@ -1,0 +1,2 @@
+# Pasal 174
+(1) Dinas Pengamanan dan Sandi TNI Angkatan Udara bertugas menyelenggarakan pembinaan intelijen TNI Angkatan Udara yang meliputi intelijen udara, pengamanan tubuh TNI Angkatan Udara dan persandian dalam rangka mendukung tugas TNI Angkatan Udara. (21 Dinas Pengamanan dan Sandi TNI Angkatan Udara dipimpin oleh Kepala Dinas Pengamanan dan Sandi TNI Angkatan Udara yang berkedudukan di bawah dan bertanggung jawab kepada Kepala Staf Angkatan Udara, dalam pelaksanaan tugas sehari-hari dikoordinasikan oleh Wakil Kepala Staf Angkatan Udara.

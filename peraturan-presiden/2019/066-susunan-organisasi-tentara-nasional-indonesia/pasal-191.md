@@ -1,0 +1,2 @@
+# Pasal 191
+(1) Dinas Pembinaan Mental dan Ideologi TNI Angkatan Udara bertugas menyelenggarakan pembinaan mental dan ideologi terhadap prajurit dan pegawai negeri sipil TNI Angkatan Udara beserta keluarganya dalam rangka mendukung tugas TNI Angkatan Udara. (21 Dinas Pembinaan Mental dan Ideologi TNI Angkatan Udara dipimpin oleh Kepala' Dinas Pembinaan Mental dan Ideologi TNI Angkatan Udara yang berkedudukan di bawah dan bertanggung jawab kepada Kepala Staf Angkatan Udara, dalam pelaksanaan tugas sehari-hari dikoordinasikan oleh Wakil Kepala Staf Angkatan Udara.

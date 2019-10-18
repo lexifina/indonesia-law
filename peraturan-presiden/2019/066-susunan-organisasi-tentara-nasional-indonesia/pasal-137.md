@@ -1,0 +1,3 @@
+# Pasal 137
+(1) Dinas Materiel Senjata dan Elektronika TNI Angkatan Laut bertugas menyelenggarakan pembinaan dan pemeliharaan materiel senjata, amunisi dan elektronika yang meliputi materiel navigasi, elektronika penginderaan, sistem kendali senjata serta instrumen dan sistem pemeliharaan terencana biddng indra pengendalian senjata (sensor weapon command) dalam rangka mendukung tugas TNI Angkatan Laut.
+(2) Dinas Materiel Senjata dan Elektronika TNI Angkatan Laut dipimpin oleh Kepala Dinas Materiel Senjata dan Elektronika TNI Angkatan Laut yang berkedudukan di bawah dan bertanggung jawab kepada Kepala Staf Angkatan Laut, dalam pelaksanaan tugas sehari-hari dikoordinasikan oleh Wakil Kepala Staf Angkatan Laut.
