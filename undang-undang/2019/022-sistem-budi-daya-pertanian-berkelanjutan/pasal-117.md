@@ -1,0 +1,2 @@
+# Pasal 117
+Setiap Orang yang memasukkan dan/atau mengeluarkan Tanaman, Benih Tanaman, Benih Hewan, Bibit Hewan, dan hewan yang terancam punah dan/atau yang dapat merugikan kepentingan nasional ke dan/atau dari wilayah negara Republik Indonesia sebagaimana dimaksud dalam Pasal 46 ayat (1) dipidana dengan pidana penjara paling lama 6 (enam) tahun dan pidana denda paling banyak Rp3.0O0.000.000,00 (tiga miliar rupiah).

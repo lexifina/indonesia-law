@@ -1,0 +1,2 @@
+# Pasal 118
+Setiap Orang yang menggunakan Sarana Budi Daya Pertanian, Prasarana Budi Daya Pertanian, dan/atau cara yang dapat mengganggu kesehatan dan/atau mengancam keselamatan manusia serta menimbulkan gangguan dan kerusakan sumber daya alam dan/atau lingkungan hidup dalam pelaksanaan Pelindungan Pertanian sebagaimana dimaksud dalam Pasal 50 ayat (1) dipidana dengan pidana penjara paling lama 6 (enam) tahun dan pidana denda paling banyak Rp3.0O0.000.000,00 (tiga miliar rupiah).
