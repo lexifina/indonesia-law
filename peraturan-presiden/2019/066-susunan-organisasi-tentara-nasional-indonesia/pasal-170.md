@@ -1,0 +1,2 @@
+# Pasal 170
+(1) Pusat Potensi Kedirgantaraan bertugas menyelenggarakan pembinaan dan pengembangan potensi kedirgantaraan menjadi komponen cadangan dan komponen pendukung matra udara serta menyiapkan kekuatan dan kemampuan kewilayahan dalam rangka mewujudkan ruang, alat, dan kondisi juang kedirgantaraan yang tangguh. (21 Pusat Potensi Kedirgantaraan dipimpin oleh Kepala Pusat Potensi Kedirgantaraan yang berkedudukan di bawah dan bertanggung jawab kepada Kepala Staf Angkatan Udara, dalam pelaksanaan tugas sehari-hari dikoordinasikan oleh Wakil Kepala Staf Angkatan Udara.

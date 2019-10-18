@@ -1,0 +1,3 @@
+# Pasal 133
+(1) Dinas Pendidikan TNI Angkatan Laut bertugas menyelenggarakan pembinaan pendidikan yang meliputi analisa kebutuhan, perencanaan, pengembangan, kurikulum, operasional, evaluasi, validasi, kualilikasi dan kompetensi tenaga pendidikan dan kependidikan, dukungan umum pendidikan serta penjaminan mutu pendidikan dalam rangka mendukung tugas TNI Angkatan Laut.
+(2) Dinas Pendidikan TNI Angkatan Laut dipimpin oleh Kepala Dinas Pendidikan TNI Angkatan Laut yang berkedudukan di bawah dan bertanggung jawab kepada Kepala Staf Angkatan Laut, dalam pelaksanaan tugas sehari-hari dikoordinasikan oleh Wakil Kepala Staf Angkatan Laut.

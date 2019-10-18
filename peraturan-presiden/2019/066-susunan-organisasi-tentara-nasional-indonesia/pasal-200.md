@@ -1,0 +1,2 @@
+# Pasal 200
+SK No 009416 A Pasal 200 Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 10 Tahun 2OlO tentang Susunan Organisasi Tentara Nasional Indonesia, sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Presiden Nomor 42 Tahun 2Ol9 tentang Perubahan Kedua Atas Peraturan Presiden Nomor 10 Tahun 2OIO tentang Susunan Organisasi Tentara Nasional Indonesia dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.

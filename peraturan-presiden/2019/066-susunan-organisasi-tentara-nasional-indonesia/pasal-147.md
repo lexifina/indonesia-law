@@ -1,0 +1,2 @@
+# Pasal 147
+(1) Dinas Pembinaan Mental TNI Angkatan Laut bertugas menyelenggarakan pembinaan mental prajurit dan Pegawai Negeri Sipil TNI Angkatan Laut beserta keluarga dalam rangka mendukung tugas pokok TNI Angkatan Laut. (21 Dinas Pembinaan Mental TNI Angkatan Laut dipimpin oleh Kepala Dinas Pembinaan Mental TNI Angkatan Laut yang berkedudukan di bawah dan bertanggung jawab kepada Kepala Staf Angkatan Laut, dalam pelaksanaan tugas sehari-hari dikoordinasikan oleh Wakil Kepala Staf Angkatan Laut.

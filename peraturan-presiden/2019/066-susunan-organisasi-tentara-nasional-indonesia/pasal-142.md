@@ -1,0 +1,3 @@
+# Pasal 142
+(1) Dinas Keuangan TNI Angkatan Laut bertugas menyelenggarakan pembinaan keuangan yang meliputi pembiayaan, pengendalian, pembukuan, akuntansi, pelaporan dan pertanggungjawaban keuangan negara, serta pengelolaan administrasi tabungan disiplin prajurit dan Pegawai Negeri Sipil dalam rangka mendukung tugas TNI Angkatan Laut.
+(2) Dinas Keuangan TNI Angkatan Laut dipimpin oleh.Kepala Dinas Keuangan TNI Angkatan Laut yang berkedudukan di bawah dan bertanggung jawab kepada Kepala Staf Angkatan Laut, dalam pelaksanaan tugas sehari-hari dikoordinasikan oleh Wakil Kepala Staf Angkatan Laut.
