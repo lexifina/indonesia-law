@@ -1,0 +1,2 @@
+# Pasal 119
+Setiap Orang yang menggunakan Sarana Budi Daya Pertanian, Prasarana Budi Daya Pertanian, dan/atau cara yang mengganggu kesehatan dan/atau mengancam keselamatan manusia serta menimbulkan gangguan dan kerusakan sumber daya alam dan/atau lingkungan hidup dalam melakukan pemeliharaan Pertanian sebagaimana dimaksud dalam Pasal 55 ayat (2) dipidana dengan pidana penjara paling lama 6 (enam) tahun dan pidana denda paling banyak Rp3.00O.000.000,00 (tiga miliar rupiah).
