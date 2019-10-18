@@ -1,0 +1,4 @@
+# Pasal 54
+(1) Media Pembawa yang berupa sisa Pakan, bangkai Hewan dan Ikan, barang atau bahan yang pernah berhubungan dengan Hewan dan Ikan, dan sampah yang berupa sisa-sisa makanan yang mengandung bahan asal Hewan, Ikan, dan Tumbuhan, yang diturunkan dari alat angkut di Tempat Pemasukan atau tempat Transit harus dimusnahkan oleh penanggung jawab alat angkut di bawah pengawasan Pejabat Karantina. (21 Media Pembawa berupa sisa makanan atau Produk Hewan, Ikan, dan Tumbuhan yang tidak memenuhi persyaratan Karantina yang dibawa oleh penumpang ke Tempat Pemasukan harus dibuang pada kotak tempat sampah Karantina.
+(3) Pemusnahan sampah sebagaimana dimaksud pada ayat (1) dan jika diperlukan tindakan pemusnahan terhadap Media Pembawa sebagaimana dimaksud pada ayat (2) harus dilakukan di Tempat Pemasukan atau tempat lain yang ' ditetapkan.
+(4) Pemusnahan sebagaimana dimaksud pada ayat (3) dilaksanakan melalui koordinasi dan bantuan penanggung jawab Tempat Pemasukan.
