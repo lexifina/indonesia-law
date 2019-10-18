@@ -1,0 +1,3 @@
+# Pasal 139
+(1) Dinas Fasilitas Pangkalan TNI Angkatan Laut bertugas menyelenggarakan pembinaan fasilitas pangkalan yang meliputi fasilitas labuh, fasilitas pemeliharaan, fasilitas pembekalan, fasilitas perawatan personel, fasilitas pembinaan pangkalan serta sarana dan prasarana lainnya dalam ran[ka mendukung tugas TNI Angkatan Laut.
+(2) Dinas Fasilitas Pangkalan TNI Angkatan Laut dipimpin oleh Kepala Dinas Fasilitas Pangkalan TNI Angkatan Laut yang berkedudukan di bawah dan bertanggung jawab kepada Kepala Staf Angkatan Laut, dalam pelaksanaan tugas sehari-hari dikoordinasikan oleh Wakil Kepala Staf Angkatan Laut.

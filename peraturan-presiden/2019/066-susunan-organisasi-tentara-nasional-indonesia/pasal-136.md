@@ -1,0 +1,3 @@
+# Pasal 136
+SK No 009385 A Pasal 136
+(1) Dinas Materiel TNI Angkatan Laut bertugas menyelenggarakan pembinaan materiel yang meliputi materiel kapal tempur, materiel kapal bantu, materiel tempur pasukan pendarat, pembinaan sistem pemeliharaan terencana bidang platform dan teknologi perkapalan dalam rangka mendukung tugas TNI Angkatan Laut. (21 Dinas Materiel TNI Angkatan Laut dipimpin oleh Kepala Dinas Materiel TNI Angkatan Laut yang berkedudukan di bawah dan bertanggung jawab kepada Kepala Staf Angkatan Laut, dalam pelaksanaan tugas sehari-hari dikoordinasikan oleh Wakil Kepala Staf Angkatan Laut.

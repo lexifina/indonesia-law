@@ -1,0 +1,2 @@
+# Pasal 46
+(1) Pusat Pembinaan Mental TNI bertugas menyelenggarakan fungsi pembinaan mental integratif, mengkaji dan mengembangkan pembinaan mental TNI, mengelola zakat dan dana umat, serta melaksanakan pembinaan mental fungsi komando dalam rangka mendukung tugas pokok TNI. (21 Pusat Pembinaan Mental TNI dipimpin oleh Kepala Pusat Pembinaan Mental TNI yang berkedudukan di bawah dan bertanggung jawab kepada Panglima, dalam pelaksanaan tugas sehari-hari dikoordinasikan oleh Kepala Staf Umum TNI.

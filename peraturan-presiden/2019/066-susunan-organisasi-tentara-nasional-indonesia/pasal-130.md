@@ -1,0 +1,3 @@
+# Pasal 130
+(1) Dinas Operasi dan Latihan TNI Angkatan Laut bertugas membantu Kepala Staf Angkatan Laut dalam menyelenggarakan pembinaan korps pelaut, membina kesiapan operasi unsur TNI Angkatan Laut, meningkatkan kemampuan prajurit dan unsur TNI Angkatan Laut melalui penyelenggaraan latihan, membina penyelenggaraan dukungan operasi dan latihan serta pengembangan strategi dan taktik operasi TNI Angkatan Laut dalam rangka mendukung tugas TNI Angkatan Laut.
+(2) Dinas Operasi dan Latihan TNI Angkatan Laut dipimpin oleh Kepala Dinas Operasi dan Latihan TNI Angkatan Laut yang berkedudukan di bawah dan bertanggung jawab kepada Kepala Staf Angkatan Laut, dalam pelaksanaan tugas sehari-hari dikoordinasikan oleh Wakil Kepala Staf Angkatan Laut.

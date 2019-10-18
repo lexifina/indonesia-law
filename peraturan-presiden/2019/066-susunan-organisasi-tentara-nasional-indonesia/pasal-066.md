@@ -1,0 +1,2 @@
+# Pasal 66
+(1) Wakil Kepala Staf Angkatan Darat merupakan koordinator staf Markas Besar TNI Angkatan Darat yang berkedudukan di bawah dan bertanggung jawab kepada Kepala Staf Angkatan Darat. (21 Wakil Kepala Staf Angkatan Darat bertugas sebagai pembantu dan penasehat utama Kepala Staf Angkatan Darat dalam memimpin, mengoordinasikan, dan membina unsur pembantu pimpinan, Unsur Pelayanan, Balakpus, dan Kotama Bin, serta tugas lain yang dibebankan oleh Kepala Staf Angkatan Darat.

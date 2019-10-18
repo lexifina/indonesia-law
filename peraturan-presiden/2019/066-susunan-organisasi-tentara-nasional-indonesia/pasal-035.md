@@ -1,0 +1,4 @@
+# Pasal 35
+SK No 009331 A Pasal 35
+(1) Komando Pembinaan Doktrin, Pendidikan dan Latihan TNI bertugas menyelenggarakan pembinaan Doktrin, pendidikan dan latihan TNI yang bersifat Tri Matra Terpadu dalam rangka mendukung tugas pokok TNI. (21 Komando Pembinaan Doktrin, Pendidikan dan Latihan TNI dipimpin Komandan Komando Pembinaan Doktrin, Pendidikan dan Latihan TNI yang berkedudukan di bawah dan bertanggung jawab kepada Panglima, dalam pelaksanaan tugas sehari-hari dikoordinasikan oleh Kepala Staf Umum TNI.
+(3) Komandan Komando Pembinaan Doktrin, Pendidikan dan Latihan TNI dibantu oleh Wakil Komandan Komando Pembinaan Doktrin, Pendidikan dan Latihan TNI, Inspektur Komando Pembinaan Doktrin, Pendidikan dan Latihan TNI, 5 (lima) Direktur Komando Pembinaan Doktrin, Pendidikan dan Latihan TNI dan 3 (tiga) Komandan Pusat Komando Pembinaan Doktrin, Pendidikan dan Latihan TNI.

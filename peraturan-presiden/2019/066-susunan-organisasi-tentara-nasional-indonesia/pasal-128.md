@@ -1,0 +1,3 @@
+# Pasal 128
+(1) Dinas Komunikasi dan Elektronika TNI Angkatan Laut bertugas menyelenggarakan pembinaan komunikasi dan peperangan elektronika TNI Angkatan Laut, meliputi dukungan komunikasi, pengembangan komunikasi, peperangan elektronika dan operasional komunikasi dalam rangka mendukung tugas TNI Angkatan Laut.
+(2) Dinas Komunikasi dan Elektronika TNI Angkatan Laut dipimpin oleh Kepala Dinas Komunikasi dan Elektronika TNI Angkatan Laut yang berkedudukan di bawah dan bertanggung jawab kepada Kepala Staf Angkatan Laut, dalam pelaksanaan tugas sehari-hari dikoordinasikan oleh Wakil Kepala Staf Angkatan Laut.

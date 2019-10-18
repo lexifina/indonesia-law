@@ -1,0 +1,2 @@
+# Pasal 27
+(1) Satuan Komunikasi dan Elektronika TNI bertugas menyelenggarakan dukungan komunikasi dan dlektronika bagi komando dan pengendalian Panglima dalam pelaksanaan operasi TNI. (21 Satuan Komunikasi dan Elektronika TNI dipimpin oleh Komandan Satuan Komunikasi dan Elektronika TNI yang berkedudukan di bawah dan bertanggung jawab kepada Panglima, dalam pelaksanaan tugas sehari-hari dikoordinasikan oleh Kepala Staf Umum TNI.
