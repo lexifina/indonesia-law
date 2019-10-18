@@ -1,0 +1,2 @@
+# Pasal 72
+(1) Pelaksanaan pengawasan dan/atau pengendalian Pemasukan dan Pengeluaran terhadap Keamanan Pangan dan Mutu Pangan, Keamanan Pakan dan Mutu Pakan, PRG, SDG, Agensia Hayati, Jenis Asing Invasif, Tumbuhan dan Satwa Liar, serta Tumbuhan dan Satwa Langka di Tempat Pemasukan dan Tempat Pengeluaran dilakukan secara terintegrasi dengan tindakan Karantina. (21 Ketentuan mengenai pelaksanaan pengawasan dan/atau pengendalian sebagaimana dimaksud pada ayat (1) diatur dengan atau berdasarkan Peraturan Pemerintah.
