@@ -1,0 +1,5 @@
+# Pasal 74
+SK No 015432 A Pasal 74
+(1) Dalam hal terdapat penggabungan tugas pemerintahan tertentu pada Lembaga Pemerintah Non Kementerian dengan urusan pemerintahan yang diselenggarakan oleh Kementerian Kelompok I, susunan organisasi mengikuti Kementerian Kelompok I sebagaimana dimaksud dalam Pasal 6 ayat (1). (21 Dalam hal terdapat penggabungan tugas pemerintahan tertentu pada Lembaga Pemerintah Non Kementerian dengan urusan pemerintahan yang diselenggarakan oleh Kementerian Kelompok II, susunan organisasi mengikuti Kementerian Kelompok II sebagaimana dimaksud dalam Pasal 7 ayat (1).
+(3) Dalam hal terdapat penggabungan tugas pemerintahan tertentu pada Lembaga Pemerintah Non Kementerian dengan urusan pemerintahan yang diselenggarakan oleh Kementerian Kelompok III, susunan organisasi mengikuti Lembaga Pemerintah Non Kementerian.
+(4) Ruang lingkup tugas pemerintahan tertentu dan urusan pemerintahan hasil penggabungan sebagaimana dimaksud pada ayat (1), ayat (21, dan ayat (3) sesuai dengan ketentuan peraturan perundang-undangan.
