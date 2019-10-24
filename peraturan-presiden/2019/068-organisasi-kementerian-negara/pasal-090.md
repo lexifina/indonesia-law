@@ -1,0 +1,2 @@
+# Pasal 90
+(1) Ketentuan mengenai struktur organisasi Kementerian yang menangani urusan pemerintahan di bidang luar negeri, pertahanan, hukum, keuangan, dan agama yang merupakan urusan pemerintahan absolut diatur dengan Peraturan Presiden tersendiri. (21 Ketentuan mengenai struktur organisasi Kementerian yang menyelenggarakan urusan pemerintahan di bidang kesekretariatan negara diatur dengan Peraturan Presiden tersendiri.
