@@ -1,0 +1,2 @@
+# Pasal 25
+Berdasarkan Peraturan Presiden ini, pelaksanaan tugas dan fungsi Staf Ahli di lingkungan Kementerian Pariwisata sebagaimana dimaksud dalam Peraturan Presiden Nomor 19 Tahun 2015 tentang Kementerian Pariwisata sebagaimana telah diubah dengan Peraturan Presiden Nomor 93 Tahun 2Ol7 tentang Perubahan Atas Peraturan Presiden Nomor 19 Tahun 2015 tentang Kementerian Pariwisata, dialihkan untuk melaksanakan tugas dan fungsi Staf Ahli Kementerian Pariwisata dan Ekonomi Kreatif.
