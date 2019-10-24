@@ -1,0 +1,2 @@
+# Pasal 31
+Pada saat Undang-Undang ini mulai berlaku, pelaksanaan tugas pemerintahan di bidang Ekonomi Kreatif tetap dilaksanakan oleh badan yang dibentuk berdasarkan Peraturan Presiden Nomor 6 Tahun 2015 tentang Badan Ekonomi Kreatif sebagaimana telah diubah dengan Peraturan Pi'esiden Nomor 72 Tahun 2015 tentang Perubahan atas Peraturan Presiden Nomor 6 Tahun 2015 tentang Badan Ekonomi Kreatif, sampai dengan dibentuknya kementerian/lembaga yang melaksanakan urusan pemerintahan di bidang Ekonomi Kreatif berdasarkan Undang-Undang ini.
