@@ -1,0 +1,2 @@
+# Pasal 84
+Pada saat Undang-Undang ini berlaku semua peraturan pelaksanaan Undang-Undang Nomor 27 Tahun l9g7 tentang Mobilisasi dan Demobilisasi (Lembaran Negara Republik Indonesia Tahun L997 Nomor 75, Tambahan Lembaran Negara Republik Indonesia Nomor 3704)' dan Undang-Undang Nomor 56 Tahun 1999 tentang Ralryat Terlatih (Lembaran Negara Republik Indonesia Tahun 1999 Nomor 184, Tambahan Lembaran Negara Republik Indonesia Nomor 3905) dinyatakan tetap berlaku sepanjang tidak bertentangan atau diganti dengan yang baru berdasarkan Undang-Undang ini.

@@ -1,0 +1,3 @@
+# Pasal 78
+(1) Setiap pemberi kerja dan/atau pengusaha atau lembaga pendidikan yang dengan sengaja menyebabkan putusnya hubungan keda atau hubungan pendidikan bagi calon Komponen Cadangan selama melaksanakan pelatihan dasar kemiliteran sebagaimana dimaksud dalam Pasal 37 dipidana dengan pidana penjara paling lama 2 (dua) tahun.
+(2) Setiap pemberi kerja dan/atau pengusaha atau lembaga pendidikan yang dengan sengaja menyebabkan putusnya hubungan keda atau hubungan pendidikan bagi Komponen Cadangan selama menjalani masa aktif sebagaimana dimaksud dalam Pasal 45 dipidana dengan pidana penjara paling lama 4 (empat) tahun.
