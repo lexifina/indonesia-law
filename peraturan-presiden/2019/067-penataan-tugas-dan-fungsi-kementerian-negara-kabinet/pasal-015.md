@@ -1,0 +1,8 @@
+# Pasal 15
+Pada saat Peraturan Presiden ini mulai beriaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari:
+a. Peraturan Presiden Nomor 10 Tahun 2015 tentang Kementerian Koordinator Bidang Kemaritiman sebagaimana telah diubah dengan Peraturan Presiden Nomor 48 Tahun 2OLB tentang Perubahan atas Peraturan Presiden Nomor 10 Tahun 2015 tentang Kementerian Koordinator Bidang Kemaritiman;
+b. Peraturan Presiden Nomor 14 Tahun 2015 tentang Kementerian Pendidikan dan Kebudayaan sebagaimana telah diubah dengan Peraturan Presiden Nomor 101 Tahun 2018 tentang Perubahan atas Peraturan Presiden Nomor 14 Tahun 2Ol5 tentang Kementerian Pendidikan dan Kebudayaan;
+c. Peraturan SK No 015393 A -t2-
+c. Peraturan Presiden Nomor 19 Tahun 2015 tentang Kementerian Pariwisata sebagaimana telah diubah dengan Peraturan Presiden Nomor 93 Tahun 2Ol7 tentang Perubahan atas Peraturan Presiden Nomor 19 Tahun 2015 tentang Kementerian Pariwisata;
+d. Peraturan Presiden Nomor 13 Tahun 2015 tentang Kementerian Riset, Teknologi, dan Pendidikan Tinggi;
+e. Peraturan Presiden Nomor 6 Tahun 2OI5 tentang Badan Ekonomi Kreatif sebagaimana telah diubah dengan Peraturan Presiden Nomor 72 Tahun 2015 tentang Perubahan atas Peraturan Presiden Nomor 6 Tahun 2015 tentang Badan Ekonomi Kreatif, sepanjang mengatur mengenai Kementerian Koordinator Bidang Kemaritiman, Kementerian Pendidikan dan Kebudayaan, Kementerian Pariwisata, Kementerian Riset, Teknologi, dan Pendidikan Tinggi, dan Badan Ekonomi Kreatif, dinyatakan masih tetap beriaku sepanjang belum diubah dan/atau diganti dengan ketentuan yang baru.
