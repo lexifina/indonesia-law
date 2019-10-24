@@ -1,0 +1,16 @@
+# Pasal 3
+SK No 009568 A Pasal 3 Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 2, Badan Pariwisata dan Ekonomi Kreatif menyelenggarakan fungsi:
+a. perumusan dan penetapan kebijakan di bidang pengembangan industri dan kelembagaan, pengembangan destinasi pariwisata, pengembangan pemasaran I, dan pengembangan pemasaran II;
+b. perumusan, penetapan, dan pelaksanaan kebijakan ekonomi kreatif di bidang aplikasi dan game developer, arsitektur, desain interior, desain komunikasi visual, desain produk, fashion, film, animasi, dan video, fotografi, kriya, kuliner, musik, penerbitan, periklanan, seni pertunjukan, seni rupa, dan televisi dan radio;
+c. perancangan dan pelaksanaan program ekonomi kreatif di bidang aplikasi dan game developer, arsitektur, desain interior, desain komunikasi visual, desain produk, fashion, film, animasi, dan video, fotografi, kriya, kuliner, musik, penerbitan, periklanan, seni pertunjukan, seni rupa, dan televisi dan radio;
+d. koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang pengembangan industri dan kelembagaan, pengembangan destinasi pariwisata, pengembangan pemasaran I, dan pengembangan pemasaran II;
+e. pelaksanaan koordinasi dan sinkronisasi perencanaan dan pelaksanaan kebijakan dan program ekonomi kreatif di bidang aplikasi dan game developer, arsitektur, desain interior, desain komunikasi visual, desain produk, fashion, film, animasi, dan video, fotografi, kriya, kuliner, musik, penerbitan, periklanan, seni pertunjukan, seni rupa, dan televisi dan radio;. f. pelaksanaan SK No 015174 A
+f. pelaksanaan kebijakan di bidang pembangunan dan perintisan daya tarik wisata dan 1O (sepuluh) destinasi wisata prioritas dalam rangka pertumbuhan destinasi pariwisata nasional dan pengembangan daerah serta peningkatan kualitas dan daya saing pariwisata;
+g. pelaksanaan bimbingan teknis dan supervisi atas pelaksanaan urusan pemerintahan di bidang pengembangan industri dan kelembagaan, pengembangan destinasi pariwisata, pengembangan pemasaran I, dan pengembangan pemasaran II;
+h. pemberian bimbingan teknis dan supervisi atas pelaksanaan kebijakan dan program ekonomi kreatif di bidang aplikasi dan game developer, arsitektur, desain interior, desain komunikasi visual, desain produk, fashion, film, animasi, dan video, fotografi, kriya, kuliner, musik, penerbitan, periklanan, seni pertunjukan, seni rupa, dan televisi dan radio;
+i. pelaksanaan pembinaan dan pemberian dukungan kepada semua pemangku kepentingan ekonomi kreatif di bidang aplikasi dan game developer, arsitektur, desain interior, desain komunikasi visual, desain produk, fashion, film, animasi, dan video, fotografi, kriya, kuliner, musik, penerbitan, periklanan, seni pertunjukan, seni rupa, dan televisi dan radio;
+j. pelaksanaan komunikasi dan koordinasi dengan Lembaga Negara, Kementerian, Lembaga Pemerintah Non Kementerian, Pemerintah Daerah, dan pihak lain yang terkait;
+k. pembinaan dan pemberian dukungan administrasi kepada seluruh unsur organisasi di lingkungan Badan Pariwisata dan Ekonomi Kreatif; l.pengelolaan... SK No 015173 A
+l. pengelolaan barang milik/kekayaar. negara yang menjadi tanggung jawab Badan Pariwisata dan Ekonomi Kreatif;
+m. pengawasan atas pelaksanaan tugas Badan Pariwisata dan Ekonomi Kreatif; dan
+n. pelaksanaan fungsi lain yang ditugaskan Presiden yang terkait dengan ekonomi kreatif.

@@ -1,0 +1,11 @@
+# Pasal 19
+Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 18, Deputi Bidang Pengembangan Pemasaran I menyelenggarakan fungsi:
+a. penyiapan perumusan kebijakan di bidang strategi dan komunikasi pemasaran, serta pengembangan pemasaran regional Sumatera, Kepulauan Riau, Singapura, Thailand, Indocina, Jawa, Jakarta, Banten, Kalimantan, Serawak, Sabah, Brunei Darussalam, Semenanjung Malaysia, Bali, Nusa Tenggara, Timor Leste, Sulawesi, Filipina, Maluku, Papua, Papua Nugini, Australia, Selandia Baru, dan Oceania;
+b. koordinasi SK No 015165 A -t2-
+b. koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang strategi dan komunikasi pemasaran, serta pengembangan pemasaran regional Sumatera, Kepulauan Riau, Singapura, Thailand, Indocina, Jawa, Jakarta, Banten, Kalimantan, Serawak, Sabah, Brunei Darussalam, Semenanjung Malaysia, Bali, Nusa Tenggara, Timor Leste, Sulawesi, Filipina, Maluku, Papua, Papua Nugini, Australia, Selandia Baru, dan Oceania;
+c. penyusunan norma, standar, prosedur, dan kriteria di bidang strategi dan komunikasi pemasaran, serta pengembangan pemasaran regional Sumatera, Kepulauan Riau, Singapura, Thailand, Indocina, Jawa, Jakarta, Banten, Kalimantan, Serawak, Sabah, Brunei Darussalam, Semenanjung Malaysia, Bali, Nusa Tenggara, Timor Leste, Sulawesi, Filipina, Maluku, Papua, Papua Nugini, Australia, Selandia Baru, dan Oceania;
+d. pemberian bimbingan teknis dan supervisi di bidang strategi dan komunikasi pemasaran, serta pengembangan pemasaran regional Sumatera, Kepulauan Riau, Singapura, Thailand, Indocina, Jawa, Jakarta, Banten, Kalimantan, Serawak, Sabah, Brunei Darussalam, Semenanjung Malaysia, Bali, Nusa Tenggara, Timor Leste, Sulawesi, Filipina, Maluku, Papua, Papua Nugini, Australia, Selandia Baru, dan Oceania;
+e. pelaksanaan evaluasi dan pelaporan di bidang strategi dan komunikasi pemasaran, serta pengembangan pemasaran regional Sumatera, Kepulauan Riau, Singapura, Thailand, Indocina, Jawa, Jakarta, Banten, Kalimantan, Serawak, Sabah, Brunei Darussalam, Semenanjung Malaysia, Bali, Nusa Tenggara, Timor Leste, Sulawesi, Filipina, Maluku, Papua, Papua Nugini, Australia, Selandia Baru, dan Oceania;
+f. pelaksanaan. SK No 015164 A
+f. pelaksanaan administrasi Deputi Bidang Pengembangan Pernasaran I; dan
+g. pelaksanaan fungsi lain yang diberikan oleh Kepala.
