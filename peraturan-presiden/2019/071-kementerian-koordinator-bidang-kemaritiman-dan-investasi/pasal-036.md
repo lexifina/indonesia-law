@@ -1,0 +1,2 @@
+# Pasal 36
+Pada saat Peraturan Presiden ini mulai berlaku, semua ketentuan pelaksanaan dari Peraturan Presiden Nomor 10 Tahun 2015 tentang Kementerian Koordinator Bidang Kemaritiman sebagaimana telah diubah dengan Peraturan Presiden Nomor 48 Tahun 2Ol8 tentang Perubahan Atas Peraturan Presiden Nomor 10 Tahun 2015 tentang Kementerian Koordinator Bidang Kemaritiman masih tetap berlaku sepanjang tidak bertentangan dan/atau belum diubah atau diganti dengan peraturan baru berdasarkan Peraturan Presiden ini.
