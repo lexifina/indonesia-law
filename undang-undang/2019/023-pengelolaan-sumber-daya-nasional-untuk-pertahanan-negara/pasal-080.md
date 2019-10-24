@@ -1,0 +1,2 @@
+# Pasal 80
+SK No 009284 A Pasal 80 Setiap pejabat yang dengan sengaja menyalahgunakan kekuasaannya dengan tidak menyerahkan kembali Sumber Daya Alam, Sumber Daya Buatan, dan/atau Sarana dan Prasarana Nasional Komponen Cadangan yang telah digunakan dalam Mobilisasi kepada pemilik semula sebagaimana dimaksud dalam Pasal 72 ayat (21 dipidana dengan pidana penjara paling lama 5 (lima) tahun 4 (empat) bulan.
