@@ -1,0 +1,10 @@
+# Pembukaan
+Menimbang a. bahwa dengan beralih tugas dan fungsi mengenai pengelolaan standar nasional satuan ukuran dari Lembaga Ilmu Pengetahuan Indonesia ke Badan Standardisasi Nasional, perlu melakukan penyesuaian jenis dan tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Badan Standardisasi Nasional sebagaimana telah diatur dalam Peraturan Pemerintah Nomor 40 Tahun 2018 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Standardisasi Nasional;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Pemerintah tentang Perubahan atas Peraturan Pemerintah Nomor 40 Tahun 2018 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Standardisasi Nasional;
+Mengingat. SK No 015831 A
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 9 Tahun 2Ol8 tentang Penerimaan Negara Bukan Pajak (Lembaran Negara Republik Indonesia Tahun 2Ol8 Nomor 147, Tambahan Lembaran Negara Republik Indonesia Nomor 62aQ;
+3. Peraturan Pemerintah Nomor 22 Tahun 1997 tentang Jenis dan Penyetoran Penerimaan Negara Bukan Pajak (Lembaran Negara Republik Indonesia Tahun 1997 Nomor 57, Tambahan Lembaran Negara Republik Indonesia Nomor 36941 sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 52 Tahun 1998 tentang Perubahan atas Peraturan Pemerintah Nomor 22Tahun 1997 tentang Jenis dan Penyetoran Penerimaan Negara Bukan Pajak (Lembaran Negara Republik Indonesia Tahun 1998 Nomor 85, Tambahan Lembaran Negara Republik Indonesia Nomor 3760);
+4. Peraturan Pemerintah Nomor 40 Tahun 2018 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Standardisasi Nasional (Lembaran Negara Republik Indonesia Tahun 2Ol8 Nomor I52, Tambahan Lembaran Negara Republik Indonesia Nomor 62a7);
+MEMUTUSKAN:
+Menetapkan PERATURAN PEMERINTAH TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 40 TAHUN 2OI8 TENTANG JENIS DAN TARIF ATAS JENIS PENERIMAAN NEGARA BUKAN PAJAK YANG BERLAKU PADA BADAN STANDARDISASI NASIONAL.
