@@ -1,0 +1,2 @@
+# Pasal 30
+(1) Deradikalisasi yang dilakukan kepada mantan narapidana Terorisme, orang atau kelompok orang yang sudah terpapar paham radikal Terorisme sebagaimana dimaksud dalam Pasal 28 huruf b dilaksanakan oleh BNPT bekerja sama dengan kementerian/lembaga dan pemerintah daerah. (21 Dalam pelaksanaan Deradikalisasi sebagaimana dimaksud pada ayat (1), BNPT dapat mengikutserLakan pihak swasta dan masyarakat.
