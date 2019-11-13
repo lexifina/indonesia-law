@@ -1,0 +1,2 @@
+# Pasal 1
+Negara Republik Indonesia melakukan penambahan penyertaan modal ke dalam modal saham perusahaan Perseroan (Persero) PT perkebunan Nusantara III yang statusnya sebagai Perusahaan perseroan (persero) ditetapkan berdasarkan Peraturan Pemerintah Nomor g rahun 1996 tentang Peleburan Perusahaan perseroan (persero) pr Perkebunan III, Perusahaan perseroan (persero) pr Perkebunan IV, dan Perusahaan perseroan (persero) pr Perkebunan V menjadi perusahaan perseroan (persero) pr Perkebunan Nusantara III.
