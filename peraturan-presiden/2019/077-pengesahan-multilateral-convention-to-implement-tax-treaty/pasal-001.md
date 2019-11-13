@@ -1,0 +1,4 @@
+# Pasal 1
+(1) Mengesahkan Multilateral Conuention to Implement Tax Treatg Related Measures to Preuent Base Brosion and Proftt Shifiing (Konvensi Multilateral untuk Menerapkan Tindakan-Tindakan terkait dengan Persetujuan Penghindaran Pajak Berganda untuk Mencegah Penggerusan Basis Pemajakan dan Penggeseran Laba) yang telah ditandatangani di Paris, Prancis, pada tanggal 7 Juni 2OI7 dengan pensyaratan (reseruations).
+(2) Salinan naskah asli Konvensi sebagaimana dimaksud pada ayat (1) dalam bahasa Prancis dan bahasa Inggris dan terjemahannya dalam bahasa Indonesia dengan pensyaratan (reseruations) sebagaimana tercantum dalam Lampiran merupakan bagian yang tidak terpisahkan dan Peraturan Presiden ini.
+(3) Dalam hal terjadi perbedaan penafsiran antara naskah terjemahan Konvensi dalam bahasa Indonesia dengan salinan naskah asli Konvensi dalam bahasa Inggris dan bahasa Prancis, yang berlaku adalatr salinan naskah asli Konvensi dalam bahasa Inggris dan bahasa Prancis.
