@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Nilai penambahan penyertaan modal negara sebagaimana dimaksud dalam pasal 1 sebesar Rp6.156.254.84I.144,00 (enam triliun seratus 1ima puluh enam miliar dua ratus lima puluh empat juta delapan ratus empat puluh satu ribu seratui empat puluh empat rupiah).
+(2) Penambahan penyertaan modal negara sebagaimana dimaksud pada ayat (1) berasal dari pengalihan Barang Milik Negara pada Kementerian pertanian untuk dipergunakan terutama di bidang penelitian, pengembangan, dan penyediaan benih perkebunan, dengan rincian sebagaimana tercantum dalam Lampiran yang merupakan bagian tidak terpisahkan dari Peraturan Pemerintah ini.
