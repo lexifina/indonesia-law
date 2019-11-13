@@ -1,0 +1,2 @@
+# Pasal 10
+SK No 015585 A Pasal 10 Rincian Anggaran Belanja Pemerintah Pusat sebagaimana dimaksud dalam Pasal 4 ayat (2) dan ayat (3), rincian Anggaran Transfer ke Daerah dan Dana Desa sebagaimana dimaksud dalam Pasal 5 ayat (1), dan rincian Pembiayaan Anggaran sebagaimana dimaksud dalam Pasal 7 menjadi dasar pen)rusunan dan pengesahan masing-masing Daftar Isian Pelaksanaan Anggaran Tahun Anggaran 2O2O.
