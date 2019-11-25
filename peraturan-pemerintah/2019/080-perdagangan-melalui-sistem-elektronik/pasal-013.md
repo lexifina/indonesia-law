@@ -1,0 +1,11 @@
+# Pasal 13
+(1) Dalam setiap PMSE, Pelaku Usaha wajib:
+a. memberikan informasi yang benar, jelas, dan jujur tentang identitas subyek hukum yang didukung dengan data atau dokumen yang sah;
+b. Elektronik karakteristik fungsi dan perannya transaksi tersebut; dan
+c. memenuhi ketentuan etika periklanan sesuai dengan ketentuan peraturan perundang-undangan.
+(2) Informasi yang benar, jelas, dan jujur sebagaimana dimaksu4 p"a" ayat (1) huruf a dan huruf b paling sedikit mengenal:
+a. kebenaran dan keakuratan informasi;
+b. kesesuaian antara informasi iklan dan fisik Barang;
+c. kelayakan konsumsi Barang atau Jasa;
+d. legalitas Barang atau Jasa; dan
+e. kualitas, harga, dan aksesabilitas Barang atau Jasa.
