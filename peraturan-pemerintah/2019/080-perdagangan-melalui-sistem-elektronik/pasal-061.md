@@ -1,0 +1,2 @@
+# Pasal 61
+(1) Penyelenggara jasa sistem pembayaran wajib mematuhi standar level keamanan Sistem Elektronik sesuai dengan ketentuan peraturan perundang-undangan. (21 Penetapan standar level keamanan sebagaimana dimaksud pada ayat (1) ditentukan oleh kepala lembaga pemerintah yang menyelenggarakan urusan pemerintahan di bidang keamanan siber dan sandi negara, Gubernur Bank Indonesia, dan/atau Ketua Otoritas Jasa Keuangan. Pasal62... SK No 019140 A
