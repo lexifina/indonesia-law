@@ -1,0 +1,4 @@
+# Pasal 2
+(1) Percepatan Pembangunan Ekonomi Kawasan Kedungsepur, Kawasan Purwomanggung, dan Kawasan Bregasmalang sebagaimana dimaksud dalam Pasal 1 ayat (1) serta pengembangan Kawasan Barlingmascakeb, Kawasan Petanglong, Kawasan Wanarakuti, Kawasan Banglor, dan Kawasan Subosukawonosraten sebagaimana dimaksud dalam Pasal 1 ayat (2) dilakukan secara terpadu dan terintegrasi dalam Rencana Induk Pembangunan Kawasan, yang selanjutnya disebut sebagai Rencana Induk.
+(2) Dalam pelaksanaan Rencana Induk sebagaimana dimaksud pada ayat (1), Kementerian Koordinator Bidang Pe rekonomian melakukan pendampingan atas ketersediaan dokumen perencanaan, penyiapan, dan pelaksanaan.
+(3) Rencana Induk sebagaimana dimaksud pada ayat (1) tercantum dalam lampiran yang merupakan bagian tidak terpisahkan dari Peraturan Presiden ini.
