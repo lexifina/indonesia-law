@@ -1,0 +1,2 @@
+# Pasal 38
+Pada saat Peraturan Presiden ini mulai berlaku, semua ketentuan pelaksanaan dari Peraturan Presiden Nomor 41 Tahun 2Ol5 tentang Kementerian Badan Usaha Milik Negara sebagaimana telah diubah dengan Peraturan Presiden Nomor 41 Tahun 2Ol7 tentang Perubahan Atas Peraturan Presiden Nomor 4l Tahun 2Ol5 tentang Kementerian Badan Usaha Milik Negara, masih tetap berlaku sepanjang tidak bertentangan danlatau belum diubah atau diganti dengan peraturan baru berdasarkan Peraturan Presiden ini.
