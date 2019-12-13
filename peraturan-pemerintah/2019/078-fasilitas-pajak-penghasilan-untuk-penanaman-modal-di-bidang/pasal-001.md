@@ -1,0 +1,8 @@
+# Pasal 1
+SK No 009608 A Pasal 1 Dalam Peraturan Pemerintah ini yang dimaksud dengan:
+1. Penanaman Modal adalah segala bentuk kegiatan menanam modal, baik oleh penanam modal dalam negeri maupun penanam modal asing untuk melakukan usaha di wilayah negara Republik Indonesia.
+2. Bidang-bidang Usaha Tertentu adalah bidang usaha di sektor kegiatan ekonomi yang mendapat prioritas tinggi dalam skala nasional.
+3. Bidang-bidang Usaha Tertentu dan di Daerah-daerah Tertentu adalah bidang usaha di sektor kegiatan ekonomi dan daerah yang secara ekonomis mempunyai potensi yang layak dikembangkan yang mendapat prioritas tinggi dalam skala nasional.
+4. Lembaga Pengelola dan Penyelenggara Online Single Submission yang selanjutnya disebut Lembaga OSS adalah lembaga pemerintah non kementerian yang menyelenggarakan urusan pemerintahan di bidang koordinasi penanaman modal.
+5. Perizinan Berusaha Terintegrasi Secara Elektronik atau Online Single Submission yang selanjutnya disingkat OSS adalah perizinan berusaha yang diterbitkan oleh Lembaga OSS untuk dan atas nama menteri, pimpinan lembaga, gubernur, atau bupati/walikota kepada pelaku usaha melalui sistem elektronik yang terintegrasi.
+6. Kegiatan Usaha Utama adalah bidang usaha dan jenis produksi/jasa pada saat pengajuan permohonan fasilitas Pajak Penghasilan oleh Wajib Pajak sebagaimana tercantum dalam izin prinsip, izin investasi, pendaftaran Penanaman Modal yang telah diterbitkan oleh Badan Koordinasi Penanaman Modal/Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu Provinsi/Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu Kabupaten/Kota atau izin usaha yang diterbitkan oleh Lembaga OSS yang diperoleh Wajib Pajak.
