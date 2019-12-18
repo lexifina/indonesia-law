@@ -1,0 +1,2 @@
+# Pasal 38
+(1) Pendanaan yang diperlukan bagi pelaksanaan tugas dan fungsi Kantor Staf Presiden bersumber dari Anggaran Pendapatan dan Belanja Negara. (21 Kantor Staf Presiden dapat bekerja sama dengan pihak lain dalam rangka melaksanakan tugas dan fungsinya yang tidak dibiayai dari Anggaran Pendapatan dan Belanja Negara, sepanjang tidak merugikan kepentingan negara dan dapat dipertanggungjawabkan sesuai ketentuan peraturan perundang-undangan.
