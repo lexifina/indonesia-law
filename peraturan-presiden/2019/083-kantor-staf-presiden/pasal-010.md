@@ -1,0 +1,2 @@
+# Pasal 10
+(1) Dalam melaksanakan tugas dan fungsinya, Kepala Staf Kepresidenan dapat membentuk tim khusus dan gugus tugas lintas kementerian dan/atau lembaga terkait untuk penanganan masalah tertentu. (21 Kantor Staf Presiden dapat menggunakan jasa konsultan dari luar pemerintahan sepanjang diperlukan dan tidak merugikan kepentingan negara, serta dapat dipertanggungjawabkan sesuai ketentuan peraturan perundang-undangan.
