@@ -1,0 +1,8 @@
+# Pasal 11
+(1) Tarif atas jenis Penerimaan Negara Bukan Pajak pada Badan Penelitian dan Pengembangan Energi dan Sumber Daya Mineral sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf g yang berasal dari:
+a. Pusat Penelitian dan Pengembangan Teknologi Ketenagalistrikan, Energi Baru, Terbarukan, dan Konservasi Energi berupa jasa sertifikasi produk Ketenagalistrikan sesuai Standar Nasional Indonesia, jasa Pengujian Lain-lain berupa Penggunaan Peralatan Laboratorium Energi dan Mekanik, yang dilaksanakan di luar kantor Badan Penelitian dan Pengembangan Energi dan Sumber Daya Mineral, tidak termasuk biaya perjalanan dinas dan biaya mobilisasi peralatan;
+b. Pusat Penelitian dan Pengembangan Teknologi Mineral dan Batubara berupa jasa perbantuan tenaga ahli, teknisi, dan/atau surveyor, serta jasa pengujian lingkungan pertambangan, jasa penggunaan peralatan teknik, dan jasa pengujian skala pilot, tidak termasuk biaya perjalanan dinas dan biaya mobilisasi peralatan; dan
+c. Pusat Penelitian dan Pengembangan Geologi Kelautan berupa:
+1. jasa teknologi survey, tidak termasuk biaya perjalanan dinas dan biaya mobilisasi peralatan; dan 2.jasa... SK No 018573 A
+2. jasa wahana survey, tidak termasuk biaya perjalanan dinas, biaya mobilisasi peralatan, biaya awak kapal, dan biaya bahan bakar minyak. (21 Biaya perjalanan dinas dan biaya mobilisasi peralatan sebagaimana dimaksud pada ayat (1) huruf a, huruf b, dan huruf c serta biaya awak kapal dan biaya bahan bakar minyak sebagaimana dimaksud pada ayat (1) huruf c angka 2, dibebankan kepada Wajib Bayar.
+(3) Biaya perjalanan dinas yang dibebankan kepada Wajib Bayar sebagaimana dimaksud pada ayat (2) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.

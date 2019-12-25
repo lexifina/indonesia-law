@@ -1,0 +1,8 @@
+# Pasal 9
+(1) Selain jenis Penerimaan Negara Bukan Pajak pada Badan Pengembangan Sumber Daya Manusia Energi dan Sumber Daya Mineral sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf f meliputi jasa:
+a. pendidikan dan pelatihan energi dan sumber daya mineral sesuai kebutuhan pengguna jasa berdasarkan perjanjian kerja sama pendidikan dan pelatihan energi dan sumber daya mineral;
+b. pengolahan minyak bumi yang menunjang kegiatan pendidikan dan pelatihan bidang minyak dan gas bumi berdasarkan perjanjian kerja sama pengolahan minyak bumi;
+c. pengolahan hasil olahan minyak bumi yang menunjang kegiatan pendidikan dan pelatihan bidang minyak dan gas bumi berdasarkan perjanjian kerja sama pengolahan hasil olahan minyak bumi;
+d. penelitian dan pengabdian kepada masyarakat di bidang energi dan sumber daya mineral sesuai kebutuhan pengguna jasa berdasarkan perjanjian kerja sama penelitian dan pengabdian kepada masyarakat di bidang energi dan sumber daya mineral; dan
+e. Pendidikan dan pelatihan Kepemimpinan Tingkat III dan Kepemimpinan Tingkat IV bagi Pegawai Negeri Sipil, serta Pelatihan Dasar bagi calon Pegawai Negeri Sipil sesuai dengan Ketentuan Peraturan Perundang-undangan. (21 Tarif atas jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud pada ayat (1) huruf a, huruf b, huruf c, dan huruf d sesuai dengan nilai nominal yang tercantum dalam kontrak kerja sama.
+(3) Tarif atas jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud pada ayat (1) huruf e, mengacu pada Peraturan Pemerintah mengenai jenis dan tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Lembaga Administrasi Negara. Pasal 10... SK No 018572 A
