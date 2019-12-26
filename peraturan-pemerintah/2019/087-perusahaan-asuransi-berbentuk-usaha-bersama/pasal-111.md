@@ -1,0 +1,5 @@
+# Pasal 111
+(1) Sejak terbentuknya tim likuidasi sebagaimana dimaksud dalam Pasal 110 ayat (1) dan ayat (21 huruf a, tanggung jawab dan kepengurusan Usaha Bersama dalam likuidasi dilaksanakan oleh tim likuidasi. (21 Direksi dan Dewan Komisaris dalam likuidasi tidak lagi berwenang sebagai Direksi dan Dewan Komisaris.
+(3) Tim likuidasi berwenang mewakili Usaha Bersama dalam likuidasi dalam segala hal yang berkaitan dengan penyelesaian hak dan kewajiban Usaha Bersama. (41 Peserta RUA, Direksi, Dewan Komisaris, pegawai Usaha Bersama dalam likuidasi wajib memberikan data, informasi, dan dokumen yang diperlukan oleh tim likuidasi.
+(5) Peserta RUA, Direksi, Dewan Komisaris, dan pegawai Usaha Bersama dalam likuidasi dilarang menghambat proses likuidasi.
+(6) Ketentuan mengenai pelaksanaan likuidasi Usaha Bersama sebagaimana dimaksud pada ayat (1) dan penyelesaian hak dan kewajiban Usaha Bersama sebagaimana dimaksud pada ayat (3) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan di bidang perasuransian.
