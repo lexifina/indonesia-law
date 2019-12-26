@@ -1,0 +1,7 @@
+# Pasal 112
+(1) Dalam hal Usaha Bersama dilikuidasi, hak pemegang polis, tertanggung, atau pihak yang berhak atas manfaat asuransi atas pembagian harta kekayaannya mempunyai kedudukan yang lebih tinggi daripada hak pihak lainnya.
+(2) Dalam SK No 024164 A (21 Dalam hal Usaha Bersama dilikuidasi, dana asuransi harus digunakan terlebih dahulu untuk memenuhi kewajiban kepada pemegang polis, tertanggung, atau pihak yang berhak atas manfaat asuransi.
+(3) Dalam hal terdapat kelebihan dana asuransi setelah pemenuhan kewajiban sebagaimana dimaksud pada ayat (2), kelebihan dana asuransi tersebut dapat digunakan untuk memenuhi kewajiban kepada pihak ketiga selain pemegang polis, tertanggung, atau pihak yang berhak atas manfaat asuransi.
+(4) Dalam hal dana asuransi tidak mencukupi untuk membayar seluruh kewajiban kepada pemegang polis, tertanggung, atau pihak yang berhak atas manfaat asuransi, pembayaran kewajiban dimaksud dilakukan secara proporsional.
+(5) Dana investasi pemegang polis asuransi produk asuransi yang dikaitkan dengan investasi hanya dapat digunakan untuk membayar kewajiban kepada pemegang polis, tertanggung, atau pihak yang berhak atas manfaat dari polis asuransi produk asuransi yang dikaitkan dengan investasi.
+(6) Ketentuan mengenai pembayaran hak kepada pemegang polis, tertanggung, atau pihak yang berhak atas manfaat asuransi dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.

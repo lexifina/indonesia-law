@@ -1,0 +1,11 @@
+# Pasal 118
+(1) OJK berwenang mengenakan sanksi administratif kepada Setiap Orang yang melakukan pelanggaran terhadap Peraturan Pemerintah ini dan peraturan pelaksanaannya.
+(2) Setiap Orang yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 5 ayat (4), Pasal 7 ayat (1) dan ayat (3), Pasal 11, Pasal 17 ayat (3) dan ayat(41, Pasal 20 ayat (6), Pasal 2l ayat (1) dan ayat (4), Pasal 23 ayat (1) dan ayat (2), Pasal 26 ayat (2) dan ayat (4), Pasal 27 ayat (2), Pasal 29 ayat (2), Pasal 46, Pasal 47, Pasal 48, Pasal 53 ayat (1), Pasal 56 ayat (1), Pasal 57 ayat (1), ayat (2), dan ayat (3), Pasal 58 ayat (1), Pasal 59 ayat (1), Pasal 60 ayat (1), Pasal 61, Pasal 64, Pasal 65 ayat (1) dan ayat (3), Pasal 67 ayat (3), Pasal 74, Pasal 75, Pasal 76, Pasal 82 ayat (1), Pasal 85, Pasal 86 ayat (1), ayat (3), ayat (41, ayat (5), dan ayat (6), Pasal 87 ayat (1), Pasal 88 ayat (1), Pasal 90, Pasal92 ayat (3), Pasal 93 ayat (1), Pasal 94 ayat (L), Pasal 96, Pasal 97 ayat (1), Pasal 98 ayat (1), Pasal 99 ayat (5) dan ayat (6), Pasal 103 ayat (3), Pasal 104, Pasal 1O8 ayat (1), ayat (3), ayat (4), dan ayat (5), Pasal 1O9, Pasal 110 ayat (1), Pasal lil ayat (4) dan ayat (5), Pasal 115 ayat (1), dan Pasal l2l ayat (1), ayat (2), dan ayat (3) dikenai sanksi administratif.
+(3) Sanksi... SK No 024220 A
+(3) Sanksi administratif sebagaimana dimaksud pada ayat (21berupa:
+a. peringatan tertulis;
+b. pembatasan kegiatan usaha, untuk sebagian atau seluruh kegiatan usaha;
+c. larangan untuk memasarkan produk asuransi untuk lini usaha tertentu;
+d. pencabutan rzin usaha;
+e. denda administratif; dan/atau
+f. larangan menjadi pemegang saham, pengendali, direksi, dewan komisaris, atau yang setara dengan pemegang saham, pengendali, direksi, dan dewan komisaris pada badan hukum berbentuk koperasi atau Usaha Bersama, dewan pengawas syariah, atau menduduki jabatan eksekutif di bawah direksi, atau yang setara dengan jabatan eksekutif di bawah direksi pada badan hukum berbentuk koperasi atau Usaha Bersama, pada perusahaan perasuransian. (41 Ketentuan mengenai prosedur dan tata cara pengenaan sanksi administratif sebagaimana dimaksud pada ayat (21 dan ayat (3) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan di bidang perasuransian.
