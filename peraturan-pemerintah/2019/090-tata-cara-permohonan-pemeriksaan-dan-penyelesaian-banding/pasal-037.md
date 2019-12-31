@@ -1,0 +1,2 @@
+# Pasal 37
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Pemerintah Nomor 7 Tahun 2005 tentang Susunan Organisasi, Tugas, dan Fungsi Komisi Banding Merek (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 23, Tambahan Lembaran Negara Republik Indonesia Nomor 4481ll dan Peraturan Presiden Nomor 20 Tahun 2OO5 tentang Tata Cara Permohonan, Pemeriksaan, dan Penyelesaian Banding Merek, dinyatakan tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini.
