@@ -1,0 +1,13 @@
+# Pembukaan
+Menimbang a. bahwa dengan dilaksanakannya reformasi birokrasi di Lingkrrngan l,embaga Penyiaran Publik Televisi Republik Indonesia dan dalam upaya peningkatan kinerja Pegawai 'Ielevisi di Linqkungan Lembaga Penyiaran Pttblik Republik Indonesia perlu diberikan tunjangan kinerja;
+b. bahwa berdasarkan pertimbangan scbagaimana dimaksud dalanr huruf a, perlu menetapkan Peraturan Presiden tentang T\rnjangan Kinerja Pegawai di Lingkungan Lembaga Penyiaran Publik Televisi RepubLk InCcnesia;
+Mengingat 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 17 Tahun 2003 tentang Keuangan Nega;'a (Lembaran Negara Republik Indonesia Tahun 2OO3 Nomor 47, Tarnbahan Lernbaran Negara Republik Indonesia Nomor 4286);
+3. Undang-Undang Nomor I Tahurt 2OO4 tentang Perbendaharaan Negara (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor 5, Tambahan Lembaran Negara Republik Indonesia Nomor a355);
+4. Undang-Undang Nomor 5 Tahun 2Ol4 tentang Aparatur Sipil Negara (Lembaran llegara Republik Indonesia Tahun 2Ol4 Npmor 6, Tambahan Lembaran Negara Republik Indonesia Nomor 5a9fl; 5.Peraturan... SK No 012847 A
+5. Peraturan Pemerintah Nomor 7 Tahun 1977 tentang Peraturan Gaji Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 1977 Nomor 1 1, Tambahan Lembaran Negara Republik Indonesia Nomor 3098) sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Pemerintah Nomor 15 Tahun 2OL9 tentang Perubahan Kedelapan Belas Atas Peraturan Pemerintah Nomor 7 Tahun 1977 tentang Peraturan Gaji Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2Ol9 Nomor 43);
+6. Peraturan Pemerintah Nomor 13 Tahun 2005 tentang Lembaga Penyiaran Publik Televisi Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 30, Tambahan Lembaran Negara Republik Indonesia Nomor aa87l;
+7. Peraturan Pemerintah Nomor 23 Tahun 2005 tentang Pengelolaan Keuangan Badan Layanan Umum (Lembaran Negara Republik Indonesia Tahun 2OO5 Nomor 48, Tambahan Lembaran Negara Republik Indonesia Nomor 4502)' sebagaimana telah diubah dengan Peraturan Pemerintah Nornor 74 Tahun 2Ol2 tentang Perubahan Atas Peraturan Pemerintah Nomor 23 Tahun 2005 tentang Pengelolaan Keuangan Badan Layanan Umum (Lembaran Negara Republik Indonesia Tahun 2Ol2 Nomor I7l, Tambahan Lembaran Irlegara Republik Indonesia Nomor 53a0);
+8. Peraturan Pemerintah Nomor 11 Tahun 2Ol7 tentang Manajemen Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2Ol7 Nomor 63, Tambahan Lembaran Negara Republik Indonesia Nomor 6037);
+MEMUTUSKAN:
+Menetapkan PERATURAN PRESIDEN TENTANG TUNJANGAN KINERJA PEGAWAI DI LINGKUNGAN LEMBAGA PENYIARAN PUBLIK TELEVISI REPUBLIK II.IDONESIA.
