@@ -1,0 +1,2 @@
+# Pasal 48
+Pada saat Peraturan Presiden ini mulai berlaku, seluruh jabatan yang ada beserta pejabat yang memangku jabatan di lingkungan Badan Nasional Penempatan dan Perlindungan Tenaga Kerja Indonesia sebagaimana diatur dalam Peraturan Presiden Nomor 81 Tahun 2006 tentang Badan Nasional Penempatan dan Perlindungan Tenaga Kerja Indonesia beserta peraturan pelaksanaannya tetap melaksanakan tugas dan fungsinya sampai dengan dibentuknya jabatan baru dan diangkatnya pejabat baru berdasarkan Peraturan Presiden ini beserta peraturan pelaksanaannya.
