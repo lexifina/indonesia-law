@@ -1,0 +1,4 @@
+# Pasal 26
+Pada saat Peraturan Presiden ini mulai berlaku, semua ketentuan pelaksanaan dari:
+a. Peraturan Presiden Nomor 19 Tahun 2015 tentang Kementerian Pariwisata (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 2Ol sebagaimana telah diubah dengan Peraturan Presiden Nomor 93 Tahun 2OL7 tentang Perubahan Atas Peraturan Presiden Nomor 19 Tahun 2015 tentang Kementerian Pariwisata (Lembaran Negara Republik Indonesia Tahun 2Ol7 Nomor 214); dan
+b. Peraturan Presiden Nomor 6 Tahun 2015 tentang Badan Ekonomi Kreatif (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 7) sebagaimana telah diubah dengan Peraturan Presiden Nomor 72 Tahrun 2015 tentang Perubahan Atas Peraturan Presiden Nomor 6 Tahun 2OL5 tentang Badan Ekonomi Kreatif (Lembaran Negara Republik Indonesia Tahun 2Ol5 Nomor 139); masih tetap berlaku sepanjang tidak bertentangan danl atau belum diubah atau diganti dengan peraturan baru berdasarkan Peraturan Presiden ini.
