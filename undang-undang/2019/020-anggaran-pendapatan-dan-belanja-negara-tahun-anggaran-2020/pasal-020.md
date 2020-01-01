@@ -1,0 +1,2 @@
+# Pasal 20
+(1) Pemerintah dapat memberikan hibah kepada pemerintah/lembaga asing dan menetapkan pemerintah/lembaga asing penerima untuk tujuan kemanusiaan dan tujuan lainnya. (21 Pemerintah dapat memberikan hibah kepada Pemerintah Daerah dalam rangka penanggulangan bencana alam yang pelaksanaannya dilaporkan Pemerintah dalam APBN Perubahan Tahun Anggaran 2O2O dan/atau Laporan Keuangan Pemerintah Pusat Tahun 2O2O.
