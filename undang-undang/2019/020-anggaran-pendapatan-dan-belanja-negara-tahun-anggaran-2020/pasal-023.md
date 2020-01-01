@@ -1,0 +1,4 @@
+# Pasal 23
+(1) Dalam hal anggaran diperkirakan defisit melampaui target yang ditetapkan dalam APBN, Pemerintah dapat menggunakan dana SAL, penarikan Pinjaman T\rnai, penerbitan SBN, dan/atau pemanfaatan saldo kas BLU sebagai tambahan pembiayaan.
+(2) Kewajiban yang timbul dari penggunaan dana SAL, penarikan Pinjaman Tunai, penerbitan SBN, dan/atau pemanfaatan saldo kas BLU sebagai tambahan pembiayaan sebagaimana dimaksud pada ayat (1) dibebankan pada anggaran negara.
+(3) Penggunaan dana SAL, Pinjaman T\rnai, penerbitan SBN, dan/atau pemanfaatan saldo kas BLU sebagai tambahan pembiayaan sebagaimana dimaksud pada ayat (1) dilaporkan Pemerintah dalam Laporan Keuangan Pemerintah Pusat Tahun 2O2O. (41 Ketentuan lebih lanjut mengenai perkiraan defisit melampaui target serta penggunaan dana SAL, Pinjaman Tunai, penerbitan SBN, dan/atau pemanfaatan saldo kas BLU sebagai tambahan pembiayaan sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Menteri Keuangan.

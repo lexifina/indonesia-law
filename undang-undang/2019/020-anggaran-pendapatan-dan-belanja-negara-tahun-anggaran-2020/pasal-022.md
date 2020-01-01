@@ -1,0 +1,9 @@
+# Pasal 22
+(1) Jumlah anggaran Pendapatan Negara Tahun Anggaran 2O2O, sebagaimana dimaksud dalam Pasal 3, lebih kecil dari pada jumlah anggaran Belanja Negara sebagaimana dimaksud dalam Pasal 7 sehingga dalam Tahun Anggaran 2O2O terdapat defisit anggaran sebesar Rp3O7.225.798.899.000,00 (tiga ratus tujuh triliun dua ratus dua puluh lima miliar tujuh ratus sembilan puluh delapan juta delapan ratus sembilan puluh sembilan ribu rupiah) yang akan dibiayai dari Pembiayaan Anggaran. (21 Pembiayaan Anggaran sebagaimana dimaksud pada ayat (1) sebesar Rp3O7.225.798.899.000,00 (tiga ratus tujuh triliun dua ratus dua puluh lima miliar tujuh ratus sembilan puluh delapan juta delapan ratus sembilan puluh sembilan ribu rupiah), terdiri atas:
+a. pembiayaan utang sebesar Rp351.853.256.250.000,00 (tiga ratus lima puluh satu triliun delapan ratus lima puluh tiga miliar dua ratus lima puluh enam juta dua ratus lima puluh ribu rupiah);
+b. pembiayaan investasi sebesar negatif Rp74.229.874.2O7.000,00 (tujuh puluh empat triliun dua ratus dua puluh sembilan miliar delapan ratus tujuh puluh empat juta dua ratus tujuh ribu rupiah);
+c. pemberian SK No 015683 A
+c. pemberian pinjaman sebesar RpS.192.999.856.000,00 (lima triliun seratus sembilan puluh dua miliar sembilan ratus sembilan puluh sembilan juta delapan ratus lima puluh enam ribu rupiah);
+d. kewajiban penjaminan sebesar negatif Rp590.583.0O0.000,O0 (lima ratus sembilan puluh miliar lima ratus delapan puluh tiga juta rupiah); dan
+e. pembiayaan lainnya sebesar Rp25.000.000.000.000,00 (dua puluh lima triliun rupiah).
+(3) Ketentuan mengenai alokasi Pembiayaan Anggaran sebagaimana dimaksud pada ayat (1), tercantum dalam Lampiran I yang merupakan bagian tidak terpisahkan dari Undang-Undang ini. (41 Ketentuan lebih lanjut mengenai rincian alokasi Pembiayaan Anggaran yang tercantum dalam Lampiran I Undang-Undang ini diatur dalam Peraturan Presiden.

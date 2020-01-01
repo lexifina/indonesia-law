@@ -1,0 +1,4 @@
+# Pasal 41
+(1) Dalam keadaan darurat, Pemerintah dapat melakukan langkah-langkah antisipasi dengan persetujuan Dewan Perwakilan Rakyat. (21 Persetujuan Dewan Perwakilan Ralryat sebagaimana dimaksud pada ayat (1) adalah keputusan yang tertuang di dalam kesimpulan Rapat Kerja Badan Anggaran Dewan Perwakilan Ralryat dengan Pemerintah, yang diberikan dalam waktu tidak lebih dari lx24 (satu kali dua puluh empat) jam setelah usulan disampaikan Pemerintah kepada Dewan Perwakilan Ra}ryat.
+(3) Dalam hal persetujuan Dewan Perwakilan Ralryat sebagaimana dimaksud pada ayat (1) karena suatu dan lain hal belum dapat ditetapkan, Pemerintah dapat mengambil langkah-langkah sebagaimana dimaksud pada ayat (1).
+(4) Pemerintah menyampaikan pelaksanaan langkah-langkah kebijakan sebagaimana dimaksud pada ayat (1) dalam APBN Perubahan Tahun Anggaran 2O2O dan/atau Laporan Keuangan Pemerintah Pusat Tahun 2O2O.

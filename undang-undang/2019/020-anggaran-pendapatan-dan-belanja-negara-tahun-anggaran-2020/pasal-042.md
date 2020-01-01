@@ -1,0 +1,9 @@
+# Pasal 42
+SK No 015694 A Pasal 42
+(1) Dalam hal Lembaga Penjamin Simpanan mengalami kesulitan likuiditas, Pemerintah dapat memberikan pinjaman kepada Lembaga Penjamin Simpanan. (21 Sumber dana untuk pemberian pinjaman sebagaimana dimaksud pada ayat (1) sebagai berikut:
+a. penggunaan SAL untuk menutup kekurangan pembiayaan APBN, dengan terlebih dahulu memperhitungkan ketersediaan SAL untuk kebutuhan anggaran sampai dengan akhir tahun anggaran berjalan dan awal tahun anggaran berikutnya; dan/atau ' b. penambahan utang.
+(3) Pemberian pinjaman kepada Lembaga Penjamin Simpanan sebagaimana dimaksud pada ayat (1) dan penggunaan sumber dana untuk pemberian pinjaman sebagaimana dimaksud pada ayat (21 dilaksanakan setelah mendapatkan persetujuan Dewan Perwakilan Ralryat.
+(4) Persetujuan Dewan Perwakilan Rakyat sebagaimana dimaksud pada ayat (3) adalah keputusan yang tertuang di dalam kesimpulan Rapat Kerja Badan Anggaran Dewan Perwakilan Ralryat dengan Pemerintah, yang diberikan dalam waktu tidak lebih dari lx24 (satu kali dua puluh empat) jam setelah usulan disampaikan Pemerintah kepada Dewan Perwakilan Ralryat.
+(5) Dalam hal persetujuan Dewan Perwakilan Ralryat sebagaimana dimaksud pada ayat (3) karena suatu dan lain hal belum dapat ditetapkan, Pemerintah dapat memberikan pinjaman kepada Lembaga Penjamin Simpanan sebagaimana dimaksud pada ayat (1) dan penggunaan sumber dana untuk pemberian pinjaman sebagaimana dimaksud pada ayat (21.
+(6) Dalam hal terjadi pemberian pinjaman sebagaimana dimaksud pada ayat (1), Pemerintah melaporkan dalam Anggaran Pendapatan dan Belanja Negara Perubahan tahun berjalan dan/atau dalam Laporan Keuangan Pemerintah Pusat tahun 2O2O.
+(7) Sumber. SK No 015695 A _45_ (71 Sumber dana untuk pemberian pinjaman sebagaimana dimaksud pada ayat (21 dilaporkan dalam Anggaran Pendapatan dan Belanja Negara Perubahan tahun berjalan dan/atau dilaporkan dalam Laporan Keuangan Pemerintah Pusat tahun 2O2O.
