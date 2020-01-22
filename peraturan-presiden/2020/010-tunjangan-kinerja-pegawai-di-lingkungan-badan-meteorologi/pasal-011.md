@@ -1,0 +1,2 @@
+# Pasal 11
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 120 Tahun 2Ol7 tentang Tunjangan Kinerja Pegawai di Lingkungan Badan Meteorologi, Klimatologi, dan Geofisika (Lembaran Negara Republik Indonesia Tahun 2OL7 Nomor 2641 dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
