@@ -1,0 +1,2 @@
+# Pasal 10
+(1) Pada saat Peraturan Presiden ini mulai berlaku, seluruh PegawaidiLingkunganKementerianKoordinatorBidang Kemaritiman dan Investasi wajib melaksanakan agenda reformasibirokrasisesuaidenganketentuanperaturan perundang-undangan. (2\Pelaksanaanagendareformasibirokrasisebagaimana dimaksudpadaayat(1)dimonitordandievaluasisecara berkala oleir Mentlri Koordinator Bidang Kemaritiman dan Investasi dan Tim Reformasi Birokrasi Nasional, baik masing-masing maupun bersama-sama' Pasal 11... SK No 016686 A
