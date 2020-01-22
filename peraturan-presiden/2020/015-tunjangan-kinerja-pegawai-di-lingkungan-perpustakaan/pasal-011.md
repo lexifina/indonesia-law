@@ -1,0 +1,2 @@
+# Pasal 11
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 116 Tahun 2Ol7 tentang Tunjangan Kinerja Pegawai di Lingkungan Perpustakaan Nasional (Lembaran Negara Republik Indonesia Tahun 2Ol7 Nomor 260) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
