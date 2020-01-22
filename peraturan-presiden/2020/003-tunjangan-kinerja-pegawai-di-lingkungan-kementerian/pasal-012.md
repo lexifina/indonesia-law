@@ -1,0 +1,2 @@
+# Pasal 12
+Pacla saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 90 Tahun 2Ol8 tentang Perubahan atas Peraturan Presiden Nomor 107 Tahun 2016 tentang Tunjangan Kinerja Pegawai di Lingkungan Kernenterian Komunikasi dan Informatika (Lembaran Negara Republik Indonesia Tahun 2Ol8 Nomor l77l dinyatakan masih teterp berlaku sepanjang tidak bertentangan dengan ketentuan dala.m Peraturan Presiden ini.
