@@ -1,0 +1,2 @@
+# Pasal 12
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 91 Tahun 2Ol8 tentang Perubahan Atas Peraturan Presiden Nomor 120 Tahun 2016 tentang Tunjangan Kinerja Pegawai di Lingkungan Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional (Lembaran Negara Republik Indonesia Tahun 2Ol8 Nomor 178) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
