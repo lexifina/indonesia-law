@@ -1,0 +1,2 @@
+# Pasal 11
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 19 Tahun 2008 tentang Tunjangan Khusus Kinerja Hakim dan Pegawai Negeri di Lingkungan Mahkamah Agung dan Badan Peradilan Yang Berada Di Bawahnya dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.

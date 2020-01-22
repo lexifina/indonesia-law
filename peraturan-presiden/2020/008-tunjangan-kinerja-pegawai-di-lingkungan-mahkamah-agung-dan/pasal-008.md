@@ -1,0 +1,2 @@
+# Pasal 8
+(1) Pegawai di Lingkungan Mahkamah Agung dan Badan Peradilan Yang Berada Di Bawahnya yang diangkat sebagai pejabat fungsional dan mendapatkan tunjangan profesi maka tunjangan kinerja dibayarkan sebesar selisih antara tunjangan kineda pada kelas jabatannya dengan tunjangan profesi pada jenjangnya. (21 Jika tunjangan profesi yang diterima sebagaimana dimaksud pada ayat (1) lebih besar dari pada tunjangan kinerja pada kelas jabatannya maka yang dibayarkan yaitu tunjangan profesi pada jenjangnya.
