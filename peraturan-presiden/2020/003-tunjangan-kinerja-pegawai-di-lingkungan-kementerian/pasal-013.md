@@ -1,0 +1,2 @@
+# Pasal 13
+Padla saat Peraturan Presiden ini mulai berlaku, Peraturan Presiden Nomor 107 Tahun 2016 tentang Tunjangan Kinerja Pegawai di Lingkungan Kementerian Komunikasi dan Informatika (Lembaran Negara Republik Indonesia Tahun 2016 Nornor 291) dan Peraturan Presiden Nomor 90 Tahun 2018 tentang Perubahan atas Peraturan Presiden Nomor 107 Tahun 2016 tentang Tunjangan Kinerja Pegawai di Lingkungan Kernenterian Komunikasi dan Informatika (Lembaran Negara Reprublik Indonesia Tahun 2Ol8 Nomor 177) dicabut dan din'yatakan tidak berlaku.
