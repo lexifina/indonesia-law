@@ -1,0 +1,4 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan: l.PegawaiNegeriSipil,yangselanjutnyadisingkatPNS adalah warga negara Indonesia yang memenuhi syarat tertentu, diangkat sebagai pegawai aparatur sipil negara secara tetap oleh pejabat pembina kepegawaian untuk menduduki jabatan Pemerintahan'
+2. Pegawai di Lingkungan Kementerian Koordinator Bidang Kemaritiman dan Investasi adalah PNS dan Pegawai Lainnya yang berdasarkan keputusan pejabat yang berwenangdiangkatdalamsuatujabatandanbekerja secara penuh pada satuan organisasi di Lingkungan Kementerian Koordinator Bidang Kemaritiman dan Investasi.
+3. Pegawai Lainnya adalah pegawai yang diangkat pada jabatanyangtelahmendapatpersetujuandarimenteriyang menyelenggarakan urusan pemerintahan di bidang pend,ayagunaan aparatur negara dan reformasi birokrasi'
