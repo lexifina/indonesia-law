@@ -1,0 +1,2 @@
+# Pasal 12
+Pada saat Peraturan Presiden ini mulai beriaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 113 Tahun 2Ol7 tentang Tunjangan Kinerja Pegawai di Lingkungan Kementerian Koordinator Bidang Kemaritiman (Lembaran Negara Republik Indonesia Tahun 2017 Nomor 257) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini'
