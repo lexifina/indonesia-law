@@ -1,0 +1,2 @@
+# Pasal 12
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 37 Tahun 2016 tentang Tunjangan Kinerja Pegawai di Lingkungan Sekretariat Jenderal Dewan Perwakilan Daerah (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 84) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
