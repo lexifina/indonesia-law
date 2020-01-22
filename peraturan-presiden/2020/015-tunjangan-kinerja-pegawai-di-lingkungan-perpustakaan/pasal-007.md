@@ -1,0 +1,4 @@
+# Pasal 7
+(1) Kepala Perpustakaan Nasional menetapkan kelas jabatan pada setiap jabatan di Lingkungan Perpustakaan Nasional sesuai dengan persetujuan dari menteri yang menyeienggarakan urusan pemerintahan di bidang pendayagunaan aparatur negara dan reformasi birokrasi. (21 Perubahan kelas jabatan pada setiap jabatan di Lingkungan Perpustakaan Nasional ditetapkan oleh Kepala Perpustakaan Nasional setelah:
+a. mendapat persetujuan dari menteri yang menyelenggarakan urusan pemerintahan di bidang pendayagunaan aparatur negara dan reformasi birokrasi, jika tidak mengakibatkan perubahan alokasi anggaran tunjangan kinerja; atau
+b. mendapat persetujuan dari menteri yang menyelenggarakan urusan pemerintahan di bidang pendayagunaan aparatur negara dan reformasi birokrasi dan persetujuan dari menteri yang menyelenggarakanurusanpemerintahandibidang keuangan, jika mengakibatkan perubahan alokasi anggaran tunjangan kinerja.
