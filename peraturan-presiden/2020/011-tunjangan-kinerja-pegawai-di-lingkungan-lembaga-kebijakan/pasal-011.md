@@ -1,0 +1,2 @@
+# Pasal 11
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 162 Tahun 2015 tentang Tunjangan Kinerja Pegawai di Lingkungan Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah (Lembaran Negara Repubiik Indonesia Tahun 2Ol5 Nomor 388) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
