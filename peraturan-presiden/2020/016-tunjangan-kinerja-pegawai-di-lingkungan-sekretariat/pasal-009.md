@@ -1,0 +1,2 @@
+# Pasal 9
+Dewan (1) Pegawai di Lingkungan Sekretariat Jenderal pejabat Perwakilan Daerah yang diangkat sebagai fungsional dan mendapatkan tunjangan profesi maka tunjangan kinerja dibayarkan sebesar selisih antara dengan tunjangan kinerja pada kelas jabatannya tunjangan profesi pada jenjangnya. sebagaimana (21 Jika tunjangan profesi yang diterima dimaksud pada ayat (1) lebih besar dari pada tunjangan kiner.la pada kelas jabatannya maka yang dibayarkan yaitu tunjangan profesi pada jenjangnya.
