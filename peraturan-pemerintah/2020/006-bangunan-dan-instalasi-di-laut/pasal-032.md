@@ -1,0 +1,2 @@
+# Pasal 32
+Dalam pelaksanaan pendirian, penerrpatan, dan/atau pembongk"r.r, Bangunan dan Instalasi di Laut dengan funggi ielekomunikasi, peihubungan darat, kegiatan usaha minyak dan gas bumi, kegiatan usaha mineral dan batubara, serta instalasi ketenagalistrikan yang melintasi Wilayah Perairan dan/atau di Wilayah Yurisdiksi, menteri yang terkait dengan fungsi Bangunan dan Instalasi di Laut tersebut wajib berkoordinasi dengan Menteri.
