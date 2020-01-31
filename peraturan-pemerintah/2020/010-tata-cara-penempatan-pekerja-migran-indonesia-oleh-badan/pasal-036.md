@@ -1,0 +1,2 @@
+# Pasal 36
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Pemerintah Nomor 4 Tahun 2OI3 tentang Tata Cara Pelaksanaan Penempatan Tenaga Kerja Indonesia di Luar Negeri oleh Pemerintah (Lembaran Negara Republik Indonesia Tahun 2Ol3 Nomor 4, Tambahan Lembaran Negara Republik Indonesia Nomor 5389), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini.
