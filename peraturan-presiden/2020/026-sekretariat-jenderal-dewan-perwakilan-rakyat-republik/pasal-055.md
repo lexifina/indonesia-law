@@ -1,0 +1,2 @@
+# Pasal 55
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 27 Tahun 2Ol5 tentang Sekretariat Jenderal dan Badan Keahlian Dewan Perwakilan Ralryat Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 20Ls Nomor 43), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
