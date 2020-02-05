@@ -1,0 +1,4 @@
+# Pasal 31
+SK No 016793 A Pasal 31 ( 1) Staf khusus Pimpinan Dewan Perwakilan Rakyat Republik Indonesia mempunyai tugas memberikan saran dan pertimbangan kepada Pimpinan Dewan Perwakilan Ralryat Republik Indonesia dan melaksanakan tugas tertentu sesuai penugasan Pimpinan Dewan Perwakilan Ralryat Republik Indonesia di luar tugas yang sudah dicakup dalam susunan organisasi Sekretariat Jenderal.
+(2) Staf khusus Pimpinan Dewan Perwakilan Ralryat Republik Indonesia sebagaimana dimaksud pada ayat (1) dapat diangkat paling banyak 7 (tujuh) orang staf khusus untuk Ketua Dewan Perwakilan Ralryat Republik Indonesia dan.paling banyak 5 (lima) orang staf khusus untuk masing-masing Wakil Ketua Dewan Perwakilan Ralryat Republik Indonesia.
+(3) Staf khusus Pimpinan Dewan Perwakilan Ralqyat Republik Indonesia sebagaimana dimaksud pada ayat (2) bertanggung jawab kepada Ketua dan Wakil Ketua Dewan Perwakilan Rakyat Republik Indonesia sesuai penugasannya.
