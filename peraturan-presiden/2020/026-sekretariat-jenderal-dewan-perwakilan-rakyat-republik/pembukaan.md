@@ -1,0 +1,11 @@
+# Pembukaan
+Menimbang a. bahwa untuk mendukurrg kelancaran pelaksanaan wewenang dan tugas Dewan Perwakilan Rakyat Republik Indonesia berdasarkan ketentuan dalam Pasal 413 ayat (1) dan ayat (2) Undang-Undang Nomor 17 Tahun 2074 tentang Majelis Permusyawaratan Ralqrat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Ralryat Daerah sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 13 Tahun 2Ol9 tentang Perubahan Ketiga atas Undang-Undang Nomor L7 Tahun 2074 tentang Majelis Permusyawaratan Ra}ryat, Dewan Perwakilan Ralryat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Ralryat Daerah, perlu dibentuk organisasi pendukung Dewan Perwakilan Rakyat Republik Indonesia;
+b. bahwa Peraturan Presiden Nomor 27 Tall,un 2015 tentang Sekretariat Jenderal dan Badan Keahlian Dewan Perwakilan Ralryat Republik Indonesia sudah tidak sesuai dengan dinamika dan perkembangan lembaga legislatif sehingga perlu diganti;
+c. bahwa SK No 023501 A
+c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Presiden tentang Sekretariat Jenderal Dewan Perwakilan Rakyat Republik Indonesia;
+Mengingat 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 5 Tahun 2Ol4 tentang Aparatur Sipil Negara (Lembaran Negara Republik Indonesia Tahun 2Ol4 Nomor 6, Tambahan Lembaran Negara Republik Indonesia Nomor 5a9al;
+3. Undang-Undang Nomor 17 Tahun 2074 tentang Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Rakyat Daerah (Lembaran Negara Republik Indonesia Tahun 2OI4 Nomor 182, Tambahan Lembaran Negara Republik Indonesia Nomor 5568), sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 13 Tahun 2Ol9 tentang Perubahan Ketiga atas Undang-Undang Nomor 17 Tahun 2OI4 tentang Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Ralryat Daerah (Lembaran Negara Republik Indonesia Tahun 2OI9 Nomor 181, Tambahan Lembaran Negara Republik Indonesia Nomor 6396);
+MEMUTUSKAN:... SK No 023502A
+MEMUTUSKAN:
+Menetapkan PERATURAN PRESIDEN TENTANG SEKRETARIAT JENDERAL DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA.
