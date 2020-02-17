@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang a. bahwa dalam rangka meningkatkan kinerja, tata kelola, pengembangan usaha, dan meningkatkan efisiensi dan efektivitas penyelenggaraan penjaminan bagi Usaha Mikro, Usaha Kecil, dan Usaha Menengah, serta Koperasi, penjaminan bagi Badan Usaha Milik Negara, dan penjaminan Sistem Resi Gudang, perlu mengubah bentuk badan hukum Perirsahaan Umum (Perum) Jaminan Kredit Indonesia yang didirikan dengan Peraturan Pemerintah Nomor 51 Tahun 1981 tentang Pendirian Perusahaan Umum Pengembangan Keuangan Koperasi, sebagaimana telah beberapa kali diatur kembali terakhir dengan Peraturan Pemerintah Nomor 35 Tahun 2018 tentang Perusahaan Umum (Perum) Jaminan Kredit Indonesia, menjadi Perusahaan Perseroan (Persero);
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, serta untuk melaksanakan ketentuan Pasal 92 Undang-Undang Nomor 19 Tahun 2003 tentang Badan Usaha Milik Negara dan Pasal 29 Peraturan Pemerintah Nomor 43 Tahun 2005 tentang Penggabungan, Peleburan, Pengambilalihan dan Perubahan Bentuk Badan Hukum Badan Usaha Milik Negara, perlu menetapkan Peraturan Pemerintah tentang Perubahan Bentuk Badan Hukum Perusahaan Umum (Perum) Jaminan Kredit Indonesia menjadi Perusahaan Perseroan (Persero);
+Mengingat SK No 018746 A
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 19 Tahun 2003 tentang Badan Usaha Milik Negara (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 70, Tambahan Lembaran Negara Republik Indonesia Nomor a297);
+3. Peraturan Pemerintah Nomor 43 Tahun 2005 tentang Penggabungan, Peleburan, Pengambilalihan, dan Perubahan Bentuk Badan Hukum Badan Usaha Milik Negara (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 115, Tambahan Lembaran Negara Republik Indonesia Nomor a55a);
+MEMUTUSKAN:
+Menetapkan PERATURAN PEMERINTAH TENTANG PERUBAHAN BENTUK BADAN HUKUM PERUSAHAAN UMUM (PERUM) JAMINAN KREDIT INDONESIA MENJADI PERUSAHAAN PERSEROAN (PERSERO).
