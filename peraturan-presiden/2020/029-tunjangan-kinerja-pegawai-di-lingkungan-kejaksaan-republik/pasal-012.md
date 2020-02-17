@@ -1,0 +1,2 @@
+# Pasal 12
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 88 Tahun 2Ol8 tentang Perubahan atas Peraturan Presiden Nomor 133 Tahun 2Ol4 tentang Tunjangan Kinerja Pegawai di Lingkungan Kejaksaan Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 2Ol8 Nomor 175) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
