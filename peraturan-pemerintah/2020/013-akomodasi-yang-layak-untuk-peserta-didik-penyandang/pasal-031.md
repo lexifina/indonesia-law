@@ -1,0 +1,2 @@
+# Pasal 31
+Ketentuan lebih lanjut mengenai pembentukan Unit Layanan Disabilitas atau penguatan fungsi unit atau satuan organisasi yang ada sebagaimana dimaksud dalam Pasal 27 diatur dengan Peraturan Menteri dan peraturan menteri yang menyelenggarakan urusan pemerintahan di bidang agama setelah berkoordinasi dengan menteri yang menyelenggarakan urusan pemerintahan di bidang pendayagunaan aparatur negara dan reformasi birokrasi.

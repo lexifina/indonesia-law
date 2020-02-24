@@ -1,0 +1,2 @@
+# Pasal 44
+Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan. Agar SK No 010627 A

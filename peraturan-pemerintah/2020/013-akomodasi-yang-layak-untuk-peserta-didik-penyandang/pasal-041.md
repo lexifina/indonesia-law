@@ -1,0 +1,3 @@
+# Pasal 41
+(1) Ketentuan lebih lanjut mengenai mekanisme pemberian sanksi administratif pada Lembaga Penyelenggara Pendidikan yang berada di bawah kewenangan Pemerintah Daerah diatur dengan Peraturan Menteri setelah berkoordinasi dengan kementerian yang menyelenggarakan urusan pemerintahan dalam negeri.
+(2) Ketentuan lebih lanjut mengenai mekanisme pemberian sanksi administratif pada Lembaga Penyelenggara Pendidikan tinggi dan Lembaga Penyelenggara Pendidikan madrasah dan Pendidikan Keagamaan diatur dengan Peraturan Menteri dan peraturan menteri yang menyelenggarakan urusan pemerintahan di bidang agama sesuai dengan kewenangannya.
