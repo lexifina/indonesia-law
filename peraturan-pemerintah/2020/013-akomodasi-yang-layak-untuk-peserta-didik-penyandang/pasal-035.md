@@ -1,0 +1,2 @@
+# Pasal 35
+Ketentuan lebih lanjut mengenai pembentukan Unit Layanan Disabilitas melalui penguatan fungsi kelembagaan pada kantor kementerian agama kabupaten/kota sebagaimana dimaksud dalam Pasal 32 diatur dengan peraturan menteri yang menyelenggarakan urusan pemerintahan di bidang agama setelah berkoordinasi dengan menteri yang menyelenggarakan urusan pemerintahan di bidang pendayagunaan aparatur negara dan reformasi birokrasi. BagianKelima... SK No010620 A
