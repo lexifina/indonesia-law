@@ -1,0 +1,2 @@
+# Pasal 2
+(1) Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan mempunyai tugas menyelenggarakan koordinasi, sinkronisasi, dan pengendalian urusan Kementerian dalam penyelenggaraan pemerintahan di bidang pembangunan manusia dan kebudayaan. (21 Tugas Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan sebagaimana dimaksud pada ayat (1) dilaksanakan untuk memberikan dukungan, pelaksanaan inisiatif, dan pengendalian kebijakan berdasarkan agenda pembangunan nasional dan penugasan Presiden.
