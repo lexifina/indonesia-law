@@ -1,0 +1,2 @@
+# Pasal 22
+SK No 024394 A Pasal 22 Apabila persyaratan permohonan sebagaimana dimaksud dalam Pasal 3 dan Pasal 6 dinyatakan lengkap dan secara esensial tidak sama dengan Ciptaan yang tercatat dalam daftar umum ciptaan atau objek kekayaan intelektual lainnya, Menteri melakukan pencatatan Ciptaan atau Produk Hak Terkait dalam jangka waktu paling lama 9 (sembilan) bulan terhitung sejak tanggal kelengkapan persyaratan terpenuhi.
