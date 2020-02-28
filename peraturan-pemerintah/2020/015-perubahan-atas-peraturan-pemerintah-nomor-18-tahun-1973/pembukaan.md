@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang a bahwa untuk mendukung kebijakan Pemerintah dalam pembangunan perekonomian nasional khususnya di bidang keuangan dan investasi, perlu mengubah maksud dan tujuan Perusahaan Perseroan Dalam Bidang Pengembangan Usaha Swasta Nasional, yang selanjutnya Perusahaan Perseroan dimaksud dalam Anggaran Dasar disebut Perusahaan Perseroan (Persero) PT Bahana Pembinaan Usaha Indonesia;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Pemerintah tentang Perubahan Atas Peraturan Pemerintah Nomor 18 Tahun 1973 tentang Penyertaan Modal Negara Republik Indonesia untuk Pendirian Perusahaan Perseroan Dalam Bidang Pengembangan Usaha Swasta Nasional'
+Mengingat: SK No 024244 A
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 19 Tahun 2OO3 tentang Badan Usaha Milik Negara (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 70, Tambahan Lembaran Negara Republik Indonesia Nomor 4297);
+3. Peraturan Pemerintah Nomor 18 Tahun 1973 tentang Penyertaan Modal Negara Republik Indonesia untuk Pendirian Perusahaan Perseroan Dalam Bidang Pengembangan Usaha Swasta Nasional (Lembaran Negara Republik Indonesia Tahun 1973 Nomor 24);
+4. Peraturan Pemerintah Nomor 4I Tahun 2OO3 tentang Pelimpahan Kedudukan, Tugas, dan Kewenangan Menteri Keuangan pada Perusahaan Perseroan (PERSERO), Perusahaan Umum (PERUM) dan Perusahaan Jawatan (PERJAN) kepada Menteri Negara Badan Usaha Milik Negara (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 82, Tambahan Lembaran Negara Republik Indonesia Nomor a305); MEMUTUSI(AN:
+Menetapkan PERATURAN PEMERINTAH TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 18 TAHUN 1973 TENTANG PENYERTAAN MODAL NEGARA REPUBLIK INDONESIA UNTUK PENDIRIAN PERUSAHAAN PERSEROAN DALAM BIDANG PENGEMBANGAN USAHA SWASTA NASIONAL.

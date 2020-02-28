@@ -1,0 +1,6 @@
+# Pasal I
+Ketentuan Pasal 2 dalarn Peraturan Pemerintah Nomor 18 Tahun 1973 tentang Penyertaan Modal Negara Republik Indonesia untuk Pendirian Perusahaan Perseroan Dalam Bidang Pengembangan Usaha Swasta Nasional (Lembaran Negara Republik Indonesia Tahun 1973 Nomor 24), diubah sehingga berbunyi sebagai berikut: Pasal.. SK No 024245 A Pasal 2
+(1) Perusahaan Perseroan (Persero) memiliki maksud dan tujuan untuk melaksanakan kegiatan sebagai perusahaan holding di bidang keuangan dan investasi serta konsultasi manajemen untuk kepentingan perusahaan afiliasi atau pihak lain termasuk usaha mikro, kecil dan menengah, dan optimalisasi pemanfaatan sumber daya Perusahaan Perseroan (Persero) berdasarkan prinsip tata kelola perusahaan yang baik.
+(2) Untuk mencapai maksud dan tujuan sebagaimana dimaksud pada ayat (1), Perusahaan Perseroan (Persero) melaksanakan kegiatan usaha utama: a aktivitas perusahaan holding termasuk mendirikan atau turut serta dalam badan-badan lain;
+b. aktivitas kantor pusat; c, investasi langsung maupun tidak langsung; d aktivitas restrukturisasi perusahaan/aset; dan e, aktivitas konsultasi manaj emen
+(3) Selain kegiatan usaha utama sebagaimana dimaksud pada ayat (2), Perusahaan Perseroan (Persero) dapat melakukan kegiatan usaha lain dalam rangka optimalisasi pemanfaatan sumber daya yang dimiliki Perusahaan Perseroan (Persero).
