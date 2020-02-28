@@ -1,0 +1,5 @@
+# Pembukaan
+Menimbang a. bahwa untuk meningkatkan pengembangan karier, pemenuhan kebutuhan organisasi dan pengembangan kompetensi Pegawai Negeri Sipil, perlu mengubah beberapa ketentuan dalam Peraturan Pemerintah Nomor 11 Tahun 2Ol7 tentang Manajemen Pegawai Negeri Sipil;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud pada huruf a, perlu menetapkan Peraturan Pemerintah Republik Indonesia tentang Perubahan Atas Peraturan Pemerintah Nomor 1l Tahun 2Ol7 tentang Manajemen Pegawai Negeri Sipil; Negara Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Republik Indonesia Tahun 1945; tentang 2. Undang-Undang Nomor 5 Tahun 2Ol4 Aparatur Sipil Negara (Lembaran Negara Republik Indonesia Tahun 2Ol4 Nomor 6, Tambahan Lembaran Negara Republik Indonesia Nomor 549il; 2Ol7 3. Peraturan Pemerintah Nomor 11 Tahun tentang Manajemen Pegawai Negeri Sipil (Lembaran Negara Repubtik Indonesia Tahun 2Ol7 Nomor 63, Tambahan Lembaran Negara Republik Indonesia Nomor 60371;
+MEMUTUSKAN:... SK No 023819 A MEMUTUSI(AN:
+Menetapkan PERATURAN PEMERINTAH REPUBLIK INDONESIA TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 11 TAHUN 2OL7 TENTANG MANAJEMEN PEGAWAI NEGERI SIPIL.
