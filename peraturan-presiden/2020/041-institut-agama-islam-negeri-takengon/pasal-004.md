@@ -1,0 +1,2 @@
+# Pasal 4
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan pelaksanaan dari Peraturan Presiden Nomor 50 Tahun 2OL2 tentang Pendirian Sekolah Tinggi Agama Islam Negeri Gajah Putih Takengon, Aceh Tengah, Aceh (Lembaran Negara Republik Indonesia Tahun 2OL2 Nomor ll2l, dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
