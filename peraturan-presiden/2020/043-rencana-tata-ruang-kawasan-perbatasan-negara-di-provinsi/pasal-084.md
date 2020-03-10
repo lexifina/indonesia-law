@@ -1,0 +1,15 @@
+# Pasal 84
+Arahan peraturan zonasi untuk jaringan jalan sebagaimana dimaksud dalam Pasal 83 huruf a meliputi ketentuan:
+a. kegiatan yang diperbolehkan mengikuti ketentuan ruang milik jalan, ruang manfaat jalan, dan ruang pengawasan jalan sesuai dengan ketentuan perundang-undangan;
+b. kegiatan yang diperbolehkan dengan syarat meliputi pembangunan utilitas kota termasuk kelengkapan jalan (street furniture), penanaman pohon, dan pembangunan fasilitas pendukung jalan lainnya yang tidak mengganggu kelancaran lalu lintas dan keselamatan pengguna jalan serta fungsi pertahanan dan keamanan;
+c. kegiatan yang tidak diperbolehkan meliputi:
+1. pemanfaatan ruang milik jalan, ruang manfaat jalan, dan ruang pengawasan jalan yang mengakibatkan terganggunya kelancaran lalu lintas dan keselamatan pengguna jalan; dan
+2. alih fungsi lahan yang berfungsi lindung di sepanjang sisi jalan nasional;
+d. intensitas pemanfaatan ruang meliputi:
+1. penetapan GSB di sisi jalan yang memenuhi ketentuan ruang pengawasan jalan; dan
+2. pemanfaatan ruang pengawasan jalan dengan KDH paling rendah 30% (tiga puluh persen); dan
+e. ketentuan lain meliputi:
+1. penyediaan ruang milik jalan diperuntukan bagi ruang manfaat jalan, pelebaran jalan, dan penambahan jalur lalu lintas serta kebutuhan ruang untuk pengamanan jalan;
+2. penyediaan ruang manfaat jalan diperuntukan bagi median, perkerasan jalan, jalur pemisah, bahu jalan, lereng, ambang pengaman, trotoar, badan jalan, saluran tepi jalan, dan jaringan utilitas dalam tanah;
+3. penyediaan fasilitas pengaturan lalu lintas dan marka jalan yang disesuaian dengan fungsi jalan; dan
+4. penyediaan prasarana dan sarana jalan yang mampu mendukung kegiatan pertahanan dan keamanan negara.
