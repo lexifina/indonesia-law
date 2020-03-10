@@ -1,0 +1,24 @@
+# Pasal 101
+(1) Arahan peraturan zonasi untuk Zona L2 yang merupakan kawasan perlindungan setempat sebagaimana dimaksud dalam Pasal 99 ayat (2) huruf b meliputi:
+a. arahan peraturan zonasi untuk Zona L2.1 yang merupakan sempadan pantai;
+b. arahan peraturan zonasi untuk Zona L2.2 yang merupakan sempadan sungai; dan
+c. arahan peraturan zonasi untuk Zona L2.3 yang merupakan kawasan sekitar danau.
+(2) Arahan peraturan zonasi untuk Zona L2.1 yang merupakan sempadan pantai sebagaimana dimaksud pada ayat (1) huruf a meliputi ketentuan:
+a. kegiatan yang diperbolehkan rneliputi:
+1. pemertahanan
+1. pemertahanan sempadan pantai untuk menjaga pilar titik referensi sebagai acuan Titik Dasar dari ancaman abrasi dan kegiatan yang mengganggu kelestarian fungsi pantai;
+2. peningkatan fungsi ekologis sempadan pantai, untuk mempertahankan daya dukung dan daya tampung lingkungan hidup di Kawasan Perbatasan Negara dan Kawasan Pendukung;
+3. pengembangan kegiatan pariwisata yang ramah lingkungan di sempadan pantai guna meningkatkan kesejahteraan Masyarakat di Kawasan Perbatasan Negara dan Kawasan Pendukung;
+4. pemanfaatan ruang untuk RTH;
+5. pengembangan struktur alami dan struktur buatan untuk mencegah abrasi; dan
+6. kegiatan pertahanan dan keamanan, pengamanan pesi sir, rekreasi pantai, kegiatan nelayan, kegiatan pengendalian kualitas perairan, konservasi lingkungan pesisir, pengembangan struktur alami dan struktur buatan pencegah abrasi, pengamanan sempadan pantai sebagai ruang publik, kegiatan pengamatan cuaca dan iklim, kegiatan penentuan lokasi dan jalur evakuasi bencana, serta pendirian bangunan untuk kepentingan pemantauan ancaman bencana tsunami;
+b. kegiatan yang diperbolehkan dengan syarat meliputi kegiatan pelabuhan, landing point kabel dan/atau pipa bawah laut, dan kegiatan selain sebagaimana dimaksud dalam huruf a yang tidak mengganggu fungsi sempadan pantai sebagai kawasan perlindungan setempat; dan
+c. kegiatan yang tidak diperbolehkan meliputi kegiatan yang menghalangi dan/atau menutup lokasi dan jalur evakuasi bencana serta kegiatan yang mengganggu fungsi sempadan pantai sebagai kawasan perlindungan setempat. Arahan peraturan zonasi untuk Zona L2.2 yang merupakan sempadan sungai sebagaimana dimaksud pada ayat (1) huruf b meliputi ketentuan:
+a. kegiatan yang diperbolehkan meliputi kegiatan pemanfaatan sempadan sungai untuk RTH, pemasangan bentangan jaringan transmisi tenaga listrik, kabel telepon, pipa air minum, pembangunan prasarana lalu lintas air, bangunan penunjang sistem prasarana kota, kegiatan penyediaan lokasi dan jalur evakuasi bencana, serta pendirian bangunan untuk kepentingan pemantauan ancaman bencana;
+b. kegiatan yang diperbolehkan dengan syarat meliputi kegiatan budi daya pertanian dengan jenis tanaman yang tidak mengurangi kekuatan struktur tanah, pendirian bangunan pengambilan dan pembuangan air, kegiatan pemasangan reklame dan papan pengumuman, pendirian bangunan penunjang kegiatan transportasi sungai, kegiatan rekreasi air, serta kegiatan selain sebagaimana dimaksud dalam huruf a yang tidak mengganggu fungsi sempadan sungai sebagai kawasan perlindungan setempat;
+c. kegiatan yang tidak diperbolehkan meliputi kegiatan yang mengubah bentang alam, kegiatan yang mengganggu kesuburan dan keawetan tanah, kegiatan yang mengganggu fungsi hidrologi dan hidraulis, kegiatan yang mengganggu kelestarian tumbuhan dan hewan, kegiatan yang mengganggu kelestarian fungsi lingkungan hidup, kegiatan pemanfaatan hasil tegakan, kegiatan yang menghalangi dan/atau menutup lokasi dan jalur evakuasi bencana, kegiatan pembuangan sampah, serta kegiatan lain yang mengganggu fungsi sempadan sungai sebagai kawasan perlindungan setempat; dan
+d. prasarana dan sarana minimum meliputi jalan inspeksi dan bangunan pengawas ketinggian air sungai.
+(4) Arahan peraturan zonasi untuk Zona L2.3 yang merupakan kawasan sekitar danau sebagaimana dimaksud pada ayat (1) huruf c meliputi ketentuan:
+a. kegiatan yang diperbolehkan meliputi kegiatan pengelolaan badan air dan/ atau pemanfaatan air, taman rekreasi beserta kegiatan penunjangnya, RTH, dan kegiatan sosial budaya;
+b. kegiatan yang diperbolehkan dengan syarat meliputi kegiatan pendirian bangunan yang dibatasi hanya untuk bangunan penunjang kegiatan rekreasi air dan bangunan pengolahan air baku, serta kegiatan selain sebagaimana dimaksud dalam huruf a yang tidak mengganggu fungsi kawasan sekitar danau sebagai kawasan perlindungan setempat; dan
+c. kegiatan yang tidak diperbolehkan meliputi kegiatan yang mengubah bentang alam, kegiatan yang mengganggu kesuburan dan keawetan tanah, kegiatan yang mengganggu fungsi hidrologi, kegiatan yang mengganggu kelestarian tumbuhan dan hewan, kegiatan yang mengganggu kelestarian fungsi lingkungan hidup, kegiatan pemanfaatan hasil tegakan, kegiatan pembuangan sampah, serta kegiatan lain yang mengganggu fungsi kawasan sekitar danau sebagai kawasan perlindungan setempat.
