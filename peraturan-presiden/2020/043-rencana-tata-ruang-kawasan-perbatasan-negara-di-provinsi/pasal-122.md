@@ -1,0 +1,4 @@
+# Pasal 122
+(1) Dalam rangka mewujudkan Rencana Tata Ruang Kawasan Perbatasan Negara dilakukan pengelolaan Kawasan Perbatasan Negara.
+(2) Pengelolaan Kawasan Perbatasan Negara sebagaimana dimaksud pada ayat (1) dilaksanakan oleh Menteri, menteri/pimpinan instansi Pemerintah terkait, termasuk badan yang menyelenggarakan urusan pemerintahan dalam bidang pengelolaan batas Wilayah Negara dan kawasan perbatasan. Gubernur sebagai wakil Pemerintah dalam rangka (3) pengelolaan Kawasan Perbatasan Negara sebagaimana dimaksud pada ayat (2) mengoordinasikan pelaksanaan pembangunan Kawasan Perbatasan Negara sesuai dengan ketentuan peraturan perundang-undangan.
+(4) Dalam mengoordinasikan pelaksanaan pembangunan kawasan perbatasan sebagaimana dimaksud pada ayat (3), gubernur sebagai wakil Pemerintah dibantu oleh bupati/ walikota.
