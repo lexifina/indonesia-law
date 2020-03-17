@@ -1,0 +1,2 @@
+# Pasal 3
+Dengan pengalihan saham Seri B, negara melakukan kontrol terhadap Perusahaan Perseroan (Persero) PT Asuransi Kredit Indonesia, Perusahaan Perseroan (Persero) PT Asuransi Jasa Indonesia, Perusahaan Perseroan (Persero) Pf Asuransi Kerugian Jasa Rahada, dan Perusahaan Perseroan (Persero) PT Jaminan Kredit Indonesia melalui kepemilikan saham Seri A dwi warna dengan kewenangan sebagaimana diatur dalam Anggaran Dasar. Pasal... SK No 017935 A
