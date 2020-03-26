@@ -1,0 +1,9 @@
+# Pasal 27
+SK No 025040 A Pasal 27 Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 26, Direktorat Jenderal Pengendalian dan Penertiban Tanah dan Ruang menyelenggarakan fungsi:
+a. perumusan kebijakan di bidang pengendalian pemanfaatan ruang, pengendalian alih fungsi lahan, pengendalian wilayah pesisir, pulau-pulau kecil, perbatasan dan wilayah tertentu, penertiban pemanfaatan ruang, dan penertiban penguasaan, pemilikan, penggunaan, dan pemanfaatan tanah;
+b. pelaksanaan kebijakan di bidang pengendalian pemanfaatan ruang, pengendalian alih fungsi lahan, pengendalian wiiayah pesisir, pulau-pulau kecil, perbatasan dan wilayah tertentu, penertiban pemanfaatan ruang, dan penertiban penguasaan, pemilikan, penggunaan, dan pemanfaatan tanah;
+c. pen5rusunan norma, standar, prosedur, dan kriteria di bidang pengendalian pemanfaatan ruang, pengendalian alih fungsi lahan, pengendalian wilayah pesisir, pulau-pulau kecil, perbatasan dan wilayah tertentu, penertiban pemanfaatan ruang, dan penertiban penguasaan, pemilikan, penggunaan, dan pemanfaatan tanah;
+d. pemberian bimbingan teknis dan supervisi di bidang pengendalian pemanfaatan ruang, pengendalian alih fungsi lahan, pengendalian wilayah pesisir, pulau-pulau kecil, perbatasan dan wilayah tertentu, penertiban pemanfaatan ruang, dan penertiban penguasaan, pemilikan, penggunaan, dan pemanfaatan tanah; e pelaksanaan SK No 025041 A
+e. pelaksanaan evaluasi dan pelaporan di bidang pengendalian pemanfaatan ruang, pengendalian alih fungsi lahan, pengendalian wilayah pesisir, pulau-pulau kecil, perbatasan dan wilayah tertentu, penertiban pemanfaatan ruang, dan penertiban penguasaan, pemilikan, penggunaan, dan pemanfaatan tanah;
+f. pelaksanaan administrasi Direktorat Jenderal Pengendalian dan Penertiban Tanah dan Ruang; dan
+g. pelaksanaan fungsi lain yang diberikan oleh Menteri.
