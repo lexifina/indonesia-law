@@ -1,0 +1,6 @@
+# Pasal 11
+(1) Dalam rangka mendukung kebijakan keuangan negara sebagaimana dimaksud dalam Pasal 1 ayat (4) dan guna melakukan penyelamatan ekonomi nasional, Pemerintah menjalankan program pemulihan ekonomi nasional. (21 Program sebagaimana dimaksud pada ayat (1) bertujuan untuk melindungi, mempertahankan dan meningkatkan kemampuan ekonomi para pelaku usaha dari sektor riil dan sektor keuangan dalam menjalankan usahanya.
+(3) Program pemulihan ekonomi nasional sebagaimana dimaksud pada ayat (1) dan ayat (2) dapat dilaksanakan melalui Penyertaan Modal Negara, penempatan dana danf atau investasi Pemerintah, dan/atau kegiatan penjaminan dengan skema yang ditetapkan oleh Pemerintah. (41 Penyertaan Modal Negara sebagaimana dimaksud pada ayat (3) dilakukan melalui Badan Usaha Milik Negara (BUMN) yang ditunjuk.
+(5) Penempatan dana danf atau investasi Pemerintah sebagaimana dimaksud pada ayat (3) dapat dilakukan langsung oleh Pemerintah danlatau melalui lembaga keuangan, manajer investasi, dan/atau lembaga lain yang ditunjuk.
+(6) Skema penjaminan sebagaimana dimaksud pada ayat (3) dapat dijalankan oleh langsung oleh Pemerintah dan/atau melalui satu atau beberapa badan usaha penjaminan yang ditunjuk.
+(7) Pelaksanaan program pemulihan ekonomi nasional diatur lebih lanjut dengan Peraturan Pemerintah. Bagian SK No 025243 A
