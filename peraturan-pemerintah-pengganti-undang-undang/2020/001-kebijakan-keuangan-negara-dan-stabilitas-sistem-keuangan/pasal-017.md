@@ -1,0 +1,4 @@
+# Pasal 17
+(1) Dalam pemberian pinjaman likuiditas jangka pendek atau pembiayaan likuiditas jangka pendek berdasarkan prinsip syariah oleh Bank Indonesia sebagaimana dimaksud dalam Pasal 16 ayat (1) huruf a:
+a. Otoritas Jasa Keuangan melakukan penilaian mengenai pemenuhan persyaratan/kecukupan solvabilitas dan tingkat kesehatan Bank Sistemik atau bank selain Bank Sistemik; dan
+b. Bank Indonesia bersama Otoritas Jasa Keuangan melakukan penilaian mengenai pemenuhan kecukupan agunan dan perkiraan kemampuan Bank Sistemik atau bank selain Bank Sistemik untuk mengembalikan pinjaman likuiditas jangka pendek atau pembiayaan likuiditas jangka pendek berdasarkan prinsip syariah. (21 Berdasarkan hasil penilaian sebagaimana dimaksud pada ayat (1), Bank Indonesia memutuskan pemberian pinjaman likuiditas jangka pendek atau pembiayaan likuiditas jangka pendek berdasarkan prinsip syariah.

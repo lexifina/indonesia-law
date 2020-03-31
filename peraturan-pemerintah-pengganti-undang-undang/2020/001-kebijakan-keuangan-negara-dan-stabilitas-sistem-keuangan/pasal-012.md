@@ -1,0 +1,2 @@
+# Pasal 12
+(1) Pelaksanaan kebijakan keuangan negara dan langkah-langkah sebagaimana dimaksud dalam Pasal 2 sampai dengan Pasal 11 dilakukan dengan tetap memperhatikan tata kelola yang baik. (21 Perubahan postur dan/atau rincian Anggaran Pendapatan dan Belanja Negara (APBN) dalam rangka pelaksanaan kebijakan keuangan negara dan langkah-langkah sebagaimana dimaksud dalam Pasal 2 sampai dengan Pasal 11 diatur dengan atau berdasarkan Peraturan Presiden.
