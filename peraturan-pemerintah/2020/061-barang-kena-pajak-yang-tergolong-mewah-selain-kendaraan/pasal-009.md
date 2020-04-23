@@ -1,0 +1,3 @@
+# Pasal 9
+(1) Dalam hal Ketua dan/atau Anggota Dewan Pengawas berasal dari Pegawai Negeri Sipil, maka penerimaan pensiun tidak diperhitungkan sebagai Hak Keuangan dan Fasilitas Lainnya bagi Ketua dan/atau Anggota Dewan Pengawas. (21 Dalam hal Ketua dan/atau Anggota Dewan Pengawas berasal dari Pejabat Negara yang telah pensiun maka pembayaran pensiun dihentikan pada akhir bulan setelah pengucapan sumpah.
+(3) Pembayaran kembali pensiun yang dihentikan sebagaimana dimaksud pada ayat (21 terhitung mulai bulan berikutnya sejak yang bersangkutan diberhentikan atau berakhir masa jabatannya sebagai Ketua dan/atau Anggota Dewan Pengawas sesuai dengan ketentuan peraturan perundang- undangan.
