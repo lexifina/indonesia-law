@@ -1,0 +1,5 @@
+# Pasal 10
+(1) Dalam rangka pelaksanaan Program PEN, Pemerintah dapat melakukan Penempatan L)ana yang ditujukan untuk memberikan dukungan likuiditas kepada perbankan yang melakukan restrukturisasi kredit/pembiayaan dan/atau memberrkan tambahan kredit/ pembiayaan modal kerj a. (21 Penempatan Dana sebagaimana dimaksud pada ayat (1) dilakukan kepada Bank Peserta.
+(3) Bank Peserta sebagaimana dimaksud pada ayat (2) paling sedikit memiliki kriteria sebagai berikut:
+a. merupakan bank urnum yang berbadan hukum Indonesia, beroperasi di wilayah Indonesia, dan paling sedikit 51% (lima puluh satu persen) saham dimiliki oleh Warga Negara Indonesia dan/atau badan hukum Indonesia:
+b. merupakan bank kategori sehat berdasarkan penilaian tingkat kesehatan bank oleh OJK: dan c. termasuk dalam kategori 15 (lima belas) bank beraset terbesar. (41 Bank Peserta sebagaimana dimaksud pada ayat (2) ditetapkan oleh Menteri berdasarkan informasi Ketua Dewan Komisioner OJK mengenai kriteria sebagaimana dimaksud pada ayat (3).
