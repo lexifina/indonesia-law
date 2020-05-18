@@ -1,0 +1,2 @@
+# Pasal 1
+Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2O2O tentang Kebijakan Keuangan Negara dan Stabilitas Sistem Keuangan untuk penanganan Pandemi Corona Virus Disease 2019 (COVID-L9) danlalau da-lam rangka menghadapi Ancaman yang membahayakan Perekonomian Nasional dan/atau Stabilitas Sistem Keuangan (L,embaran Negara Republik Indonesia Nomor 87 Tahun 2O2O, Tambahan Lembaran Negara Republik Indonesia Nomor 6485) ditetapkan menjadi Undang-Undang dan melampirkannya sebagai bagian yang tidak terpisahkan dari Undang-Undang ini.
