@@ -1,0 +1,2 @@
+# Pasal 65
+(1) Masyarakat yang telah menerima manfaat dana Fasilitas Likuiditas Pembiayaan Perumahan sebagaimana dimaksud daiam Pasal 64 ayat (2) dapat ditetapkan atau dicatat sebagai Peserta. (21 Ketentuan lebih lanjut mengenai mekanisme kepesertaan masyarakat yang telah menerima manfaat dana Fasilitas Likuiditas Pembiayaan Perumahan sebagaimana dimaksuci pada. ayat (1) ciiatur oleh menteri yang menyelenggarakan urusan pemerintahan di bidang perumahan dan kawasan permukiman.
