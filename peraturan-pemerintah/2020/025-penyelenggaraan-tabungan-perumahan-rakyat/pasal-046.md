@@ -1,0 +1,3 @@
+# Pasal 46
+(1) Pengelolaan aset BP Tapera untuk kegiatan investasi BP Tapera sebagaimana dimaksud dalam Pasal 44 huruf b dilakukan untuk meningkatkan nilai aset BP Tapera. (21 Kegiatan investasi BP Tapera sebagaimana dimaksud pada ayat (1) dilakukan dalam bentuk pengadaan barang modal dan bentuk investasi yang dikembangkan melalui penempatannya pada instrumen investasi dalam negeri yang aman dan menguntungkan.
+(3) Kegiatan pengelolaan aset BP Tapera untuk kegiatan investasi BP Tapera dapat dilakukan melalui Manajer Investasi. (41 Kegiatan investasi BP Tapera sebagaimana dimaksud pada ayat (1) dilakukan melalui instrumen investasi pasar uang dan pasar modal yang aman dan menguntungkan sesuai dengan ketentuan peraturan perundang-undangan.
