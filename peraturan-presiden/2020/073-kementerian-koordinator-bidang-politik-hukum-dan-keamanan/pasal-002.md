@@ -1,0 +1,2 @@
+# Pasal 2
+(1) Kementerian Koordinator Bidang Politik, Hukum, dan Keamanan mempunyai tugas menyelenggarakan koordinasi, sinkronisasi, dan pengendalian urusan Kementerian dalam penyelenggaraan pemerintahan di bidang politik, hukum, dan keamanan. (21 Tugas Kementerian Koordinator Bidang Politik, Hukum, dan Keamanan sebagaimana dimaksud pada ayat (1) dilaksanakan untuk memberikan dukungan, pelaksanaan inisiatif, dan pengendalian kebijakan berdasarkan agenda pembangunan nasional dan penugasan Presiden.
