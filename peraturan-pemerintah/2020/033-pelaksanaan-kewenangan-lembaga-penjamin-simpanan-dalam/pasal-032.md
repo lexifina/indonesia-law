@@ -1,0 +1,2 @@
+# Pasal 32
+Pada saat Peraturan Pemerintah ini berlaku, ketentuan peraturan perundang-undangan yang mengatur mengenai pelaksanaan persiapan penanganan dan peningkatan intensitas persiapan untuk permasalahan solvabilitas Bank Sistemik dan Bank Selain Bank Sistemik serta pemilihan cara Penanganan Bank berupa Bank Selain Bank Sistemik yang mengalami permasalahan solvabilitas, dinyatakan masih berlaku sepanjang tidak bertentangan dengan Peraturan Pemerintah ini.
