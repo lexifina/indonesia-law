@@ -1,0 +1,2 @@
+# Pasal 10
+Dalam hal pemeriksaan bersama antara LPS dan OJK pada tahap persiapan Penanganan Bank sebagaimana dimaksud dalam Pasal 5 dan/atau pada tahap peningkatan intensitas persiapan Penanganan Bank sebagaimana dimaksud dalam Pasal 8 tidak dapat dilaksanakan karena kondisi tertentu, LPS melakukan asesmen lebih lanjut terhadap data dan/atau informasi Bank pada posisi terakhir yang dimiliki dan disampaikan oleh OJK berdasarkan permintaan LPS.
