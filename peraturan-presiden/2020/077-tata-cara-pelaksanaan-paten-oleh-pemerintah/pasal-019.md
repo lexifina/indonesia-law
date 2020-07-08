@@ -1,0 +1,8 @@
+# Pasal 19
+(1) Dalam hal berdasarkan hasil pemeriksaan sebagaimana dimaksud dalam Pasal 17 telah memenuhi persyaratan administratif dan terdapat pelindungan Paten, dibentuk tim yang ditetapkan oleh Menteri. (21 Tim sebagaimana dimaksud pada ayat (1) terdiri atas unsur:
+a. kementerian yang menyelenggarakan urusan pemerintahan di bidang hukum;
+b. kementerian/lembaga yang terkait dengan permohonan pelaksanaan Paten;
+c. kementerian yang menyelenggarakan urusan pemerintahan di bidang keuangan;
+d. kementerian yang menyelenggarakan urusan pemerintahan di bidang kesekretariatan negara; dan
+e. tenaga ahli.
+(3) Tim sebagirnana dimaksud pada ayat (21 mempunyai tugas memberikan pertimbangan dan menentukan besarnya Imbalan. (41 Tim harus menyelesaikan tugas dalam jangka waktu paling lama 9O (sembilan puluh) Hari terhitung sejak tanggal ditetapkannya keputusan Menteri sebagaimana dimaksud pada ayat (1).
