@@ -1,0 +1,3 @@
+# Pasal 1
+(1) Mengesahkan Perjanjian Negara Tuan Rumah antara Pemerintah Republik Indonesia dan Global Green Growth Institute tentang Kantor Global Green Growth Institute di Republik Indonesia (Host Country Agreement between the Gouernment of the Republic of Indonesia and, the Global Green Growth Institute. relating to the Office of the Global Green Growth Institute in the Republic of Indonesial,vang telah ditandatangani pada tanggal 15 Mei 2Ol8 di Jakarta, Indonesia dan pada tanggd 5 Juni 2018 di Seoul,. Korea Selatan.
+(2) Salinan naskah asli Perjanjian sebagaimana dimaksud pacla ayat (1) dalam bahasa lndonesia dan bahasa Inggris sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
