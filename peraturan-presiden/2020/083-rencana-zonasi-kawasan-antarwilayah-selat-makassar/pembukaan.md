@@ -1,0 +1,5 @@
+# Pembukaan
+Menimbang bahwa menyelenggarakan perencanaan zonasi kawasan laut berupa rencana zonasi kawasan antarwilayah sebagaimana dimaksud dalam Pasal 43 ayat (4) Undang-Undang Nomor 32 Tahun 2Ol4 tentang Kelautan dan untuk melaksanakan ketentuan Pasal 48 Peraturan Pemerintah Nomor 32 Tahun 2019 tentang Rencana Tata Ruang Laut, perlu menetapkan Peraturan Presiden tentang Rencana Zonasi Kawasan Antarwilayah Selat Makassar;
+Mengingat 1 Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; 2 Undang-Undang Nomor 32 Tahun 2Ol4 tentang Kelautan (Lembaran Negara Republik Indonesia Tahun 2Ol4 Nomor 294, Tambahan Lembaran Negara Republik Indonesia Nomor 5603); 3 Peraturan Pemerintah Nomor 32 Tahun 2OI9 tentang Rencana Tata Ruang Laut (Lembaran Negara Republik Indonesia Tahun 2Ol9 Nomor 89, Tambahan Lembaran Negara Republik Indonesia Nomor 6345);
+MEMUTUSKAN:
+Menetapkan PERATURAN PRESIDEN REPUBLIK INDONESIA TENTANG RENCANA ZONASI KAWASAN ANTARWILAYAH SELAT MAKASSAR. BABI... SK No 039291 A DISTRIBUSI il

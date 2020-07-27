@@ -1,0 +1,2 @@
+# Pasal 34
+(1) Selain Alur Pelayaran di laut sebagaimana dimaksud dalam Pasal 33 ayat (21 telah ditetapkan Alur Laut Kepulauan Indonesia yang berrrpa sebagian Alur Laut Kepulauan Indonesia [I. (21 Alokasi ruang laut untuk sebagian Alur Laut Kepulauan Indonesia II sebagaimana dimaksud pada ayat (1) meliputi perairan Selat Makassar yang berada di sebagian perairan Provinsi Kalimantan Timur, Provinsi Sulawesi Tengah, Provinsi Sulawesi Barat, dan Provinsi Sulawesi Selatan.

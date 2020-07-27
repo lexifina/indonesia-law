@@ -1,0 +1,2 @@
+# Pasal 62
+(1) Sumber pendanaan sebagaimana dimaksud dalam Pasal 60 ayat (21 huruf c dapat bersumber dari Anggaran Pendapatan dan Belanja Negara, Anggaran Pendapatan dan Belanja Daerah, danf atau sumber lain yang sah sesuai dengan ketentuan peraturan perundang-undangan. (21 Ketentuan mengenai sumber pendanaan sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.
