@@ -1,0 +1,3 @@
+# Pasal 95
+Bentuk peran Masyarakat dalam pengendalian pemanfaatan ruang sebagaimana dimaksud dalam Pasal 91 huruf c berupa:
+a. masukan. SK No 039342A DISTRIBUSI II a masukan terkait pelaksanaan peraturan pemanfaatan ruang, perizinan, pemberian insentif dan disinsentif, dan/atau pengenaan sanksi; b keikutsertaan dalam memantau dan mengawasi pelaksanaan rencana zonasi Kawasan Antarwilayah yang telah ditetapkan; c pelaporan kepada kementerian, lembaga, dan/atau pejabat yang berwenang dalam hal menemukan dugaan penyimpangan atau pelanggaran kegiatan pemanfaatan rLrang yang melanggar rencana zonasi yang telah ditetapkan; dan d pengajuan keberatan terhadap keputusan pejabat yang berwenang terhadap pembangunan yang tidak sesuai dengan rencana zonasi Kawasan Antarwilayah.

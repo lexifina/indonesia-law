@@ -1,0 +1,3 @@
+# Pasal 17
+(1) Sentra kegiatan perikanan tangkap danlatau perikanan budi daya sebagaimana dimaksud dalam Pasal 16 ayat (21 huruf a meliputi Kabupaten Kotabaru, Kabupaten Penajam Paser Utara, Kabupaten Maros, Kabupaten Pangkajene Kepulauan, Kabupaten Barru, Kabupaten Takalar, dan Kabupaten Mamuju. (21 Sentra kegiatan usaha Pergaraman sebagaimana dimaksud dalam Pasal 16 ayat (2) huruf b meliputi Kabupaten Takalar dan Kabupaten Pangkajene Kepulauan.
+(3) Sentra Industri Bioteknologi Kelautan sebagaimana dimaksud dalam Pasal 16 ayat (3) huruf a meliputi Kabupaten Takalar dan Kabupaten Barru. (41 Sentra Industri Maritim sebagaimana dimaksud dalam Pasal 16 ayat (3) huruf b meliputi Kota Samarinda, Kota Balikpapan, dan Kota Makassar.
