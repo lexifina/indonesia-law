@@ -1,0 +1,2 @@
+# Pasal 99
+Pada saat Peraturan Presiden ini mulai berlaku, ketentuan mengenai alokasi ruang dalam peraturan perrrndang-undangan tentang RZWP-3-K dan rencana pola ruang dalam peraturan perundang-undangan tentang rencana tata ruang wilayah yang bertentangan dengan Peraturan Presiden ini harus disesuaikan paling lambat dalam waktu 5 (lima) tahun terhitung sejak tanggal Peraturan Presiden ini diundangkan.
