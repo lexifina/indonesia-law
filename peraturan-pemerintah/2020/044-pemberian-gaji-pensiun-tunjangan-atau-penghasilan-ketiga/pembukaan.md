@@ -1,0 +1,10 @@
+# Pembukaan
+Menimbang a. bahwa pandemik Corona Vints Disease 2019 (COVID-L?) telah ditetapkan statusnya sebagai Kedaruratan Kesehatan Masyarakat dan memerlukan prioritas penganggaran untuk penanganan penyebarannya sehingga telah dilakukan pengutamaan penggunaan alokasi anggaran untuk kegiatan tertentu (refoansing);
+b. bahwa penyebaran Corona Vints Disease 2Ol9 (COVID- 19) juga berimplikasi pada perekonomian nasional dan kehidupan sosial sehingga perlu dilakukan upaya stimulus dan stabilisasi sosial ekonomi khususnya berupa pemberian Gaji, Pensiun, Tunjangan, atau Penghasilan ketiga belas kepada Pegawai Negeri Sipil, Prajurit Tentara Nasional Indonesia, Anggota Kepolisian Negara Republik Indonesia, Pegawai Nonpegawai Negeri Sipil, dan Penerima Pensiun atau T\rnjangan dengan memperhatikan rasa kemanusiaan, empati kepada sesama, dan kemampuan keuangan negara;
+c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Pemerintah tentang Pemberian Gaji, Pensiun, T\rnjangan, atau Penghasilan Ketiga Belas Tahun 2O2O kepada Pegawai Negeri Sipil, Prajurit Tentara Nasional Indonesia, Anggt-rta Kepolisian Negara Republik Indonesia, Pegawai Nonpegawai Negeri Sipil, dan Penerima Pensiun atau Tunjangan;
+Mengingat... SK No 038404 A
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 17 Tahun 2OO3 tentang Keuangan Negara (Lembaran Negara Republik Indonesia Tahun 2OO3 Nomor 47, Tambahan Lembaran Negara Republik Indonesia Nomor a286);
+3. Undang-Undang Nomor 1 Tahun 2OO4 tentang Perbendaharaan Negara (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor 5, Tambahan Lembaran Negara Republik Indonesia Nomor a355);
+MEMUTUSKAN
+Menetapkan PERATURAN PEMERINTAH TENTANG PEMBERIAN GAJI, PENSIUN, TUNJANGAN, ATAU PENGHASILAN KETIGA BELAS TAHUN 2O2O KEPADA PEGAWAI NEGERI SIPIL, PRAJURIT TENTARA NASIONAL INDONESIA, ANGGOTA KEPOLISIAN NEGARA REPUBLIK INDONESIA, PEGAWAI NONPEGAWAI NEGERI SIPIL, DAN PENERIMA PENSIUN ATAU TUNJANGAN.
