@@ -1,0 +1,7 @@
+# Pasal 18
+Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 17, Direktorat Jenderal Percepatan Pembangunan Daerah Tertinggal menyelenggarakan fungsi:
+a. perumusan kebijakan di bidang penyerasian rencana dan program percepatan pembangunan daerah tertinggal, penyerasian pembangunan sosial budaya dan kelembagaan daerah tertinggal, penyerasian pembangunan sarana dan prasarana daerah tertinggal, penyerasian pemanfaatan sumber daya alam dan lingkungan daerah tertinggal, serta penyerasian pembangunan daerah khusus; b.pelaksanaan... SK No 027974 A -1.2-
+b. pelaksanaan kebijakan di bidang penyerasian rencana dan program percepatan pembangunan daerah tertinggal, penyerasian pembangunan sosial budaya dan kelembagaan daerah tertinggal, penyerasian pembangunan sarana dan prasarana daerah tertinggal, penyerasian pemanfaatan sumber daya alam dan lingkungan daerah tertinggal, serta penyerasian pembangunan daerah khusus;
+c. pelaksanaan evaluasi dan pelaporan di bidang penyerasian rencana dan program percepatan pembangunan daerah tertinggal, penyerasian pembangunan sosial budaya dan kelembagaan daerah tertinggal, penyerasian pembangunan sarana dan prasarana daerah tertinggal, penyerasian pemanfaatan sumber daya alam dan lingkungan daerah tertinggal, serta penyerasian pembangunan daer^ah khusus;
+d. pelaksanaan administrasi Direktorat Jenderal Percepatan Pembangunan Daerah Tertinggal; dan
+e. pelaksanaan fungsi lain yang diberikan oleh Menteri.
