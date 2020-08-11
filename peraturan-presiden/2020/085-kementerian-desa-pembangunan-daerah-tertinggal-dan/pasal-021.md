@@ -1,0 +1,9 @@
+# Pasal 21
+Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 20, Direktorat Jenderal Pembangunan dan Pengembangan Kawasan Transmigrasi menyelenggarakan fungsi:
+a. perumusan kebijakan di bidang perencanaan penrujudan kawasan transmigrasi, pembangunan kawasan transmigrasi, fasilitasi penataan persebaran penduduk di kawasan transmigrasi, pengembangan satuan permukiman dan pusat satuan kawasan pengembangan, serta pengembangan kawasan transmigrasi;
+b. pelaksanaan kebijakan di bidang perencanaan perwujudan kawasan transmigrasi, pembangunan kawasan transmigrasi, fasilitasi penataan persebaran penduduk di kawasan transmigrasi, pengembangan satuan permukiman dan pusat satuan kawasan pengembangan, serta pengembangan kawasan transmigrasi;
+c. pen)rusunan norma, standar, prosedur, dan kriteria di bidang perencanaan perwujudan kawasan transmigrasi, pembangunan kawasan transmigrasi, fasilitasi penataan persebaran penduduk di kawasan transmigrasi, pengembangan satuan permukiman dan pusat satuan kawasan pengembangan, serta pengembangan kawasan transmigrasi; d: pemberian SK No 027976 A -1,4-
+d. pemberian bimbingan teknis dan supervisi di bidang perencanaan perwujudan kawasan transmigrasi, pembangunan kawasan transmigrasi, fasilitasi penataan persebaran penduduk di kawasan transmigrasi, pengembangan satuan permukiman dan pusat satuan kawasan pengembangan, serta pengembangan kawasan transmigrasi;
+e. pelaksanaan evaluasi dan pelaporan di bidang perencanaan perwujudan kawasan transmigrasi, pembangunan kawasan transmigrasi, fasilitasi penataan persebaran penduduk di kawasan transmigrasi, pengembangan satuan permukiman dan pusat satuan kawasan pengembangan, serta pengembangan kawasan transmigrasi;
+f. pelaksanaan administrasi Direktorat Jenderal Pembangunan dan Pengembangan Kawasan Transmigrasi; dan
+g. pelaksanaan fungsi lain yang diberikan oleh Menteri.
