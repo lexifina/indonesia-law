@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang a. bahwa untuk lebih memberikan kepastian hukum, meningkatkan rasio elektrilikasi secara nasional dan mempercepat pemenuhan kebutuhan tenaga listrik yang lebih elisien, perlu dilakukan perubahan terhadap Peraturan Pemerintah Nomor 81 Tahun 2O15 tentang Impor dan/atau Penyerahan Barang Kena Pajak Tertentu yang Bersifat Strategis yang dibebaskan dari Pengenaan Pajak Pertambahan Nilai;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a perlu menetapkan Peraturan Pemerintah tentang Perubahan atas Peraturan Pemerintah Nomor 81 Tahun 2015 tentang Impor dan/atau Penyerahan Barang Kena Pajak Tertentu yang Bersifat Strategis yang Dibebaskan dari Pengenaan Pajak Pertambahan Nilai;
+Mengingat SK No 040950 A
+Mengingat 1. Pasal 5 ayat (21 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 8 Tahun 1983 tentang Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah (Lembaran Negara Republik Indonesia Tahun 1983 Nomor 51, Tambahan Lembaran Negara Republik Indonesia Nomor 32641 sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 42 Tahun 2OO9 tentang Perubahan Ketiga Atas Undang-Undang Nomor 8 Tahun 1983 tentang Pajak Pertambahan Nilai Barang dan Jasa dan Pajak Penjualan atas Barang Mewah (Lembaran Negara Republik Indonesia Tahun 2OO9 Nomor 150, Tambahan Lembaran Negara Republik Indonesia Nomor 5069;
+3. Peraturan Pemerintah Nomor 81 Tahun 2Ol5 tentang Impor dan/atau Penyerahan Barang Kena Pajak Tertentu yang Bersifat Strategis yang dibebaskan dari Pengenaan Pajak Pertambahan Nilai (Lembaran Negara Republik Indonesia Tahun 2Ol5 Nomor 247, Tambahan Lembaran Negara Republik Indonesia Nomor 5750);
+MEMUTUSKAN:
+Menetapkan PERATURAN PEMERINTAH TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 81 TAHUN 2015 TENTANG IMPOR DAN/ATAU PENYERAHAN BARANG KENA PAJAK TERTENTU YANG BERSTFAT STRATEGIS YANG DIBEBASKAN DARI PENGENAAN PAJAK PERTAMBAHAN NILAI.
