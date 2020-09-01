@@ -1,0 +1,15 @@
+# Pembukaan
+Menimbang a. bahwa pandemi Corona Vints Disease 2019 (COVID-19), yang merupakan bencana nonalam yang telah ditetapkan statusnya sebagai bencana nasional, telah mengakibatkan meningkatnya jumlah korban dan kerugian harta benda, meluasnya cakupan wilayah yang terkena bencana, serta menimbulkan implikasi pada aspek ekonomi dan sosial yang berdampak luas di Indonesia;
+b. bahwa implikasi pada aspek ekonomi dan sosial yang berdampak luas di Indonesia atas bencana nonalam penyebaran Corona Vints Disease 2019 (COVID-19) telah mengakibatkan kerugian bagi perusahaan dan berpotensi terhadap ketidakmampuan perusahaan memenuhi hak pekerja/buruh termasuk membayar iuran jaminan sosial ketenagakerjaan;
+c. bahwa ketidakmampuan perusahaan membayar iuran jaminan sosial ketenagakerjaan secara masif dapat berdampak pada kesinambungan penyelenggaraan Program Jaminan Sosial Ketcnagakerjaan;
+d. bahwa Pemerintah perlu melakukan tindakan khusus untuk menj aga ke sinambungan pe nyelen ggaraan Program Jaminan Sosial Ketenagakerjaan akibat bencana nonalam penyebaran Corona Vints Disease 2019 (COVID-19);
+e. bahwa SK No 044253 A e bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, huruf c, dan huruf d, perlu menetapkan Peraturan Pemerintah tentang Penyesuaian Iuran Program Jaminan Sosial Ketenagakerjaan Selama Bencana Nonalam Penyebaran Corona Vints Disease 2019 (covrD- 1e);
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 40 Tahun 2OO4 tentang Sistem Jaminan Sosial Nasional (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor 150, Tambahan Lembaran Negara Republik Indonesia Nomor a4561;
+3. Undang-Undang Nomor 24 Tahun 2Oll tentang Badan Penyelenggara Jaminan Sosial (Lembaran Negara Republik Indonesia Tahun 2oll Nomor 116, Tambahan Lembaran Negara Republik Indonesia Nomor 5256);
+4. Peraturan Pemerintah Nomor 44 Tahun 2015 tentang Penyelenggaraan Program Jaminan Kecelakaan Kerja dan Jaminan Kematian (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 154, Tambahan Lembaran Negara Republik Indonesia Nomor 5714) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 82 Tahun 2Ol9 tentang Perubahan atas Peraturan Pemerintah Nomor 44 Tahun 2Ol5 tentang Penyelenggaraan Program Jaminan Kecelakaan Kerja dan Jaminan Kematian (Lembaran Negara Republik Indonesia Tahun 2Ol9 Nomor 231, Tambahan Lembaran Negara Republik Indonesia Nomor 6a271;
+5. Peraturan Pemerintah Nomor 45 Tahun 2Ol5 tentang Penyelenggaraan Program Jaminan Pensiun (Lembaran Negara Republik Indonesia Tahun 2OI5 Nomor 155, Tambahan Lembaran Negara Republik Indonesia Nomor 5715);
+6. Peraturan Pemerintah Nomor 46 Tahun 2Ol5 tentang Penyelenggaraan Program Jaminan Hari Tua (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 156, Tambahan Lembaran Negara Republik Indonesia Nomor 57 16l;
+MEMUTUSKAN SK No 040848 A
+MEMUTUSKAN:
+Menetapkan PERATURAN PEMERINTAH TENTANG PENYESUAIAN IURAN PROGRAM JAMINAN SOSIAL KETENAGAKERJAAN SELAMA BENCANA NONALAM PENYEBARAN CORONA YIRUS DISEASE 2019 (COVTD- 19).
