@@ -1,0 +1,3 @@
+# Pasal 3
+(1) RKP Tahun 2021 sebagaimana dimaksud dalam Pasal 2 ayat (1) dan ayat (21digunakan, antara lain, untuk: a pedoman bagi Pemerintah dalam men5rusun Rancangan Undang-Undang tentang Anggaran Pendapatan dan Belanja Negara dan Nota Keuangan Tahun Anggaran 2O2I; dan
+b. pedoman bagi Pemerintah Daerah dalam men5rusun Rencana Kerja Pemerintah Daerah Tahun 2021. (21 Dalam rangka penyusunan Rancangan Undang-Undang tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2021, KementerianfLembaga menggunakan RKP Tahun 2O2l sebagai acuan dalam melakukan penyusunan dan pembahasan Rencana Kerja dan Anggaran Kementerian/Lembaga Tahun 2O2l dengan Dewan Perwakilan Ralryat.. Pasal 4.. SK No 040889 A
