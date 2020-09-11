@@ -1,0 +1,2 @@
+# Pasal 1
+SK No 043123 A Pasal 1 Negara Republik Indonesia melakukan penambahan penyertaan modal ke dalam modal saham Perusahaan Perseroan lPersero) PT Pertamina yang statusnya sebagai Per.rsahaa.n Perseroan (Persero) ditetapkan berdasarkan Peraturan Pemerintah Nomor 31 Tahun 2003 tentang Pengalihan Bentuk Perusahaan Pertambangan Minyak dan Gas Bumi Negara (Pertamina) Menjadi Perusahaan Perseroan (Persero).
