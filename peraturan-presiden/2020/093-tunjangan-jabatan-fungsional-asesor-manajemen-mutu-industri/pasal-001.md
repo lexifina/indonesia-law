@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan Tunjangan Jabatan Fungsional Asesor Manajemen Mutu Industri, yang selanjutnya disebut Tunjangan Asesor Manajemen Mutu Industri adalah tunjangan yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Asesor Manajemen Mutu Industri sesuai dengan ketentuan peraturan perundang-undangan. Pasal2... SK No 037031 A
