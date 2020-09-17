@@ -1,0 +1,11 @@
+# Pembukaan
+Menimbang a. bahwa untuk meningkatkan mutu, prestasi, pengabdian, dan produktivitas kinerjar Pegau'ai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Asesor Manajemen Mutu Industri, perlu diberikan Tunjangan Jabatan Fungsional Asesor Manajemen Mutu Industri yang sesuai dengan beban kerja dan tanggung jawab pekerjaan;
+b. bahwa berdasarkan pertimbangan sebagarmana dimaksud dalam huruf a, perlu menctapkan Peraturan Presiden tentang Tunjangan Jabatan Fungsional Asesor Manajemen Mutu Industri;
+Mengingat 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomoi- 5 Tahun 2014 tentang Aparatur Sipil Ncgara (Lembaran Negara Republik ' Indonesia Tahun 2Ol4 Nomor 6, Tambahan Lembaran Negara Rcpublik Indonesia Nomor 5a9a);
+3. Peraturan Pcmerintah Nomor 7 Tahun 1977 tentang Peraturan Gaji Pcgawai Negeri Sipil (Lembaran Negara Republik Indorresia Tahun 1977 Nomor 11, Tambahan Lembaran Negara Republik lndonesia Nomor 3098) sebagaimana tclah beberapa kali diubah, terakhir dengan Peraturan Perrrerintah Nomor 15 Tahun 2Ol9 tentang Perubahan Kedelapan Belas Atas Peraturan Pemerintah Nomor 7 Tahun 1977 tentang Peraturan Gaji Pegawai Negcri Sipil (Lembaran Negara Republik Indonesia Tahun 2Ol9 Nomor 43);
+4. Peraturan. SK No 037030 A
+4. Peraturan Pemerintah Nomor 11 Tahun 2Ol7 tentang Manajemen Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2Ol7 Nomor 63, Tambahan Lembaran Negara Republik Indonesia Nomor 6037) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 17 Tahun 2O2O tentang Perubahan Atas Peraturan Pemerintah Nomor 11 Tahun 2Ol7 tentang Manajemen Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 68, Tambahan Lembaran Negara Republik Indonesia Nomor 6a77);
+5. Keputusan Presiden Nomor 87 Tahun 1999 tentang Rumpun Jabatan Fungsional Pegawai Negeri Sipil sebagaimana telah diubah beberapa kali terakhir dengan Peraturan Presiden Nomor 116 Tahun 2Ol4 tentang Perubahan Kedua Atas Keputusan Presiden Nomor 87 Tahun 1999 tentang Rumpun Jabatan Fungsional Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2Ol4 Nomor 2aO\
+MEMUTUSKAN:
+Menetapkan PERATURAN PRESIDEN TENTANG TUNJANGAN JABATAN FUNGSIONAL ASESOR MANAJEMEN MUTU INDUSTRI.
