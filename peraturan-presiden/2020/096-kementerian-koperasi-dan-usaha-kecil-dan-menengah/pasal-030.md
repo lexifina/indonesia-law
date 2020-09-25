@@ -1,0 +1,2 @@
+# Pasal 30
+(1) Kementerian Koperasi dan Usaha Kecil dan Menengah harus men5rusun proses bisnis yang menggambarkan tata hubungan kerja yang efektif dan efisien antar unit organisasi di lingkungan Kementerian Koperasi dan Usaha Kecil dan Menengah. (21 Proses bisnis antar unit organisasi di lingkungan Kementerian Koperasi dan Usaha Kecil dan Menengah sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Menteri.
