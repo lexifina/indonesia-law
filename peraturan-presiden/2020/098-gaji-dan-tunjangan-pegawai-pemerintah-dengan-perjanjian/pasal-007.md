@@ -1,0 +1,2 @@
+# Pasal 7
+(1) Ketentuan lebih lanjut mengenai teknis pemberian Gaji dan Tunjangan PPPK yang bekerja pada Instansi Pusat diatur dalam Peraturan Menteri yang menyeienggarakan urusan pemerintahan di bidang keuangan. (21 Ketentuan lebih lanjut mengenai teknis pemberian Gaji dan Tunjangan PPPK yang bekerja pada Instansi Daerah diatur dalam Peraturan Menteri yang menyelenggarakan urusan pemerintahan di bidang dalam negeri.
