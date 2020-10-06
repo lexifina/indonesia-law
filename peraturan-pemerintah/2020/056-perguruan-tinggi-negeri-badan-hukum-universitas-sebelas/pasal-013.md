@@ -1,0 +1,3 @@
+# Pasal 13
+(1) Rektor mengupayakan dan menjamin setiap anggota Sivitas Akademika melaksanakan otonomi keilmuan secara bertanggung jawab dan sesuai dengan ketentuan peraturan perundang-undangan, norma etika/etika akademik, norma/kaidah keilmuan, dan peraturan / keputusan internal.
+(2) Otonomi keilmuan sebagaimana dimaksud pada ayat (1) merupakan otonomi Sivitas Akademika pada suatu cabang ilmu pengetahuan dan teknologi dalam menemukan, mengembangkan, mengungkapkan, dan/atau mempertahankan kebenaran ilmiah menurut kaidah, metode keilmuan, dan budaya akademik sesuai dengan ketentuan peraturan perundang-undangan.
