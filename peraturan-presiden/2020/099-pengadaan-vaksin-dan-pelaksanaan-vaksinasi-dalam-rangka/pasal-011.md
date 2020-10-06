@@ -1,0 +1,5 @@
+# Pasal 11
+SK No 039405 A Pasal 11
+(1) Dalam hal terjadi keadaan kahar (fore majeure) sebagaimana tercantum dalam kontrak atau kerjasama, pelaksanaan kontrak atau kerjasama dalam penyediaan Vaksin COVID-19 dapat dihentikan. (21 Keadaan kahar lforce majeure) sebagaimana dimaksud pada ayat (1) merupakan suatu keadaan yang terjadi di luar kehendak para pihak dalam kontrak atau kerjasama dan tidak dapat diperkirakan sebelumnya, sehingga kewajiban yang ditentukan dalam kontrak atau kerjasama menjadi tidak dapat dipenuhi meliputi keseluruhan proses pengadaan vaksin sampai dengan pemberian persetujuan penggunaan pada masa darurat (emergencg use auttwrizationl atau penerbitan Nomor lzin Edar (NIE) Vaksin COVID- 19.
+(3) Dalam hal pelaksanaan kontrak atau kerjasama sebagaimana dimaksud pada ayat (1) dilanjutkan, para pihak dapat melakukan perubahan kontrak atau kerjasama dengan mengacu prinsip tata kelola yang baik.
+(4) Tindak lanjut setelah terjadinya keadaan kahar (force majeure)diatur dalam kontrak atau kerjasama.

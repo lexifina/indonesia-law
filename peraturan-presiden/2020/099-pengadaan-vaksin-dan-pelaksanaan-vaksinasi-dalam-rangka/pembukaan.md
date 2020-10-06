@@ -1,0 +1,8 @@
+# Pembukaan
+Menimbang a. bahwa penyebaran Corona Virus Disease 2019 (COVID-19) telah dinyatakan oleh World Health Organizatioru (WHO) sebagai global pandemic dan Pemerintah telah pula menetapkan bencana nonalam penyebaran COVID-l9 sebagai bencana nasional;
+b. bahwa dalam rangka penanggulangan wabah/pandemi COVID-19 dan menjaga kesehatan masyarakat, diperlukan percepatan dan kepastian pengadaan Vaksin COVID-19 dan pelaksanaan Vaksinasi COVID- 19 sesuai dengan ketersediaan dan kebutuhan yang ditetapkan oleh Pemerintah; c bahwa dalam percepatan pengadaan Vaksin COVID-19 dan Vaksinasi COVID-19 memerlukan langkah-langkah luar biasa (extraordinaryl dan pengaturan khusus untuk pengadaan dan pelaksanaannya;
+d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu menetapkan Peraturan Presiden tentang Pengadaan Vaksin dan Pelaksanaan Vaksinasi Dalam Rangka Penanggulangan Pandemi CoronaVirus Disease 2019 (COVID-19);
+Mengingat 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang SK No 039471 A
+2. Undang-Undang Nomor 2 Tahun 2O2O tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 1 Tahun 2O2O tentang Kebijakan Keuangan Negara dan Stabilitas Sistem Keuangan untuk Penanganan Pandemi Corona Virus Disease 2019 (COVID-L9l danlatau Dalam Rangka Menghadapi Ancaman yang Membahayakan Perekonomian Nasional dan/atau Stabilitas Sistem Keuangan menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 134, Tambahan Lembaran Negara Republik Indonesia Nomor 6516); MEMUTUSI(AN:
+Menetapkan PERATURAN PRESIDEN TENTANG PENGADAAN VAKSIN DAN PELAKSANAAN VAKSINASI DALAM RANGKA PENANGGULANGAN PANDEMI CORONA VIRUS DISEASE 2019 (covrD- 1e).
