@@ -1,0 +1,9 @@
+# Pasal 6
+Laporan Operasional Tahun Anggaran 2Ol9 sebagaimana dimaksud dalam Pasal 2 ayat (1) huruf d memberikan informasi keuangan sebagai berikut:
+a. Pendapatan Operasional Tahun Anggaran 2Ol9 sebesar Rp2. 168.930.81 1.365.837,00 (dua kuadriliun seratus enam puluh delapan triliun sembilan ratus tiga puluh miliar delapan ratus sebelas juta tiga ratus enam puluh lima ribu delapan ratus tiga puluh tujuh rupiah);
+b. Beban Operasional Tahun Anggaran 2OL9 sebesar Rp2.422.815.798.74O.318,O0 (dua kuadriliun empat ratus dua puluh dua triliun delapan ratus lima belas miliar tujuh ratus sembilan puluh delapan juta tujuh ratus empat puluh ribu tiga ratus delapan belas rupiah);
+c. berdasarkan Pendapatan Operasional sebagaimana dimaksud dalam huruf a dan Beban Operasional sebagaimana dimaksud dalam huruf b, terdapat Defisit dari Kegiatan Operasional sebesar Rp253.884.987.374.481,00 (dua ratus lima puluh tiga triliun delapan ratus delapan puluh empat miliar sembilan ratus delapan puluh tujuh juta tiga ratus tujuh puluh empat ribu empat ratus delapan puluh satu rupiah);
+d. Surplus dari Kegiatan Non-Operasional sebesar Rp4.658.347.803.268,00 (empat triliun enam ratus lima puluh delapan miliar tiga ratus empat puluh tujuh juta delapan ratus tiga ribu dua ratus enam puluh delapan rupiah);
+e. tidak SK No 044340 A
+e. tidak terdapat Surplus/Defisit dari Pos Luar Biasa;
+f. berdasarkan Defisit dari Kegiatan Operasional sebagaimana dimaksud dalam huruf c, Surplus dari Kegiatan Non Operasional sebagaimana dimaksud dalam huruf d, dan Surplus/Defisit dari Pos Luar Biasa sebagaimana dimaksud dalam huruf e, terdapat Defisit Laporan Operasional Tahun Anggaran 2Ol9 sebesar Rp249.226.639.57 1.2 13,OO (dua ratus empat puluh sembilan triliun dua ratus dua puluh enam miliar enam ratus tiga puluh sembilan juta lima ratus tujuh puluh satu ribu dua ratus tiga belas rupiah).
