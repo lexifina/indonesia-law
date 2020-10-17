@@ -1,0 +1,5 @@
+# Pasal 10
+Ketentuan lebih lanjut mengenai tata cara:
+a. penerbitan Surat Keterangan Bebas Pajak Pertambahan Nilai atau Pajak Pertambahan Nilai dan Pajak Penjualan atas Barang Mewah sebagaimana dimaksud dalam Pasal 5 kepada Perwakilan Negara Asing serta pejabat Perwakilan Negara Asing dan Pasal 7 kepada Badan Internasional serta pejabat Badan Internasional;
+b. pengembalian Pajak Pertambahan Nilai atau Pajak Pertambahan Nilai dan Pajak Penjualan atas Barang Mewah yang telah dipungut sebagaimana dimaksud dalam Pasal 8 kepada Perwakilan Negara Asing dan pejabat Perwakilan Negara Asing serta Badan Internasronal dan pejabat Badan Internasional; dan
+c. pembayaran kembali Pajak Pertambahan Nilai atau Pajak Pertambahan Nilai dan Pajak Penjualan atas Barang Mewah yang seharusnya tidak diberikan pembebasan atau yang seharusnya tidak dikembalikan, wajib dibayar sebagaimana dimaksud dalam Pasal 9 oleh Perwakilan Negara Asing dan pejabat Perwakilan Negara Asing serta Badan Internasional dan pejabat Badan lnternasional, diatur dalam Peraturan Menteri.
