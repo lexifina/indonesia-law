@@ -1,0 +1,2 @@
+# Pasal 11
+SK No 040914 A _10_ Pasal 11 Pada saat Peraturan Pemerintah ini mulai berlaku, terhadap Badan Internasional yang telah mendapatkan pembebasan atau telah mendapatkan pengembalian Pajak Pertambahan Nilai atau Pajak Pertambahan Nilai dan Pajak Penjualan atas Barang Mewah masih tetap diberikan pembebasan sampai dengan berlakunya penetapan Menteri sebagaimana dimaksud dalam Pasal 6 ayat (3).

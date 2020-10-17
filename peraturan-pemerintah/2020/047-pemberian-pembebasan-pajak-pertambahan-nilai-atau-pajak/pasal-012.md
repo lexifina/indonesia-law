@@ -1,0 +1,2 @@
+# Pasal 12
+Pada saat Peraturan Pemerintah ini mulai berlaku, Peraturan Pemerintah Nomor 47 Tahun 2Ol3 tentang Pemberian Pembebasan Pajak Pertambahan Nilai atau Pajak Pertambahan Nilai dan Pajak Penjualan atas Barang Mewah Kepada Perwakilan Negara Asing dan Badan Internasional serta Pejabatnya (Lembaran Negara Republik Indonesia Nomor lO7 Tahun 2013, Tambahan Lembaran Negara Republik Indonesia Nomor 5425), dicabut dan dinyatakan tidak berlaku.
