@@ -1,0 +1,2 @@
+# Pasal 21
+Dalam rangka memberikan kemudahan bagi setiap orang dalam memperoleh persetujuan lingkungan, Undang-Undang ini mengubah, menghapus, atau menetapkan pengaturan baru beberapa ketentuan terkait Perizinan Berusaha yang diatur dalam Undang-Undang Nomor 32 Tahun 2OO9 tentang Perlindungan dan Pengelolaan Lingkungan Hidup (Lembaran Negara Republik Indonesia Tahun 2OO9 Nomor 140, Tambahan Lembaran Negara Republik Indonesia Nomor 5059).
