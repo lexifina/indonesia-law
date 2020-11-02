@@ -1,0 +1,45 @@
+# Pasal 114
+Beberapa ketentuan dalam Undang-Undang Nomor 28 Tahun 2OO9 tentang Pajak Daerah dan Retribusi Daerah (Lembaran Negara Republik Indonesia Tahun 2OO9 Nomor 130, Tambahan Lembaran Negara Republik Indonesia Nomor 5049) diubah sebagai berikut:
+1. Ketentuan Pasal 141 diubah sehingga berbunyi sebagai berikut: Pasal 141 Jenis Retribusi Perizinan Tertentu meliputi:
+a. Retribusi Pertzinan Berusaha terkait persetujuan bangunan gedung yang selanjutnya disebut Retribusi Persetujuan Bangunan Gedung;
+b. Retribusi Perizinan Berusaha terkait tempat penjualan minuman beralkohol yang selanjutnya disebut Retribusi lzin Tempat Penjualan Minuman Beralkohol;
+c. Retribusi Perizinan Berusaha terkait trayek yang selanjutnya disebut Retribusi Izin Trayek; dan
+d. Retribusi Perizinan Berusaha terkait perikanan yang selanjutnya disebut Retribusi Izin Usaha Perikanan.
+2. Pasal SK No 052171 A
+2. Pasal 144 dihapus
+3. Di antara Bab VII dan Bab VIII disisipkan 1 (satu) bab, yakni Bab VIIA sehingga berbunyi sebagai berikut: BAB VIIA KEBIJAKAN FISKAL NASIONAL YANG BERKAITAN DENGAN PAJAK DAN RETRIBUSI
+4. Di antara Pasal 156 dan Pasal 157 disisipkan 2 (dua) pasal yaitu Pasal 156A dan Pasal 1568 sehingga berbunyi sebagai berikut: Pasal 156A
+(1) Dalam rangka pelaksanaan kebijakan fiskal nasional dan untuk mendukung kebijakan kemudahan berinvestasi serta untuk mendorong pertumbuhan industri dan/atau usaha yang berdaya saing tinggi serta memberikan pelindungan dan pengaturan yang berkeadilan, Pemerintah sesuai dengan program prioritas nasional dapat melakukan penyesuaian terhadap kebijakan Pajak dan Retribusi yang ditetapkan oleh Pemerintah Daerah. (21 Kebijakan fiskal nasional yang berkaitan dengan Pajak dan Retribusi sebagaimana dimaksud pada ayat (1) berupa:
+a. dapat mengubah tarif Pajak dan tarif Retribusi dengan penetapan tarif Pajak dan tarif Retribusi yang berlaku secara nasional; dan
+b. pengawasan dan evaluasi terhadap Peraturan Daerah mengenai Pajak dan Retribusi yang menghambat ekosistem investasi dan kemudahan dalam berusaha.
+(3) Penetapan... SK No 052172 A
+(3) Penetapan tarif Pajak yang berlaku secara nasional sebagaimana dimaksud pada ayat (21 huruf a mencakup tarif atas jenis Pajak Provinsi dan jenis Pajak KabupatenlKota yang diatur dalam Pasal 2.
+(4) Penetapan tarif Retribusi yang berlaku secara nasional sebagaimana dimaksud pada ayat (21huruf a mencakup objek Retribusi sebagaimana dimaksud dalam Pasal 108.
+(5) Ketentuan mengenai tata cara penetapan tarif Pajak dan tarif Retribusi yang berlaku secara nasional sebagaimana dimaksud pada ayat (1) diatur lebih lanjut dalam Peraturan Pemerintah. Pasal 1568
+(1) Dalam mendukung kebdakan kemudahan berinvestasi, gubernur/bupati/wali kota dapat memberikan insentif fiskal kepada pelaku usaha di daerahnya. (21 Insentif fiskal sebagaimana dimaksud pada ayat (1) berupa pengurangan, keringanan, dan pembebasan, atau penghapusan pokok pajak dan/atau sanksinya. (21 (3) Insentif fiskal sebagaimana dimaksud pada ayat dapat diberikan atas permohonan wajib pajak atau diberikan secara jabatan oleh kepala daerah berdasarkan pertimbangan yang rasional.
+(4) Pemberian insentif fiskal sebagaimana dimaksud pada ayat (21 diberitahukan kepada DPRD dengan melampirkan pertimbangan kepala daerah dalam memberikan insentif fiskal tersebut.
+(5) Pemberian insentif fiskal sebagaimana dimaksud pada ayat (2) ditetapkan dengan Peraturan Kepala Daerah. 1 5. Di antara Pasal 157 ayat (5) dan ayat (6) disisipkan (satu) ayat, yakni ayat (5a) sehingga berbunyi sebagai berikut: Pasal 157 SK No 052173 A../ PRESItrEN REPUEUK INDONESIA -67t - Pasal 157
+(1) Rancangan Peraturan Daerah provinsi tentang Pajak dan Retribusi yang telah disetujui bersama oleh gubernur dan DPRD provinsi sebelum ditetapkan disampaikan kepada Menteri Dalam Negeri dan Menteri Keuangan paling lambat 3 (tiga) hari kerja terhitung sej ak tanggal persetujuan dimaksud. (21 Rancangan Peraturan Daerah kabupatenlkota tentang Pajak dan Retribusi yang telah disetujui bersama oleh bupati/wali kota dan DPRD kabupaten/kota sebelum ditetapkan disampaikan kepada gubernur, Menteri Dalam Negeri, dan Menteri Keuangan paling lambat 3 (tiga) hari kerja terhitung sejak tanggal persetujuan dimaksud.
+(3) Menteri Dalam Negeri melakukan evaluasi terhadap Rancangan Peraturan Daerah sebagaimana dimaksud pada ayat (1) untuk menguji kesesuaian Rancangan Peraturan Daerah dengan ketentuan Undang-Undang ini, kepentingan umum, dan/atau peraturan perundang-undangan lain yang lebih tinggi. (41 Gubernur melakukan evaluasi terhadap Rancangan Peraturan Daerah sebagaimana dimaksud pada ayat (2) untuk menguji kesesuaian Rancangan Peraturan Daerah dengan ketentuan Undang-Undang ini, kepentingan umum, danf atau peraturan perundang-undangan lain yang lebih tinggi.
+(5) Menteri Dalam Negeri dan gubernur dalam melakukan evaluasi sebagaimana dimaksud pada ayat (3) dan ayat (4) berkoordinasi dengan Menteri Keuangan.
+(5a) Dalam pelaksanaan koordinasi sebagaimana dimaksud pada ayat (5), Menteri Keuangan melakukan evaluasi dari sisi kebijakan fiskal nasional.
+(6) Hasil evaluasi yang telah dikoordinasikan dengah Menteri Keuangan sebagaimana dimaksud pada ayat (5) dapat berupa persetujuan atau penolakan.
+(7) Hasil SK No 052174 A (71 Hasil evaluasi sebagaimana dimaksud pada ayat (71 disampaikan oleh Menteri Dalam Negeri kepada gubernur untuk Rancangan Peraturan Daerah provinsi dan oleh gubernur kepada bupati/wali kota untuk Rancangan Peraturan Daerah kabupaten/kota dalam jangka waktu paling lambat 15 (lima belas) hari kerja sejak diterimanya Rancangan Peraturan Daerah dimaksud dengan tembusan kepada Menteri Keuangan.
+(8) Hasil evaluasi berupa penolakan sebagaimana dimaksud pada ayat (71 disampaikan dengan disertai alasan penolakan.
+(9) Dalam hal hasil evaluasi berupa persetujuan sebagaimana dimaksud pada ayat (7)., Rancangan Peraturan Daerah dimaksud dapat langsung ditetapkan.
+(10) Dalam hal hasil evaluasi berupa penolakan sebagaimana dimaksud pa.da ayat (7)', Rancangan Peraturan Daerah dimaksud dapat diperbaiki oleh yang gubernur, bupati lwali kota bersama DPRD bersangkutan, untuk kemudian disampaikan kembali kepada Menteri Dalam Negeri dan Menteri Keuangan untuk Rancangan Peraturan Daerah provinsi dan kepada gubernur dan Menteri Keuangan untuk Rancangan Peraturan Daerah kabupaten/ kota.
+6. Ketentuan Pasal 158 diubah sehingga berbunyi sebagai berikut: Pasal 158
+(1) Peraturan Daerah yang telah ditetapkan oleh gubernur/bupati/wali kota disampaikan kepada Menteri Dalam Negeri dan Menteri Keuangan paling lama 7 (tujuh) hari kerja setelah ditetapkan untuk dilakukan evaluasi.
+(2) Menteri... SK No 052175 A
+(2) Menteri Dalam Negeri dan Menteri Keuangan melakukan evaluasi Peraturan Daerah Provinsi / Kabupate n I Kota tentang Paj ak dan Retribusi yang telah berlaku untuk menguji kesesuaian antara Peraturan Daerah dimaksud dan kepentingan umum serta antara ketentuan peraturan perundang-undangan yang lebih tinggi dan kebijakan fiskal nasional.
+(3) Dalam hal berdasarkan evaluasi sebagaimana dimaksud pada ayat (1) dan ayat (2)., Peraturan Daerah bertentangan dengan kepentingan umum, peraturan perundang-undangan yang lebih tinggi, dan/atau kebijakan fiskal nasional, Menteri Keuangan merekomendasikan dilakukannya perubahan atas Peraturan Daerah dimaksud kepada Menteri Dalam Negeri.
+(4) Penyampaian rekomendasi perubahan Peraturan Daerah oleh Menteri Keuangan kepada Menteri Dalam Negeri sebagaimana dimaksud pada ayat (3) dilakukan paling lambat 20 (dua puluh) hari kerja sejak tanggal diterimanya Peraturan Daerah sebagaimana dimaksud pada ayat (1).
+(5) Berdasarkan rekomendasi perubahan Peraturan Daerah yang disampaikan oleh Menteri Keuangan, Menteri Dalam Negeri memerintahkan gubernur/bupati/wali kota untuk melakukan perubahan Peraturan Daerah dalam waktu 15 (lima belas) hari kerja.
+(6) Jika dalam waktu 15 (lima belas) hari kerja, gubernur/bupati/wali kota tidak melakukan perubahan atas Peraturan Daerah tersebut, Menteri Dalam Negeri menyampaikan rekomendasi pemberian sanksi kepada Menteri Keuangan.
+7. Ketentuan Pasal 159 diubah sehingga berbunyi sebagai berikut: Pasal 159 SK No 052176 A Pasal 159
+(1) Pelanggaran terhadap ketentuan sebagaimana dimaksud dalam Pasal 157 ayat (1) dan ayat(21, serta Pasal 158 ayat (5) oleh Daerah dikenakan sanksi berupa penundaan atau pemotongan Dana Alokasi Umum dan/atau Dana Bagi Hasil.
+(2) Pemberian sanksi oleh Menteri Keuangan dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.
+8. Di antara Pasal 159 dan Pasal 160 disisipkan 1 (satu) pasal, yakni Pasal 159A sehingga berbunyi sebagai berikut: Pasal 159A Ketentuan lebih lanjut mengenai tata cara:
+a. evaluasi Rancangan Peraturan Daerah mengenai Pajak Daerah dan Retribusi Daerah sebagaimana dimaksud dalam Pasal 157;
+b. pengawasan pelaksanaan Peraturan Daerah mengenai Pajak Daerah dan Retribusi Daerah dan aturan pelaksanaannya sebagaimana dimaksud dalam Pasal 158; dan
+c. pemberian sanksi sebagaimana dimaksud dalam Pasal 159 diatur dalam Peraturan Pemerintah.

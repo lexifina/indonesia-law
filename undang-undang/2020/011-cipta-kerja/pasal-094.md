@@ -1,0 +1,3 @@
+# Pasal 94
+(1) Pemerintah Pusat dan Pemerintah Daerah sesuai dengan kewenangannya mempermudah dan menyederhanakan proses untuk Usaha Mikro dan Kecil dalam hal pendaftaran dan pembiayaan hak kekayaan intelektual, kemudahan impor bahan baku dan bahan penolong industri apabila tidak dapat dipenuhi dari dalam negeri, dan/atau fasilitasi ekspor.
+(2) Ketentuan lebih lanjut mengenai kemudahan dan penyederhanaan pendaftaran dan pembiayaan hak kekayaan intelektual, kemudahan impor bahan baku dan bahan penolong industri apabila tidak dapat dipenuhi dari dalam negeri, danf atau fasilitasi ekspor sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Pemerintah.

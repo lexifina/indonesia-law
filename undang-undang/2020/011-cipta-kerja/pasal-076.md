@@ -1,0 +1,5 @@
+# Pasal 76
+Untuk mempermudah masyarakat terutama Pelaku Usaha dalam melakukan investasi pada sektor tertentu yaitu penanarnan modal, perbankan, dan perbankan syariah, Undang-Undang Cipta Kerja ini mengubah, menghapus, atau menetapkan pengaturan baru beberapa ketentuan yang diatur dalam:
+a. Undang-Undang Nomor 25 Tahun 2OO7 tentang Penanaman Modal (Lembaran Negara Republik Indonesia Tahun 2OO7 Nomor 67, Tambahan Lembaran Negara Republik Indonesia Nomor a72fl;
+b. Undang-Undang Nomor 7 Tahun 1992 tentang Perbankan (Lembaran Negara Republik Indonesia Tahun 1992 Nomor 31, Tambahan Lembaran Negara Republik Indonesia Nomor 34721 sebagaimana telah diubah dengan Undang-Undang Nomor 10 Tahun 1998 tentang Perubahan atas Undang-Undang Nomor 7 Tahun L992 tentang Perbankan (Lembaran Negara Republik Indonesia Tahun 1998 Nomor 182, Tambahan Lembaran Negara Republik Indonesia Nomor 3790); dan
+c. Undang-Undang Nomor 2l Tahun 2008 tentang Perbankan Syariah (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 94, Tambahan Lembaran Negara Republik Indonesia Nomor 4867).
