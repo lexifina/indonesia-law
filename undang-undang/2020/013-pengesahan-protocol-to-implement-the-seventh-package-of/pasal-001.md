@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Protocol to Implement the Seuenth Package of Commitments on Financial Seruices under the ASEAN Ftrumetuork Agreement on Seruices (Protokol untuk Melaksanakan Paket Komitmen Ketujuh Bidang Jasa Keuangan dalam Persetujuan Kerangka Kerja ASEAN di Bidang Jasa) yang telah ditandatangani pada tanggal 23 Juni 2016 di Hanoi, Vietnam, yang salinan naskah aslinya dalam bahasa Inggris dan terjemahannya dalam bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Undang-Undang ini.
