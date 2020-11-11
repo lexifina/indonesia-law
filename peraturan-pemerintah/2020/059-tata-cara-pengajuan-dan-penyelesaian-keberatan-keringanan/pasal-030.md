@@ -1,0 +1,5 @@
+# Pasal 30
+(1) Wajib Bayar wajib melunasi PNEIP Terutang sesuai dengan jangka waktu pengangsuran sebagaimana ditetapkan dalam surat persetujuan pengangsuran.
+(2) Apabila Wajib Bayar tidak melunasi PNBP Terutang dalam jangka waktu 7 (tujuh) hari kerja sejak berakhirnya setiap masa pengangsuran, Pimpinan Instansi Pengelola PNBP atau Pejabat Kuasa Pengelola PNBP wajib menyampaikan surat tagihan PNBP Terutang sebesar pokok PNBP Terutang beserta sanksi administratif berupa denda.
+(3) Sanksi administratif berupa denda sebagaimana dimaksud pada ayat (21dikenakan sebesar 2o/o (dua persen) per bulan dari pokok PNBP Terutang terhitung sejak jatuh tempo setiap masa angsuran.
+(4) Apabila Wajib Bayar tidak melunasi pengangsuran terakhir PNBP Terutang dalam jangka waktu 1 (satu) bulan terhitung sejak tanggal surat tagihan PNBP Terutang sebagaimana dimaksud pada ayat (21, Pimpinan Instansi Pengelola PNBP atau Pejabat Kuasa Pengelola PNBP melimpahkan PNBP Terutang kepada instansi yang berwenang melakukan pengurusan piutang negara.

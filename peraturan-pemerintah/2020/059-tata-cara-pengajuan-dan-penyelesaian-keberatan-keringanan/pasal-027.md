@@ -1,0 +1,2 @@
+# Pasal 27
+(1) Persetujuan keringanan berupa penundaan sebagaimana dimaksud dalam Pasal 26 ayat (2) huruf a diberikan kepada Wajib Bayar dalam jangka waktu paling lama 6 (enam) bulan dalam tahun anggaran berjalan terhitung sejak surat persetujuan penundaan ditetapkan. (21 Apabila jangka waktu sebagaimana dimaksud pada ayat (1) melewati tahun anggaran, surat persetujuan keringanan berupa penundaan harus terlebih dahulu mendapat pertimbangan Menteri.
