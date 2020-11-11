@@ -1,0 +1,6 @@
+# Pasal 31
+(1) Surat persetujuan atas permohonan keringanan berupa pengurangan atau pembebasan sebagaimana dimaksud dalam Pasal 26 ayat (2) huruf c dan huruf d diterbitkan oleh Pimpinan Instansi Pengelola PNBP atau Pejabat Kuasa Pengelola PNBP setelah mendapatkan persetujuan Menteri.
+(2) Untuk mendapatkan persetujuan Menteri sebagaimana dimaksud pada ayat (1), Instansi Pengelola PNBP menyampaikan surat permintaan persetujuan kepada Menteri dengan melampirkan dokumen pendukung, penjelasan, dan rekomendasi tertulis.
+(3) Surat permintaan sebagaimana dimaksud pada ayat (21 yang diajukan atas permohonan keringanan berupa pengurangan atau pembebasan sebagai akibat kondisi kesulitan likuiditas harus dilengkapi dengan pertimbangan aparat pengawas intern pemerintah atau rekomendasi Instansi Pemeriksa.
+(4) Surat... SK No 044397 A (41 Surat permintaan sebagaimana dimaksud pada ayat (2) disampaikan paling lambat 30 (tiga puluh) hari kerja terhitung sejak permohonan keringanan PNBP Terutang dan dokumen pendukung diterima secara lengkap oleh Instansi Pengelola PNBP.
+(5) Surat permintaan sebagaimana dimaksud pada ayat (3) disampaikan paling lambat 7 (tujuh) hari sejak pertimbangan aparat pengawas intern pemerintah atau rekomendasi Instansi Pemeriksa diterima oleh Instansi Pengelola PNBP.
