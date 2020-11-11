@@ -1,0 +1,3 @@
+# Pasal 13
+(1) Dalam hal gugatan sebagaimana dimaksud dalam Pasal 10 ayat (21 ditolak dan telah memperoleh kekuatan hukum tetap, Pimpinan Instansi Pengelola PNBP atau Pejabat Kuasa Pengelola PNBP berdasarkan putusan pengadilan menyampaikan surat tagihan sebesar pokok PNBP Terutang beserta sanksi administrasi berupa denda kepada Wajib Bayar dalam jangka waktu 14 (empat belas) hari kerja sejak putusan diterima.
+(2) Apabila Wajib Bayar tidak melunasi tagihan PNBP dalam jangka waktu 1 (satu) bulan sejak tanggal surat tagihan sebagaimana dimaksud pada ayat (1), Pimpinan Instansi Pengelola PNBP atau Pejabat Kuasa Pengelola PNBP melimpahkan PNBP Terutang kepada instansi yang berwenang melakukan pengurusan piutang negara.
