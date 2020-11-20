@@ -1,0 +1,7 @@
+# Pembukaan
+Menimbang a. bahwa berdasarkan Pasal 55 ayat (1) Undang-Undang Nomor 21 Tahun 2oll tentang Otoritas Jasa Keuangan, sejak tanggal 31 Desember 2012, fungsi, tugas, dan wewenang pengaturan dan pengawasan kegiatan jasa keuangan di sektor Pasar Modal, Perasuransian, Dana Pensiun, Lembaga Pembiayaan, dan Lembaga Jasa Keuangan Lainnya telah beralih dari Menteri Keuangan dan Badan Pengawas Pasar Modal dan Lembaga Keuangan ke Otoritas Jasa Keuangan; b bahwa untuk melaksanakan fungsi, tugas, dan wewenarrg pengaturan dan pengawasan kegiatan Jasa Keuangan khususnya di sektor Lembaga Pembiayaan sebagaimana dimaksud dalam huruf a, Otoritas Jasa Keuangan telah menetapkan peraturan mengenai Perusahaan Pembiayaan, Perusahaan Modal Ventura, dan Perusahaan Pembiayaan Infrastruktur;
+c. bahwa... SK No 043075 A C bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, serta untuk memberikan kepastian hukum pengaturan mengenai Lembaga Pembiayaan, perlu menetapkan Peraturan Presiden tentang Pencabutan Peraturan Presiden Nomor 9 Tahun 2OO9 tentang Lembaga Pembiayaan;
+Mengingat 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 21 Tahun 2oll tentang Otoritas Jasa Keuangan (Lembaran Negara Republik Indonesia Tahun 2oll Nomor 111, Tambahan Lembaran Negara Republik Indonesia Nomor 5253);
+MEMUTUSKAN:
+Menetapkan PERATURAN PRESIDEN TENTANG PENCABUTAN PERATURAN PRESIDEN NOMOR 9 TAHUN 2OO9 TENTANG LEMBAGA PEMBIAYAAN.
