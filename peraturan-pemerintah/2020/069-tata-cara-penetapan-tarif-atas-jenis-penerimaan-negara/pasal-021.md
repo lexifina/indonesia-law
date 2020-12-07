@@ -1,0 +1,2 @@
+# Pasal 21
+(1) Pimpinan Instansi Pengelola PNBP yang melakukan penyusunan Rancangan Undang-Undang atau Rancangan Peraturan Pemerintah yang memuat pengaturan dan/atau penetapan jenis dan tarif atas jenis PNBP harus berkoordinasi dengan Menteri selaku pengelola fiskal. (21 Pimpinan Instansi Pengelola PNBP yang menjadi wakil Pemerintah untuk melaksanakan pembahasan bersama Dewan Penvakilan Rakyat atas Rancangan Undang-Undang yang memuat pengaturan danf atau penetapan jenis dan tarif atas jenis PNBP harus berkoordinasi dengan Menteri selaku pengelola fiskal.

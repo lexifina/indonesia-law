@@ -1,0 +1,16 @@
+# Pasal 1
+Dalam Peraturan Pemerintah ini yang dimaksud dengan:
+1. Penerimaan Negara Bukan Pajak yang selanjutnya disingkat PNBP adalah pungutan yang dibayar oleh orang pribadi atau badan dengan memperoleh manfaat langsung maupun tidak langsung atas layanan atau pemanfaatan sumber daya dan hak yang diperoleh negara, berdasarkan peraturan perundang-undangan, yang menjadi penerimaan Pemerintah Pusat di luar penerimaan perpajakan dan hibah dan dikelola daiam mekanisme anggaran pendapatan dan belanja negara.
+2. Pernerintah Pusat yang selanjutnya disebut Pemerintah adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan Negara Republik Indonesia yang dibantu oleh Wakil Presiden dan Menteri sebagaimana dimaksud dalam lJndang-Undang Dasar Negara Republik Indonesia'lahun 1945.
+3. Badan adalah sekumpulan orang yang merupakan kesatuan, baik yang melakukan usaha maupun yang tidak melakukan usaha yang meliputi perseroan terbatas, perseroan komanditer, perseroan lainnya, badan usaha milik negara atau daerah dengan nama dan dalam bentuk apapun, firma, kongsi, koperasi, dana pensiun, persekutuan, kumpulan, yayasan, organisasi massa, organisasi sosial poiitik ataur organisasi yang sejenis, lembaga, bentuk usaha tetap, badan hukum publik, dan bentuk badan lain yang melakukan kegiatan di dalam dan/atau di luar negeri.
+4. Pemanfaatan Surnber Daya Alam adalah pemanfaatan bumi, air, udara, ruang angkasa, dan kekayaan alam yang terkandung di dalamnya yang dikuasai oleh negara.
+5. Pelayanan adalah segala bentuk penyediaan barang, jasa, atau pelayanan administratif yang menjadi tanggung jawab Pemerintah, baik cialam pemenuhan kebutuhan masSrarakat maupun pelaksaitaan ketentuan peraturan perundang-undangan.
+6. Pengelolaan SK No 051788 A
+6. Pcngelolaan Kekayaan Negara Dipisahkan adalah per:gelolaan atas kekayaan negara yang berasal dari anggaran pendapatan dan belanja negara yang dijadikan penyertaan modal negara atau perolehan lain yang sah.
+7. Pengelolaan Barang Milik Negara adalah kegiatan penggunaan, pemanfaatan, dan pemindahtanganan semua barang yang dibeli atau diperoleh atas beban anggaran pendapatan dan belanja negara atau berasal dari perolehan lain yang sah.
+8. Pengclolaan Dana adalah pengelolaan atas dana Pemerintah yang berasal dari anggaran oendapatan dan belanja negara atau perolehan lain yang sah untuk tujuan tertentu.
+9. Hak Negara Lainnya adalah hak negara selain dari Pemanfaatan Sumber Daya Alam, Pelayanan, Pengelolaan Kekayaan Negara Dipisahkan, Pengelolaan Barang Miiik Negara, Pcngelolaan Dana, dan yang diatur sesuai dengan ketentuan peraturan perundang-undangan.
+10. Kementerian Negara yang selanjutnya disebut dengan Kementerian adalah perangkat Pemerintah yang membidangi urusan tertentu dalam pemeiintahan. 1 1. Lembaga aclalah organisasi non-Kementerian dan instansi lain pengguna anggaran yang dibentuk untuk melaksanakan tugas tertentu bcrdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun l94S atau peraturan perui:dang-undangan lain.
+12. Instansi Pengelola PNBP adalah instansi yang menyelenggarakan pengelolaan PNBP.
+13. Menteri/Pimpinan Lembaga adalah pejabat yang bertanggung jawab atas pengelolaan keuangan Kementerian/ Lembaga yang bersangkutan.
+14. Menteii adalah menteri yang rnenyelenggarakan urusan pemerintahan di bidang keuangan negara.
