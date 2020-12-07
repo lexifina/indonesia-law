@@ -1,0 +1,2 @@
+# Pasal 23
+Tarif atas jenis PNBP yang berasal dari Pengelolaan Kekayaan Negara Dipisahkan berupa dividen bagian Pemerintah pada Badan yang berbentuk perusahaan perseroan dan/atau perseroan terbatas lainnya sebagaimana dimaksud dalam Pasal 7 ayat (3) huruf d ditetapkan sesuai dengan mekanisme rapat umum pemegang saham berdasarkan target PNBP yang ditetapkan dalam anggaran pendapatan dan belanja negara atau perubahan anggaran pendapatan dan belanja negara.
