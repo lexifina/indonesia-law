@@ -1,0 +1,5 @@
+# Pasal 5
+(1) Tarif atas jenis PNBP yang berasal dari Pemanfaatan Sumber Daya Alam sebagaimana dimaksud dalam pasal 3 ayat (1) huruf a diatur dengan Undang-Undang, kontrak, dan/ atau Peraturan Pemerintah. pelayanan (2) Tarif atas jenis PNBP yang berasal dari sebagaimana dimaksud dalam Pasal 3 ayat (1) huruf b diatur dengan Peraturan Pemerintah dan/atau peraturan Menteri. pengelolaan (3) Tarif atas jenis PNBP yang berasal dari Kekayaan Negara Dipisahkan sebagaimana dimaksud dalam Pasal 3 ayat (1) huruf c diatur dengan Undang-Undang dan/atau dalam rapat umum pemegang saham.
+(4) Tarif atas jenis PNBP yang berasal dari pengelolaan Barang Milik Negara sebagaimana dimaksud dalam pasal 3 ayat (1) huruf d diatur dengan Peraturan Pemerintah dan/atau Peraturan Merrteri.
+(5) Tarif atas jenis PNBP yang berasal dari pengelolaan Dana sebagaimana dimaksud dalam Pasal 3 ayat (1) huruf e diatur dengan Peraturan Menteri.
+(6) Tarif atas jenis PNBP yang berasal dari Hak Negara Lainnya sebagaimana dimaksud dalam Pasal 3 ayat (1) huruf f diatur dengan Undang-Undang, Peraturan pemerintah, dan/ atau Peraturan Menteri.

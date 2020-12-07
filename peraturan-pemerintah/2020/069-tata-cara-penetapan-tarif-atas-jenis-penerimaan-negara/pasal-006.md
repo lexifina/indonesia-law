@@ -1,0 +1,3 @@
+# Pasal 6
+(1) Pengaturan tarif atas jenis PNBP dengan kontrak sebagaimana dimaksud dalam Pasal 5 ayat (1) merupakan pengaturan tarif atas jenis PNBP yang berasal dari Pemanfaatan Sumber Daya Alam dan memiliki kekuatan hukum mengikat sepanjang diperintahkan oleh Undang-Undang dan/atau Peraturan Pemerintah yang mengatur mengenai jenis PNBP.
+(2) Pengaturan SK No 051271 A (21 Pengaturan tarif atas jenis PNBP dalam rapat umurn pemegang saham sebagaimana dimaksud dalam Pasal 5 ayat (3) merupakan pengaturan penetapan tarif atas jenis Negara PNBP ),ang berasal dari Pengelolaan Kekayaan Dipisahkan berupa dividen bagian Pemenntah pada perusahaan perseroan danlatau perseroan terbatas lainnya.
