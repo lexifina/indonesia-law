@@ -1,0 +1,4 @@
+# Pasal 24
+(1) Pengawasan dilakukan terhadap pelaksanaan Tindakan Kebiri Kimia, tindakan pemasangan alat pendeteksi elektronik, dan rehabilitasi.
+(2) Pengawasan sebagaimana dimaksud pada ayat (1) dilakukan secara berkala oleh kementerian yang menyelenggarakan urusan pemerintahan di bidang hukum, kementerian yang menyelenggarakan urusan pemerintahan di bidang sosial, dan kementerian yang menyelenggarakan urusan pemerintahan di bidang kesehatan.
+(3) Ketentuan lebih lanjut mengenai pelaksanaan pengawasan sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur dengan Peraturan Menteri yang menyelenggarakan urusan pemerintahan di bidang hukum, Peraturan Menteri yang menyelenggarakan urusan pemerintahan di bidang sosial, dan Peraturan Menteri yang menyelenggarakan urusan pemerintahan di bidang kesehatan, sesuai dengan kewenangan masing-masing.
