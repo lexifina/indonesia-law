@@ -1,0 +1,2 @@
+# Pasal 32
+Pada saat Peraturan Presiden ini mulai berlaku, hak keuangan dan fasilitas lainnya sebagaimana diatur dalam Peraturan Presiden Nomor 68 Tahun 2Ol7 tentang Hak Keuangan dan Fasilitas lainnya bagi Kepala, Sekretaris Badan, Deputi, Kelompok Kerja, dan Kelompok Ahli Badan Restorasi Gambut (Lembaran Negara Republik Indonesia Tahun 2Ol7 Nomor 1621, tetap berlaku sepanjang belum diubah atau diganti berdasarkan Peraturan Presiden ini.
