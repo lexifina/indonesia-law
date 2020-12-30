@@ -1,0 +1,12 @@
+# Pasal 14
+(1) Dalam hal Daerah mengalami bencana alam, kerusuhan, kejadian luar biasa, wabah penyakit menular, dan/atau terdapat penambahan pagu alokasi DAK Fisik dalam APBN, dapat dilakukan perubahan atas:
+a. rencana kegiatan sebagaimana dimaksud dalam pasal 6 ayat (5) dan/atau perubahan rencana kegiatan sebagaimana dimaksud dalam Pasal 6 ayat (10); dan/atau
+b. besaran penggunaan DAK Fisik untuk mendanai kegiatan penunjang sebagaimana dimaksud pada Pasal 7 ayat (61. (21 Usulan perubahan sebagaimana dimaksud pada ayat (1) huruf a disampaikan oleh kepala daerah kepada Kementerian Negara/Lembaga untuk mendapat persetujuan.
+(3) Kementerian Negara/Lembaga memberikan persetujuan atau penolakan atas usulan perubahan rencana kegiatan sebagaimana dimaksud pada ayat (2) setelah berkoordinasi dengan Kementerian Perencanaan Pembangunan Nasional, Kementerian Keuangan, dan Kementerian Dalam Negeri paling lama 10 (sepuluh) hari kerja setelah usulan perubahan sebagaimana dimaksud pada ayat (21 diterima dengan lengkap.
+(4) Dalam hal diperlukan, persetujuan atau penolakan atas usulan perubahan rencana kegiatan sebagaimana dimaksud pada ayat (3) dapat melibatkan Badan Pengawasan Keuangan dan Pembangunan untuk melakukan verifikasi.
+(5) Persetujuan. SK No 061603 A
+(5) Persetujuan/penolakan usulan perubahan rencana kegiatan sebagaimana dimaksud pada ayat (3) diberikan paling lama 5 (lima) hari kerja setelah laporan hasil verifikasi dari Badan Pengawasan Keuangan dan Pembangunan diterima.
+(6) Dalam hal terjadi pengurangan pagu alokasi DAK Fisik dalam APBN dapat dilakukan:
+a. penyesuaian atas rencana kegiatan sebagaimana dimaksud dalam Pasal 6 ayat (5) dan/atau perubahan rencana kegiatan sebagaimana dimaksud dalam Pasal 6 ayat (10); dan/atau
+b. perubahan besaran penggunaan DAK Fisik untuk mendanai kegiatan penunjang sebagaimana dimaksud pada Pasal 7 ayat (61. (71 Penyesuaian sebagaimana dimaksud pada ayat (6) huruf a dilakukan oleh Kementerian Keuangan setelah berkoordinasi dengan Kementerian Negara/Lembaga, Kementerian Perencanaan Pembangunan NasionalT Badan Perencanaan Pembangunan Nasional, dan Kementerian Dalam Negeri.
+(8) Perubahan besaran penggunaan DAK Fisik untuk mendanai kegiatan penunjang sebagaimana dimaksud pada ayat (1) huruf b dan ayat (6) nuruf b ditetapkan oleh Menteri Keuangan setelah berkoordinasi dengan Kementerian Negaral Lembaga, Kementerian Perencanaan Pembangunan Nasional/Badan Perencanaan Pembangunan Nasional, dan Kementerian Dalam Negeri.
