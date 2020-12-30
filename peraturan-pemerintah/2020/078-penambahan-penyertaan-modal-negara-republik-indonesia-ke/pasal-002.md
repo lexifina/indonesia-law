@@ -1,0 +1,2 @@
+# Pasal 2
+(1) Nilai penambahan penyertaan modal negara sebagaimana dimaksud dalam Pasal 1 sebesar Rp5.000.OO0.00O.000,OO (lima triliun rupiah). (21 Penambahan penyertaan modal negara sebagaimana dimaksud pada ayat (l) bersumber dari Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2O2O sebagaimana ditetapkan kembali dalam Perubahan Postur dan Rincian Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2O2O.
