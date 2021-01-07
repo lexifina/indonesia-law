@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan Tunjangan Jabatan Fungsional Pranata Keuangan Anggaran Pendapatan dan Belanja Negara, yang selanjutnya disebut T\rnjangan Pranata Keuangan Anggaran Pendapatan dan Belanja Negara adalah tunjangan jabatan yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Pranata Keuangan Anggaran Pendapatan dan Belanja Negara sesuai dengan ketentuan peraturan perundang-undangan.. Pasal 2.. SK No 053019 A
