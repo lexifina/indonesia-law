@@ -1,0 +1,2 @@
+# Pasal 4
+(1) Menteri dan pimpinan lembaga, bertanggung jawab atas pelaksanaan RAN pE sesuai dengan kewenangan masing-masing berdasarkan ketentuan peraturan perundang-undangan. (21 Gubernur dan bupati/walikota, bertanggung jawab atas pelaksanaan RAN PE di daerahnya masing-masing dengan koordinasi kementerian yang menyelenggarakan urusan pemerintahan dalam negeri sesuai dengan ketentuan peraturan perundang-undangan.
