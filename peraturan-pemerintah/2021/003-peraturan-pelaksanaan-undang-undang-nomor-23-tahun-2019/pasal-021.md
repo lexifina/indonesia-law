@@ -1,0 +1,2 @@
+# Pasal 21
+(1) Pemantauan dan evaluasi sebagaimana dimaksud dalam Pasal 17 huruf d dilaksanakan oleh Menteri, menteri yang menyelenggarakan urusan pemerintahan di bidang ketenagakerjaan, menteri yang menyelenggarakan urusan pemerintahan di bidang aparatur negara, pimpinan lembaga negara, Panglima Tentara Nasional Indonesia, dan/atau Kepala Kepolisian Negara Republik Indonesia. (21 Pemantauan dan evaluasi sebagaimana dimaksud pada ayat (1) dilakukan terhadap pelaksanaan kegiatan sebagaimana dimaksud dalam Pasal 19 dan Pasal 20.
