@@ -1,0 +1,5 @@
+# Pasal 57
+(1) Penetapan sebagaimana dimaksud dalam Pasal 49 ayat (21 huruf d dilakukan oleh Menteri terhadap calon Komponen Cadangan yang telah dinyatakan lulus mengikuti pelatihan dasar kemiliteran dan diangkat menjadi Komponen Cadangan. (21 Pengangkatan sebagai Komponen Cadangan sebagaimana dimaksud pada ayat (1) ditetapkan oleh Menteri.
+(3) Komponen Cadangan yang telah diangkat dan ditetapkan sebagaimana dimaksud pada ayat (21 wajib dilantik dan mengucapkan sumpah /j anj i sebagai Komponen Cadangan. (41 Pengucapan sumpah/janji sebagaimana dimaksud pada ayat (3) dilakukan menurut agama atau kepercayaannya kepada T\rhan Yang Maha Esa.
+(5) Komponen Cadangan yang telah dilantik dan mengucapkan sumpah/janji sebagaimana dimaksud pada ayat (3) diberikan surat keputusan pengangkatan sebagai Komponen Cadangan dan tanda kelulusan pelatihan dasar kemiliteran.
+(6) Pelaksanaan pelantikan dan pengucapan sumpah/janji Komponen Cadangan sebagaimana dimaksud pada ayat (3) dilakukan oleh Menteri atau pejabat lain yang ditunjuk.
