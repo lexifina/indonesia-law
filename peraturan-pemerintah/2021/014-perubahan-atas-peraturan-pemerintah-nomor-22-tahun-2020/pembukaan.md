@@ -1,0 +1,6 @@
+# Pembukaan
+Menimbang bahwa untuk melaksanakan ketenhran Pasal 52 dan Pasal 185 huruf b Undang-Undang Nomor 11 Tahun 2O2O tentang Cipta Kerja, perlu menetapkan Peraturan Pemerintah tentang Perubahan atas Peraturan Pemerintah Nomor 22 Tahun 2O2O tentang Peraturan Pelaksanaan Undang-Undang Nomor 2 Tahun 2Ol7 tentang Jasa Konstruksi;
+Mengingat 1 Pasal 5 ayat (21 Undang-Undang Dasar Negara Republik Indonesia Tahun 7945; 2 Undang-Undang Nomor 2 Tahun 2OL7 tentang Jasa Konstruksi (Lembaran Negara Republik Indonesia Tahun 2OL7 Nomor 1L, Tambahan Lembaran Negara Republik Indonesia Nomor 6018); 3 Undang-Undang Nomor 11 Tahun 2O2O tentang Cipta Kerja (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 245, Tambahan Lembaran Negara Republik lndonesia Nomor 65731;
+4. Perahrran.. SK No 0851 13 A 4 Peraturan Pemerintah Nomor 22 Tahlun 2O2O tentang Peraturan Pelaksanaan Undang-Undang Nomor 2 Tahun 2Ol7 tentang Jasa Konstruksi (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 107, Tambahan Lembaran Negara Republik Indonesia Nomor 649fl;
+MEMUTUSKAN:
+Menetapkan PERATURAN PEMERINTAH TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 22 TAHUN 2O2O TENTANG PERATURAN PELAKSANAAN UNDANG-UNDANG NOMOR 2 TAHUN 2OI7 TENTANG JASA KONSTRUKSI.
