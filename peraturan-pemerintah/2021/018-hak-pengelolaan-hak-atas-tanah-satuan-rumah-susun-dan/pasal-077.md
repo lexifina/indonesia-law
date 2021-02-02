@@ -1,0 +1,3 @@
+# Pasal 77
+(1) Ruang Atas Tanah atau Ruang Bawah Tanah dapat diberikan Hak Pengelolaan, hak guna bangunan, atau hak pakai setelah Ruang Atas Tanah atau Ruang Bawah Tanah dimanfaatkan. (21 Hak Pengelolaan, hak guna bangunan, dan hak pakai pada Ruang Atas Tanah atau Ruang Bawah Tanah diberikan dengarr keputusan pemberian hak oleh Menteri.
+(3) Hak guna bangunan dan hak pakai pada Ruang Atas Tanah ataur Ruang Bawah Tanah yang diberikan di atas Hak Pengelolaan Ruang Atas Tanah atau Ruang Bawah Tanah diberikan dengan keputusan pemberian hak oleh Menteri berdasarkan persetujuan pemegang Hak Pengelolaan.
