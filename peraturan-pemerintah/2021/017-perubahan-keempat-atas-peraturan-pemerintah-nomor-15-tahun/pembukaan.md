@@ -1,0 +1,6 @@
+# Pembukaan
+Menimbang bahwa untuk melaksanakan ketentuan Pasal 104 dan Pasal 185 huruf b Undang-Undang Nomor 1l Tahun 2O2O tentang Cipta Kerja, perlu menetapkan Peraturan Pemerintah tentang Perubahan Keempat atas Peraturan Pemerintah Nomor i5 Tahun 2OOS tentang Jalan Tol;
+Mengingat 1 Pasal 5 ayat (2\ Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; 2 Undang-Undang Nomor 38 Tahun 2OO4 tentang Jalan (Lembaran Negara Republik indonesia Tahun 2OO4 Nomor 132, Tambahan Lembaran Negara Republik Indonesia Nomor 44441;
+3. Undang-Undang. SK No 086093 A 3 Undang-Undang Nomor 11 Tahun 2O2O tentang Cipta Kerja (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 245, Tambahan Lembaran Negara Republik Indonesia Nomor 65731; 4 Peraturan Pemerintah Nomor 15 Tahun 2005 tentang Jalan Tol (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 32, Tambahan Lembaran Negara Republik Indonesia Nomor 44891 sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Pemerintah Nomor 3O Tahun 2Ot7 tentang Perubahan Ketiga Atas Peraturan Pemerintah Nomor 15 Tahun 2005 tentang Jalan Tol (Lemb arafl Negara Republik Indonesia Tahun 2Ol7 Nomor 183, Tambahan Lembaran Negara Republik Indonesia Nomor 6110);
+MEMUTUSKAN:
+Menetapkan PERATURAN PEMERINTAH TENTANG PERUBAHAN KEEMPAT ATAS PERATURAN PEMERINTAH NOMOR 15 TAHUN 2OO5 TENTANG JALAN TOL.
