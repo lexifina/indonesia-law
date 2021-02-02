@@ -1,0 +1,2 @@
+# Pasal 62
+(1) Pengusaha yang terlambat membayar tunjangan hari raya keagamaan kepada Pekerja/Buruh dikenai denda sebesar 5% (lima persen) dari total tunjangan hari raya keagamaan yang harus dibayar sejak berakhirnya batas waktu kewajiban Pengusaha untuk membayar. (21 Pengenaan denda sebagaimana dimaksud pada ayat (1) tidak menghilangkan kewajiban Pengusaha untuk tetap membayar tunjangan hari raya keagamaan kepada Pekerja/ Buruh.

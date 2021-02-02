@@ -1,0 +1,8 @@
+# Pasal 26
+(1) Penyesuaian nilai Upah minimum dilakukan setiap tahun. (21 Penyesuaian nilai Upah minimum ditetapkan pada rentang nilai tertentu di antara batas atas dan batas bawah Upah minimum pada wilayah yang bersangkutan.
+(3) Batas atas Upah minimum sebagaimana dimaksud pada ayat (21 merupakan acuan nilai Upah minimum tertinggi yang dapat ditetapkan dan dihitung menggunakan formula sebagai berikut: ART1I1 Rata - rata konsumsi per kapitalj, Rata - rata banyaknya Batas atas UMlty = Rata - rata banyaknya ART beker;a pada setrap rumah tangga6l
+(4) Batas SK No 081722 A -t7-(41 Batas bawah Upah minimum sebagaimana dimaksud pada ayat (21 merupakan acuan nilai Upah minimum terendah yang dapat ditetapkan dan dihitung menggunakan formula sebagai berikut: Batas bawah UMl.l= Batas atas UMlt) x 50%o
+(5) Nilai Upah minimum tertentu sebagaimana dimaksud pada ayat (21 dihitung berdasarkan formula penyesuaian nilai Upah minimum sebagai berikut: 'l l. Batas atasr'r- ulra''' UMlt+r) = UMro *--"] rtar*1ro,u,lnflasi61), I ',r,,,.l- L l.-Batas ataslr- Batas bawahrty' _J
+(6) Rata-rata konsumsi per kapita, rata-rata banyaknya anggota rumah tangga, dan rata'rata banyaknya anggota rumah tangga bekerja pada setiap rumah tangga sebagaimana dimaksud pada ayat (3) menggunakan data di wilayah yang bersangkutan. (71 Nilai pertumbuhan ekonomi atau inflasi yang digunakan dalam formula penyesuaian nilai Upah minimum sebagaimana dimaksud pada ayat (5) merupakan nilai pertumbuhan ekonomi atau inflasi tingkat provinsi.
+(8) Data SK No 081723 A
+(8) Data sebagaimana dimaksud pada ayat (6) dan ayat (7) bersumber dari lembaga yang berwenang di bidang statistik.

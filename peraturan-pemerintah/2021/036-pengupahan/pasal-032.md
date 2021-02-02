@@ -1,0 +1,7 @@
+# Pasal 32
+(1) Penetapan Upah minimum bagi kabupaten/kota yang belum memiliki Upah minimum kabupaten f kota, menggunakan formula perhitungan Upah minimum dengan tahapan perhitungan sebagai berikut: a menghitung SK No 081864 A a menghitung nilai relatif Upah minimum kabupaten/kota terhadap Upah minimum provinsi berdasarkan rasio paritas daya beli formula Qturchasing pouer parityl, dengan sebagai berikut: PPP Kab/Kota UMKlrry = x UMPttl PPP Provinsi
+b. menghitung nilai relatif Upah minimum kabupaten/ kota terhadap Upah minimum - provinsi berdasarkan rasio tingkat penyerapan tenaga kerja, dengan formula sebagai berikut: (1 - TPT Kab/Kota) UMKlrzy= x UMPttl (1 - TPT Provinsi) c menghitung nilai relatif Upah minimum kabupaten/kota terhadap Upah minimum provinsi berdasarkan rasio median Upah, dengan formula sebagai berikut: Median Upah Kab/Kota UMKlnsy = xUMPttt Median Upah Provinsi
+d. menghitung rata-rata nilai relatif UMK sebagaimana dimaksud pada huruf a, huruf b, dan huruf c, dengan formula sebagai berikut: (UMK1nr1 + UMKFzt + UMK6el) UMKIt+ry = 3
+(2) Variabel SK No 081865 A
+(2) Variabel paritas daya beli, tingkat penyerapan tenaga kerja, dan median Upah sebagaimana dimaksud pada ayat (1) masing-masing dihitung berdasarkan nilai rata-rata 3 (tiga) tahun terakhir dari data yang tersedia pada periode yang sama.
+(3) Dalam hal syarat tertentu sebagaimana dimaksud dalam Pasal 30 ayat (2) tidak terpenuhi maka gubernur tidak dapat menetapkan Upah minimum bagi kabupaten/kota yang belum memiliki Upah minimum kabupaten/kota.
