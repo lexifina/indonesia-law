@@ -1,0 +1,3 @@
+# Pasal 40
+SK No 085308 A Pasal 40
+(1) Sarana dan prasarana untuk kepentingan umum milik Pemerintah dan Pemerintah Daerah yang berada di: mekanisme a. Hutan Produksi diselcsaikan dengan Persetujuan Pelepasan Kawasan Hutan; mekanisme b. Hutan Lindung diselesaikan ciengan Persetujuan Penggunaan Kawasan Hutan; atau dengan c. Hutan Konservasi diselesaikan mekanisme kerja sama. (21 Sarana dan prasarana untuk kepentingan umum milik Pemerintah dan Pemerintah Daerah sebagaimana dimaksud pada ayat (1) tidak dikenai kewajiban pembayaran Denda Administratif dan Menteri rrrenerbitkan Surat Pemberitahuan untuk mengurus perizinan.

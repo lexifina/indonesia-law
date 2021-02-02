@@ -1,0 +1,4 @@
+# Pasal 37
+SK No 085310 A Pasal 37
+(1) Persetujuan Penggunaan Kawasan Hutan sebagaimana dimaksud dalam Pasal 36 ayat (1) huruf a wajib memiliki perizinan di bidangnya. (21 Jangka waktu Persetujuan Penggunaan Kawasan Hutan sebagaimana dimaksud dalam Pasal 36 ayat (1) huruf a adalah selama 1 (satu) daur maksimal 25 (dua puluh lima) tahun sejak masa tanam untuk perkebunan kelapa sawit atau sesuai dengan perizinan pertambangan, di bidangnya untuk kegiatan usaha perkebunan, danf atau kegiatan lain.
+(3) Pemegang Persetujuan Penggunaan Kawasan Hutan sebagaimana dimaksud dalam Pasal 36 ayat (1) huruf a wajib membayar PNBP di bidang kehutanan. (41 Ketentuan lebih lanjut mengenai tata cara Persetujuan Penggunaan Kawasan Hutan dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan di bidang kehutanan.
