@@ -1,0 +1,3 @@
+# Pasal 122
+(1) Lembaga kerja sama tripartit khusus berkoordinasi dengan lembaga kerja sama tripartit nasional untuk melakukan sinkronisasi terhadap agenda program yang berkaitan dengan pelaksanaan tugas lembaga kerja sama tripartit khusus yang bersifat arahan dan konsultatif. (21 Lembaga kerja sama tripartit khusus dapat melakukan koordinasi dengan lembaga lainnya untuk menciptakan iklim ketenagakerjaan yang harmonis dan kondusif.
+(3) Segala biaya yang diperlukan bagi pelaksanaan tugas lembaga kerja sarna tripartit khusus dibebankan kepada anggaran pendapatan belanja negara dan anggaran pendapatan belanja daerah.
