@@ -1,0 +1,2 @@
+# Pasal 116
+(1) Dalam hal anggota lembaga kerja sama tripartit khusus mengundurkan diri atas permintaan sendiri sebagaimana dimaksud dalam Pasal l14 ayat (1) huruf b, permintaan disampaikan oleh anggota yang bersangkutan kepada gubernur dengan tembusan kepada organisasi atau instansi yang mengusulkan. (21 Organisasi atau instansi sebagaimana dimaksud pada ayat (1) mengusulkan penggantian anggota kepada gubernur.

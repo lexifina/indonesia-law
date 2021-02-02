@@ -1,0 +1,7 @@
+# Pasal 139
+(1) Pengadaan tanah dalam lokasi KEK mengacu kepada persetujuan kesesuaian kegiatan pemanfaatan ruang atau penetapan lokasi yang telah ditetapkan dalam rangka penetapan KEK.
+(2) Pengadaan tanah untuk lokasi KEK yang diusulkan oleh Badan Usaha swasta berdasarkan persetujuan kesesuaian kegiatan pemanfaatan rLrang.
+(3) Pengadaan... SK No 085227 A
+(3) Pengadaan tanah untuk lokasi yang diusulkan Pemerintah Pusat, Pemerintah Daerah provinsi, Pemerintah Daerah kabupatenfkota, badan usaha milik negara, dan badan usaha milik daerah berdasarkan penetapan lokasi. (41 Pengadaan tanah sebagaimana dimaksud pada ayat (2) dan ayat (3) dilakukan secara langsung melalui jual beli, tukar menukar atau cara lain yang disepakati oleh para pihak.
+(5) Pengadaan tanah sebagaimana dimaksud pada ayat (3) dapat dilakukan oleh Badan Usaha yang mendapatkan kuasa berdasarkan perjanjian dari kementerian/lembaga, Pemerintah Daerah provinsi, Pemerintah Daerah kabupatenfkota, badan usaha milik negaralbadan usaha milik daerah.
+(6) Pengadaan tanah sebagaimana dimaksud ayat (4) dan ayat (5) dilakukan sesuai dengan ketentuan peraturan perundang-undangan. (71 Dalam hal pengadaan tanah untuk lokasi KEK tidak dapat dilakukan terhadap bidang tanah yang telah dikuasai/dimiliki oleh badan usaha/pihak lain untuk usahanya, dapat dilakukan kerja sama atas tanah tersebut berdasarkan perjanjian antara pengusul KEK dengan badan usaha/pihak lain.

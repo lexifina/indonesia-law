@@ -1,0 +1,8 @@
+# Pasal 142
+SK No 085230A Pasal 142
+(1) Hak guna bangunan sebagaimana dimaksud dalam Pasal I4I ayat (2), ayat (3), ayat (4ll, dan ayat (5) diberikan untuk jangka waktu 30 (tiga puluh) tahun dan dapat diperpanjang untuk jangka waktu 20 (dua puluh) tahun serta dapat diperbarui untuk jangka waktu 30 (tiga puluh) tahun. (21 Hak pakai sebagaimana dimaksud dalam Pasal l4l ayat (21, ayat (3), ayat (41, dan ayat (5) diberikan untuk jangka waktu 30 (tiga puluh) tahun dan dapat diperpanjang untuk jangka waktu 20 (dua puluh) tahun serta dapat diperbarui untuk jangka waktu 30 (tiga puluh) tahun.
+(3) Perpanjangan dan pembaruan hak guna bangunan atau hak pakai sebagaimana dimaksud pada ayat (1) dan ayat (2) diberikan pada saat Badan Usaha telah beroperasi secara komersial. (41 Pelaku Usaha pada KEK diberikan hak guna bangunan atau hak pakai yang dapat diperpanjang dan diperbarui sesuai dengan ketentuan sebagaimana dimaksud pada ayat (1) dan ayat (2).
+(5) Jangka waktu pemberian, perpanjangan, dan pembaruan hak guna bangunan atau hak pakai kepada Pelaku Usaha tidak dapat melebihi jangka waktu pemberian, perpanjangan, dan pembaruan hak guna bangunan atau hak pakai kepada Badan Usaha.
+(6) Dalam hal pemberian hak pakai ditujukan untuk kepemilikan hunian atau properti pada KEK pariwisata, perpanjangan dan pembaruan hak pakai sebagaimana dimaksud pada ayat (5) diberikan pada saat hunian atau properti telah dimiliki secara sah sesuai dengan ketentuan peraturan perundang-undangan.
+(7) Ketentuan... SK No 085231 A
+(7) Ketentuan mengenai pemberian, perpanjangan, dan pembaruan hak guna bangunan atau hak pakai diatur dengan Peraturan Menteri/kepala lembaga pemerintah nonkementerian yang menyelenggarakan urusan pemerintahan di bidang agraria.

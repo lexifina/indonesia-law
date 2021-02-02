@@ -1,0 +1,4 @@
+# Pasal 33
+(1) Dalam hal KEK yang ditetapkan merupakan usulan Badan Usaha sebagaimana dimaksud dalam Pasal 17, Dewan Nasional langsung menetapkan Badan Usaha pengusul sebagai Badan Usaha pembangun KEK dan sekaligus sebagai Badan Usaha pengelola.
+(2) Penetapan SK No 085172A (21 Penetapan Badan Usaha pembangun KEK dan Badan Usaha pengelola sebagaimana dimaksud pada ayat (1) dilakukan paling lama 30 (tiga puluh) hari terhitung sejak tanggal diundangkannya Peraturan Pemerintah mengenai penetapan KEK yang bersangkutan.
+(3) Badan Usaha pembangun sebagaimana dimaksud pada ayat (1) dapat menugaskan Badan Usaha lain sebagai Badan Usaha pembangun setelah mendapat persetujuan dari Dewan Nasional. (41 Badan Usaha sebagaimana dimaksud pada ayat (1) bertanggung jawab atas pemenuhan pendanaan yang dibutuhkan untuk pembangunan dan pengelolaan KEK.

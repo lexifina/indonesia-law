@@ -1,0 +1,9 @@
+# Pasal 140
+( 1) Pengadaan tanah dalam lokasi KEK yang penetapannya berdasarkan usulan Dewan Nasional, Pemerintah Daerah provinsi, Pemerintah Daerah kabupaten f kota, atau badan usaha milik negaralbadan usaha milik daerah yang belum beroperasi, pelaksanaannya dilakukan berdasarkan ketentuan peraturan perundang-undangan di bidang pengadaan tanah bagi pembangunan untuk kepentingan umum. (21 Pengadaan tanah dalam lokasi KEK sebagaimana dimaksud pada ayat (1) yang telah dioperasikan oleh Badan Usaha pengelola, pelaksanaannya:
+a. berdasarkan.. SK No 085228 A
+a. berdasarkan ketentuan peraturan perundang-undangan di bidang pengadaan tanah bagi pembangunan untuk kepentingan umum;
+b. dilakukan secara langsung melalui jual beli, tukar menukar atau cara lain yang disepakati oleh para pihak; atau
+c. dilakukan melalui kerja sama dengan badan usaha dan/atau pihak lain.
+(3) Kerja sama sebagaimana dimaksud pada ayat (2) huruf c merupakan kerja sama atas tanah di lokasi KEK yang telah dikuasai dan/atau dibebaskan oleh badan usaha dan/atau pihak Iain. (41 Kerja sama antara Dewan Nasional, Pemerintah Daerah provinsi, Pemerintah Daerah kabupaten/kota, atau badan usaha milik negarafbadan usaha milik daerah dengan Badan Usaha dan/atau pihak lain sebagaimana dimaksud pada ayat (3) dituangkan dalam perjanjian kerja sama.
+(5) Badan Usaha dan/atau pihak lain sebagaimana dimaksud pada ayat (3) wajib mengikuti ketentuan pengelolaan KEK oleh Badan Usaha pengelola KEK sesuai dengan ketentuan peraturan perundang-undangan.
+(6) Pengadaan tanah untuk KEK yang diusulkan, dibangun, dan dioperasikan oleh Badan Usaha swasta, pelaksanaannya mengacu pada persetujuan kesesuaian kegiatan pemanfaatan rllang dan dilakukan secara langsung melalui jual beli, tukar menukar atau cara lain yang disepakati oleh para pihak dan sesuai dengan persetujuan kesesuaian kegiatan pemanfaatan ruang sebagaimana dimaksud dalam Pasal I39 ayat (2).

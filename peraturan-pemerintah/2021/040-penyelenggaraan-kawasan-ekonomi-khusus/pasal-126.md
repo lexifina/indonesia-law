@@ -1,0 +1,2 @@
+# Pasal 126
+(1) Bandar udara, pelabuhan laut, pos lintas batas, atau tempat lain di KEK dapat ditetapkan sebagai Tempat Pemeriksaan Imigrasi berdasarkan keputusan menteri yang menyelenggarakan urusan pemerintahan di bidang hukum dan hak asasi manusia. (21 Dalam hal belum ditetapkannya Tempat Pemeriksaan Imigrasi terhadap bandar udara, pelabuhan laut, pos lintas batas, atau tempat lain di KEK sebagaimana dimaksud pada ayat (1), pemeriksaan keimigrasian dapat dilakukan berdasarkan persetujuan Direktur Jenderal Imigrasi.
