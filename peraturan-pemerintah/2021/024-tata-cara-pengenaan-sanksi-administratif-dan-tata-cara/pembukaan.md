@@ -1,0 +1,5 @@
+# Pembukaan
+Menimbang bahwa untuk melaksanakan ketentuan Pasal 37 2O2O Pasal 185 huruf b Undang-Undang Nomor 11 Tahun Peraturan tentang Cipta Kerja, perlu menetapkan Sanksi Pemerintah tentang Tata Cara Pengenaan Administratif dan Tata Cara Penerimaan Negara Bukan Bidang Pajak yang Berasal dari Denda Administratif di Kehutanan; Negara Mengingat 1. Pasal 5 ayat (21 Undang-Undang Dasar Republik Indonesia Tahun 1945; tentang 2. Undang-Undang Nomor 18 Tahun 2013 Pencegahan dan Pemberantasan Perusakan Hutan (Lembaran Negara Republik Indonesia Tahun 2Ol3 Nomor 130, Tambahan Lembaran Negara Republik Indonesia Nomor 5a321; Nomor 11 Tahun 2O2O tentang Cipta 3. Undang-Undang Kerja (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 245, Tambahan Lembaran Negara Republik Indonesia Nomor 6573\;
+MEMUTUSKAN: SK No 085128 A
+MEMUTUSKAN:
+Menetapkan PERATURAN PEMERINTAH TENTANG TATA CARA PENGENAAN SANKSI ADMINISTRATIF DAN TATA CARA PENERIMAAN NEGARA BUKAN PAJAK YANG BERASAL DARI DENDA ADMINISTRATIF DI BIDANG KEHUTANAN.
