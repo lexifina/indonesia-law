@@ -1,0 +1,8 @@
+# Pasal 57
+Frekuensi (1) Pengalihan hak penggunaan Spektrum Radio sebagaimana dimaksud dalam Pasal 55 ayat (1) Menteri wajib mendapatkan persetujuan dari berdasarkan hasil evaluasi.
+(1) (21 Evaluasi sebagaimana dimaksud pada ayat mempertimbangkan prinsip pengalihan hak penggunaan Spektrum Frekuensi Radio sebagaimana dimaksud dalam Pasal 55 ayat (3) dan tujuan pengalihan hak penggunaan Spektrum Frekuensi Radio sebagaimana dimaksud dalam Pasal 56 ayat (3) dan/atau ayat (4). pengawasan dan pengendalian (3) Menteri melaksanakan terhadap pelaksanaan pengalihan hak penggunaan Spektrum Frekuensi Radio.
+(4) Dalam SK No 086925 A
+(4) Dalam hal berdasarkan hasil pengawasan sebagaimana dimaksud pada ayat (3) terdapat ketidaksesuaian atas prinsip sebagaimana dimaksud dalam Pasal 55 ayat (3) dan/atau tujuan sebagaimana dimaksud dalam Pasal 56 ayat (3) dan/atau ayat (4), penyelen ggara Telekomunikasi yang melakukan pengalihan hak penggunaan Spektrum Frekuensi Radio dikenai sanksi administratif berupa:
+a. teguran tertulis; dan
+b. pencabutan persetujuan pengalihan hak penggunaan Spektrum Frekuensi Radio. (s) Teguran tertulis sebagaimana dimaksud pada ayat (4) hurrf a diberikan paling banyak 3 (tiga) kali dengan tenggang waktu 14 (empat belas) hari kalender.
+(6) Dalam hal penyelenggara Telekomunikasi yang dikenai teguran tertulis sebagaimana dimaksud pada ayat (5) sampai dengan batas waktu teguran tertulis ketiga belum menyesuaikan dengan prinsip dan/atau tujuan pengalihan hak penggunaan Spektrum Frekuensi Radio, dikenai sanksi administratif pencabutan persetujuan pengalihan hak penggunaan Spektrum Frekuensi Radio.

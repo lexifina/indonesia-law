@@ -1,0 +1,3 @@
+# Pasal 71
+(1) Perizinan Berusaha untuk penyelenggaraan Penyiaran dengan media sebagaimana dimaksud dalam Pasal 68 ayat (4) diberikan melalui mekanisme evaluasi. (21 Permohonan Perizinan Berusaha untuk penyelenggaraan Penyiaran melalui media terestrial sebagaimana dimaksud dalam Pasal 68 ayat (4) huruf a untuk LPS dan LPB dapat diajukan setelah adanya pengumuman peluang penyelenggaraan Penyiaran oleh Menteri.
+(3) Dalam hal pada 1 (satu) wilayah layanan siaran, jumlah permohonan Perizinan Berusaha penyelenggaraan Penyiaran sebagaimana dimaksud pada ayat (21 melebihi jumlah ketersediaan kanal frekuensi radio dan/atau ketersediaan slot multipteksing, Perizinan Berusaha diberikan melalui mekanisme seleksi.
