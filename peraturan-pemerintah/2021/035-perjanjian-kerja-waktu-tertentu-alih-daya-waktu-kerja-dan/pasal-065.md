@@ -1,0 +1,2 @@
+# Pasal 65
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Undang-Undang Nomor 13 Tahun 2003 tentang Ketenagakerjaan (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 39, Tambahan Lembaran Negara Republik Indonesia Nomor 42791 yang mengatur mengenai waktu kerja pada sektor usaha atau pekerjaan tertentu, dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan Peraturan Pemerintah ini.
