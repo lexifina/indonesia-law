@@ -1,0 +1,5 @@
+# Pasal 35
+(1) Barang dan/atau jasa Industri sebagaimana dimaksud dalam Pasal 10 Peraturan Pemerintah Nomor 2 Tahun 2Ol7 tentang Pembangunan Sarana dan Prasarana Industri merupakan hasil produksi dari Perusahaan Industri atau produsen di luar negeri yang tergolong dalam kegiatan usaha berisiko menengah dan kegiatan usaha berisiko tinggi.
+(2) Perusahaan... SK No 085059 A (21 Perusahaan Industri atau produsen di luar negeri sebagaimana dimaksud pada ayat (1) memproduksi barang dan/atau jasa Industri dengan menggunakan merek milik sendiri.
+(3) Produsen di luar negeri sebagaimana dimaksud pada ayat (21 wajib memiliki perwakilan resmi dan/atau pemegang lisensi di wilayah negara Republik Indonesia sesuai dengan ketentuan peraturan perundang-undangan. (41 Dalam hal terdapat kerja sama merek dan/atau maklun, merek yang digunakan oleh Perusahaan Industri atau produsen di luar negeri harus merek milik pemberi kerja sama atau pemberi maklun.
+(5) Ketentuan lebih lanjut mengenai kerja sama merek dan/atau maklun sebagaimana dimaksud pada ayat (4) diatur dalam Peraturan Menteri.

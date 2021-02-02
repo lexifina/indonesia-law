@@ -1,0 +1,3 @@
+# Pasal 174
+Pada saat Peraturan Pemerintah ini mulai berlaku: 19, a. Pasal 5, Pasal 11, Pasal 13, Pasal 14, Pasal 15, Pasal Pasal 20, dan Pasal 25 Peraturan Pemerintah Nomor 2 Tahun 2Ol7 tentang Pembangunan Sarana dan Prasarana Industri (Lembaran Negara Republik Indonesia Tahun 2Ol7 Nomor 9, Tambahan Lembaran Negara Republik Indonesia Nomor 6016); dan
+b. Pasal 44, Pasal 45, Pasal 49, Pasal 51, Pasal 52, dan Pasal 53 Peraturan Pemerintah Nomor 29 Tahun 2Ol8 tentang Pemberdayaan Industri (Lembaran Negara Republik Indonesia Tahun 2018 Nomor 101, Tambahan Lembaran Negara Republik Indonesia Nomor 6220\, dicabut dan dinyatakan tidak berlaku.
