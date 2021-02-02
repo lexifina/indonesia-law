@@ -1,0 +1,3 @@
+# Pasal 74
+(1) Anggota dewan pengupahan nasional diangkat dan diberhentikan oleh Presiden atas usul Menteri. (21 Anggota dewan pengupahan provinsi diangkat dan diberhentikan oleh gubernur atas usul kepala dinas yang menyelenggarakan urusan pemerintahan di bidang ketenagakerjaan provinsi.
+(3) Anggota dewan pengupahan kabupaten/kota diangkat dan diberhentikan oleh bupati/wali kota atas usul kepala dinas yang menyelenggarakan urusan pemerintahan di bidang ketenagakerjaan kabupatenlkota. (41 Ketentuan lebih lanjut mengenai tata cara pengangkatan dan pemberhentian dewan pengupahan diatur dengan Peraturan Menteri.

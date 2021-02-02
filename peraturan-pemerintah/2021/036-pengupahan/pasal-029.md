@@ -1,0 +1,3 @@
+# Pasal 29
+(1) Upah minimum provinsi ditetapkan dengan Keputusan Gubernur dan diumumkan paling lambat tanggal 21 November tahun berjalan. (21 Dalam hal tanggal 2l November jatuh pada hari Minggu, hari libur nasional, atau hari libur resmi, Upah minimum provinsi ditetapkan dan diumumkan oleh gubernur 1 (satu) hari sebelum hari Minggu, hari libur nasional, atau hari libur resmi.
+(3) Upah minimum provinsi sebagaimana dimaksud pada ayat (1) dan ayat (21berlaku terhitung mulai tanggal 1 Januari tahun berikutnya. (41 Pelaksanaan ketentuan sebagaimana dimaksud pada ayat (1) dan ayat (21tidak boleh bertentangan dengan kebijakan pengupahan sebagaimana dimaksud dalam Pasal 4.
