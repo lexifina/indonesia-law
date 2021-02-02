@@ -1,0 +1,3 @@
+# Pasal 125
+(1) Ketentuan mengenai biaya operasional dan biaya pendukung yang bersumber dari anggaran pendapatan dan belanja negaraf daerah dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.
+(2) Biaya operasional dan biaya pendukung Pengadaan Tanah bagi pembangunan untuk Kepentingan Umum yang dilaksanakan oleh badan hukum milik negaraf badan usaha milik negara, Bank Tanah yang mendapatkan penugasan khusus dari Pemerintah Pusat atau badan usaha milik daerah yang mendapatkan penugasan khusus dari Pemerintah Daerah, sesuai dengan ketentuan peraturan perundang-undangan sebagaimana dimaksud pada ayat (1). Bagian. SK No 089690 A

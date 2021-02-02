@@ -1,0 +1,2 @@
+# Pasal 135
+Dalam hal terdapat laporan danlata:u pengaduan dari masyarakat kepada pimpinan kementertanf lembaga, Kejaksaan Agung Republik Indonesia, Kepolisian Negara Republik Indonesia, gubernur, atau bupati/wali kota mengenai penyimpangan atau penyalahgunaan wewenang dalam pelaksanaan Pengadaan Tanah bagi pembangunan untuk Kepentingan Umum dan Proyek Strategis Nasional, penyelesaian dilakukan dengan mendahulukan proses administrasi sesuai dengan ketentuan peraturan perundang-undangan di bidang administrasi pemerintahan.
