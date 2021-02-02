@@ -1,0 +1,3 @@
+# Pasal 21
+( ' dalam 1) Apabila IPB berakhir sebagaimana dimaksud Pasal 86 Peraturan Pemerintah Nomor 7 Tahun 2Ol7 tentang Panas Bumi untuk Pemanfaatan Tidak Langsung, pemegang IPB wajib menyerahkan seluruh Data dan Informasi Panas Bumi yang diperoleh dari hasil Eksplorasi dan Eksploitasi kepada Menteri.
+(2) Daiam hal pemegang IPB tidak meiakukan kewajiban IPB berakhir berupa penyerahan seluruh Data dan Informasi Panas Bumi yang diperoleh dari hasil Eksplorasi dan Eksploitasi sebagaimana dimaksud pada ayat (1) dikenai sanksi administratif berupa denda oleh Menteri sebesar Rp7.OOO.OOO.OO0,0O (tujuh miliar rupiah).
