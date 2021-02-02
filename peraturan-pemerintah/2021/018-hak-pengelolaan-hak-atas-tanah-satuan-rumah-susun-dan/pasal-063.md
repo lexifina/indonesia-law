@@ -1,0 +1,2 @@
+# Pasal 63
+Ketentuan lebih lanjut mengenai subjek, Tanah yang dapat diberikan dengan hak pakai, jangka waktu, terjadinya hak, tata cara dan syarat permohonan pemberian, perpanjangan, pembaruan, dan pendaftaran, kewa.jiban, larangan, dan hak, pembebanan, peralihan, pelepasan dan perubahan, serta hapusnya hak pakai sebagaimana dimaksud dalam Pasal 49 sampai dengan Pasal 62 diatur dalam Peraturan Menteri. Bagian... SK No 060873 A
