@@ -1,0 +1,3 @@
+# Pasal 28
+(1) Untuk melaksanakan Waktu Kerja Lembur harus ada perintah dari Pengusaha dan persetujuan dari Pekerja/Buruh yang bersangkutan secara tertulis dan/atau melalui media digital. (21 Perintah SK No 031799 A (21 Perintah dan persetujuan sebagaimana dimaksud pada ayat (1) dapat dibuat dalam bentuk daftar Pekerja/Buruh yang bersedia bekerja lembur yang ditandatangani oleh Pekerja/Buruh yang bersangkutan dan Pengusaha.
+(3) Pengusaha sebagaimana dimaksud pada ayat(2) harus membuat daftar pelaksanaan kerja lembur yang memuat nama Pekerja/Buruh yang bekerja lembur dan lamanya Waktu Kerja Lembur.
