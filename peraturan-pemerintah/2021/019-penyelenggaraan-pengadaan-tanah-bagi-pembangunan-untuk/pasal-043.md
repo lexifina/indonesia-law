@@ -1,0 +1,3 @@
+# Pasal 43
+(1) Proses penyelesaian perubahan status atas Objek Pengadaan Tanah yang berstatus kawasan hutan atau izin alih status penggunaan/pelepasan aset atas tanah kas desa, tanah wakaf, tanah ulayat, dan/atau tanah aset Pemerintah Pusat, Pemerintah Daerah, badan usaha milik negara, badan usaha milik daerah, atau badan usaha milik desa sebagaimana dimaksud dalam Pasal 40, Pasal 41 dan Pasal 42 harus dilakukan sampai dengan Penetapan Lokasi.
+(2) Dalam hal perubahan status dan izin sebagaimana dimaksud pada ayat (1) tidak dipenuhi tanpa adanya keterangan tertulis dari instansi terkait, maka Penetapan Lokasi berfungsi sebagai izin perubahan status/pinjam pakai kawasan hutan atau tzin alih status penggunaan/ pelepasan aset.

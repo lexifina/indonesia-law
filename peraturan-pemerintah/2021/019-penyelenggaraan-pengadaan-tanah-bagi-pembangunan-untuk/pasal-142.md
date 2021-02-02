@@ -1,0 +1,2 @@
+# Pasal 142
+Pada saat Peraturan Pemerintah ini mulai berlaku, Peraturan Presiden Nomor 7l Tahun 2ol2 tentang Penyelenggaraan Pengadaan Tanah bagi Pembangunan untuk Kepentingan Umum (Lembaran Negara Republik Indonesia Tahun 2ol2 Nomor 156) sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Presiden Nomor 148 Tahun 2015 tentang Perubahan Keempat atas Peraturan Presiden Nomor 7l Tahun 2Ol2 tentang Penyelenggaraan Pengadaan Tanah bagi Pembangunan untuk Kepentingan Umum (Lembaran Negara Republik Indonesia Tahun 2Ol5 Nomor 366), dicabut dan dinyatakan tidak berlaku.

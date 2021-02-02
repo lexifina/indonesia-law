@@ -1,0 +1,2 @@
+# Pasal 28
+(1) Hasil pendataan awal lokasi rencana pembangunan sebagaimana dimaksud dalam pasal 2T ayat (1), dituangkan dalam bentuk daftar sementara pihak yang Berhak, dan Objek pengadaan Tanah pada lokasi rencana pembangunan yang ditandatangani oleh ketua Tim Persiapan. (2t Daftar sementara Pihak yang Berhak, dan Objek Pengadaan Tanah pada lokasi rencana pembangunan sebagaimana dimaksud pada ayat (1), merupakan daftar yang berisi data perkiraan dan h.rya digunakan sebagai bahan untuk pelaksanaan Konsultasi Fublik rencana pembangunan.

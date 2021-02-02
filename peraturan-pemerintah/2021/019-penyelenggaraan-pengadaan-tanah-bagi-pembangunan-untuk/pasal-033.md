@@ -1,0 +1,3 @@
+# Pasal 33
+(1) Dalam hal Konsultasi Publik sebagaimana dimaksud dalam Pasal 29 terdapat pihak yang Berhak, Pengelola Barang, dan/atau pengguna Barang, dan/atau masyarakat yang terkena dampak atau kuasanya yang tidak sepakat atau keberatan atas lokasi rencana pembangunan, dilaksanakan Konsultasi Publik ulang. (21 Konsultasi Publik ulang sebagaimana dimaksud pada ayat ( 1) dilaksanakan dalam jangka waktu paling iama 30 (tiga puluh) Hari sejak tanggal berita acara kesepakatan.
+(3) Kesepakatan atas lokasi rencana pembangunan dalam Konsultasi Publik ulang sebagaimana dimaksud pada ayat (1) dituangkan dalam berita acara kesepakatan Konsultasi publik ulang.

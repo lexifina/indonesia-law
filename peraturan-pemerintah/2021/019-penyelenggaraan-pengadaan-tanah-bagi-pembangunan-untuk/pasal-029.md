@@ -1,0 +1,7 @@
+# Pasal 29
+(1) Konsultasi Publik rencana pembangunan sebagaimana dimaksud dalam pasal 2A ayat (2), dilaksanakan untuk mendapatkan kesepakatan lokasi rencana pembangunan dari pihak yang Berhak, Pengelola Barang dan/atau pengguna Barang.
+(2) Konsultasi Publik sebagaimana dimaksud pada pihak yang ayat (1) dilakukan dengan melibatkan Berhak, Pengelola Barang, pengguna Barang dan masyarakat yang terkena dampak.
+(3) Tim Persiapan melaksanakan Konsultasi pubiik rencana pembangunan sebagaimana dimaksud pada ayat (2) di kantor kelurahan/desa atau nama lain atau kantor kecamatan di tempat rencana lokasi pembangunan, atau dapat di tempat yang disepakati oleh Tim Persiapan dengan pihak yang Berhak, Pengelola Barang, Pengguna Barang dan masyarakat yang terkena dampak.
+(4) Pelibatan Pihak yang Berhak, pengelola Barang, dan/atau Pengguna Barang dan masyarakat yang terkena dampak sebagaimana dimaksud pada ayat (2) dapat dilakukan melalui perwakilan dengan surat kuasa.
+(5) Pelaksanaan Konsultasi publik sebagaimana dimaksud pada ayat (2), dapat dilakukan secara bertahap dan lebih dari 1 (satu) kali sesuai dengan kondisi setempat.
+(6) Pelaksanaan Konsultasi publik sebagaimana dimaksud pada ayat (3), dilakukan dalam jangka waktu paling lama 60 (enam puluh) Hari yang dihitung mulai tanggal ditandatangani daftai sementara Pihak yang Berhak dan Objek pengadaan Tanah pada lokasi rencana pembangunan sebagaimana dimaksud dalam pasal 2g ayat (2).
