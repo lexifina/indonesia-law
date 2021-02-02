@@ -1,0 +1,3 @@
+# Pasal 19
+(1) Manfaat JKP diberikan kepada Peserta yang mengalami Pemutusan Hubungan Kerja baik untuk hubungan kerja berdasarkan perjanjian kerja waktu tidak tertentu maupun perjanjian kerja waktu tertentu. @ Selain memenuhi ketentuan sebagaimana dimaksud pada ayat (1), penerima manfaat JKP harus bersedia untuk bekerja kembali.
+(3) Manfaat SK No 031930 A REpuJLTI','35]*.=,o (Q Manfaat JKP dapat diajukan setelah Peserta memiliki masa iur paling sedikit 12 (dua belas) bulan dalam 24 (dua puluh empat) bulan dan telah membayar iuran paling singkat 6 (enam) bulan berturut-turut pada BPJS Ketenagakerjaan sebelum terjadi Pemutusan Hubungan Kerja atau pengakhiran hubungan kerja.
