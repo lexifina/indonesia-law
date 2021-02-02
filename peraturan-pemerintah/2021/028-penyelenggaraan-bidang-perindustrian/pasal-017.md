@@ -1,0 +1,2 @@
+# Pasal 17
+Rencana kebutuhan Industri yang telah ditetapkan sebagaimana dimaksud dalam Pasal 14 dan rincian data pasokan Bahan Baku dan/atau Bahan Penolong iebagaimana dimaksud dalam Pasal 16 disampaikan kepada menteri yang menyelenggarakan koordinasi, sinkronisasi, dan pengendalian urusan kementerian dalam penyelenggaraan pemerintahan di bidang perekonomian melalui sistem informasi terintegrasi secara berkala setiap triwulan.
