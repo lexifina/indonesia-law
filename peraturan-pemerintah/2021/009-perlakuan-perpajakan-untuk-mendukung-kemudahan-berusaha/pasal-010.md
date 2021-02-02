@@ -1,0 +1,2 @@
+# Pasal 10
+Pada saat Peraturan Pemerintah ini mulai berlaku, Peraturan Pemerintah Nomor 19 Tahun 2OO9 tentang Pajak Penghasilan atas Dividen yang Diterima atau Diperoleh Wajib Pajak Orang Pribadi Dalam Negeri (Lembaran Negara Republik Indonesia Tahun 2OO9 Nomor 36, Tambahan Lembaran Negara Republik Indonesia Nomor 4985), masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini.
