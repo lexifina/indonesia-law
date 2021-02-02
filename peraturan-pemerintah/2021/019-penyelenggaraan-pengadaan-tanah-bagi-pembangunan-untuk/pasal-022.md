@@ -1,0 +1,5 @@
+# Pasal 22
+(1) Pemegang alat bukti tertulis hak lama sebagaimana dimaksud dalam Pasal 18 ayat (2) huruf d merupakan pemegang hak sebagaimana diatur daiam ketentuan peraturan perundang-undangan terkait Hak Atas Tanah.
+(2) Dalam hal alat bukti tertulis hak lama sebagaimana dimaksud pada ayat (1) tidak ditemukan atau tidak berlaku lagi sesuai dengan ketentuan peraturan perundang-undangan, pemilikan atau penguasaan dapat dibuktikan dengan pernyataan tertulis dari yang bersangkutan dan keterangan dari orang yang dapat dipercaya dan disaksikan oleh pating sedikit i (dua) orang saksi.
+(3) Pernyataan tertulis sebagaimana dimaksud pada ayat (2) berisi keterangan:
+a. tanah tersebut adalah benar miliknya yang bersangkutan, bukan milik orang lain; b penguasaan tersebut dilakukan dengan iktikad baik dan secara terbuka oleh yang bersangkutan sebagai yang berhak atas tanah; dan C penguasaan tersebut tidak dipermasalahkan oleh masyarakat hukum adat atau kelurahan/desa yang bersangkutan ataupun pihak lainnya.

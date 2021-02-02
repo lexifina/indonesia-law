@@ -1,0 +1,2 @@
+# Pasal 123
+(1) Dalam hal Pengadaan Tanah dilakukan oleh badan hukum milik negaraf badan usaha milik negara, Bank Tanah yang mendapatkan penugasan khusus dari Pemerintah Fusat atau badan usaha milik daerah yang mendapatkan penugasan khusus dari Pemerintah Daerah, pendanaan bersumber dari internal perusahaan dan/atau sumber lain sesuai dengan ketentuan peraturan perundang-undangan. (21 Penugasan khusus sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.

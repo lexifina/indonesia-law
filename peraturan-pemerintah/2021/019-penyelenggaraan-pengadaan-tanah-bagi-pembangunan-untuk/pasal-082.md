@@ -1,0 +1,6 @@
+# Pasal 82
+(1) Ganti Kerugian dalam bentuk kepemilikan saham sebagaimana dimaksud dalam Pasal 76 ayat (1) huruf d diberikan oleh badan usaha milik negara yang berbentuk perusahaan terbuka atau Badan Usaha yang mendapatkan kuasa berdasarkan perjanjian dari lembaga negara, kementerian, lembaga pemerintah nonkementerian, pemerintah provinsi, pemerintah kabupatenfkota, badan hukum milik negarafbadan usaha milik negara yang mendapat penugasan khusus Pemerintah Pusat dalam rangka penyediaan infrastruktur untuk Kepentingan Umum.
+(2) Kepemilikan... SK No 089672A
+(2) Kepemilikan saham sebagaimana dimaksud pada ayat (1) dilaksanakan berdasarkan kesepakatan antara Pihak yang Berhak dengan badan usaha milik negara atau Badan Usaha yang mendapatkan kuasa berdasarkan perjanjian dari lembaga negara, kementerian, lembaga pemerintah nonkementerian, pemerintah provinsi, pemerintah kabupatenfkota, badan hukum milik negaralbadan usaha milik negara yang mendapat penugasan khusus Pemerintah Pusat dalam rangka penyediaan infrastruktur untuk Kepentingan Umum.
+(3) Pemberian Ganti Kerugian sebagaimana dimaksud pada ayat (1) dilakukan bersamaan dengan Pelepasan Hak oleh Pihak yang Berhak.
+(4) Pemberian Ganti Kerugian dalam bentuk kepemilikan saham sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.
