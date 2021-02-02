@@ -1,0 +1,4 @@
+# Pasal 543
+(1) Pelaku Usaha penempatan pekerja migran Indonesia yang tidak membayar sanksi administratif denda keterlambatan sampai batas akhir 9O (sembilan puluh) Hari sebagaimana dimaksud dalam Pasal 542 ayat (1) dikenakan sanksi administratif penghentian sementara oleh menteri yang menyelenggarakan urusan pemerintahan di bidang ketenagakerjaan.
+(2) Sanksi SK No 082812A (21 Sanksi administratif penghentian sementara sebagaimana dimaksud pada ayat (1) diberikan untuk jangka waktu 3 (tiga) bulan.
+(3) Sanksi administratif penghentian sementara sebagaimana dimaksud pada ayat (21 memuat kewajiban Pelaku Usaha terhadap pelanggaran yang telah dilakukan. (41 Dalam hal Pelaku Usaha tidak melaksanakan kewajiban dalam jangka waktu yang telah ditetapkan sebagaimana dimaksud pada ayat (2), menteri yang menyelenggarakan urusan pemerintahan di bidang ketenagakerjaan memberikan sanksi administratif pencabutan Perizinan Berusaha.

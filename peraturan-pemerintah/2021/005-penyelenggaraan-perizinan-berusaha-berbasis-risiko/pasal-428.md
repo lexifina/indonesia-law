@@ -1,0 +1,2 @@
+# Pasal 428
+(1) Pelaku Usaha yang mendapatkan sanksi administratif berupa pencabutan SBU konstruksi, masuk dalam daftar hitam perusahaan termasuk PJBU dan PJTBU. (21 Pelaku Usaha yang mendapatkan sanksi administratif berupa pencabutan SBU konstruksi sebagaimana dimaksud pada ayat (1) dapat melakukan permohonan Perizinan Berusaha baru paling cepat 3 (tiga) tahun setelah Perizinan Berusahanya dinyatakan dicabut.

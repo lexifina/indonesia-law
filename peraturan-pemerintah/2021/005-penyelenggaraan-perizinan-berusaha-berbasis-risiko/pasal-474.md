@@ -1,0 +1,2 @@
+# Pasal 474
+(1) Ketentuan lebih lanjut mengenai sanksi administratif sebagaimana dimaksud dalam Pasal 462 sampai dengan Pasal 472 dan ketentuan lebih lanjut mengenai daftar hitam sebagaimana dimaksud dalam Pasal 473 ditetapkan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang komunikasi dan informatika. (21 Ketentuan SK No 085457 A (21 Ketentuan lebih lanjut mengenai sanksi administratif (21 sebagaimana dimaksud dalam Pasal 465 ayat ditetapkan oleh Komisi Penyiaran Indonesia.

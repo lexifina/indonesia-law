@@ -1,0 +1,9 @@
+# Pasal 182
+(1) Pemeriksaan lokasi di laut sebagaimana dimaksud dalam Pasal L79 ayat (1) huruf b dilakukan kepada Pelaku Usaha yang melakukan kegiatan pemanfaatan ruang di laut sesuai dengan ketentuan peraturan perundang-undangan.
+(2) Lokasi... SK No 0(18259 A
+(2) Lokasi usaha mengacu pada pemanfaatan sesuai dengan rencana tata ruang, rencana zonasi kawasan antar wilayah, dan rencarla zonasi kawasan strategis nasional tertentu.
+(3) Pemeriksaan lokasi di laut dilakukan kepada Pelaku Usaha yang memanfaatkan ruang secara menetap di sebagian ruang laut yang mencakup permukaan laut, kolom air, danfatau permukaan dasar laut pada batas keluasan tertentu sesuai dengan ketentuan peraturan perundang-undangan. (41 Pemeriksaan lokasi sebagaimana dimaksud pada ayat (1) dilakukan berdasarkan ketersediaan rencana tata ruang yang mencakup rencana zonasi dalam sistem di kementerian yang menyelenggarakan urusan pemerintahan di bidang kelautan yang terintegrasi dengan Sistem OSS.
+(5) Dalam hal lokasi yang dimohonkan berada di laut, Pelaku Usaha menyampaikan permohonan kesesuaian kegiatan pemanfaatan ruang di laut kepada menteri yang menyelenggarakan urusan pemerintahan di bidang kelautan melalui Sistem OSS.
+(6) Terhadap permohonan kesesuaian kegiatan pemanfaatan ruang di laut sebagaimana dimaksud pada ayat (5), menteri yang menyelenggarakan urusan pemerintahan di bidang kelautan menyampaikan notifikasi persetujuan atau penolakan ke dalam Sistem OSS paling lama 2O (dua puluh) Hari sejak permohonan NIB diajukan.
+(7) Berdasarkan notifikasi persetujuan atau penolakan sebagaimana dimaksud pada ayat (6), Sistem OSS akan menerbitkan persetujuan atau penolakan kegiatan pemanfaatan ruang.
+(8) Dalam hal jangka waktu sebagaimana dimaksud pada ayat (6) terlampaui, persetujuan kesesuaian kegiatan pemanfaatan ruang di laut diterbitkan secara otomatis oleh Sistem OSS.

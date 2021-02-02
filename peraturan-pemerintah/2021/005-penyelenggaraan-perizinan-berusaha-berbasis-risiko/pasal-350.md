@@ -1,0 +1,2 @@
+# Pasal 350
+(1) Apabila Pelaku Usaha yang melanggar ketentuan sebagaimana dimaksud dalam Pasal 346 ayat (1) huruf d dan jangka waktu sebagaimana dimaksud dalam Pasal 346 ayat (2) tetap tidak menyesuaikan dengan standar, dikenai sanksi penghentian sementara selama 3 (tiga) bulan. (21 Apabila Pelaku Usaha sebagaimana dimaksud pada ayat (1) tetap tidak menyesuaikan dengan standar, dikenai sanksi pencabutan Perizinan Berusaha.

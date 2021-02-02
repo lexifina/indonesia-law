@@ -1,0 +1,2 @@
+# Pasal 51
+(1) Pelaku Usaha yang melakukan kegiatan usaha niaga bahan bakar nabati (biofuetl sebagai bahan bakar lain sebagaimana dimaksud dalam Pasal 47 ayat (L) dapat meniagakan bahan bakar nabati (biofuell sebagai bahan bakar lain kepada konsumen akhir. (21 Terhadap bahan bakar nabati (biofuell sebagai bahan bakar lain yang dicampur dengan bahan bakar minyak hanya dapat diniagakan oleh badan usaha pemegang izin usaha niaga bahan bakar minyak.

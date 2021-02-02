@@ -1,0 +1,2 @@
+# Pasal 5
+(1) Persyaratan dasar Perlz;inan Berusaha sebagaimana dimaksud dalam Pasal 4 huruf a meliputi kesesuaian kegiatan pemanfaatan ruang, persetujuan lingkungan, persetujuan bangunan gedung, dan sertifikat laik fungsi. Perizinan (2t Ketentuan mengenai persyaratan dasar Berusaha sebagaimana dimaksud pada ayat (1) masing-masing diatur dalam peraturan perundang-undangan di bidang tata ruang, lingkungan hidup, dan bangunan gedung.

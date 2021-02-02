@@ -1,0 +1,6 @@
+# Pasal 493
+(1) Setiap orang yang memperdagangkan dan/atau menggunakan alat dan latau perangkat telekomunikasi yang tidak memiliki sertifikat alat dan latau perangkat telekomunikasi dan/atau tidak memenuhi standar teknis, dikenai sanksi administratif berupa:
+a. teguran tertulis;
+b. denda administratif;
+c. pengenaan daya paksa polisional berupa penyitaan alat dan I atau perangkat telekomunikasi; dan/ atau perangkat d. menarik kembali seluruh alat dan latau telekomunikasi yang telah diperdagangkan dan/atau digunakan oleh masyarakat. (21 Teguran SK No 068.144 A -28t-(21 Teguran tertulis sebagaimana dimaksud pada ayat (1) huruf a diberikan 1 (satu) kali.
+(3) Jika dalam waktu 7 (tujuh) hari kalender setelah teguran tertulis, masih memperdagangkan dan/atau menggunakan alat dan latau perangkat telekomunikasi yang tidak memiliki sertifikat dan/atau tidak memenuhi standar teknis, dikenakan sanksi sebagaimana dimaksud pada ayat (1) huruf b sampai dengan huruf d secara kumulatif dan bersamaan. (41 Selain sanksi administratif sebagaimana dimaksud pada ayat (1), setiap orang yang memperdagangkan dan/atau menggunakan alat dan latau perangkat telekomunikasi yang tidak memenuhi standar teknis dapat dikenai sanksi pidana sesuai dengan ketentuan peraturan perundang-undangan.

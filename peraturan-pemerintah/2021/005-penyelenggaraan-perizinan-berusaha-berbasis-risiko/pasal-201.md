@@ -1,0 +1,9 @@
+# Pasal 201
+(1) Sebelum melakukan kegiatan usaha yang termasuk ke dalam tingkat Risiko tinggi, Pelaku Usaha wajib memiliki NIB yang diterbitkan melalui Sistem OSS.
+(2) Setelah memiliki NIB, Pelaku Usaha sebagaimana dimaksud pada ayat (1) wajib memenuhi persyaratan lzin sesuai dengan norma, standar, prosedur, dan kriteria sebelum melaksanakan kegiatan operasional dan/atau komersial.
+(3) Persyaratan lzin sebagaimana dimaksud pada ayat (2) meliputi pula analisis mengenai dampak lingkungan bagi kegiatan usaha yang wajib analisis mengenai dampak lingkungan. (41 Pemenuhan persyaratan lzin sebagaimana dimaksud pada ayat (21 disampaikan oleh Pelaku Usaha melalui Sistem OSS.
+(5) Pemenuhan persyaratan lzin sebagaimana dimaksud pada ayat (4) diteruskan Sistem OSS kepada kementerian/lembaga, DPMPTSP provinsi, DPMPTSP kabupaten/kota, Administrator KEK, atau Badan Pengusahaan KPBPB sesuai kewenangan masing-masing untuk dilakukan verifikasi.
+(6) Verifikasi... SK No 085489 A - t24
+(6) Verifikasi sebagaimana dimaksud pada ayat (5), dilakukan oleh kementerian/lembaga, perangkat daerah provinsi, perangkat daerah kabupaten/kota, Administrator KEK, atau Badan Pengusahaan KPBPB sesuai kewenangan masing-masing dalam jangka waktu sesuai norma, standar, prosedur, dan kriteria.
+(7) Berdasarkan hasil verifikasi, kementerian/lembaga, perangkat daerah provinsi, perangkat daerah kabupaten/ kota, Administrator KEK, atau Badan Pengusahaan KPBPB menyampaikan notif,rkasi kepada Sistem OSS berupa memenuhi persyaratan atau tidak memenuhi persyaratan.
+(8) Dalam melakukan verifikasi sebagaimana dimaksud pada ayat (5) dan ayat (6), Administrator KEK atau Badan Pengusahaan KPBPB dapat bekerja sama dengan kementerian/lembaga, perangkat daerah provinsi, perangkat daerah kabupatenfkota, atau lembaga atau profesi ahli yang bersertifikat atau terakreditasi sesuai dengan ketentuan peraturan perundang-undangan.

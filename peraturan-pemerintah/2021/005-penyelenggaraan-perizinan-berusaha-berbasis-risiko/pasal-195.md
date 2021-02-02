@@ -1,0 +1,4 @@
+# Pasal 195
+(1) Dalam hal kegiatan usaha termasuk ke dalam tingkat Risiko menengah rendah, setelah memenuhi kelengkapan data sebagaimana dimaksud dalam Pasal 177, Pelaku Usaha mengisi pernyataan kesanggupan memenuhi standar kegiatan usaha melalui Sistem OSS. (21 Dalam hal kegiatan usaha dikategorikan wajib memenuhi standar UKL-UPL, selain mengisi pernyataan kesanggupan memenuhi standar kegiatan usaha sebagaimana dimaksud pada ayat (1), Pelaku Usaha mengisi formulir UKL-UPL yang tersedia di Sistem OSS untuk memperoleh NIB dan Sertifikat Standar.
+(3) Dalam sr: No 068292 A L20
+(3) Dalam hal kegiatan usaha tidak wajib UKL-UPL, selain mengisi pernyataan kesanggupan memenuhi standar kegiatan usaha sebagaimana dimaksud pada ayat (1), Pelaku Usaha mengisi formulir SPPL yang tersedia di Sistem OSS untuk memperoleh NIB dan Sertifikat Standar.

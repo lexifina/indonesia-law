@@ -1,0 +1,8 @@
+# Pasal 383
+(1) Pemegang Perizinan Berusaha yang ditetapkan berdasarkan hasil analisis Risiko kegiatan usaha dan/atau Perizinan Berusaha Untuk Menunjang Kegiatan Usaha pada sektor mineral dan batubara yang tidak memenuhi kewajiban dan/atau persyaratan Perizinan Berusaha, dapat diberikan sanksi administratif oleh menteri yang menyelenggarakan urusan pemerintahan di bidang energi dan sumber daya mineral sesuai dengan ketentuan peraturan perundang-undangan. (21 Sanksi administratif sebagaimana dimaksud pada ayat (1) berupa:
+a. peringatan tertulis;
+b. penghentian sementara sebagian atau seluruh kegiatan Perizinan Berusaha; dan/ atau c. pencabutan Perizinan Berusaha.
+(3) Sanksi administratif berupa peringatan tertulis sebagaimana dimaksud pada ayat (21 huruf a diberikan paling banyak 3 (tiga) kali dengan jangka waktu peringatan masing-masing 30 (tiga puluh) Hari.
+(4) Dalam hal Pelaku Usaha yang telah mendapatkan sanksi administratif berupa peringatan tertulis sebagaimana dimaksud pada ayat (3) belum melakukan kewajibannya sampai dengan berakhirnya sanksi administratif berupa peringatan tertulis yang ketiga, dikenai sanksi administratif berupa penghentian sementara sebagian atau seluruh kegiatan sebagaimana dimaksud pada ayat (2) huruf b.
+(5) Dalam SK Nc 085476 A 2t7
+(5) Dalam hal Pelaku Usaha yang telah mendapatkan sanksi administratif berupa penghentian sementara sebagian atau seluruh kegiatan sebagaimana dimaksud pada ayat (2) huruf b, belum melakukan kewajibannya sampai dengan berakhirnya jangka waktu pemberian sanksi administratif berupa penghentian sementara sebagian atau seluruh kegiatan, dikenai sanksi administratif berupa pencabutan Perizinan Berusaha sebagaimana dimaksud pada ayat (2) huruf c.

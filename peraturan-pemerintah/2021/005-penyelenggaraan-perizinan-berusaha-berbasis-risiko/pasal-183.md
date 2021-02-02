@@ -1,0 +1,3 @@
+# Pasal 183
+SK No 068258 A l14 Pasal 183
+(1) Dalam hal kegiatan usaha berada di darat, wilayah pesisir, dan laut, persetujuan kesesuaian pemanfaatan ruang diberikan secara terkoordinasi oleh menteri yang menyelenggarakan urusan pemerintahan di bidang agraria dan tata rllang dan menteri yang menyelenggarakan urusan pemerintahan di bidang kelautan. (21 Persetujuan dan penolakan sebagaimana dimaksud pada ayat (1) diberikan secara terkoordinasi oleh menteri yang menyelenggarakan urusan pemerintahan di bidang agraria dan tata ruang dan menteri yang menyelenggarakan urusan pemerintahan di bidang kelautan melalui Sistem OSS.

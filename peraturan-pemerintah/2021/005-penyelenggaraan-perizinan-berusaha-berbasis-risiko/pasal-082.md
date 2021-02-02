@@ -1,0 +1,3 @@
+# Pasal 82
+lingkup (1) Kode KBLI/KBLI terkait, judul KBLI, ruang kegiatan, parameter Risiko, tingkat Risiko, Pertzinan Berusaha, jangka waktu, masa berlaku, dan kewenangan perizinan Berusaha sebagaimana dimaksud dalam Pasal 8O dan Perizinan Berusaha Untuk Menunjang Kegiatan Usaha sebagaimana dimaksud dalam Pasal 81 tercantum dalam Lampiran I.
+(2) Persyaratan SK No 063191 A (21 Persyaratan dan/atau kewajiban Perizinan Berusaha pada sektor pekerjaan umum dan perumahan ralryat yang ditetapkan berdasarkan hasil analisis Risiko kegiatan usaha sebagaimana dimaksud dalam Pasal 80 dan Perizinan Berusaha Untuk Menunjang Kegiatan Usaha sebagaimana dimaksud dalam Pasal 81 tercantum dalam Lampiran II.

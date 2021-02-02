@@ -1,0 +1,2 @@
+# Pasal 2
+: Penyelenggaraan Perizinan Berusaha Berbasis Risiko meliputi Berbasis Risiko; a. pengaturanPerizinan Berusaha Perizinan b. norrna, standar, prosedur, dan kriteria Berusaha Berbasis Risiko; layanan c. Perizinan Berusaha Berbasis Risiko melalui Sistem OSS; Berbasis d. tata cara Pengawasan Perizinan Berusaha Risiko; Berusaha e. evaluasi dan reformasi kebijakan Perizinarl Berbasis Risiko; Berbasis Risiko; f. pendanaan Perizinan Berusaha Perizinan g. penyelesaian permasalahan dan hambatan Berusaha Berbasis Risiko; dan h sanksi. Pasal 3. SK No 068159 A

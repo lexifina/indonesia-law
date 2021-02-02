@@ -1,0 +1,2 @@
+# Pasal 20
+(1) Dalam hal tahap operasional dan/atau komersial usaha diperlukan Perizinan Berusaha Untuk.kegiatan Menunjang Kegiatan Usaha, kementerian/lembaga mengidentifikasi Perizinan Berusaha Untuk Menunjang Kegiatan Usaha dengan tetap mempertimbangkan tingkat Risiko kegiatan usaha danf atau produk pada saat pelaksanaan tahap operasional dan/atau komersial kegiatan usaha. (21 Perizinan Berusaha Untuk Menunjang Kegiatan Usaha tercantum dalam Lampiran I dan Lampiran II. BABIII... SK No 0(r8149 A

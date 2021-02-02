@@ -1,0 +1,2 @@
+# Pasal 47
+(1) Pelaku Usaha yang melakukan kegiatan usaha niaga bahan bakar nabati (biofuet) sebagai bahan bakar lain sebagaimana dimaksud dalam Pasal 4I ayat (5) huruf b wajib memiliki Perizinan Berusaha untuk kegiatan usaha niaga bahan bakar nabati (biofuet) sebagai bahan bakar lain. (21 Pengajuan Perizinan Berusaha untuk kegiatan usaha niaga bahan bakar nabati (biofuell sebagai bahan bakar lain sebagaimana dimaksud pada ayat (1) harus memenuhi persyaratan dan/atau kewajiban.

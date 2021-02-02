@@ -1,0 +1,2 @@
+# Pasal 157
+(1) Kode KBLI/KBLI terkait, judul KBLI, ruang lingkup kegiatan, parameter Risiko, tingkat Risiko, Perizinan Berusaha, jangka waktu, masa berlaku, dan kewenangan Perizinan Berusaha sebagaimana dimaksud dalam Pasal 154 tercantum dalam Lampiran I. (21 Persyaratan dan/atau kewajiban Perizinan Berusaha Untuk Menunjang Kegiatan Usaha pada subsektor industri pertahanan tercantum dalam Lampiran II.

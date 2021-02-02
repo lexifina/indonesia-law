@@ -1,0 +1,2 @@
+# Pasal 275
+Pengawasan terhadap Perizinan Berusaha di sektor pekerjaan umum dan perumahan rakyat dilakukan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang pekerjaan umum dan perumahan ralqrat, gubernur, bupati/wali kota, Administrator KEK, atau kepala Badan Pengusahaan KPBPB sesuai kewenangan masing-masing berdasarkan Peraturan Pemerintah ini dan ketentuan peraturan perundang-undangan.
