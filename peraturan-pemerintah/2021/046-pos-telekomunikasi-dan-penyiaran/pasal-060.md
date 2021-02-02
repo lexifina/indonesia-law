@@ -1,0 +1,4 @@
+# Pasal 60
+SK No 086923 A Pasal 60
+(1) Kewajiban pembayaran BHP Spektrum Frekuensi Radio untuk bentuk kerja sama penggunaan Spektrum Frekuensi Radio sebagaimana dimaksud dalam Pasal 51 ayat (3) huruf a hanya dikenakan kepada peny.l".rggara Telekomunikasi yang menjadi pemegang IPFR. (2t Kewajiban pembayaran BHP Spektrum Frekuensi Radio untuk bentuk kerja sama penggunaan Spektrum Frekuensi Radio sebagaimana dimaksud dalam Pasal 51 ayat (3) huruf b dikenakan kepada setiap penyelenggara Telekomunikasi pemegang IPFR yang melakukan kerja sama dengan besaran yang ditetapkan sesuai IPFR masing-masing.
+(3) Besaran BHP Spektrum Frekuensi Radio sebagaimana dimaksud pada ayat (21 dapat disesuaikan berdasarkan jenis layanan atau penggunaan Spektrum Frekuensi Radio sebagai hasil kerja sama penggunaan Spektrum Frekuensi Radio sebagaimana dimaksud dalam Pasal 51 ayat (3) huruf b.

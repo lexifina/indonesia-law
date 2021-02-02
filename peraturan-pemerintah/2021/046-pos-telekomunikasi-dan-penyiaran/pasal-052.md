@@ -1,0 +1,2 @@
+# Pasal 52
+(1) Jangka waktu bentuk kerja sama sebagaimana dimaksud dalam Pasal 51 ayat (3) huruf a dilaksanakan dengan ketentuan tidak melebihi masa laku IPFR Yang dikerjasamakan. (21 Penggunaan Spektrum Frekuensi Radio untuk bentuk kerji sama sebagaimana dimaksud dalam Pasal 51 1S; huruf a dilaksanakan dengan ketentuan tidak "y"t mengurangi kewajiban pembangunan Jaringan Telekomunikasi Pemegang IPFR.
