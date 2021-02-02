@@ -1,0 +1,2 @@
+# Pasal 139
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan pelaksanaan dari Peraturan Pemerintah Nomor 9 Tahun 2Ol4 tentang Pelaksanaan Undang-Undang Nomor 4 Tahun 2}ll tentang Informasi Geospasial (Lembaran Negara Republik Indonesia Tahun 2OI4 Nomor 31, Tambahan Lembaran Negara Republik Indonesia Nomor 5502), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan Peraturan Pemerintah ini.
