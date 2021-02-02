@@ -1,0 +1,6 @@
+# Pembukaan
+Menimbang bahwa untuk melaksanakan ketentuan Pasal 5O dan Pasal 185 huruf b Undang-Undang Nomor 1i Tahun 2O2O tentang Cipta Kerja, perlu menetapkan Peraturan Pemerintah tentang Perubahan atas Peraturan Pemerintah Nomor 14 Tahun 2016 tentang Penyelenggaraan Perumahan dan Kawasan Permukiman;
+Mengingat 1 Pasal 5 ayat (21 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; 2 Undang-Undang Nomor 1 Tahun 2OLl tentang Perumahan dan Kawasan Permukiman (Lembaran Negara Republik Indonesia Tahun 2017 Nomor 7, Tambahan Lembaran Negara Republik Indonesia Nomor 5188);
+3. Undang-Undang SK No 086436 A 3 Undang-Undang Nomor 20 Tahun 2oll tentang Rumah Susun (Lembaran Negara Republik Indonesia Tahun 2OlL Nomor 108, Tambahan Lembaran Negara Republik Indonesia Nomor S2S2); 4 Undang-Undang Nomor 11 Tahun 2O2O tentang Cipta Kerja (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 245, Tambahan Lembaran Negara Republik Indonesia Nomor 6573); 5 Peraturan Pemerintah Nomor L4 Tahun 2OL6 tentang Penyelenggaraan Perumahan dan Kawasan Permukiman (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 10 1, Tambahan Lembaran Negara Republik Indonesia Nomor 5883);
+MEMUTUSKAN
+Menetapkan PERATURAN PEMERINTAH TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 14 TAHUN 2016 TENTANG PENYELENGGARAAN PERUMAHAN DAN KAWASAN PERMUKIMAN.
