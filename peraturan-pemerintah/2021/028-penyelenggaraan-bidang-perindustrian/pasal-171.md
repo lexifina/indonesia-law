@@ -1,0 +1,3 @@
+# Pasal 171
+SK No 083828 A Pasal 171
+(1) Perusahaan Industri yang tidak memenuhi kewajiban menjamin keamanan dan keselamatan alat, proses, hasil produksi, dan penyimpanan dan pengangkutan sebagaimana dimaksud dalam Pasal 153 dikenai sanksi administratif berupa: a peringatan tertulis; b denda administratif; c penutupan sementara; d pembekuan Perizinan Berusaha untuk kegiatan usaha Industri; dan/atau e pencabutan Perizinan Berusaha untuk kegiatan usaha Industri. (21 Tata cara pengenaan sanksi administratif sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.

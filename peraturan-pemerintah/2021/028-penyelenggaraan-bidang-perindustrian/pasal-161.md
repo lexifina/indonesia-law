@@ -1,0 +1,4 @@
+# Pasal 161
+yang (1) Pembiayaan pengawasan dan pengendalian dilakukan oleh Menteri sebagaimana dimaksud dalam Pasal 77 dibebankan pada anggaran pendapatan dan belanja negara. (21 Pembiayaan pengawasan dan pengendalian yang yang dilakukan oleh perangkat daerah menyelenggarakan urusan pemerintahan di bidang perindustrian sebagaimana dimaksud dalam Pasal 79 ayat (21 dibebankan pada anggaran pendapatan dan belanja daerah provinsi atau anggaran pendapatan dan belanja daerah kabupaten/kota.
+(3) Pembiayaan pengawasan terhadap pemenuhan dan kepatuhan peraturan perundang-undangan oleh lembaga terakreditasi sebagaimana dimaksud dalam Pasal 76 ayat (3) dibebankan pada anggaran pendapatan dan belanja negara.
+(4) Pembiayaan pengawasan sebagaimana dimaksud pada ayat (3) dapat dibebankan kepada Perrrsahaan Industri dan Perusahaan Kawasan Industri. Bagian SK No 083832 A

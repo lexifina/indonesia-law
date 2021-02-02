@@ -1,0 +1,3 @@
+# Pasal 118
+(1) Menteri melaksanakan pengawasan terhadap pemenuhan dan kepatuhan peraturan perundang-undangan yang memberlakukan SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara secara wajib. (21 Pengawasan sebagaimana dimaksud pada ayat (1) dilakukan dengan pengaturan frekuensi pelaksanaan berdasarkan tingkat risiko kegiatan usaha dan mempertimbangkan tingkat kepatuhan Perusahaan Industri.
+(3) Dalam melaksanakan pengawasan sebagaimana dimaksud pada ayat (1), Menteri menugaskan PPSI dan/atau menunjuk lembaga terakreditasi. (41 Pengawasan sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan mengenai SNI, Spesifikasi Teknis, dan/atau Pedoman Tata Cara.

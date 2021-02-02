@@ -1,0 +1,2 @@
+# Pasal 53
+SK No 083753 A Pasal 53 Penyampaian laporan pelaksanaan sertifikasi oleh lembaga sertifikasi produk sebagaimana dimaksud dalam Pasal 52 huruf a, penyampaian laporan pengujian kesesuaian mutu oleh laboratorium uji sebagaimana dimaksud dalam Pasal 52 huruf b, dan penyampaian laporan hasil inspeksi oleh lembaga inspeksi sebagaimana dimaksud dalam Pasal 52 huruf c dilakukan secara elektronik melalui SIINas.
