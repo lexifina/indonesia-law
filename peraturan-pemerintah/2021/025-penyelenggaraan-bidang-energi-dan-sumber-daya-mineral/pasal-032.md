@@ -1,0 +1,11 @@
+# Pasal 32
+(1) Usaha jasa penunjang tenaga listrik dilaksanakan oleh badan usaha milik negara, badan usaha milik daerah, badan usaha swasta, badan layanan umum, dan koperasi yang berusaha di bidang usaha jasa penunjang tenaga listrik sesuai dengan Klasifikasi, Kualifikasi, dan/atau sertifikat badan usaha jasa penunjang tenaga listrik.
+(2) Badan usaha swasta yang melaksanakan usaha jasa penunjang tenaga listrik sebagaimana dimaksud pada ayat (1) dapat berbentuk:
+a. badan hukum sesuai dengan ketentuan peraturan perundang-undangan;
+b. bukan SK No 083687 A pada b. bukan badan hukum yang telah didaftarkan kementerian yang menyelenggarakan urusan pemerintahan di bidang hukum dan hak asasi manusia; atau badan c. kantor perwakilan asing yang dibentuk oleh usaha jasa penunjang tenaga listrik asing atau usaha perseorangan jasa penunjang tenaga listrik asing.
+(3) Badan usaha milik negara, badan usaha milik daerah, badan usaha swasta, badan layanan umum, dan koperasi sebagaimana dimaksud pada ayat (1) dalam melakukan kegiatan usaha jasa penunjang tenaga listrik wajib mendapat Perizinan Berusaha untuk kegiatan usaha jasa penunjang tenaga listrik dan sertifikat badan usaha jasa penunjang tenaga listrik, (41 Perizinan Berusaha jasa penunjang tenaga listrik untuk kantor perwakilan asing sebagaimana dimaksud pada ayat (21huruf c diberikan untuk jenis usaha:
+a. konsultansi dalam bidang Instalasi Tenaga Listrik; Tenaga b. pembangunan dan pemasangan Instalasi Listrik; dan
+c. pemeliharaan Instalasi Tenaga Listrik, sebagaimana dimaksud dalam Pasal 31 ayat (1) huruf a, huruf b, dan huruf e.
+(5) Permohonan Perizinan Berusaha jasa penunjang tenaga listrik untuk kantor perwakilan asing dikenai biaya administrasi sesuai dengan ketentuan peraturan perundang-undangan di bidang penerimaan negara bukan pajak.
+(6) Kantor perwakilan asing hanya diizinkan mengerjakan pekerjaan jasa penunjang tenaga listrik yang berbiaya tinggi. (71 Pekerjaan jasa penunjang tenaga listrik yang berbiaya tinggi sebagaimana dimaksud pada ayat (6) berupa:
+a. pekerjaan pembangunan dan pemasangan Instalasi Tenaga Listrik dengan nilai paling sedikit Rp100.000.000.000,00 (seratus miliar rupiah); dan Tenaga b. pekerjaan konsultansi dalam bidang Instalasi Listrik atau pemeliharaan Instalasi Tenaga Listrik paling sedikit Rp1O.00O.OOO.00O,OO (sepuluh miliar rupiah).

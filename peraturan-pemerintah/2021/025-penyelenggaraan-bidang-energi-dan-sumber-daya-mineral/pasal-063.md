@@ -1,0 +1,7 @@
+# Pasal 63
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua Peraturan Perundang-undangan yang merupakan peraturan peiaksanaan dari:
+a. Peraturan Pemerintah Nomor 14 Tahun 2Ol2 tentang Kegiatan Usaha Penyediaan Tenaga Listrik (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 28, Tambahan Lembaran Negara Republik Indonesia Nomor 5281) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 23 Tahun 2Ol4 tentang Perubahan atas Peraturan Pemerintah Nomor 14 Tahun 2012 tentang Kegiatan Usaha Penyediaan Tenaga Listrik (Lembaran Negara Repubiik Indonesia Tahun 2014 Nomor 75, Tambahan Lembaran Negara Republik Indonesia Nomor 5530);
+b. Peraturan Pemerintah Nomor 62 Tahun 2OL2 tentang Usaha Jasa Penunjang Tenaga Listrik (Lembaran Negara Republik Indonesia Tahun 2Ol2 Nomor I47, Tambahan Lembaran Negara Republik Indonesia Nomor 5326);
+c. Peraturan. SK No 083725 A
+c. Peraturan Pemerintah Nomor 28 Tahun 2076 tentang Besaran dan Tata Cara Pemberian Bonus Produksi Panas Bumi (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 136, Tambahan Lembaran Negara Republik Indonesia Nomor 5900); dan
+d. Peraturan Pemerintah Nomor 7 Tahun 2O17 tentang Panas Bumi untuk Pemanfaatan Tidak Langsung (Lembaran Negara Republik Indonesia Tahun 2017 Nomor 30, Tambahan Lembaran Negara Republik Indonesia Nomor 6023), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan Peraturan Pemerintah ini.

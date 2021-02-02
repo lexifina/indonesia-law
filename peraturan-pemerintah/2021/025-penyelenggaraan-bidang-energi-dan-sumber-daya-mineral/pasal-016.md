@@ -1,0 +1,3 @@
+# Pasal 16
+(i) Pemegang IPB sebelum mengembalikan Wilayah Kerja sebagaimana dimaksud dalam Pasal 82 Peraturan Pemerintah Nomor 7 Tahun 2Ol7 tentang Panas Bumi untuk Pemanfaatan Tidak Langsung, wajib melakukan kegiatan reklamasi dan pelestarian fungsi lingkungan hidup. (21 Pengembalian Wilayah Kerja sebagaimana dimaksud pada ayat (1) dinyatakan sah setelah mendapat persetujuan tertulis dari Menteri.
+(3) Dalam hal pemegang IPB tidak melakukan kegiatan reklamasi dan pelestarian fungsi lingkungan hidup sebagaimana dimaksud pada ayat (1) dikenai sanksi administratif berupa denda sebesar Rp50.OO0.00O.000,00 (lima puluh miliar rupiah) dari setiap sumur yang ada di Wilayah Kerja.
