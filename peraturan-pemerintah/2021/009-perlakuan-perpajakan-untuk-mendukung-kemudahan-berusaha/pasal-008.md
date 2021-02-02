@@ -1,0 +1,2 @@
+# Pasal 8
+Pada saat Peraturan Pemerintah ini mulai berlaku, Pengusaha Kena Pajak selain Pengusaha Kena Pajak pedagang eceran yang membuat Faktur Pajak tanpa mencantumkan identitas pembeli Barang Kena Pajak atau penerima Jasa Kena Pajak sebagaimana dimaksud dalam Pasal 13 ayat (5) huruf b Undang-Undang Pajak Pertambahan Nilai sampai dengan 30 (tiga puluh) hari setelah Peraturan Pemerintah ini mulai berlaku, tidak dikenai sanksi administratif sebagaimana dimaksud dalam Pasal 14 ayat (4) Undang-Undang Ketentuan Umum dan Tata Cara Perpajakan. Pasal9... SK No 086556 A
