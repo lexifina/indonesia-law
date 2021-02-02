@@ -1,0 +1,3 @@
+# Pasal 15
+(1) Bangunan dan prasarana pada Rumah Sakit umum dengan klasihkasi kelas A, kelas B, kelas C, dan kelas D dan Rumah Sakit khusus dengan klasifikasi kelas A, kelas B, dan kelas C sebagaimana dimaksud dalam Pasal 14 ayat (1) huruf a harus memenuhi aspek keandalan teknis bangunan gedung dan konstruksi sesuai dengan ketentuan peraturan perundang-undangan.
+(2) Selain memenuhi aspek keandalan teknis bangunan gedung dan konstruksi sebagaimana dimaksud pada ayat (1), bangunan dan prasarana jrga harus memenuhi persyaratan teknis bangunan Rumah Sakit sesuai dengan ketentuan peraturan perundang-undangan.
