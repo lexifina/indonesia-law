@@ -1,0 +1,2 @@
+# Pasal 134
+(1) Sanksi administratif berupa denda administratif sebagaimana dimaksud dalam Pasal 130 huruf c dikenakan kepada Setiap Orang yang melanggar ketentuan Pasal 46 Undang-Undang Nomor 4 Tahun 2OtI tentang Informasi Geospasial sebagaimana telah diubah dengan Undang-Undang Nomor 11 Tahun 2O2O tentang Cipta Kerja dan tidak mengindahkan peringatan t-ertulis kedua sebagaimana dimaksud dalam Pasal 132 ayat (3). ayat (21 Denda administratif sebagaimana dimaksud pada (1) dikenakan paling banyak Rp100.000.000,00 (seratus juta rupiah).
