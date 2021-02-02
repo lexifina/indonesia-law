@@ -1,0 +1,2 @@
+# Pasal 52
+dalam Pasal 51 (1) Setiap Orang sebagaimana dimaksud dilarang: memindahtangankan, a. memindahkan hak, menyewakan, meminjamkan, atau merusak barang yang telah disita; yang telah disita dengan hak b. membebani barang jaminan; dan salinan c. merusak, mencabut, atau menghilangkan berita acara pelaksanaan sita atau segel sita yang telah ditempel pada barang sitaan. (21 Setiap Orang yang melanggar ketentuan sebagaimana dimaksud pada ayat (1) dikenai sanksi sesuai dengan ketentuan peraturan perundang-undangan.
