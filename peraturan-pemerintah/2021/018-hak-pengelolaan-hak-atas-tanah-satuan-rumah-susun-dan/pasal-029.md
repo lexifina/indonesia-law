@@ -1,0 +1,3 @@
+# Pasal 29
+Pemegang hak guna usaha berhak:
+a. menggunakan dan memanfaatkan Tanah yang diberikan sesuai dengan peruntukannya dan persyaratan sebagaimana ditetapkan dalam keputusan dan perjanjian pemberiannya; b memanfaatkan sumber air dan sumber daya alam lainnya di atas Tanah yang diberikan dengan hak guna usaha sepanjang untuk mendukung penggunaan dan pemanfaatan Tanah sebagaimana dimaksud pada huruf a sesuai dengan ketentuan peraturan perundang-undangan; dan / atau melakukan perbuatan hukum yang bermakstrd melepaskan, mengalihkan, dan mengubah penggunaannya serta membebankan dengan hak tanggungan sesuai dengan ketentuan peraturan perundang-undangan.

@@ -1,0 +1,2 @@
+# Pasal 83
+SK No 060992 A Pasal 83 Ketentuan lebih lanjut mengenai subjek, objek, jangka waktu, terjadinya hak, tata cara dan syarat permohonan pemberian, perpanjangan, pembaruan, dan pendaftaran, kewajiban, larangan dan hak, pembebanan, peralihan" pelepasan dan perubahan, serta hapusnya Hak Pengelolaan, hak guna bangunan, dan hak pakai pada Ruang Atas Tanah atau Ruang Bawah Tanah sebagaimana dimaksud dalam Pasal 74 sampai dengan Pasal 82 Ciatur dalam Peraturan Menteri.

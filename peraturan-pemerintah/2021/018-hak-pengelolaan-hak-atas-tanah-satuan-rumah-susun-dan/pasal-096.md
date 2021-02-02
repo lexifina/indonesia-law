@@ -1,0 +1,2 @@
+# Pasal 96
+(1) Alat bukti tertulis Tanah bekas milik adat yang dimiliki oleh perorangan u'ajib didaftarkan dalam jangka waktu paling lama 5 (lima) tahun sejak berlakunya Peraturan Pemerintah ini. ('2)' Dalam SK No 060937 A Ql Dalam hal jangka waktu sebagaimana dimaksud pada ayat (1) berakhir maka alat bukti tertulis Tanah bekas milik adat dinyatakan tidak berlaku dan tidak dapat digunakan sebagai alat pembuktian Hak Atas Tanah dan hanya sebagai petunjuk dalam rangka Pendaftaran Tanah.

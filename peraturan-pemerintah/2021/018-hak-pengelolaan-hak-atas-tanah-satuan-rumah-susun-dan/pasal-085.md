@@ -1,0 +1,3 @@
+# Pasal 85
+(1) Seluruh data darrf atau dokurnen dalam rangka kegiatan Pendaftaran'fanah secara bertahap disimpan dan disajikan dalam bentuk dokumen elektronik dengan memanfaatkan teknologi informasi dan komunikasr. (2)Data... SK No 060884 A (21 Data dan/atau dokumen sebagaimana dimaksud pada ayat (1) disimpan secara elektronik di pangkalan data Kementerian.
+(3) Untuk keperluan pembuktian di pengadilan dan/atau pemberian informasi pertanahan yang dimohonkan instansi yang memerlukan untuk pelaksanaan tugasnya, data dan/atau dokumen sebagaimana dimaksud pada ayat (21dapat diberikan akses rrrelalui sistem elektronik.

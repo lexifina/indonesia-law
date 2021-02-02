@@ -1,0 +1,2 @@
+# Pasal 48
+Ketentuan lebih lanjut mengenai subjek, Tanah yang dapat diberikan dengan hak guna bangunan, jangka waktu, terjadinya hak, tata cara dan svarat permohonan pemberian, perpanjangan, pembaruan, dan pendaftaran, kewajiban, larangan, dan hak, pembebanan, peralihan, pelepasan, dan perubahan, serta hapusnya hak guna bangunan sebagaimana dimaksud dalam Pasal 34 sampai dengan Pasal 47 diatur dalam Peraturan Menteri.
