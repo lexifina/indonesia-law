@@ -1,0 +1,2 @@
+# Pasal 18
+(1) Pemerintah Pusat melakukan evaluasi atas pelaksanaan Peraturan pemerintah ini dengan,peningkatan memperhatikan perkembangan dan ekosistem investasi dan kegiatan berusaha dalam rangka percepatan cipta kerja. (21 Evaluasi sebagaimana dimaksud pada ayat (1) dilakukan oleh Menteri yang dikoordinasikan oleh menteri yang menyelenggarakan koordinasi, si,kronisasi, dan pengendalian urusan kementerian dalam penyelenggaraan pemerintahan di bidang perekonomian.
