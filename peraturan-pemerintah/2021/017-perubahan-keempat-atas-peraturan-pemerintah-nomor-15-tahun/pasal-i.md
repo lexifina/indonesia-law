@@ -1,0 +1,15 @@
+# Pasal I
+Beberapa ketentuan dalam Peraturan Pemerintah Nomor 15 Tahun 2005 tentang Jalan Tot (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 32, Tambahan Lembaran Negara Republik Indonesia Nomor 44891sebagaimana telah diubah beberapa kali dengan Peraturan Pemerintah:
+a. Nomor 44 Tahun 2OO9 (Lembaran Negara Republik Indonesia Tahun 2OO9 Nomor 88, Tambahan Lembaran Negara Republik Indonesia Nomor 5O19);
+b. Nomor 43 Tahun 2013 (Lembaran Negara Republik Indonesia Tahun 2Ol3 Nomor 101, Tambahan Lembaran Negara Republik Indonesia Nomor 5a2\;
+c. Nomor 30 Tahun 2OI7 (Lembaran Negara Republik Indonesia Tahun 2Ol7 Nomor 183, Tambahan Lembaran Negara Republik Indonesia Nomor 611O); diubah sebagai berikut:
+1. Ketentuan Pasal 7 diubah sehingga berbunyi sebagai berikut: Pasal7... SK No 086092A -\)-o Pasal 7
+(1) Pada setiap Jalan Tol harus tersedia sarana komunikasi, sarana deteksi pengamanan lain yang memungkinkan pertolongan dengan segera sampai ke tempat kejadian, serta upaya pengamanan terhadap pelanggaran, kecelakaan, dan gangguan keamanan lainnYa.
+(2) Pada Jalan To1 antarkota harus tersedia tempat istirahat dan pelayanan untuk kepentingan Pengguna Jalan To1.
+(3) Pada Jalan Tol perkotaan dapat disediakan tempat istirahat dan pelayanan untuk kepentingan Pengguna Jalan To1. (41 Tempat istirahat dan pelayanan sebagaimana dimaksud pada ayat (21, disediakan paling sedikit puluh) 1 (satu) untuk setiap jarak 50 (lima kilometer pada setiap jurusan. (s) Setiap tempat istirahat dan pelayanan dilarang dihubungkan dengan akses apapun dari luar Jalan Tol, kecuali untuk tempat istirahat dan pelayanan dengan pengembangan dapat diberikan akses terbatas ke luar Jalan Tol' dapat (6) Tempat istirahat dan pelayanan dikembangkan dengan menambah fasilitas penunjang lainnya berupa: promosi produk tertentu a. penambahan area dan daerah serta promosi usaha mikro, usaha kecil, dan usaha menengah;
+b. penambahan area lokasi perpindahan untuk orang dan barang/logistik; dan/atau dan c. pengembangan untuk destinasi wisata kawasan industri.
+2. Di antara.. SK No 086091 A 2 Di antara Pasal 7 dan Pasal 8 disisipkan 1 (satu) pasal, yakni Pasal 7A sehingga berbunyi sebagai berikut: Pasal 7A
+(1) Pengusahaan tempat istirahat dan pelayanan dilakukan dengan mengakomodasi usaha mikro, usaha kecil, dan usaha menengah melalui pola kemitraan. (21 Untuk mengakomodasi usaha mikro, usaha kecil, dan usaha menengah sebagaimana dimaksud pada ayat (1), Badan Usaha harus mengalokasikan lahan paling sedikit 30% (tiga puluh persen) dari total luas lahan area komersial untuk usaha mikro, usaha kecil, dan usaha menengah, baik untuk Jalan Tol yang telah beroperasi maupun untuk Jalan Tol yang masih dalam tahap perencanaan dan konstruksi.
+(3) Pengusahaan tempat istirahat dan pelayanan sebagaimana dimaksud pada ayat (1) harus memberikan kemudahan usaha dan keringanan bagi usaha mikro, usaha kecil, dan usaha menengah.
+(4) Setiap usaha mikro, usaha kecil, dan usaha
+(1) menengah sebagaimana dimaksud pada ayat harus memiliki surat keterangan sebagai usaha mikro, usaha kecil, dan usaha menengah.
