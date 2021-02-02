@@ -1,0 +1,2 @@
+# Pasal 64
+Pada saat Peraturan Pemerintah ini mulai berlaku ketentuan Pasal 65, Pasal 67, Pasal 70, Pasal 7I, Pasal 72, Pasal 73, Pasal 74, Pasal 75, Pasal 84, Pasa| 87, Pasal 89, Pasal 109, Pasal 11O, Pasal 111, dan Pasal 119 Peraturan Pemerintah Nomor 7 Tahun 2Ol7 tentang Panas Bumi untuk Pemanfaatan Tidak Langsung (Lembaran Negara Republik Indonesia Tahun 2017 Nomor 30, Tambahan Lembaran Negara Repubtik Indonesia Nomor 6023), dicabut dan dinyatakan tidak berlaku.
