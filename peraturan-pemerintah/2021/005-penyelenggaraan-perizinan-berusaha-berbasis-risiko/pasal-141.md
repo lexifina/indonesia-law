@@ -1,0 +1,2 @@
+# Pasal 141
+(1) Kode KBLIIKBLI terkait, judul KBLI, rLrang lingkup kegiatan, parameter Risiko, tingkat Risiko, Perizinan Berusaha, jangka waktu, masa berlaku, dan kewenangan Perizinan Berusaha sebagaimana dimaksud dalam Pasal 140 tercantum dalam Lampiran I. (21 Persyaratan dan/atau kewajiban Perizinan Berusaha pada sektor pariwisata yang ditetapkan berdasarkan hasil analisis Risiko kegiatan usaha sebagaimana dimaksud dalam Pasal 140 tercantum dalam Lampiran II.

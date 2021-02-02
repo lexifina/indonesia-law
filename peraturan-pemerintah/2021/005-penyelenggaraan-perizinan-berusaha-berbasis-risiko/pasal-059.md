@@ -1,0 +1,3 @@
+# Pasal 59
+SK No 087289 A Pasal 59
+(1) Ketentuan mengenai norma dan kriteria pemanfaatan sumber radiasi pengion, instalasi nuklir dan bahan nuklir, pertambangan bahan galian nuklir, dan pendukung sektor ketenaganukliran diatur dalam peraturan kepala lembaga yang menyelenggarakan pengawasan urusan pemerintahan di bidang ketenaganukliran. (21 Peraturan kepala lembaga sebagaimana dimaksud pada persetujuan ayat (1) ditetapkan setelah mendapat Presiden dan berkoordinasi dengan kementerian yang menyelenggarakan koordinasi, sinkronisasi, dan pengendalian urusan kementerian dalam penyelenggaraan pemerintahan di bidang perekonomian.

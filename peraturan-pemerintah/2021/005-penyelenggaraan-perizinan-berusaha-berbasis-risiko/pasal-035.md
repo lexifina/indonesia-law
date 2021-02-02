@@ -1,0 +1,2 @@
+# Pasal 35
+(1) Apabila dalam jangka waktu 2 (dua) tahun sejak surat izin usaha perikanan pertama kali diterbitkan hanya merealisasikan sebagian rencana usaha yang tercantum dalam surat izin usaha perikanan, surat izin usaha perikanan dilakukan perubahan tanpa adanya permohonan sesuai dengan realisasi yang dilakukan. (21 Apabila dalam jangka waktu 2 (dua) tahun sejak surat izin usaha perikanan pertama kali diterbitkan tidak merealisasikan rencana usaha yang tercantum dalam surat izin usaha perikanan, surat izin usaha perikanan dicabut tanpa adanya permohonan.

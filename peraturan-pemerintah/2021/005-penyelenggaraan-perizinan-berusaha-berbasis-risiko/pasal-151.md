@@ -1,0 +1,3 @@
+# Pasal 151
+(1) Kode KBLI/KBLI terkait, judul KBLI, ruang lingkup kegiatan, parameter Risiko, tingkat Risiko, Pertzinan Berusaha, jangka waktu, masa berlaku, dan kewenangan Perizinan Berusaha sebagaimana dimaksud dalam Pasal 149 dan Perizinan Berusaha Untuk Menunjang Kegiatan Usaha sebagaimana dimaksud dalam Pasal 150 tercantum dalam Lampiran I.
+(2) Persyaratan SK No 085495 A (21 Persyaratan dan/atau kewajiban Perizinan Berusaha pada sektor pos, telekomunikasi, penyiaran, dan sistem dan transaksi elektronik yang ditetapkan berdasarkan hasil analisis Risiko kegiatan usaha sebagaimana dimaksud dalam Pasal 149 dan Perizinan Berusaha Untuk Menunjang Kegiatan Usaha sebagaimana dimaksud dalam Pasal 150 tercantum dalam Lampiran II.

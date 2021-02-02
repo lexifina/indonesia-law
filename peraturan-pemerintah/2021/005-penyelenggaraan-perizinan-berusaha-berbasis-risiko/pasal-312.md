@@ -1,0 +1,3 @@
+# Pasal 312
+(1) Pendanaan pengembangan Sistem OSS dibebankan kepada anggaran pendapatan dan belanja negara. (21 Pendanaan penyelenggaraan Perizinan Berusaha Berbasis Risiko pada kementerian/lembaga dibebankan kepada anggaran pendapatan dan belanja negara dan sumber lain yang sah.
+(3) Pendanaan penyelenggaraan PerizinanBerusaha Berbasis Risiko pada Pemerintah Daerah provinsi dibebankan kepada anggaran pendapatan dan belanja daerah provinsi dan sumber lain yang sah. (41 Pendanaan penyelenggaraan Perizinan Berusaha Berbasis Risiko pada Pemerintah Daerah kabupatenlkota dibebankan kepada anggaran pendapatan dan belanja daerah kabupaten/kota dan sumber lain yang sah.

@@ -1,0 +1,2 @@
+# Pasal 433
+(1) Sanksi administratif berupa peringatan tertulis sebagaimana dimaksud dalam Pasal 431 ayat (4) huruf a dapat dikenakan sebanyak 3 (tiga) kali secara berturut-turut masing-masing untuk jangka waktu 7 (tujuh) Hari. (21 Selama pemegang Perizinan Berusaha untuk menggunakan sumber daya air dikenai sanksi administratif berupa peringatan tertulis kesatu sampai dengan ketiga sebagaimana dimaksud pada ayat (1), Perizinan Berusaha untuk menggunakan sumber daya air tetap berlaku dan alokasi air tetap diberikan.

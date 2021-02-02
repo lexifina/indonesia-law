@@ -1,0 +1,2 @@
+# Pasal 266
+Pengawasan terhadap Perizinan Berusaha di subsektor energi baru, terbarukan, dan konservasi energi dilakukan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang energi dan sumber daya mineral, gubernur, bupati/wali kota, Administrator KEK, atau kepala Badan Pengusahaan KPBPB sesuai kewenangan masing-masing berdasarkan Peraturan Pemerintah ini dan ketentuan peraturan perundang-undangan.

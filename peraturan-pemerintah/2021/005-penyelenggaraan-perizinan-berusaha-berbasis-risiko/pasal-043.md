@@ -1,0 +1,3 @@
+# Pasal 43
+(1) Kode KBLI/KBLI terkait, judul KBLI, ruang lingkup kegiatan, parameter Risiko, tingkat Risiko, Perizinan Berusaha, jangka waktu, masa berlaku, dan kewenangan Perizinan Berusaha sebagaimana dimaksud dalam Pasal 4l dan Perizinan Berusaha Untuk Menunjang Kegiatan Usaha sebagaimana dimaksud dalam Pasal 42 tercantum dalam Lampiran I.
+(2) Persyaratan dan/atau kewajiban Perizinan Berusaha pada sektor energi dan sumber daya mineral yang ditetapkan berdasarkan hasil analisis Risiko kegiatan usaha sebagaimana dimaksud dalam Pasal 4l dan Perizinan Berusaha Untuk Menunjang Kegiatan Usaha sebagaimana dimaksud dalam Pasal 42 tercantum dalam Lampiran II.

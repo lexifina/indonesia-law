@@ -1,0 +1,2 @@
+# Pasal 40
+(1) Kode KBLIIKBLI terkait, judul KBLI, ruang lingkup kegiatan, parameter Risiko, tingkat Risiko, Perizinan Berusaha, jangka waktu, masa berlaku, dan kewenangan Perizinan Berusaha sebagaimana dimaksud dalam Pasal 39 tercantum dalam Lampiran I. (21 Persyaratan dan/atau kewajiban Perizinan Berusaha pada sektor lingkungan hidup dan kehutanan yang ditetapkan berdasarkan hasil analisis Risiko kegiatan usaha sebagaimana dimaksud dalam Pasal 39 tercantum dalam Lampiran IL

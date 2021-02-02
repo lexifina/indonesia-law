@@ -1,0 +1,3 @@
+# Pasal 504
+(1) Kementerian yang menyelenggarakan urusan pemerintahan di bidang pertahanan dapat memberikan sanksi selain sebagaimana dimaksud dalam Pasal 503 ayat (21 dengan memasukkan Pelaku Usaha nonperseorangan ke dalam daftar hitam sesuai dengan ketentuan peraturan perundang-undangan. (21 Daftar hitam sebagaimana dimaksud pada ayat (1) dikenakan kepada Pelaku Usaha nonperseorangan setelah tenggang waktu 3 (tiga) bulan sejak peringatan tertulis kedua tidak diindahkan.
+(3) Pelaku Usaha nonperseorangan yang dikenakan daftar hitam sebagaimana dimaksud pada ayat (21 tidak diperbolehkan berusaha di bidang industri pertahanan selama 2 (dua) tahun sejak daftar hitam dikeluarkan.

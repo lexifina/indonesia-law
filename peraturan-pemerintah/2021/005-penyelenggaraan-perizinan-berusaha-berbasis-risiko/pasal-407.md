@@ -1,0 +1,3 @@
+# Pasal 407
+(1) Pelaku Usaha di sektor perindustrian yang telah dikenakan sanksi administratif berupa peringatan tertulis dan tidak melakukan perbaikan dalam jangka waktu sebagaimana dimaksud dalam Pasal 406 dikenai sanksi administratif berupa denda administratif. (21 Denda administratif sebagaimana dimaksud pada ayat (1) diberikan paling banyak lo/o (satu persen) dari nilai investasi. (21 (3) Nilai investasi sebagaimana dimaksud pada ayat untuk kawasan industri berdasarkan hasil audit lembaga independen.
+(4) Pembayaran denda administratif sebagaimana dimaksud pada ayat (1) dilakukan paling lama 30 (tiga puluh) Hari sejak surat pengenaan denda administratif diterima.
