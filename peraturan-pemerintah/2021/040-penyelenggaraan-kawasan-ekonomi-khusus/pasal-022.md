@@ -1,0 +1,2 @@
+# Pasal 22
+(1) Berdasarkan usulan dari Badan Usaha sebagaimana dimaksud dalam Pasal 17, Pemerintah Daerah kabupatenlkota sebagaimana dimaksud dalam Pasal 18, atau Pemerintah Daerah provinsi sebagaimana dimaksud dalam Pasal 19, Sekretariat Jenderal Dewan Nasional melakukan evaluasi terhadap kelengkapan dokumen usulan. (21 Dalam hal dokumen usulan sebagaimana dimaksud pada ayat (1) tidak lengkap, Sekretariat Jenderal Dewan Nasional mengembalikan dokumen usulan kepada pengusul.
