@@ -1,0 +1,3 @@
+# Pasal 80
+SK No 086910 A Pasal 80
+(1) Pelaku Usaha yang memiliki infrastruktur aktif di bidang Telekomunikasi dan/atau Penyiaran dapat membuka akses pemanfaatan infrastruktur dimaksud kepada penyelenggara Penyiaran berdasarkan kesepakatan melalui kerja sama para pihak dengan mempertimbangkan persaingan usaha yang sehat sesuai dengan ketentuan peraturan perundang-undangan. (21 Penyelenggara multipleksing dapat bekerja sama dengan penyelenggara multipleksing lainnya dan/atau penyelenggara Jaringan Telekomunikasi dalam rangka penggunaan bersama infrastruktur sesuai dengan ketentuan peraturan perundang-undangan.
