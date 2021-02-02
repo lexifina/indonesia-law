@@ -1,0 +1,4 @@
+# Pasal 13
+SK No 069140 A Pasal 13
+(1) Bagi Pelaku Usaha di daerah tertinggal, terdepan, terluar, dan/atau wilayah yang belum memiliki aksesibilitas yang memadai, permohonan Pertzinan Berusaha dapat diajukan di kantor kecamatan atau kantor kelurahan/desa atau nama lain. (21 Selain mengajukan di kantor kecamatan atau kantor kelurahan/desa atau nama lain sebagaimana dimaksud pada ayat (1), Pelaku Usaha dapat mengajukan permohonan Perizinan Berusaha pada pelayanan bergerak yang diselenggarakan oleh DPMPTSP.
+(3) PengajuanPerizinan Berusaha sebagaimana dimaksud pada ayat (1) dan ayat (21, didaftarkan di Sistem OSS oleh perangkat kecamatan atau perangkat kelurahan/desa atau nama lain dengan menggunakan hak akses yang dimiliki oleh Pelaku Usaha paling lama 3 (tiga) Hari setelah diterima dari Pelaku Usaha yang memberi kuasa pengajuan Perizinan Berusaha di daerah.
