@@ -1,0 +1,2 @@
+# Pasal 163
+(1) Kode KBLI/KBLI terkait, judul KBLI, ruang lingkup kegiatan, parameter Risiko, tingkat Risiko, Perizinan Berusaha, jangka waktu, masa berlaku, dan kewenangan Perizinan Berusaha sebagaimana dimaksud dalam Pasal 160 tercantum dalam Lampiran L (21 Persyaratan danf atau kewajiban Perizinan Berusaha pada subsektor keamanan sebagaimana dimaksud dalam Pasal 160 tercantum dalam Lampiran II. Bagian SK No 087283 A _99

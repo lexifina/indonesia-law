@@ -1,0 +1,2 @@
+# Pasal 409
+(1) Dalam hal sejak tanggal berakhirnya sanksi administratif berupa penutupan sementara sebagaimana dimaksud dalam Pasal 408 ayat (3) huruf b Pelaku Usaha di sektor perindustrian tidak memenuhi kewajibannya dan/atau tidak membayar denda administratif dikenai sanksi admini stratif berupa pembekuan P ertzinan Berusaha. (21 Pembekuan Perizinan Berusaha sebagaimana dimaksud pada ayat (1) berlaku paling lama 3 (tiga) bulan sejak tanggal diterbitkan surat penetapan pembekuan.

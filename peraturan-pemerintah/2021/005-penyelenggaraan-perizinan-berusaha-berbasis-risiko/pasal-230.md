@@ -1,0 +1,2 @@
+# Pasal 230
+(1) Pelaksana Pengawasan sebagaimana dimaksud dalam Pasal 228 harus memiliki kompetensi yang mencakup kemampuan, kecakapan, dan pengetahuan atas standar pelaksanaan kegiatan usaha. (21 Kementerian/lembaga, Pemerintah Daerah provinsi, Pemerintah Daerah kabupaten/kota, Administrator KEK, dan/ atau Badan Pengusahaan KPBPB melakukan peningkatan kompetensi pelaksana Pengawasan sebagaimana dimaksud pada ayat (1) untuk mengembangkan kemampuan, kecakapan, dan pengetahuan yang dilakukan secara berkelanjutan.

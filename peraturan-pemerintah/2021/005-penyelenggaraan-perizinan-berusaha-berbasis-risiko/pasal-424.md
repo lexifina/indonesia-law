@@ -1,0 +1,4 @@
+# Pasal 424
+SK No 085468 A Pasal 424
+(1) Menteri yang menyelenggarakan urusan pemerintahan di bidang pekerjaan umum mengenakan sanksi peringatan tertulis 1 (satu) bagi kantor perwakilan BUJKA yang tidak memenuhi kewajiban laporan kegiatan usaha tahunan melalui aplikasi usaha jasa konstruksi sistem informasi jasa konstruksi terintegrasi dan pencatatan pengalaman. (21 Apabila kantor perwakilan BUJKA tidak memenuhi kewajiban dalam jangka waktu 5 (lima) Hari sejak pengenaan sanksi peringatan tertulis 1 (satu) sebagaimana dimaksud pada ayat (1), dikenai sanksi peringatan tertulis 2 (dua).
+(3) Apabila kantor perwakilan BUJKA tidak memenuhi kewajiban dalam jangka waktu 5 (lima) Hari sejak pengenaan sanksi peringatan tertulis 2 (dua) sebagaimana dimaksud pada ayat (2)', dikenai sanksi peringatan tertulis 3 (tiga) dan denda administratif sebesar Rp 100.O0O.0OO,OO (seratus juta rupiah).

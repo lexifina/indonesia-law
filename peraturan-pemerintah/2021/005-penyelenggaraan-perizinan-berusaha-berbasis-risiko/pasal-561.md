@@ -1,0 +1,2 @@
+# Pasal 561
+Dalam hal peraturan perundang-undangan yang memberikan pilihan tidak mengatur, tidak lengkap, tidak jelas, dan/atau adanya stagnasi pemerintahan, menteri/kepala lembaga, gubernur, bupati/wali kota, Administrator KEK, atau kepala Badan Pengusahaan KPBPB dapat melakukan diskresi untuk mengatasi persoalan konkret dalam penyelenggaraan urusan pemerintahan terkait dengan Perizinan Berusaha Berbasis Risiko.

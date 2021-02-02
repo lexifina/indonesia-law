@@ -1,0 +1,2 @@
+# Pasal 461
+(1) Pengenaan sanksi administratif sebagaimana dimaksud dalam Pasal 459 dan Pasal 460 dilaksanakan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang agama sesuai dengan ketentuan peraturan perundang-undangan. (21 Ketentuan mengenai tata cara pengenaan sanksi administratif, mekanisme, jangka waktu, banding administratif, dan pejabat yang berwenang diatur dengan peraturan menteri yang menyelenggarakan urusan pemerintahan di bidang agama' paragraf 14... SK lrlo [ltiS433 A

@@ -1,0 +1,2 @@
+# Pasal 145
+(1) Kode KBLI/KBLI terkait, judul KBLI, ruang lingkup kegiatan, parameter Risiko, tingkat Risiko, Perizinan Berusaha, jangka waktu, masa berlaku, dan kewenangan Penzinan Berusaha sebagaimana dimaksud dalam Pasal 144 tercantum dalam Lampiran I. (21 Persyaratan dan/atau kewajiban Perizinan Berusaha pada sektor keagamaan yang ditetapkan berdasarkan hasil analisis Risiko kegiatan usaha sebagaimana dimaksud dalam Pasal 144 tercantum dalam Lampiran II.

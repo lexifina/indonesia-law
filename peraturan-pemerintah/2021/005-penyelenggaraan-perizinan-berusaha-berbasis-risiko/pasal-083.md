@@ -1,0 +1,2 @@
+# Pasal 83
+jasa konsultansi konstruksi sebagaimana (1) Kegiatan usaha dimaksud dalam Pasal 80 ayat (2) huruf a dan kegiatan usaha pekerjaan konstruksi sebagaimana dimaksud dalam Pasal 8O ayat (2) huruf b tidak dapat dilakukan bersamaan dengan kegiatan usaha lain. (21 Kegiatan usaha pekerjaan konstruksi terintegrasi sebagaimana dimaksud dalam Pasal 80 ayat (2) huruf c dapat dilakukan bersamaan dengan kegiatan usaha pekerjaan konstruksi sebagaimana dimaksud dalam Pasal 80 ayat (2) huruf b.

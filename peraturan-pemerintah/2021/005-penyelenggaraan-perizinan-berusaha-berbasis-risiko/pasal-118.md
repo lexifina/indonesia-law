@@ -1,0 +1,3 @@
+# Pasal 118
+(1) Kode KBLI/KBLI terkait, judul KBLI, ruang lingkup kegiatan, parameter Risiko, tingkat Risiko, Perizinan Berusaha, jangka waktu, masa berlaku, dan kewenangan Perizinan Berusaha sebagaimana dimaksud dalam Pasal 116 dan Perizinan Berusaha Untuk Menunjang Kegiatan Usaha sebagaimana dimaksud dalam Pasal I 17 tercantum dalam Lampiran L
+(2) Persyaratan dan/atau kewajiban Perizinan Berusaha pada sektor transportasi yang ditetapkan berdasarkan hasil analisis Risiko kegiatan usaha sebagaimana dimaksud dalam Pasal 116 dan Perizinan Berusaha Untuk Menunjang Kegiatan Usaha sebagaimana dimaksud dalam Pasal ll7 tercantum dalam Lampiran II.

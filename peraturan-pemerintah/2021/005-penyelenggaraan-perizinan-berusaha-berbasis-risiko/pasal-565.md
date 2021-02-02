@@ -1,0 +1,3 @@
+# Pasal 565
+Pada saat Peraturan Pemerintah ini mulai berlaku:
+a. Peraturan Pemerintah Nomor 24 Tahun 2Ol8 tentang Pelayanan Perizinan Berusaha Terintegrasi Secara Elektronik (Lembaran Negara Republik Indonesia Tahun 2Ol8 Nomor 90, Tambahan lembaran Negara Republik Indonesia Nomor 6215l' dicabut dan dinyatakan tidak berlaku; dan b semua ketentuan peraturan perundang-undangan yang mengatur mengenai pelayanan Perizinan Berusaha dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini atau tidak diatur secara khusus dalam Peraturan Pemerintah ini.

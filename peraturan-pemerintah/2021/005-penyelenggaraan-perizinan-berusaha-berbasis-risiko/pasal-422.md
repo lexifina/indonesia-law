@@ -1,0 +1,4 @@
+# Pasal 422
+(1) Menteri yang menyelenggarakan urusan pemerintahan di bidang pekerjaan umum mengenakan sanksi administratif berupa peringatan tertulis 1 (satu) bagi usaha orang perseorangan yang tidak memenuhi kewajiban laporan kegiatan usaha tahunan melalui aplikasi usaha jasa konstruksi sistem informasi jasa konstruksi terintegrasi dan pencatatan pengalaman.
+(2) Apabila SK No 06[i40 ] A (21 Apabila usaha orang perseorangan tidak memenuhi kewajiban dalam jangka waktu 5 (lima) Hari sejak pengenaan sanksi sebagaimana dimaksud pada ayat (1) dikenai sanksi peringatan tertulis 2 (dua).
+(3) Apabila usaha orang perseorangan tidak memenuhi kewajiban dalam jangka waktu 5 (lima) Hari sejak pengenaan sanksi peringatan tertulis 2 (dua) sebagaimana dimaksud pada ayat (2)', dikenai sanksi peringatan tertulis 3 (tiga) dan denda administratif sebesar RpS.000.000,00 (lima juta rupiah).

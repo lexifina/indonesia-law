@@ -1,0 +1,3 @@
+# Pasal 443
+Sl( I.lo 0(rl34l0 A Pasal 443
+(1) Pengenaan sanksi administratif sebagaimana dimaksud dalam Pasal 439 ayat (1) dilaksanakan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang transportasi, gubernur, bupati/wali kota, Administrator KEK, atau kepala Badan Pengusahaan KPBPB sesuai kewenangan masing-masing berdasarkan ketentuan peraturan perundang-undangan. (21 Ketentuan mengenai tata cara pengenaan sanksi administratif, mekanisme, jangka waktu, banding administratif, dan pejabat yang berwenang diatur dengan peraturan menteri yang menyelenggarakan urusan pemerintahan di bidang transportasi.

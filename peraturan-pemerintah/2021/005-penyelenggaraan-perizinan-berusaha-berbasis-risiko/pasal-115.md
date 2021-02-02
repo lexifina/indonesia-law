@@ -1,0 +1,2 @@
+# Pasal 115
+(1) Izin pemanfaatan dan penggunaan bagian-bagian jalan non tol diberikan untuk jangka waktu paling lama 2 (dua) tahun atau sesuai rekomendasi tim teknis pada saat pembahasan dan dapat diperpanjang. (21 lzin pernanfaatan dan penggunaan bagian-bagian jalan tol diberikan untuk jangka waktu paling larna 2 (dua) tahun atau sesuai rekomendasi tim teknis pada saat pembahasan dan dapat diperpanjang.

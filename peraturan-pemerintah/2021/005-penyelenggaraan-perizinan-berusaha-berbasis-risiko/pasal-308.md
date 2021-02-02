@@ -1,0 +1,2 @@
+# Pasal 308
+(1) Tingkat kepolisian daerah melaksanakan audit kelengkapan dan kecocokan, audit kesiapan untuk memberikan penilaian terhadap reliabilitas (keandalan) dan integritas operasional serta kelayakan badan usaha jasa pengamanan dalam beroperasional. (21 Markas Besar Kepolisian Negara Republik Indonesia melakukan audit Pengawasan kepada badan usaha jasa pengamanan yang sudah mendapatkan Perizinan Berusaha dan melakukan kegiatan usaha lebih dari 1 (satu) wilayah hukum kepolisian daerah apabila dipandang perlu.

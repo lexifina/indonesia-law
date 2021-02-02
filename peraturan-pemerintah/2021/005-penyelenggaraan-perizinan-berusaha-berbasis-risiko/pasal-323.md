@@ -1,0 +1,3 @@
+# Pasal 323
+Sl( No 068359 A Pasal 323
+(1) Pengenaan sanksi administratif sebagaimana dimaksud dalam Pasal 317 ayat (2) dilaksanakan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang kelautan dan perikanan, gubernur, bupati/wali kota, Administrator KEK, atau kepala Badan Pengusahaan KPBPB sesuai kewenangan masing-masing berdasarkan ketentuan peraturan perundang-undangan. (21 Ketentuan mengenai tata cara pengenaan sanksi administratif, mekanisme, jangka waktu, banding administratif, dan pejabat yang berwenang diatur dengan peraturan menteri yang menyelenggarakan urusan pemerintahan di bidang kelautan dan perikanan.

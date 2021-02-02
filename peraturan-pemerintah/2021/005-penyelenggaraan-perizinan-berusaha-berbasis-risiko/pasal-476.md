@@ -1,0 +1,3 @@
+# Pasal 476
+Hak labuh satelit dapat dicabut dalam hal
+a. satelit asing yang digunakan dinyatakan tidak dapat beroperasi di wilayah Negara Kesatuan Republik Indonesia oleh menteri yang menyelenggarakan urusan pemerintahan di bidang komunikasi dan informatika; b tidak memiliki izin stasiun radio dalam jangka waktu paling kurang 1 (satu) tahun dalam periode masa laku hak labuh satelit; dan/atau c dalam hal terdapat kepentingan pertahanan dan/atau keamanan negara, keselamatan dan penanggulangan keadaan marabahaya (safety and dis/ress), pencarian dan pertolongan (Search and Rescuef SAR), kesejahteraan masyarakat, danf atau kepentingan umum.
