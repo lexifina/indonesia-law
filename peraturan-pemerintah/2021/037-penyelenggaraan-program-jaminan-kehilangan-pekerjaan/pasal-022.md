@@ -1,0 +1,2 @@
+# Pasal 22
+(1) Besaran batas atas Upah sebagaimana dimaksud dalam Pasal 21 ayat (3) dilakukan evaluasi setiap 2 (dua) tahun. (21 Evaluasi besaran batas atas Upah dilakukan oleh kementerian yang menyelenggarakan urusan pemerintahan di bidang ketenagakerjaan yang berkoordinasi dengan kementerian menyelenggarakan urusan pemerintahan di bidang keuangan dan dewan jaminan sosial nasional. sebagaimana (3) Besaran batas atas Upah hasil evaluasi dimaksud pada ayat (21ditetapkan dengan Peraturan Pemerintah.

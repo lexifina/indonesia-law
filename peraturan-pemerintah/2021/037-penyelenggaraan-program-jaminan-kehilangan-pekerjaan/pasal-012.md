@@ -1,0 +1,3 @@
+# Pasal 12
+(1) Besaran iuran dan batas atas Upah sebagaimana (71 dimaksud dalam Pasal 11 ayat (21 dan ayat dilakukan evaluasi secara berkala setiap 2 (dua) tahun dengan mempertimbangkan kondisi ekonomi nasional dan perhitungan kecukupan kewajiban aktuaria. (21 Evaluasi sebagaimana dimaksud pada ayat (1) dilakukan oleh kementerian yang menyelenggarakan urusan pemerintahan di bidang ketenagakerjaan berkoordinasi dengan kementerian yang menyelenggarakan urusan pemerintahan di bidang keuangan dan dewan jaminan sosial nasional.
+(3) Besaran iuran dan batas atas Upah hasil evaluasi sebagaimana dimaksud pada ayat (1) ditetapkan dengan Peraturan Pemerintah.
