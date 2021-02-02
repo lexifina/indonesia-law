@@ -1,0 +1,3 @@
+# Pasal 25
+(1) Pelaksanaan waktu kerja dan jam kerja bagi Pekerja/Buruh yang dipekerjakan pada sektor usaha atau pekerjaan tertentu yang menerapkan waktu kerja kurang dari ketentuan sebagaimana dimaksud dalam Pasal 2l ayat (21, diatur dalam Perjanjian Kerja, Peraturan Perusahaan, atau Perjanjian Kerja Bersama.
+(2) Pelaksanaan waktu kerja dan jam kerja bagi Pekerja/Buruh yang dipekerjakan pada sektor usaha atau pekerjaan tertentu yang menerapkan waktu kerja lebih dari ketentuan sebagaimana dimaksud dalam Pasal 2I ayat (2), diatur dalam Perjanjian Kerja, Peraturan Perusahaan, atau Perjanjian Kerja Bersama. Bagian SK No 031798 A -t7-
