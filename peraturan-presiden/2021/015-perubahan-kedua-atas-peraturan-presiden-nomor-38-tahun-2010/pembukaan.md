@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang a. bahwa dalam rangka peningkatan efektivitas pelaksanaan tugas dan wewenang Kejaksaan Republik Indonesia dalam pelaksanaan koordinasi teknis penuntutan yang dilakukan oleh oditurat dan penanganan perkara koneksitas serta guna menerapkan prinsip-prinsip perwujudan reformasi birokrasi dan percepatan pemberian pelayanan hukum kepada masyarakat, dipandang perlu dilakukan penataan organisasi dan tata kerja Kejaksaan Republik Indonesia;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Presiden tentang Perubahan Kedua atas Peraturan Presiden Nomor 38 Tahun 2OLO tentang Organisasi dan Tata Kerja Kejaksaan Republik Indonesia;
+Mengingat 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 31 Tahun 1997 tentang Peradilan Militer (Lembaran Negara Republik Indonesia Tahun L997 Nomor 84, Tambahan Lembaran Negara Republik Indonesia Nomor 3713);
+3. Undang-Undang Nomor 16 Tahun 2OO4 tentang Kejaksaan Republik [ndonesia ([rmbaran Negara Republik Indonesia Tahun 2OO4 Nomor 67, Tambahan lembaran Negara Republik Indonesia Nomor a4Oll;
+4. Undang-Undang Nomor 5 Tahun 2Ol4 tentang Aparatur Sipil Ndgara (Lembaran Negara Republik Indonesia Tahun 2OL4 Nomor 6, Tambahan l,embaran Negara Republik Indonesia Nomor 5a9al; 5.Peraturan... SK No 048360A 5 Peraturan Presiden Nomor 38 Tahun 2OlO tentang Organisasi dan Tata Kerja Kejaksaan Republik Indonesia sebagaimana telah diubah dengan Peraturan Presiden Nomor 29 Tahun 2016 tentang Perubahan atas Peraturan Presiden Nomor 38 Tahun 2OlO tentang Organisasi dan Tata Kerja Kejaksaan Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 65);
+MEMUTUSKAN:
+Menetapkan PERATURAN PRESIDEN TENTANG PERUBAHAN KEDUA ATAS PERATURAN PRESIDEN NOMOR 38 TAHUN 2OIO TENTANG ORGANISASI DAN TATA KERJA KEJAKSAAN REPUBLIK INDONESIA.
