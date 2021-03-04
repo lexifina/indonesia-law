@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan T\rnjangan Jabatan Fungsional Penguji Keselamatan dan Kesehatan Kerja, yang selanjutnya disebut Tunjangan Penguji Keselamatan dan Kesehatan Kerja adalah tunjangan jabatan yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Penguji Keselamatan dan Kesehatan Kerja sesuai dengan ketentuan peraturan perLrndang-undangan. Pasal2... SK No 053096 A
