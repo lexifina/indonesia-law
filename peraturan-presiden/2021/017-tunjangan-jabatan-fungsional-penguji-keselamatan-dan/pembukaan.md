@@ -1,0 +1,11 @@
+# Pembukaan
+Menimbang a. bahwa untuk meningkatkan mutu, prestasi, pengabdian, dan produktivitas kinerja pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Penguji Keselamatan dan Kesehatan Kerja, perlu diberikan Tunjangan Jabatan Fungsional Penguji Keselamatan dan Kesehatan Kerja yang sesuai dengan beban kerja dan tanggung jawab pekerjaan;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan peraturan Presiden tentang T\rnjangan Jabatan Fungsional Penguji Keselamatan dan Kesehatan Kerja;
+Mengingat 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 5 Tahun 2Ol4 tentang Aparatur Sipil Negara (Lembaran Negara Republik Indonesia Tahun 2Ol4 Nomor 6, Tambahan lembaran Negara Republik Indonesia Nomor Sagal;
+3. Peraturan Pemerintah Nomor 7 Tahun tgTZ tentang Peraturan Gaji Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun l9T7 Nomor 11, Tambahan Lembaran Negara Republik Indonesia Nomor 3099) sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Pemerintah Nomor 15 Tahun 2}lg tentang Perubahan Kedelapan Belas Atas peraturan Pemerintah Nomor 7 Tahun lgZT tentang peraturan Gaji Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2olg Nomor 43);
+4. Peraturan. SK No 048207 A
+4. Peraturan Pemerintah Nomor 11 Tahun 2Ol7 tentang Manajemen Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2Ol7 Nomor 63, Tambahan Lembaran Negara Republik Indonesia Nomor 6037)' sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 17 Tahun 2O2O tentang Perubahan Atas Peraturan Pemerintah Nomor 11 Tahun 2Ol7 tentarrg Manajemen Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 68, Tambahan Lembaran Negara Republik Indonesia Nomor 6a771;
+5. Keputusan Presiden Nomor 87 Tahun 1999 tentang Rumpun Jabatan Fungsional Pegawat Negeri Sipil sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Presiden Nomor 116 Tahun 2Ol4 tentang Perubahan Kedua Atas Keputusan Presiden Nomor 87 Tahun 1999 tentang Rumpun Jabatan Fungsional Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2OI4 Nomor 2aOl;
+MEMUTUSKAN:
+Menetapkan PERATURAN PRESIDEN TENTANG TUNJANGAN JABATAN FUNGSIONAL PENGUJI KESELAMATAN DAN KESEHATAN KERJA.
