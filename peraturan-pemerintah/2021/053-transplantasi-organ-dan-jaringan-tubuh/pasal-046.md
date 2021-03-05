@@ -1,0 +1,2 @@
+# Pasal 46
+SK No 081813 A Pasal 46 (i) Penyiapan Jaringan mata dari Pendonor sebagaimana dimaksud dalam Pasal 39 huruf b dilaksanakan oleh bank mata sesuai standar. (21 Pengambilan Jaringan mata dalam rangka penyiapan Jaringan mata sebagaimana dimaksud pada ayat (1) dapat dilaksanakan oleh rumah sakit atau klinik utama sebagaimana dimaksud dalam Pasal 35 ayat (1) huruf a yang bekerja sama dengan bank mata.
