@@ -1,0 +1,3 @@
+# Pasal 31
+izin (1) Sanksi administratif berupa pencabutan sebagaimana dimaksud dalam Pasal 28 huruf c diberikan apabila Penerbit Karya Cetak dan Produsen Karya Rekam tidak melaksanakan kewajiban setelah mendapatkan sanksi pembekuan kegiatan usaha. 12) Pengenaan sanksi administratif berupa pencabutan izin sebagaimana dimaksud pada ayat (1) dilaksanakan oleh pejabat/badan yang berwenang berdasarkan rekomendasi dari Perpustakaan Nasional atau Perpustakaan Provinsi.
+(3) Pengenaan sanksi administratif berupa pencabutan izin sebagaimana dimaksud pada ayat (1) dilaksanakan perundang- sesuai dengan ketentuan peraturan undangan.
