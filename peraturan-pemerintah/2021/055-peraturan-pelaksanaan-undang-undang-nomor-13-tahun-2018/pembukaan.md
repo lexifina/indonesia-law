@@ -1,0 +1,4 @@
+# Pembukaan
+Menimbang bahwa untuk melaksanakan ketentuan Pasal 6 ayat (3), Pasal 7 ayat (7), Pasal 14, Pasal 28, Pasal 30 ayat (2), dan Pasal 31 ayat (4) Undang-Undang Nomor 13 Tahun 2018 tentang Serah Simpan l{arya Cetak dan Karya Rekam, perlu menetapkan Peraturan Pemerintah tentang Peraturan Pelaksanaan Undang-Undang Nomor 13 Tahun 2Ol8 tentang Serah Simpan Karya Cetak dan Karya Rekam;
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; 2 Undang-Undang Nomor 13 Tahun 2018 tentang Serah Simpan Karya Cetak dan I(arya Rekam (Lembaran Negara Republik Indonesia Tahun 2Ol8 Nomor 265, Tambahan Lembaran Negara Republik Indonesia Nomor 62911; MEMUTUSI(AN:
+Menetapkan PERATURAN PEMERINTAH TENTANG PERATURAN PELAKSANAAN UNDANG-UNDANG NOMOR 13 TAHUN 2018 TENTANG SERAH SIMPAN KARYA CETAK DAN KARYA REKAM. BAB I -Sl( Nlo 099518 A
