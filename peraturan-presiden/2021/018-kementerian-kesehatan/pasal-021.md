@@ -1,0 +1,8 @@
+# Pasal 21
+Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 20, Direktorat Jenderal Kefarmasian dan Alat Kesehatan menyelenggarakan fungsi:
+a. perumusan kebijakan di bidang produksi dan distribusi sediaan farmasi, alat kesehatan, dan perbekalan kesehatan rumah tangga, penilaian dan pengawasan alat kesehatan dan perbekalan kesehatan rumah tangga, tata kelola perbekalan kesehatan, dan pelayanan kefarmasian;
+b. pelaksanaan kebijakan di bidang produksi dan distribusi sediaan farmasi, alat kesehatan, dan perbekalan kesehatan rumah tangga, penilaian dan pengawasan alat kesehatan dan perbekalan kesehatan rumah tangga, tata kelola perbekalan kesehatan, dan pelayanan kefarmasian;
+c. pen5rusunan norma, standar, prosedur, dan kriteria di bidang produksi dan distribusi sediaan farmasi, alat kesehatan, dan perbekalan kesehatan rumah tangga, penilaian dan pengawasan alat kesehatan dan perbekalan kesehatan rumah tangga, tata kelola perbekalan kesehatan, dan pelayanan kefarmasian;
+d. pemberian... SK No 046317 A - t2-bidang d. pemberian bimbingan teknis dan supervisi di produksi dan distribusi sediaan farmasi, alat kesehatan, dan perbekalan kesehatan rumah tangga, penilaian dan pengawasan alat kesehatan dan perbekalan kesehatan rumah tangga, tata kelola perbekalan kesehatan, dan pelayanan kefarmasian; produksi e. pelaksanaan evaluasi dan pelaporan di bidang dan distribusi sediaan farmasi, alat kesehatan, dan perbekalan kesehatan rumah tangga, penilaian dan pengawasan alat kesehatan dan perbekalan kesehatan rumah tangga, tata kelola perbekalan kesehatan, dan pelayanan kefarmasian;
+f. pelaksanaan administrasi Direktorat Jenderal; dan
+g. pelaksanaan fungsi lain yang diberikan oleh Menteri.
