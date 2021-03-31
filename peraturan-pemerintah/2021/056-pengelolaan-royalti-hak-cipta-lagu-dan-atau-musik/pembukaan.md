@@ -1,0 +1,6 @@
+# Pembukaan
+Menimbang: a. bahwa untuk memberikan pelindungan dan kepastian hukum terhadap Pencipta, Pemegang Hak Cipta, dan pemilik Hak Terkait terhadap hak ekonomi atas lagu dan/atau musik serta setiap Orang yang melakukan Penggunaan Secara Komersial lagu dan/atau musik dibutuhkan pengaturan mengenai Pengelolaan Royalti Hak Cipta lagu dan/atau musik; pengelolaan b. bahwa untuk mengoptimalkan fungsi Royalti Hak Cipta atas pemanfaatan Ciptaan dan produk Hak Terkait di bidang lagu dan /atau musik sesuai dengan ketentuan Pasal 87, pasal 89, dan pasal 90 Undang-Undang Nomor 28 Tahun 2Ol4 tentang Hak Cipta, perlu disusun suatu sistem pengelolaan Royalti Hak Cipta lagu dan/atau musik yang dilakukan oleh lembaga manajemen kolektif nasional; c bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Pemerintah tentang pengelolaan Royalti Hak Cipta Lagu dan/atau Musik;
+Mengingat: 1. Pasal 5 ayat 12) Undang-Undang Dasar Negara Republik Indonesia Tatrun 1945;
+2. Undang-Undang. Sl( No 099?/t I A 2 Undang-Undang Nomor 28 Tahun 2OL4 tentang Hak Cipta (Lembaran Negara Republik Indonesia Tahun 2074 Nomor 266, Tambahan Lembaran Negara Republik Indonesia Nomor 5599);
+MEMUTUSKAN:
+Menetapkan PERATURAN PEMERINTAH TENTANG PENGELOLAAN ROYALTI HAK CIPTA LAGU DAN/ATAU MUSIK. BAII I KETENTUAN UMUM
