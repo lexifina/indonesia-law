@@ -1,0 +1,3 @@
+# Pasal 40
+(1) Koordinasi kerja sama antarinstansi terkait untuk menanggapi pengaduan dan penanganan kasus Calon Pekerja Migran Indonesia dan/atau Pekerja Migran Indonesia sebagaimana dimaksud dalam Pasal35 huruf e, dilakukan Pemerintah h:sat untuk menyelesaikan permasalahan kasus Calon Pekerja Migran lndonesia dan/atau Pekerja Migran Indonesia oleh masing-masing kementerian /lembaga dan daerah secara terpadu dan sesuai dengan kewenangannya. (21 Dinas Daerah Provinsi melaporkan hasil penanganannya kepada gubernur.
+(3) Dinas Daerah KabupatenlKota melaporkan hasil penanganannya kepada bupati/wali kota.

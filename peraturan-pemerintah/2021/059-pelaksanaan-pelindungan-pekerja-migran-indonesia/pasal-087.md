@@ -1,0 +1,2 @@
+# Pasal 87
+(1) Ttrgas P3MI dalam penyelesaian permasalahan Pekerja Migran Indonesia yang ditempatkan sebagaimana dimaksud dalam Pasal 84 huruf c dilakukan dalam rangka memastikan pemenuhan hak Pekerja Migran Indonesia. (21 Penyelesaian permasalahan Pekerja Migran Indonesia sebagaimana dimaksud pada ayat (1) dilakukan melalui koordinasi dengan BP2MI dan/atau kementerian yang menyelenggarakan urusan pemerintahan di bidang ketenagakerjaan.
