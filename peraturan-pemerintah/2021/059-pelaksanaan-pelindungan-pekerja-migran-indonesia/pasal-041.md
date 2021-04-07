@@ -1,0 +1,3 @@
+# Pasal 41
+(1) Pemerintah Pusat bertugas menjamin keselamatan Pekerja Migran Indonesia dengan cara mengurus kepulangan Pekerja Migran Indonesia dalam hal terjadi peperangan, bencana alam, wabah penyakit, deportasi, dan Pekerja Migran Indonesia bermasalah sebagaimana dimaksud dalam Pasal 35 huruf f dilakukan secara terkoordinasi dengan kementerian/lembaga terkait dan daerah sesuai dengan kewenangannya.
+(2) Dalam hal Pekerja Migran Indonesia dipulangkan karena terjadi peperangan, bencana alam dan wabah penyakit sebagaimana dimaksud pada ayat (1), Pemerintah Pusat bertanggung jawab memfasilitasi kepulangan Pekerja Migran Indonesia sampai ke daerah asal. Pasal42... lll( Nlo l0ll/') n
