@@ -1,0 +1,2 @@
+# Pasal 62
+(l) Pemerintah Daerah provinsi harus menjamin ketersediaan pelatihan Calon Pekerja Migran Indonesia melalui pelatihan vokasi yang anggarannya berasal dari fungsi pendidikan sebagaimana dimaksud dalam Pasal 54 huruf g yang dituangkan dalam anggaran pendapatan belanja daerah. (21 Pelatihan vokasi yang akan dilakukan harrrs sesuai dengan kebutuhan pasar kerja di luar negeri dengan mengacu pada standar kompetensi kerja.
