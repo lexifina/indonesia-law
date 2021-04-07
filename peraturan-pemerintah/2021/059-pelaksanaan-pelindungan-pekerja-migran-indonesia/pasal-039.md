@@ -1,0 +1,2 @@
+# Pasal 39
+(1) Pembentukan dan pengembangan sistem informasi terpadu dalam penyelenggaraan Penempatan dan Pelindungan Pekerja Migran lndonesia sebagaimana dimaksud dalam Pasal 35 huruf d, dilakukan secara terintegrasi antarsistem kementerian/lembaga terkait baik pusat maupun daerah. (21 Sistem informasi terpadu sebagaimana dimaksud pada ayat (1), dikoordinasikan oleh kementerian yang menyelenggarakan urusan pemerintahan di bidang ketenagakerjaan. Pasal40... Sl( No 102143 A

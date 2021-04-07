@@ -1,0 +1,4 @@
+# Pasal 20
+(1) Fasilitasi repatriasi sebagaimana dimaksud dalam Pasal 13 ayat (2) huruf h dilakukan dalam hal terjadi perang, bencana alam, wabah penyakit, atau bahaya nyata lain yang mengancam jiwa Pekerja Migran Indonesia dan/atau korban tindak pidana di negara tujuan penempatan.
+(2) Fasilitasi SK Nlo 10213(r A (21 Fasilitasi repatriasi sebagaimana dimaksud pada ayat (1) dilakukan oleh Perwakilan Republik Indonesia dengan memberikan pelindungan, membantu dan menghimpun Pekerja Migran Indonesia di wilayah yang aman, serta mengusahakan un tuk memulangkan Pekerj a M igran Indonesia ke Indonesia atas biaya Pemerintah Republik Indonesia.
+(3) P3MI bertanggung jawab untuk memulangkan Pekerja Migran Indonesia dalam hal berakhirnya Perjanjian Kerja, pemutusan hubungan kerja, meninggal dunia, mengalami kecelakaan kerja, sakit yang mengakibatkan tidak dapat menjalankan pekerjaannya, dan/atau sebab lain yang menimbulkan kerugian Pekerja Migran Indonesia.

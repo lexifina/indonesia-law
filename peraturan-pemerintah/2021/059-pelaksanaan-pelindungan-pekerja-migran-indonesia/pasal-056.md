@@ -1,0 +1,3 @@
+# Pasal 56
+(1) Pemerintah Daerah provinsi mengurus kepulangan Pekerja Migran Indonesia dalam hal terjadi peperangan, bencana alam, wabah penyakit, deportasi... Sl( No l0l I 5rr A deportasi, dan Pekerja Migran Indonesia bermasalah sebagaimana dimaksud dalam Pasal 54 huruf b, dilakukan dengan menyediakan layanan transportasi, kesehatan, dan rehabilitasi sesuai dengan kewenangannya. (21 Pemerintah Daerah provinsi wajib menganggarkan untuk fasilitasi pemulangan Pekerja Migran Indonesia asal provinsi bersangkutan dari debarkasi ke daerah asal.
+(3) Apabila Pemerintah Daerah provinsi belum menganggarkan fasilitasi pemulangan sebagaimana dimaksud pada ayat {21, BP2MI dapat memfasilitasi berkoordinasi dengan Pemerintah Daerah provinsi.
