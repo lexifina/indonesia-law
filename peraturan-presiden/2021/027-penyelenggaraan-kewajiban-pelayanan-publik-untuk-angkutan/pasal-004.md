@@ -1,0 +1,3 @@
+# Pasal 4
+(1) Dalam rangka mendukung Penyelenggaraan Kewajiban Pelayanan Publik Untuk Angkutan Barang di 1aut, darat, dan udara dapat dibentuk Sentra Logistik. (21 Sentra Logistik sebagaimana dimaksud pada ayat (1) dapat berupa SKPT, Industri Kecil Menengah, Kawasan Industri, Rumah Kita, dan/atau Depo Gerai Maritim.
+(3) Sentra Logistik sebagaimana dimaksud pada ayat (1) diselenggarakan oleh pemerintah. (41 Penyelenggaraan Sentra Logistik sebagaimana dimaksud pada ayat (2) dapat dilaksanakan oleh badan usaha milik negara melalui mekanisme penugasan oleh menteri sesuai dengan kewenangannya. Bagian SK No 099139 A
