@@ -1,0 +1,2 @@
+# Pasal 35
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan pelaksanaan Peraturan presiden Nomor To Tahun 2ol7 tentang Penyelenggaraan Kewajiban pelayanan Publik untuk Angkutan Barang dari dan ke Daerah Tertinggal, Terpencil, Terluar, dan perbatasan (Lembaran Negara Republik Indonesia Tahun 2OlT Nomor 165) dinyatakan tetap berlaku sepanjang tidak bertentangan dengan ketentuan Peraturan presiden ini dan belum diganti berdasarkan ketentuan Peraturan presiden ini.
