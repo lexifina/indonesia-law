@@ -1,0 +1,2 @@
+# Pasal 45
+(1) Jabatan Pimpinan Tinggi Madya dan Jabatan Pimpinan Tinggi Pratama sebagaimana dimaksud dalam Pasal 42 diisi oleh Aparatur Sipil Negara, Prajurit Tentara Nasional Indonesia, atau Anggota Kepolisian Negara Republik Indonesia sesuai dengan kompetensi yang dibutuhkan. (21 Pengangkatan dan pemberhentian Prajurit Tentara Nasional Indonesia dan Anggota Kepolisian Negara Republik Indonesia dalam jabatan Aparatur Sipil Negara dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.
