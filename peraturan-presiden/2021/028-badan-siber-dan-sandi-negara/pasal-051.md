@@ -1,0 +1,2 @@
+# Pasal 51
+Pada saat Peraturan Presiden ini mulai berlaku, Peraturan Presiden Nomor 53 Tahun 2Ol7 tentang Badan Siber dan Sandi Negara (Lembaran Negara Republik Indonesia Tahun 2Ol7 Nomor 100) sebagaimana telah diubah dengan Peraturan Presiden Nomor 133 Tahun 2Ol7 tentang Perubahan atas Peraturan Presiden Nomor 53 Tahun 2Ol7 tentang Badan Siber dan Sandi Negara (Lembaran Negara Republik Indonesia Tahun 2Ol7 Nomor 277), dicabut dan dinyatakan tidak berlaku.

@@ -1,0 +1,2 @@
+# Pasal 44
+(1) Wakil Kepala, Sekretaris Utama, Deputi, dan Pejabat Fungsional Ahli Utama diangkat dan diberhentikan oleh Presiden atas usul Kepala sesuai dengan ketentuan peraturan perundang-undangan. (21 Pejabat Pimpinan Tinggi Pratama, Pejabat Administrator, Pejabat Pengawas, dan Pejabat Fungsional Ahli Madya ke bawah diangkat dan diberhentikan oleh Kepala sesuai dengan ketentuan peraturan perundang-undangan.
