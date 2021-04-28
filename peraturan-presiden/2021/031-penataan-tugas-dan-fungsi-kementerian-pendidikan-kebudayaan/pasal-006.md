@@ -1,0 +1,2 @@
+# Pasal 6
+SK No 048232 A - 4.-Pasal 6 Pada saat Peraturan Presiden ini mulai berlaku, seluruh jabatan yang ada beserta pejabat yang memangku jabatan di Kementerian Pendidikan dan Kebudayaan dan Badan Koordinasi Penanaman Modal tetap melaksanakan tugas dan fungsinya sampai dengan diatur kembali dengan Peraturan Presiden mengenai organisasi dan tata kerja Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi dan Kementerian Investasi lBadan Koordinasi Penanaman Modal.
