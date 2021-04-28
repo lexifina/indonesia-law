@@ -1,0 +1,2 @@
+# Pasal 1
+SK No 078404 A Pasal 1 Dalam Peraturan Presiden ini yang dimaksud dengan Tunjangan.Jabatan Fungsional Penggerak Swadaya Masyarakat, yang selanjutnya disebut Tunjangan Penggerak Swadaya Masyarakat adalah tunjangan jabatan fungsional yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Penggerak Swadaya Masyarakat sesuai dengan ketentuan peraturan perundang-undangan.
