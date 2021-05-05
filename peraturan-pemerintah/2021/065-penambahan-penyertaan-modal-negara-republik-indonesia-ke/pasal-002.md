@@ -1,0 +1,2 @@
+# Pasal 2
+(1) Penambahan penyertaan modal negara sebagaimana dimaksud dalam Pasal 1 sebanyak 15.554 (lima belas ribu lima ratus lima puluh empat) saham Seri B pada Perusahaan Perseroan (Persero) PT Enerry Management Indonesia yang telah ditempatkan dan disetor penuh oleh negara. (21 Nilai penambahan penyertaan modal negara sebagaimana dimaksud pada ayat (1) ditetapkan oleh Menteri Keuangan berdasarkan usulan dari Menteri Badan Usaha Milik Negara.. Pasal 3.. SK No C82885 A
