@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Comprelrcnsiue Economic Partnership Agreement betueen ttle Republic of Indonesia and the EFTA States (Persetujuan Kemitraan Ekonomi Komprehensif antara Republik Indonesia dan Negara-Negara EFTAI yang telah ditandatangani pada tanggal 16 Desember 2018 di Jakarta, Indonesia, yang salinan naskah aslinya dalam bahasa Inggris dan terjemahannya dalam bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Undang-Undang ini.
