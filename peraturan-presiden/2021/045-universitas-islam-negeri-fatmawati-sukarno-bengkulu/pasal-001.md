@@ -1,0 +1,2 @@
+# Pasal 1
+(1) Dengan Peraturan Presiden ini, didirikan Universitas Islam Negeri Fatmawati Sukarno Bengkulu sebagai perubahan bentuk d,ari Institut Agama Islam Negeri Bengkulu. (21 Universitas Islam Negeri Fatmawati Sukarno Bengkulu merupakan perguruan tinggi di lingkungan kementerian yang menyelenggarakan urusan pemerintahan di bidang agama, yang berada di bawah dan bertanggung jawab kepada menteri ydng menyelenggarakan urusan pemerintahan di bidang agama.
