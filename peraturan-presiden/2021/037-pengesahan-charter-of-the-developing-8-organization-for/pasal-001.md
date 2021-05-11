@@ -1,0 +1,2 @@
+# Pasal 1
+(1) Mengesahkan Charter of the Deuelaping-S Organization for Economic Cooperation (Piagam Developing-8 Organisasi untuk Ker"ja Sama Ekonomi) yang telah ditandatangani pada tanggal 22 November 2O12 dr Islamabad, Pakistan. Chart.er of the Deueloping-8 12) Salinan naskah asli (Piagam Organization for Economic Cooperation Developing-S Organisasi untuk Kerja Sama Ekonomi) dalam bahasa lnggris dan terjemahannya dalam bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
