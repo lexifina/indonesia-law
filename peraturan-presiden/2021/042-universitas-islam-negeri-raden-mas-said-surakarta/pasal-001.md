@@ -1,0 +1,2 @@
+# Pasal 1
+Universitas (1) Dengan Peraturan Presiden ini, didirikan Islam Negeri Raden Mas Said Surakarta sebagai perubahan bentuk dari Institut Agama Islam Negeri Surakarta. (21 Universitas Islam Negeri Raden Mas Said Surakarta merupakan perguruan tinggi di lingkungan kementerian yang menyelenggarakan urusan pemerintahan di bidang agama, yang berada di bawah yang dan bertanggung jawab kepada menteri menyelenggarakan urusan pemerintahan di bidang agama.
