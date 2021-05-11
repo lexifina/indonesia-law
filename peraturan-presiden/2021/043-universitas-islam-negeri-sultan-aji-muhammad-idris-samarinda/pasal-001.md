@@ -1,0 +1,2 @@
+# Pasal 1
+(1) Dengan Peraturan Presiden ini, didirikan universitas Islam Negeri sultan Aji Muhammad Idris Samarinda sebagai perubahan bentuk dari Institut Agama Islam Negeri Samarinda. (21 Universitas Islam Negeri sultan Aji Muhammad Idris Samarinda merupakan pergurLlan tinggi di lingkungan kementerian yang menyelenggarakan urusan pemerintahan di bidang agama, yang berada di bawah dan bertanggung jawab kepada menteri yang menyelenggarakan urusan pemerintahan di bidang agama.
