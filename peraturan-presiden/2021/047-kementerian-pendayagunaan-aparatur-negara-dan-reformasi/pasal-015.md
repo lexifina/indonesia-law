@@ -1,0 +1,4 @@
+# Pasal 15
+Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 14, Deputi Bidang Kelembagaan dan Tata Laksana menyelenggarakan fungsi:
+a. perumusan kebijakan di bidang kelembagaan, ketatalaksanaan pemerintahan, penyelenggaraan administrasi pemerintahan, dan pengembangan penerapan sistem pemerintahan berbasis elektronik;
+b. koordinasi dan sinkronisasi pelaksanaan kebijakan di bidang kelembagaan, ketatalaksanaan pemerintahan, penyelenggaraan administrasi pemerintahan, dan pengembangan penerapan sistem pemerintahan berbasis elektronik; c.pemantauan... SK No 046143 A c pemantallan, analisis, evaluasi, dan pelaporan di bidang kelembagaan, ketatalaksanaan pemerintahan, penyelenggaraan administrasi pemerintahan, dan pengembangan penerapan sistem pemerintahan berbasis elektronik; d pelaksanaan administrasi Deputi Bidang Kelembagaan dan Tata Laksana; dan e pelaksanaan fungsi lain yang diberikan oleh Menteri.
