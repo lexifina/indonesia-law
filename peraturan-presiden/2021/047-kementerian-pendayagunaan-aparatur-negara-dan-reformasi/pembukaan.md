@@ -1,0 +1,7 @@
+# Pembukaan
+Menimbang bahwa sebagai tindak lanjut ditetapkannya Keputusan Presiden Nomor llSlP Tahun 2Ol9 tentang Pembentukan Kementerian Negara dan Pengangkatan Menteri Negara Kabinet Indonesia Maju Periode Tahun 2OI9-2O24 dan untuk melaksanakan ketentuan Pasal 11 Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara, perlu menetapkan Peraturan Presiden tentang Kementerian Pendayagunaan Aparatur Negara dan Reformasi Birokrasi;
+Mengingat 1. Pasal 4 ayat (1) dan Pasal 17 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara (Lembaran Negara Republik Indonesia Tahun 2008 Nomor 166, Tambahan Lembaran Negara Republik Indonesia Nomor a9l6l;
+3. Peraturan Presiden Nomor 60 Tahun 2Ol2 tentang Wakil Menteri (Lembaran Negara Republik Indonesia Tahun 2Ol2 Nomor l29l sebagaimana telah diubah dcngan Peraturan Presiden Nomor 134 Tahun 2Ol4 tentang Pcrubahan Atas Peraturan Presiden Nomor 60 Tahun 2Ol2 tentang Wakil Menteri (Lcmbaran Negara Republik Indonesia Tahun 2Ol4 Nomor 2721; 4.Peraturan... SK No 046137 A 4 Peraturan Presiden Nomor 68 Tahun 2Ol9 tentang Organisasi Kementerian Negara (Lembaran Negara Republik Indonesia Tahun 2Ol9 Nomor 203) sebagaimana telah diubah dengan Peraturan Presiden Nomor 32 Tahun 2O2L tentang Perubahan atas Peraturan Presiden Nomor 68 tahun 2Ol9 tentang Organisasi Kementerian Negara (Lembaran Negara Republik Indonesia Tahun 2O2I Nomor 106);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PRESIDEN TENTANG KEMENTERIAN PENDAYAGUNAAN APARATUR NEGARA DAN REFORMASI BIROKRASI.
