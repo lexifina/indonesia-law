@@ -1,0 +1,2 @@
+# Pasal II
+1 Ketentuan pelaksanaan Penanaman Modal terhadap Bidang Usaha yang diatur dalam Pasal 2 dan Pasal 6 ayat (1) huruf a, huruf c, dan huruf d, ayat (21, ayat (3), dan ayat (3a) tidak berlaku bagi Penanaman Modal yang telah disetujui sebelum Peraturan Presiden ini diundangkan sebagaimana tercantum dalam perizinan berusaha. 2 Peraturan Presiden ini mulai berlaku pada tanggal diundangkan. Agar... SK No 099394 A
