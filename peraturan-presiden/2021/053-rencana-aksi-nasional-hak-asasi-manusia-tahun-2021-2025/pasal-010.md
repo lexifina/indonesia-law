@@ -1,0 +1,2 @@
+# Pasal 10
+Pada saat Peraturan Presiden ini mulai berlaku, Peraturan Presiden Nomor 75 Tahun 2015 tentang Rencana Aksi Nasional Hak Asasi Manusia Tahun 2Orc:2O19 (Lembaran Negara Republik Indonesia Tahun 2Ol5 Nomor 144) sebagaimana telah diubah dengan Peraturan Presiden Nomor 33 Tahun 2Ol8 tentang Perubahan atas Peraturan Presiden Nomor 75 Tahun 2015 tentang Rencana Aksi Nasional Hak Asasi Manusia Tahun 2Ol5-2O19 (Lembaran Negara Republik Indonesia Tahun 2Ol8 Nomor 57), dicabut dan dinyatakan tidak berlaku.
