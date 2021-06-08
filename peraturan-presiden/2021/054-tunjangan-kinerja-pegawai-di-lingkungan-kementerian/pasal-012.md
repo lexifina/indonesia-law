@@ -1,0 +1,2 @@
+# Pasal 12
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 126 Tahun 2018 tentang Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pariwisata (Lembaran Negara Republik Indonesia Tahun 2Ol8 Nomor 22Ol dan Peraturan Presiden Nomor 24 Tahun 2Ol9 tentang Tunjangan Kinerja Pegawai di Lingkungan Badan Ekonomi Kreatif (Lembaran Negara Republik Indonesia Tahun 2Ol9 Nomor 80) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.

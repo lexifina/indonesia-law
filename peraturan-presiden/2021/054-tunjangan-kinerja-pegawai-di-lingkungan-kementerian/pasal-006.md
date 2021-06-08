@@ -1,0 +1,3 @@
+# Pasal 6
+(1) Menteri Pariwisata dan Ekonomi KreatiflKepala Badan Pariwisata dan Ekonomi Kreatif yang mengepalai dan memimpin Kementerian Pariwisata dan Ekonomi Kreatif/Badan Pariwisata dan Ekonomi Kreatif diberikan tunjangan kinerja sebesar 15Oo/o (seratus lima puluh persen) dari tunjangan kinerja pada kelas jabatan tertinggi di Lingkungan Kementerian Pariwisata dan Ekonomi Kreatif/Badan Pariwisata dan Ekonomi Kreatif.
+(2) Tunjangan kinerja bagi Menteri Pariwisata dan Ekonomi Kreatif/Kepala Badan Pariwisata dan Ekonomi Kreatif sebagaimana dimaksud pada ayat (1) diberikan terhitung mulai bulan Januari 2O2O.

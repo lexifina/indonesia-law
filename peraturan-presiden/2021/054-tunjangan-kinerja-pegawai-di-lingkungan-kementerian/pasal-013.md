@@ -1,0 +1,2 @@
+# Pasal 13
+Pada saat Peraturan Presiden ini mulai berlaku, Peraturan Presiden Nomor 126 Tahun 2018 tentang Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pariwisata (Lembaran Negara Republik Indonesia Tahun 2Ol8 Nomor 22Ol dan Peraturan Presiden Nomor 24 Tahun 2OL9 tentang Tunjangan Kinerja Pegawai di Lingkungan Badan Ekonomi Kreatif (Lembaran Negara Republik Indonesia Tahun 2OL9 Nomor 80), dicabut dan dinyatakan tidak berlaku.
