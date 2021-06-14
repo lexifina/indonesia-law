@@ -1,0 +1,8 @@
+# Pembukaan
+Menimbang a. bahwa dalam rangka mengoptimalkan pelaksanaan dukungan administrasi Staf Khusus Pimpinan Dewan Perwakilan Daerah Republik Indonesia, perlu melakukan perubahan Peraturan Presiden Nomor 17 Tahun 2017 tentang Sekretariat Jenderal Dewan Pcrwakilan Daerah Republik Indonesia;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Presiden tentang Perubahan Atas Peraturan Presiden Nomor 17 Tahun 2Ol7 tentang Sekrctariat -Jenderal Dewan Perwakilan Daerah Republik Indonesia;
+Mengingat l. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 17 Tahun 2014 tentang Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Rakyat Daerah (Lembaran Negara Republik Indonesia Tahun 2Ol4 Nomor 182, Tambahan lrmbaran Negara Republik Indonesia Nomor 5568) sebagaimana telah bcberapa kali diubah terakhir dcngan Undang-Undang Nomor 13 Tahun 2Ol9 tentang Perubahan Ketiga Atas Undang-Undang Nomor 17 Tahun 2Ol4 tentang Majelis Permusyawaratan Rakyat, Dewan Perwakilan Rakyat, Dewan Perwakilan Daerah, dan Dewan Perwakilan Rakyat Daerah (Lembaran Negara Republik Indonesia Tahun 2019 Nornor 181, Tambahan kmbaran Negara Republik Indonesia Nomor 63961;. 3. Peraturan SK No 046159 A
+3. Peraturan Presiden Nomor 17 Tahun 2Ol7 tentang Sekretariat Jenderal Dewan Perwakilan Daerah Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 2017 Nomor 33);
+MEMUTUSKAN
+Menetapkan PtrRATURAN PRESIDEN TENTANG PERUBAHAN ATAS PERATURAN PRESIDEN NOMOR 17 TAHUN 2017 TENTANG SEKRETARIAT JENDERAL DEWAN PERWAKILAN DAERAH REPUBLIK INDONESIA.
