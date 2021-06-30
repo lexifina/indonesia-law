@@ -1,0 +1,7 @@
+# Pasal 3
+(1) Dengan Peraturan Presiden ini ditetapkan 15 (lima belas) Danau Prioritas Nasional yaitu Danau Toba di Provinsi Sumatera Utara, Danau Singkarak di Provinsi Sumatera Barat, Danau Maninjau di Provinsi Sumatera Barat, Danau Kerinci di Provinsi Jambi, Danau Rawa Danau di Provinsi Banten, Danau Rawa Pening di Provinsi Jawa Tengah, Danau Batur di Provinsi Bali, Danau Tondano di Provinsi Sulawesi Utara, Danau Kaskade Mahakam (Melintang, Semayang, dan Jempang) di Provinsi Kalimantan Timur, Danau Sentarum di Provinsi Kalimantan Barat, Danau Limboto di Provinsi Gorontalo, Danau Poso di Provinsi Sulawesi Tengah, Danau Tempe di Provinsi Sulawesi Selatan, Danau Matano di Provinsi Sulawesi Selatan, dan Danau Sentani di Provinsi Papua.
+(2) Penetapan
+(2) Penetapan Danau Prioritas Nasional sebagaimana dimaksud pada ayat (1) dilakukan berdasarkan kriteria sebagai berikut:
+a. mengalami tekanan dan degradasi berupa kerusakan Daerah Tangkapan Air Danau, kerusakan Sempadan Danau, kerusakan badan Air Danau, pengurangan volume tampungan Danau, pengurangan luas Danau, peningkatan sedimentasi, penurunan kualitas Air, dan penurunan keanekaragaman hayati yang mengakibatkan masalah ekologi, ekonomi, dan sosial budaya bagi masyarakat.
+b. memiliki nilai strategis ekonomi, ekologi, sosial budaya, dan ilmu pengetahuan; dan/atau
+c. tercantum dalam salah satu dokumen perencanaan pembangunan, rencana induk, dan/ atau bentuk dokumen teknis lainnya di sektor Air dan/atau Danau.
