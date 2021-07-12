@@ -1,0 +1,2 @@
+# Pasal 1
+(1) Dengan Peraturan Presiden ini, didirikan Universitas Islam Negeri Datokarama Palu sebagai perubahan bentuk dari Institut Agama Islam Negeri Palu. (21 Universitas Islam Negeri Datokarama Palu merupakan perguruan tinggi di lingkungan kementerian yang menyelenggarakan urusan pemerintahan di bidang agama, yang berada di bawah dan bertanggung jawab kepada menteri yang menyelenggarakan urusarr pemerintahan di bidang agama.
