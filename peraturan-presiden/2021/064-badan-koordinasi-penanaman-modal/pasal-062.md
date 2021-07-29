@@ -1,0 +1,2 @@
+# Pasal 62
+Pada saat Peraturan Presiden ini mulai berlaku, Peraturan Presiden Nomor 90 Tahun 2OO7 tentang Badan Koordinasi Penanaman Modal sebagaimana telah diubah beberapa kali terakhir dengan Peraturan Presiden Nomor 24 Tahun 2O2O tentang Perubahan Kedua atas Peraturan Presiden Nomor 90 Tahun 2OO7 tentang Badan Koordinasi Penanaman Modal (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 35), dicabut dan dinyatakan tidak berlaku.
