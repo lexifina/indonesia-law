@@ -1,0 +1,2 @@
+# Pasal 60
+Pada saat Peraturan Presiden ini mulai berlaku, semua ketentuan pelaksanaan dari Peraturan Presiden Nomor 90 Tahun 2OO7 tentang Badan Koordinasi Penanaman Modal sebagaimana telah diubah beberapa kali terakhir dengan Peraturan Presiden Nomor 24 Tahun 2O2O tentang Perubahan Kedua atas Peraturan Presiden Nomor 90 Tahun 2OOT tentang Badan Koordinasi Penanaman Modal masih tetap berlaku sepanjang tidak bertentangan dan/atau belum diubah atau diganti dengan peraturan baru berdasarkan Peraturan Presiden ln1.
