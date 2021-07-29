@@ -1,0 +1,2 @@
+# Pasal 47
+Pada saat Peraturan Presiden ini mulai berlaku, semua ketentuan pelaksanaan dari peraturan presiden Nomor 45 Tahun 2015 tentang Kementerian pertanian (Lembaran Negara Republik Indonesia Tahun 2O1S Nomor 85) yang berkaitan dengan Badan Ketahanan Pangan masih tetap berlaku sepanjang tidak bertentangan dengan dan belum diubah dan/atau diganti dengan peraturan baru berdasarkan peraturan Presiden ini.
