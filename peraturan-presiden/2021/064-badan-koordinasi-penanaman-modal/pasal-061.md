@@ -1,0 +1,2 @@
+# Pasal 61
+::,1( Nlo 1063.t.1. A Pasal 61 Dalam rangka menjaga keberlangsungan pelaksanaan program dan anggaran tahun 2021, susunan organisasi BKPM berdasarkan Peraturan Presiden Nomor 90 Tahun 2OO7 tentang Badan Koordinasi Penanaman Modal sebagaimana telah diubah beberapa kali terakhir dengan Peraturan Presiden Nomor 24 Tahun 2O2O tentang Perubahan Kedua atas Peraturan Presiden Nomor 90 Tahun 2OO7 tentang Badan Koordinasi Penanaman Modal tetap berlaku sampai dengan paling lama 31 Desember 2021.
