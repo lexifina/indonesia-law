@@ -1,0 +1,3 @@
+# Pasal 31
+(1) Menteri dan menteri/pimpinan lembaga terkait melakukan pemantauan dan evaluasi serta men5rusun laporan pelaksanaan kegiatan percepatan Eliminasi TBC. (21 Gubernur SK No 069418 A (21 Gubernur dan bupati/wali kota melakukan pemantauan dan evaluasi serta men)rusun laporan pelaksanaan kegiatan percepatan Eliminasi TBC.
+(3) Penyampaian laporan sebagaimana dimaksud pada ayat (2) dilakukan 1 (satu) kali dalam 6 (enam) bulan atau sewaktu-waktu apabila diperlukan. (41 Hasil evaluasi Penanggulangan TBC di tingkat pusat dilaporkan oleh masing-masing kementerian/lembaga terkait kepada Presiden melalui Menteri.
