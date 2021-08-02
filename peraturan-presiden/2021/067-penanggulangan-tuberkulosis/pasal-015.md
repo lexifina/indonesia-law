@@ -1,0 +1,3 @@
+# Pasal 15
+(1) Pemberian obat pencegahan sebagaimana dimaksud dalam Pasal t huruf e ditujukan kepada kontak dengan pasien TBC, orang dengan Human Immunodeficiencg Vints (HIVI I Acquired Immuno Deficiency Sgndrome (AIDS) yang terbukti tidak menderita TBC, dan orang yang mengalami penurLlnan fungsi sistem imun. (21 Pemerintah SK No 069405 A (21 Pemerintah Daerah harus memastikan pemberian obat pencegahan sebagaimana dimaksud pada ayat (1) yang dilaksanakan oleh Fasilitas Pelayanan Kesehatan sesuai standar.
+(3) Obat pencegahan sebagaimana dimaksud pada ayat (1) menggunakan obat yang disediakan oleh Pemerintah Pusat dan Pemerintah Daerah.
