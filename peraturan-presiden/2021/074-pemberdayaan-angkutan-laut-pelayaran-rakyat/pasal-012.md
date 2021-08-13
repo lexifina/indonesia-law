@@ -1,0 +1,2 @@
+# Pasal 12
+(1) Dalam rangka pengembangan armada Kapal Pelayaran-Ralryat sebagaimarra dimaksud dalam Pasal 11, pemerintah memfasilitasi ketersediaan kayu tertentu yang digunakan untuk membangun untuk jangka pendek, menengah, dan panjang. (21 Ketersediaan kayu tertentu sebagaimana dimaksud pada ayat (1) diatur oleh menteri,yang menyelenggarakan urusan pemerintahan di bidang kehutanan sesuai dengan ketentuan peraturan perundang-undangan.

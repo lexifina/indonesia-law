@@ -1,0 +1,4 @@
+# Pasal 19
+(1) Pemaksimalan ketersediaan muatan Kapal Pelayaran-Ralryat sebagaimana dimaksud dalam Pasal 8 ayat ( 1) huruf e dapat dilakukan dengan mengutamakan penggunaan Kapal Pelayaran-Ra1ryat r.rntuk: a mengangkut SK No 098882A
+a. mengangkut sebagian dari volume Barang yang pengadaanya dibiayai oleh Anggaran Pendapatan dan Belanja Negara, Anggaran Pendapatan dan Belanja Daerah Provinsi, atau Anggaran Pendapatan dan Belanja Daerah Kabupatenf Kota, dan yang dikelola badan usaha milik negara atau badan usaha milik daerah sesuai dengan kebutuhan; dan
+b. mendukung program penyelenggaraan kewajiban pelayanan publik untuk angkutan barang dari dan ke daerah tertinggal, terluar, terpencil dan perbatasan. (21 Pelaksanaan Angkutan Laut Pelayaran-Ralqyat sebagaimana dimaksud pada ayat (1) mempertimbangkan prinsip keekonomian, keselamatan dan keamanan, serta kemampuan dan kapasitas Kapal Pelayaran-Ra}ryat.
