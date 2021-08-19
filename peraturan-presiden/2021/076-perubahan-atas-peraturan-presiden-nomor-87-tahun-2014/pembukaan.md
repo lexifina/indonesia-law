@@ -1,0 +1,8 @@
+# Pembukaan
+Menimbang a. bahwa ketentuan terkait pengundangan dalam Peraturan Presiden Nomor 87 Tahun 2Ol4 tentang Peraturan Pelaksanaan Undang-Undang Nomor 12 Tahun 2OlI tentang Pembentukan Peraturan Perundang-undangan perlu disesuaikan agar Peraturan Perundang-undangan yang telah ditetapkan/disahkan Presiden dapat segera diberlakukan;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Presiden tentang Perubahan atas Peraturan Presiden Nomor 87 Tahun 2014 tentang Peraturan Pelaksanaan Undang-Undang Nomor 12 Tahun 2Oll tentang Pembentukan Peraturan Perundang-undangan;
+Mengingat 1 Pasal 4 ayat (1) dan Pasal 17 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; 2.Undang-Undang... SK No 046101 A
+2. Undang-Undang Nomor 12 Tahun 2oll tentang Pembentukan Peraturan Perundangan-undangan (Lembaran Negara Republik Indonesia Tahun 20ll Nomor 82, Tambahan Lembaran Negara Republik Indonesia Nomor 5234)r sebagaimana telah diubah dengan Undang-Undang Nomor 15 Tahun 2OI9 tentang Perubahan atas Undang-Undang Nomor 12 Tahun 2Oll tentang Pembentukan Peraturan Perundang-undangan (Lembaran Negara Republik Indonesia Tahun 2Ol9 Nomor 183, Tambahan Lembaran Negara Republik Indonesia Nomor 6398);
+3. Peraturan Presiden Nomor 87 Tahun 2014 tentang Peraturan Pelaksanaan Undang-Undang Nomor 12 Tahun 2Oll tentang Pembentukan Peraturan Perundang-undangan (Lembaran Negara Republik Indonesia Tahun 2Ol4 Nomor l99l;
+MEMUTUSKAN
+Menetapkan PERATURAN PRESIDEN TENTANG PERUBAHAN ATAS PERATURAN PRESIDEN NOMOR 87 TAHUN 2OI4 TENTANG PERATURAN PELAKSANAAN UNDANG-UNDANG NOMOR 12 TAHUN 2OTI TENTANG PEMBENTUKAN PERATURAN PERUNDANG-UNDANGAN.
