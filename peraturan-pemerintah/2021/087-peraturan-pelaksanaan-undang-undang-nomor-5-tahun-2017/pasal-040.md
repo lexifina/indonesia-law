@@ -1,0 +1,2 @@
+# Pasal 40
+(1) Dalam hal terjadi klaim atas kekayaan intelektual Objek Pemajuan Kebudayaan oleh pihak asing atau sengketa hukum atas kekayaan intelektual Objek Pemajuan...:ir< i\to l0-5,.11.5 A -t7-Pemajuan Kebudayaan dengan pihak asing, Menteri berkoordinasi dengan menteri yang menyelenggarakan urusan pemerintahan di bidang hukum dan menteri yang menyelenggarakan urusan pemerintahan di bidang luar negeri. (21 Dalam melakukan koordinasi sebagaimana dimaksud pada ayat (1), Menteri menyediakan informasi dan/atau ahli terkait Objek Pemajuan Kebudayaan.
