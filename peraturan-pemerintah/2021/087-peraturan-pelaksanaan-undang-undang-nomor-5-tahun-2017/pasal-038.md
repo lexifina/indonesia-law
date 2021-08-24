@@ -1,0 +1,2 @@
+# Pasal 38
+(1) Pengamanan Objek Pemajuan Kebudayaan dengan cara memperjuangkan Objek Pemajuan Kebudayaan sebagai warisan budaya dunia sebagaimana dimaksud dalam Pasal 35 huruf c dilakukan melalui pengusulan Objek Pemajuan Kebudayaan kepada organisasi internasional yang membidangi kebudayaan. (21 Objek Pemajuan Kebudayaan yang diusulkan kepada organisasi internasional yang membidangi kebudayaan terlebih dahulu ditetapkan sebagai cagar budaya dan/atau warisan budaya takbenda Indonesia oleh Menteri.
