@@ -1,0 +1,5 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan:
+1. Badan Riset dan lnovasr Nasional yang selanlutnya drsingkat BRIN adalah lembaga pemerintah yang j awab kepada berada di bawah dan bertanggung Presiden dalam menyelenggarakan penelrtian, pengembangan, pengkajian, dan penerapai, serta lnvensr dan rnovasi, penyelenggaraan ketenaganukliran, dan penyelenggaraan kealtariksaan yang terintegrasl.
+2. Organisasi Riset yang selanjutnya disingkat OR adalah organi.sasr nonstruktural yang menyelenggarakan teknls penehtlan, pengembangan, pengka3ran, dan penerapan, serta rnvensi dan rnovasi, penyeienggaraan ketenaganukliran, dan/ atau penyelenggaraan keantariksaan. 3 Badan Riset dan Inovasi Daerah yang selanjutnya drsrngkat BRIDA adalah perangkat daerah yang menyelenggarakan penelrtran, pengembangan, pengkajian, dan penerapan, serta invensr dan inovasi yang terintegrasi di daerah.
+4. Infrastruktur rlset adalah seluruh sarana dan prasarana pendukung pelaksanaan rrset bark dalam bentuk bangunan, peralatan, 1ahan, koleksi, dan data.

@@ -1,0 +1,2 @@
+# Pasal 3
+BRIN mempunyai tugas membantu Presiden dalam menyelenggarakan tugas pemerintahan dr bidang penelrtran, pengembangan, pengka.;ran, dan penerapan serta invensr dan rnovasi, penyelenggaraan ketenaganukhran, dan penvelenggaraan keantariksaan secara nasional yang terintegrasi, serta melakukan monitoring, pengendalian, dan evaluasr terhadap pelaksanaan tugas dan fungsi BRIDA sesuar dengan ketentuan peraturan perundang-undangan.
