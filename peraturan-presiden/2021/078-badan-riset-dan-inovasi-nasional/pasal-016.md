@@ -1,0 +1,2 @@
+# Pasal 16
+Deputi Brdang Keb5akan Pembangunan mempunyai tugas menyelenggarakan pelaksanaan penelitran, pengembangan, pengkajran, dan penerapan serta invensi dan inovasr dalam rangka pen1rusunan rekomendasr kebijakan arah dan prinsip rancangan perencanaan pembangunan nasional dan penyelenggaraan ketenaganuklrran dan keantariksaan sebagai landasan dalam pembangunan nasronal di segala bidang kehrdupan yang berpedoman pada nrlai Pancasrla.
