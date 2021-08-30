@@ -1,0 +1,4 @@
+# Pasal 3
+(1) Ketentuan pengenaan pajak penghasilan yang bersifat final sebagaimana dimaksud dalam Pasal 2 ayat (1) tidak berlaku dalam hal penerima penghasilan berupa Bunga Obligasi merupakan:
+a. wajib pajak dana pensiun yang pendirian atau pembentukannya telah disahkan oleh Menteri Keuangan atau telah mendapatkan izin dari Otoritas persyaratan Jasa Keuangan dan memenuhi sebagaimana diatur dalam Pasal 4 ayat (3) huruf h Undang-Undang Pajak Penghasilan dan peraturan pelaksanaannya; dan
+b. wajib pajak bank yang didirikan di Indonesia atau cabang bank luar negeri di Indonesia. (21 Penghasilan berupa Bunga Obligasi yang diperima dan/atau diperoleh wajib pajak sebagaimana dimaksud pada ayat (1) huruf b dikenai pajak penghasilan berdasarkan tarif umum sesuai dengan Undang-Undang Pajak Penghasilan.
