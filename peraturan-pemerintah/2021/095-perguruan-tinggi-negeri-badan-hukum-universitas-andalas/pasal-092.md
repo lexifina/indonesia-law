@@ -1,0 +1,3 @@
+# Pasal 92
+(1) Pengadaan barang dan jasa dilakukan berdasarkan prinsip efisiensi dan ekonomis sesuai dengan praktek bisnis yang sehat. (21 Pengadaan. SI( No 102249 A REPu J'T^",',35I*r'o (21 Pengadaan barang dan jasa yang sumber dananya berasal dari anggaran pendapatan dan belanja negara dan anggaran pendapatan dan belanja daerah mengacu pada ketentuan pengadaan barang dan jasa untuk instansi pemerintah.
+(3) Ketentuan lebih lanjut mengenai pengadaan barang dan jasa yang sumber dananya bukan berasal dari anggaran pendapatan dan belanja negara dan anggaran pendapatan dan belanja daerah diatur dengan Peraturan Rektor.
