@@ -1,0 +1,7 @@
+# Pembukaan
+Menimbang a. bahwa untuk memberikan kepastian hukum dan menciptakan iklim investasi yang kondusif pada kegiatan usaha hulu minyak dan gas bumi serta mendukung restrukturisasi Badan Usaha Milik Negara yang dapat mendorong kegiatan usaha minyak dan gas bumi, perlu melakukan penyesuaian ketentuan mengenai perpajakan atas pengalihan Partisipasi Interes pada kegiatan usaha hulu minyak dan gas bumi;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan untuk melaksanakan ketentuan Pasal 31D Undang-Undang Nomor 7 Tahun 1983 tentang Pajak Penghasilan sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 11 Tahun 2O2O tentang Cipta Kerja, perlu menetapkan Peraturan Pemerintah tentang Perlakuan Pajak Penghasilan atas Pengalihan Partisipasi Interes pada Kegiatan Usaha Hulu Minyak dan Gas Bumi;
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang. SK No 096204 A Pajak 2. Undang-Undang Nomor 7 Tahun 1983 tentang Penghasilan (Lembaran Negara Republik Indonesia Tahun 1983 Nomor 50, Tambahan Lembaran Negara Republik Indonesia Nomor 32631 sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 11 Tahun 2O2O tentang Cipta Kerja (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 245, Tambahan Lembaran Negara Republik Indonesia Nomor 6573);
+MEMUTUSKAN:
+Menetapkan PERATURAN PEMERINTAH TENTANG PERLAKUAN PAJAK PENGHASILAN ATAS PENGALIHAN PARTISIPASI INTERES PADA KEGIATAN USAHA HULU MINYAK DAN GAS BUMI.
