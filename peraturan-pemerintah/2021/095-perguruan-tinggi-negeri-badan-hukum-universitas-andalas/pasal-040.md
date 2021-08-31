@@ -1,0 +1,3 @@
+# Pasal 40
+(I) Dalam hal Rektor diberhentikan sebagaimana dimaksud dalam Pasal 39 ayat (1) huruf b sampai dengan huruf g, MWA mengangkat salah satu wakil Rektor menjadi Rektor definitif untuk meneruskan sisa masa iabatan Rektor. t2l Pengangkatan Rektor sebagaimana dimaksud pada ayat (1) dikecualikan dari ketentuan persyaratan untuk menjadi Rektor sebagaimana dimaksud dalam Pasal 36
+(3) Rektor dehnitif yang meneruskan sisa masa jabatan Rektor sebagaimana dimaksud pada ayat (1) dihitung menjabat 1 (satu) periode jabatan apabila nrelanjutkan sisa masa jabatan lebih dari 2 (dua) tahun 6 (enam) bulan.

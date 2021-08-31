@@ -1,0 +1,3 @@
+# Pasal 103
+(1) Pada saat Peraturan Pemerintah ini mulai berlaku, Dosen, Tenaga Kependidikan, dan pejabat pengelola organ UNAND yang telah diangkat atau diangkat selama masa transisi sesuai dengan ketentuan dalam Peraturan Pemerintah ini tetap memperoleh hak keuangan berdasarkan pola pengelolaan keuangan badan layanan umum sampai dengan berlakunya pola pengelolaan pergurLran tinggi negeri badan hukum.
+(2) Status Sl( Nro l0z)5t A (21 Status kepegawaian pegawai nonpegawai negeri sipil UNAND yang telah ada sebelum Peraturan Pemerintah ini mulai berlaku, tetap berstatus sebagai Pegawai UNAND dan dilakukan penyesuaian berdasarkan ketentuan Peraturan Pemerintah ini paling lambat 5 (lima) tahun sejak Peraturan Pemerintah ini diundangkan.
