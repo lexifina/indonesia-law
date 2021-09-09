@@ -1,0 +1,5 @@
+# Pasal 9
+(1) Bupati/wali kota pada DPN Lombok-Gili Tramena melaporkan pelaksanaan RIDPN Lombok-Gili Tramena kepada Gubernur Nusa Tenggara Barat berdasarkan hasil pemantauan dan evaluasi pelaksanaan RIDPN Lombok-Gili Tramena sebagaimana dimaksud dalam Pasal 8. (21 Gubernur Nusa Tenggara Barat dan menteri/pimpinan lembaga terkait melaporkan pelaksanaan RIDPN Lombok-Gili Tramena kepada Menteri berdasarkan hasil pemantauan dan evaluasi pelaksanaan RIDPN Lombok-Gili Tramena sebagaimana dimaksud dalam Pasal 8.
+(3) Menteri melaporkan pelaksanaan RIDPN Lombok-Gili Tramena kepada menteri yang menyelenggarakan koordinasi, sinkronisasi, dan pengendalian bidang Kepariwisataan berdasarkan hasil laporan Gubernur Nusa Tenggara Barat dan menteri/pimpinan lembaga sebagaimana dimaksud pada ayat (21., (41 Pelaporan pelaksanaan RIDPN Lombok-Gili Tramena dilakukan I (satu) kali dalam 1 (satu) tahun.
+(5) Ketentuan SK No 102705 A
+(5) Ketentuan lebih lanjut mengenai tata cara pelaporan pelaksanaan RIDPN Lombok-Gili Tramena sebagaimana dimaksud pada ayat (1) sampai dengan ayat (4) diatur dengan Peraturan Menteri.
