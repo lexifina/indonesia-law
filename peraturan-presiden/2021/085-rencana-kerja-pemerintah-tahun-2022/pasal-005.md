@@ -1,0 +1,3 @@
+# Pasal 5
+(1) Menteri Perencanaan Pembangunan Nasional/Kepala Badan Perencanaan Pembangunan Nasional melakukan pemutakhiran RKP TaLrun 2022 berdasarkan Undang-Undang tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2022. (2i Menteri... SK No 096348 A (21 Menteri Perencanaan Pembangunan Nasional/Kepala Badan Perencanaan Pembangunan Nasional melaporkan hasil pemutakhiran RKP Tahun 2022 sebagaimana dimaksud pada ayat (1) kepada presiden.
+(3) Hasil pemutakhiran RKP Tahun 2022 yang telah dilaporkan kepada Presiden sebagaimana dimaksud pada ayat (2), ditetapkan dengan Peraturan presiden.
