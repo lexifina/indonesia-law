@@ -1,0 +1,3 @@
+# Pasal 4
+SK No 096238 A Pasal 4
+(1) Selain jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal 1 ayat (1), Badan Pengawasan Keuangan dan Pembangunan dapat menyelenggarakan jasa pelatihan struktural kepemimpinan administrator, pelatihan struktural kepemimpinan pengawas, dan pelatihan dasar calon pegawai negeri sipil yang dilaksanakan berdasarkan Peraturan Perundang-undangan. (21 Tarif atas jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud pada ayat (1) mengacu kepada Peraturan Pemerintah mengenai jenis dan tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Lembaga Administrasi Negara.
