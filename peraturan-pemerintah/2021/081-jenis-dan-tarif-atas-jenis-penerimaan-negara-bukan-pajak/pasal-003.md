@@ -1,0 +1,3 @@
+# Pasal 3
+(1) Selain jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal 1 ayat (1), Badan Pemeriksa Keuangan dapat menyelenggarakan jasa pelatihan struktural kepemimpinan berupa pelatihan struktural kepemimpinan administrator dan pelatihan struktural kepemimpinan pengawas dan pclatihan dasar Calon Pegawai Negeri Sipil sesuai dengan ketentuan peraturan perundang-undangan.
+(2) Tarif atas jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud pada ayat (1) mengacu kepada Peraturan Pemerintah mengenai jenis dan tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Lembaga Administrasi Negara.
