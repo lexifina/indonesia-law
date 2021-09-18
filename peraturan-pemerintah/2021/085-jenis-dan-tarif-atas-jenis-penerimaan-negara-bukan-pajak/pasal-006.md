@@ -1,0 +1,2 @@
+# Pasal 6
+(1) Jenis Penerimaan Negara Bukan pajak yang berasal dari sertifil<asi sebagaimana dimaksud dalam pasal 1 ayat (1) huruf i berupa pelayanan teknis sertifikasi produk perikanan tidak termasuk biaya akomodasi, transportasi, dan/atau pengiriman dokumen. (2t Biaya akomodasi, transportasi, dan/atau pengiriman dokumen sebagaimana dimaksud pada ayat (1) aibebankan kepada wajib Bayar sesuai dengan ketentuan peratpran perundang-undangan.

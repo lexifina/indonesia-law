@@ -1,0 +1,7 @@
+# Pasal 11
+(1) Tarif atas jenis Penerimaan Negara Bukan Pajak yang berasal dari denda administratif sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf p untuk: a Penyimpangan SK No A92972 A _10_ Bidang a. Penyimpangan Dokumen lKegiatan Pemanfaatan Jenis Ikan Dilindungi dan/atau Dibatasi Pemanfaatannya, dihitung berdasarkan perkalian antara persentase dengan harga patokan;
+b. Pelanggaran atas Pengelolaan Lobster (Panulirus spp.), Kepiting (Scglla spp.l, dan Rajungan (Portunus spp.) di Wilayah Negara Republik Indonesia, dihitung berdasarkan perkalian antara persentase dengan harga patokan ikan;
+c. Pelanggaran terhadap Ketentuan Perlindungan dan Perizinan Pemanfaatan Jenis Ikan yang Dilindungi dan/atau Jenis Ikan yang Tercantum dalam Daftar CITES, dihitung berdasarkan perkalian antara tarif nominal dengan harga patokan;
+d. Pelanggaran atas Kegiatan yang Mengakibatkan Pencemaran dan/atau Kerusakan Sumber Daya Ikan dan Lingkungannya, dihitung berdasarkan perkalian per luasan pencemaranf kerusakan dengan faktor E. (21 Harga patokan sebagaimana dimaksud pada ayat (1) huruf a dan c ditetapkan oleh Menteri Kelautan dan Perikanan secara periodik.
+(3) Harga patokan ikan sebagaimana dimaksud pada ayat (1) huruf b ditetapkan oleh Menteri Kelautan dan Perikanan secara periodik.
+(4) Ketentuan mengenai besaran nilai faktor E sebagaimana dimaksud pada ayat (1) huruf d ditetapkan oleh Menteri Kelautan dan Perikanan.
