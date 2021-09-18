@@ -1,0 +1,2 @@
+# Pasal 21
+Pada saat Peraturan Pemerintah ini mulai berraku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Pemerintah Nomor 7s rahun 2ol5 tentang Jenis dan Tarif atas Jenis penerimaan Negara Bukan Pajak yang berlaku pada Kementerian Kerautan dan Perikanan (Lembaran Negara Republik Indonesia Tahun 20lS Nomor 225, Tambahan Lembaran Negara Repubrik Indonesia Nomor 5745), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam peraturan pemerintah ini.
