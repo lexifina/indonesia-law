@@ -1,0 +1,2 @@
+# Pasal 18
+Majelis Pengawas berwenang: pelanggaran a. menerima laporan mengenai dugaan kewajiban dan kode etik profesi yang dilakukan oleh Konsultan Kekayaan Intelektual; Kekayaan b. memanggil dan memeriksa Konsultan pelanggaran Intelektual yang diduga melakukan kewajiban dan kode etik profesi; dan bagi c. menyampaikan rekomendasi penjatuhan sanksi Konsultan Kekayaan Intelektual yang melakukan pelanggaran kewajiban dan kode etik profesi kepada Menteri.

@@ -1,0 +1,13 @@
+# Pasal 7
+(1) Calon Konsultan Kekayaan Intelektual diangkat berdasarkan permohonan. (21 Permohonan sebagaimana dimaksud pada ayat (1) dapat dilakukan secara elektronik atau nonelektronik.
+(3) Permohonan SK No 097573 A (21 (3) Permohonan sebagaimana dimaksud pada ayat diajukan kepada Menteri dengan mengisi formulir dan melampirkan dokumen persyaratan berupa:
+a. fotokopi kartu tanda penduduk; pajak; b. fotokopi nomor pokok wajib
+c. asli surat keterangan sehat jasmani dan rohani dari dokter pada rumah sakit pemerintah; kepolisian; d. asli surat keterangan catatan yang telah dilegalisasi; e. fotokopi ijazah sarjana dalam f. sertifikat kemampuan berbahasa Inggris bentuk TOEFL atau yang setara dengan nilai paling rendah 500 (lima ratus); bermeterai g. surat pernyataan di atas kertas Rp10.0O0,00 (sepuluh ribu rupiah) bahwa yang pegawai bersangkutan tidak berstatus sebagai aparatur sipil negara, pejabat negara, atau tidak sedang memangku jabatan lain yang oleh peraturan perundang-undangan dilarang untuk dirangkap; Kekayaan h. fotokopi sertifikat pelatihan Konsultan Intelektual; Kekayaan i. surat keterangan lulus ujian Konsultan Intelektual;
+j. surat keterangan magang atau bekerja pada kantor Konsultan Kekayaan Intelektual atau unit pengelolaan kekayaan intelektual; (dua) lembar ukuran 4 x k. pasfoto terbaru sebanyak 2 dengan' latar 6 cm (empat kali enam sentimeter) belakang berwarna merah; dan negara bukan 1. bukti pembayaran biaya penerimaan pajak.
+(4) Dalam hal permohonan sebagaimana dimaksud pada ayat (1) diajukan oleh pensiunan pegawai Direktorat Jenderal, pemohon melampirkan dokumen persyaratan berupa: penduduk; a. fotokopi kartu tanda
+b. fotokopi SK No 097572 A pajak; b. fotokopi nomor pokok wajib rohani dari c. asli surat keterangan sehat jasmani dan dokter pada rumah sakit pemerintah;
+d. asli surat keterangan catatan kepolisian;
+e. fotokopi ijazah sarjana yang telah dilegalisasi; dalam f. sertifikat kemampuan berbahasa Inggris bentuk TOEFL atau yang setara dengan nilai paling rendah 500 (lima ratus);
+g. surat pernyataan di atas kertas bermeterai Rp10.00O,O0 (sepuluh ribu rupiah) bahwa yang pegawai bersangkutan tidak berstatus sebagai aparatur sipil negara, pejabat negara, atau tidak sedang memangku jabatan lain yang oleh peraturan perundang-undangan dilarang untuk dirangkap; Kekayaan h. surat keterangan lulus ujian Konsultan Intelektual; (dua) lembar ukuran 4 x i. pasfoto terbaru sebanyak 2 6 cm (empat kali enam sentimeter) dengan latar belakang ber.warna merah;
+j. bukti pembayaran biaya penerimaan negara bukan pajak; (dua k. surat keterangan telah bekerja selama 20 puluh) tahun pada Direktorat Jenderal; dan
+l. surat keputusan pensiun.
