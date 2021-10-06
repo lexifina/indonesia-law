@@ -1,0 +1,9 @@
+# Pasal 6
+Laporan Operasional Tahun Anggaran 2O2O sebagaimana dimaksud dalam Pasal 2 ayat (1) huruf d memberikan informasi keuangan sebagai berikut:
+a. Pendapatan Operasional Tahun Anggaran 2O2O sebesar Rp1.783. 192.349.751.058,00 (satu kuadriliun tujuh ratus delapan puluh tiga triliun seratus sembilan puluh dua miliar tiga ratus empat puluh sembilan juta tujuh ratus lima puluh satu ribu lima puluh delapan rupiah);
+b. Beban Operasional Tahun Anggaran 2O2O sebesar Rp2.601.114.046. 104.357,00 (dua kuadriliun enam ratus satu triliun seratus empat belas miliar empat puluh enam juta seratus empat ribu tiga ratus lima puluh tujuh rupiah);
+c. berdasarkan Pendapatan Operasional sebagaimana dimaksud dalam huruf a dan Beban Operasional sebagaimana dimaksud dalam huruf b, terdapat Defisit dari Kegiatan Operasional sebesar Rp817.921.696.353.299,OO (delapan ratus tujuh belas triliun sembilan ratus dua puluh satu miliar enam ratus sembilan puluh enam juta tiga ratus lima puluh tiga ribu dua ratus sembilan puluh sembilan rupiah);
+d. Defisit dari Kegiatan Non-Operasional sebesar Rp5a.696.567.885.936,00 (lima puluh empat triliun enam ratus sembilan puluh enam miliar lima ratus enam puluh tujuh juta delapan ratus delapan puluh lima ribu sembilan ratus tiga puluh enam rupiah);
+e. tidak terdapat Surplus/Defisit dari Pos Luar Biasa;
+f. berdasarkan... SK No 098328 A
+f. berdasarkan Defisit dari Kegiatan operasional sebagaimana dimaksud dalam huruf c, Defisit dari Kegiatan Non Operasional sebagaimana dimaksud dalam huruf d, dan Surplus/Defisit dari Pos Luar Biasa sebagaimana dimaksud dalam huruf e, terdapat Defisit Laporan Operasional Tahun Anggaran 2O2O sebesar Rp872.618.264.239.235,00 (delapan ratus tujuh puluh dua triliun enam ratus delapan belas miliar dua ratus enam puluh empat juta dua ratus tiga puluh sembilan ribu dua ratus tiga puluh lima rupiah).
