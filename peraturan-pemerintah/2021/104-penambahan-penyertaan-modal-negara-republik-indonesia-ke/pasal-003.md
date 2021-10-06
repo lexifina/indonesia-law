@@ -1,0 +1,2 @@
+# Pasal 3
+Dengan pengalihan seluruh saham Seri B sebagaimana dimaksud dalam Pasal 2, negara melakukan kontrol terhadap Perusahaan Perseroan (Persero) PT Hotel Indonesia Natour, Perusahaan Perseroan (Persero) PT Sarinah, Perusahaan Perseroan (Persero) PT Taman Wisata Candi Borobudur, Prambanan dan Ratu Boko, Perusahaan Perseroan (Persero) PT Angkasa Pura I, dan Perusahaan Perseroan (Persero) PT Angkasa Pura II melalui kepemilikan saham Seri A dwi warna dengan kewenangan sebagaimana diatur dalam Anggaran Dasar.
