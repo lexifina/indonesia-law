@@ -1,0 +1,5 @@
+# Pembukaan
+Menimbang bahwa untuk melaksanakan ketentuan pasal 4TA ayat (21 undang-Undang Nomor 19 Tahun 2or9 tentang perubahan Kedua Atas Undang-Undang Nomor 30 rahun 2oo2 tentang Komisi Pemberantasan Tindak pidana Kompsi, perlu menetapkan Peraturan Pemerintah tentang Lelang Benda Sitaan Komisi Pemberantasan Tindak pidana Korupsi;
+Mengingat l. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945:
+2. Undang-Undang Nomor 3O Tahun 2OO2 tentang Komisi Pemberantasan Tindak Pidana Konrpsi (L,embaran Negara Republik Indonesia Tahun 2OO2 Nomor 137, Tambahan Irmbaran Negara Republik Indonesia Nomor 42SOl sebagaimana telah beberapa kali diubakr terakhir dengan Undang-Undang Norrror l9 Tahurr ZOL9 tentang Perubalran Kedua atas Undang-Undang Nornor 30 Tahun 2OO2 tentang Komisi Pemberantasan Tindak pidana Korupsi (kmbaran Negara Republik Inclonesia Tahun 2OL9 Nomor 197, Tambahan Iembaran Negara Republik Indonesia Nomor 6aO9ll' MEMUTUSI(AN:
+Menetapkan PERATURAN PEMERINTAH TENTANG LELANG BENDA SITAAN KOMISI PEMBERANTASAN TINDAK PIDANA KORUPSI. BABI... SK No 112542 A
