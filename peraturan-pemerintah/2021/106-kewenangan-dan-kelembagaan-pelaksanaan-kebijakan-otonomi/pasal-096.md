@@ -1,0 +1,4 @@
+# Pasal 96
+(1) Dalam hal Presiden menerima rancangan undang-undang mengenai pembentukan daerah yang disampaikan oleh pimpinan Dewan Perwakilan Rakyat, Presiden menugaskan Menteri dan/atau para menteri untuk mewakili dalam pembahasan rancangan undang-undang di Dewan Perwakilan Rakyat.
+(2) Surat Presiden mengenai penugasan menteri sebagaimana dimaksud pada ayat (1) disampaikan kepada pimpinan Dewan Perwakilan Ralryat dalam jangka waktu paling lama 60 (enam puluh) Hari terhitung sejak tanggal surat pimpinan Dewan Perwakilan Rakyat diterima.
+(3) Tata cara pembahasan dan pengesahan rancangan undang-undang mengenai pembentukan daerah dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan mengenai pembentukan peraturan perundang-undangan dan Peraturan Dewan Perwakilan Rakyat tentang Tata Tertib Dewan Perwakilan Rakyat.

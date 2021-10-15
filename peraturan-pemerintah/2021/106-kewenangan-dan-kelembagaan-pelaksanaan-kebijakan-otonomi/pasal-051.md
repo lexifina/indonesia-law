@@ -1,0 +1,3 @@
+# Pasal 51
+(1) Dalam kurun waktu 14 (empat belas) Hari Bupati/Wali Kota tidak menyampaikan nama anggota DPRK yang diberhentikan dan nama pengganti antarwaktu sebagaimana dimaksud dalam Pasal 50 ayat (2), Gubernur meresmikan pemberhentian dan pengangkatan anggota DPRK.
+(2) Dalam kurun waktu 30 (tiga puluh) Hari Gubernur tidak meresmikan pemberhentian dan pengangkatan sebagaimana dimaksud dalam Pasal 50 ayat (1) dan ayat (3), Menteri meresmikan pemberhentian dan pengangkatan anggota DPRK berdasarkan usulan pimpinan DPRK, Bupati/Wali Kota, dan/atau umtan peringkat berikut dalam daftar peringkat hasil seleksi sesuai dengan daerah pengangkatannya. Bagian... SK No 005800 A
