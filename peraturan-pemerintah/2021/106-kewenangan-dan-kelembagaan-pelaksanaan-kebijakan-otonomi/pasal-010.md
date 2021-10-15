@@ -1,0 +1,2 @@
+# Pasal 10
+(1) Pemerintah Daerah Provinsi Papua dan Pemerintah Daerah Kabupaten/Kota dapat memberikan bantuan kepada masyarakat penyelenggara pendidikan yang memenuhi syarat sesuai dengan ketentuan peraturan perundang-undangan. (21 Pemberian bantuan kepada masyarakat penyelenggara pendidikan sebagaimana dimaksud pada ayat (1) memperhatikan status dan domisili penyelenggara pendidikan, serta memprioritaskan pengurus dan peserta didik pada masyarakat penyelenggara pendidikan yang mayoritas berasal dari OAP.
