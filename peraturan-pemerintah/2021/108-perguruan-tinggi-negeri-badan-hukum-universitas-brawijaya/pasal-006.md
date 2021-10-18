@@ -1,0 +1,4 @@
+# Pasal 6
+UB mempunyai tujuan:
+a. menghasilkan lulusan yang berkemampuan 'berjiwa kewirausahaan, profesional, akademik, mandiri, beretos kerja, disiplin, berakhlak luhur, berwawasan teknologi mutakhir sehingga mampu bersaing dan unggul di tingkat nasional dan internasional;
+b. menghasilkan karya inovasi teknologi, seni, sosial, dan budaya yang mampu berperan dalam pembangunan ekonomi bangsa, membangun kemandirian, berdasar nilai luhur budaya serta unggul di tingkat nasional maupun internasional; yang c. mewujudkan lingkungan pendidikan tinggi ramah, berdaya saing unggul, dan berteknologi tinggi sehingga mampu mengembangkan potensi setiap insan Sivitas Akademika; dan yang d. mewujudkan tata kelola perguruan tinggi akuntabel, tepat guna, efisien, mutakhir, dan terintegrasi sehingga mampu bersaing di tingkat nasional dan internasional.
