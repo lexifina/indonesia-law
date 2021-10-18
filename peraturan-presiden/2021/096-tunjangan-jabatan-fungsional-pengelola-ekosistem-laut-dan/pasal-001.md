@@ -1,0 +1,2 @@
+# Pasal 1
+dengan Dalam Peraturan Presiden ini yang dimaksud Tunjangan Jabatan Fungsional Pengelola Ekosistem Laut dan Pesisir, yang selanjutnya disebut T\rnjangan Pengelola Ekosistem Laut dan Pesisir adalah tunjangan jabatan yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional pengelola Ekosistem Laut dan Pesisir sesuai dengan ketentuan peraturan perundang-undangan.
