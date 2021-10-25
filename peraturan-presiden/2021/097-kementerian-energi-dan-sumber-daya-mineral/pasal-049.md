@@ -1,0 +1,2 @@
+# Pasal 49
+Pada saat Peraturan Presiden ini mulai berlaku, Peraturan Presiden Nomor 68 Tahun 2Ol5 tentang Kementerian Energi dan Sumber Daya Mineral (Lembaran Negara Republik Indonesia Tahun 2Ol5 Nomor I32l sebagaimana telah diubah dengan Peraturan Presiden Nomor 1O5 Tahun 2016 tentang Perubahan atas Peraturan Presiden Nomor 68 Tahun 2015 tentang Kementerian Energi dan Sumber Daya Mineral (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 289), dicabut dan dinyatakan tidak berlaku.
