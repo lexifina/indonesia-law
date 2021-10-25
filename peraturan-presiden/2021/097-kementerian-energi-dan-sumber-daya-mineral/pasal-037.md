@@ -1,0 +1,2 @@
+# Pasal 37
+(1) Kementerian Energi dan Sumber Daya Mineral harus men5rusun proses bisnis yang menggambarkan tata hubungan keda yang efektif dan efisien antar unit organisasi di lingkungan Kementerian Energi dan Sumber Daya Mineral. (21 Proses bisnis antar unit organisasi di lingkungan Kementerian Energi dan Sumber Daya Mineral sebagaimana dimaksud pada ayat (1) ditetapkan oleh Menteri. Pasal38... SK No 112643 A

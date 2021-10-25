@@ -1,0 +1,2 @@
+# Pasal 47
+Pada saat Peraturan Presiden ini mulai berlaku, unit organisasi yang melaksanakan penelitian dan pengembangan dinyatakan masih tetap berlaku dan dapat melaksanakan kegiatan penelitian dan pengembangan sesuai dengan tugas dan fungsi masing-masing sampai dengan diintegrasikan ke dalam Badan Riset dan Inovasi Nasional dengan jangka waktu sesuai dengan ketentuan peraturan perundang-undangan.
