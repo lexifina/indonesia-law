@@ -1,0 +1,2 @@
+# Pasal 76
+(1) Dalam hal Pelaku Usaha tidak melaporkan pelaksanaan Aksi Mitigasi Perubahan Iklim, Aksi Adaptasi Perubahan Iklim, NEK, dan sumber daya perubahan iklim pada SRN PPI, Menteri tidak menerbitkan Sertifikat Pengurangan Emisi GRK dan/atau tidak memberikan otorisasi. (21 Dalam hal Menteri tidak menerbitkan Sertifikat Pengurangan Emisi GRK dan/atau tidak memberikan otorisasi sebagaimana dimaksud pada ayat (1), Pelaku Usaha dilarang melakukan penyelenggaraan NEK.
