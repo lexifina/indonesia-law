@@ -1,0 +1,4 @@
+# Pasal 58
+(1) Penyelenggaraan NEK melalui pelaksanaan Pungutan Atas Karbon sebagaimana dimaksud dalam Pasal 47 ayat (1) huruf c dilakukan dalam bentuk pungutan di bidang perpajakan baik pusat dan daerah, kepabeanan dan cukai, serta pungutan negara lainnya, berdasarkan kandungan karbon dan/atau potensi emisi karbon dan/atau jumlah emisi karbon dan/atau kinerja Aksi Mitigasi Perubahan Iklim.
+(2) Pungutan Atas Karbon sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.
+(3) Menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan negara menyusun formulasi kebijakan dan strategi pelaksanaan Pungutan Atas Karbon setelah berkoordinasi dengan Menteri dan menteri terkait sesuai dengan tujuan pencapaian target NDC dan pengendalian emisi untuk pembangunan nasional.
