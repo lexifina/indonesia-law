@@ -1,0 +1,2 @@
+# Pasal 15
+Pada saat Undang-Undang ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan Undang-Undang Nomor I 1 Tahun 2016 tentang Pengampunan Pajak yang berkaitan dengan pengungkapan harta bersih, dinyatakan tidak berlaku sepanjang pengungkapan dilakukan sejak tanggal 1 Januari 2022 sampai dengan tanggal 30 Juni 2022 sesuai dengan ketentuan sebagaimana dimaksud dalam Pasal 6 ayat (1). BAB IX.. SK No 115602 A
