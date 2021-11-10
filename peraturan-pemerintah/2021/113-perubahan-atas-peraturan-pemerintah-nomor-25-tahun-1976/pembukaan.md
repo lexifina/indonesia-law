@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang a. bahwa untuk mendukung kebijakan Pemerintah dalam pembangunan perekonomian nasional khususnya peningkatan kapasitas usaha Badan Usaha Milik Negara dan/atau badan usaha lain, perlu mengubah maksud dan tujuan Perusahaan Perseroan (Persero) PT Danareksa;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Pemerintah tentang Perubahan Atas Peraturan Pemerintah Nomor 25 Tahun L976 tentang Penyertaan Modal Negara Republik Indonesia untuk Pendirian Pemsahaan Perseroan (Persero) "Dana Reksa';
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 19 Tahun 2003 tentang Badan Usaha Milik Negara ([rmbaran Negara Republik Indonesia Tahun 2003 Nomor 70, Tambahan Lembaran Negara Republik Indonesia Nomor 4297) sebagaimana telah diubah dengan Undang-Undang Nomor 11 Tahun 2O2O tentang Cipta Kerja (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 245, Tambahan Lembaran Negara Republik Indonesia Nomor 65731;
+3. Peraturan Pemerintah Nomor 25 Tahun t976 tentang Penyertaan Modal Negara Republik Indonesia untuk Pendirian Perusahaan Perseroan (Persero) "Dana Reksa" (L,embaran Negara Republik Indonesia Tahun 1976 Nomor s8); 4.Peratura.n... SK No I14057 A
+4. Peraturan Pemerintah Nomor 4l Tahun 2003 tentang Pelimpahan Kedudukan, Ttrgas dan Kewenangan Menteri Keuangan pada Perusahaan Perseroan (PERSERO), Perusahaan Umum (PERUM) dan Perusahaan Jawatan (PERJAN) kepada Menteri Negara Badan Usaha Milik Negara (Lembaran Negara Republik Indonesia Tahun 2OO3 Nomor 82, Tambahan Lembaran Negara Republik Indonesia Nomor a3O5);
+MEMUTUSKAN:
+Menetapkan PERATURAN PEMERINTAH TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 25 TAHUN 1976 TENTANG PENYERTAAN MODAL NEGARA REPUBLIK INDONESIA UNTUK PENDIRIAN PERUSAHAAN PERSEROAN (PERSERO) "DANA REKSA".
