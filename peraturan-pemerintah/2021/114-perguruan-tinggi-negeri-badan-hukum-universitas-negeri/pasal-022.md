@@ -1,0 +1,2 @@
+# Pasal 22
+(1) Rektor menjamin setiap anggota Sivitas Akademika melaksanakan otonomi keilmuan secara bertanggung jawab dan sesuai dengan kode etik dan ketentuan peraturan yang berlaku di UNP. (21 Otonomi SK No l0ll32 A _13_ (21 Otonomi keilmuan sebagaimana dimaksud pada ayat (1) merupakan otonomi Sivitas Akademika pada suatu cabang ilmu pengetahuan dan teknologi dalam menemukan, mengembangkan, mengungkapkan, dan/atau mempertahankan kebenaran ilmiah menurut kaidah, metode keilmuan, dan budaya akademik sesuai dengan ketentuan peraturan perundang-undangan.
