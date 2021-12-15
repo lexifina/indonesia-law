@@ -1,0 +1,3 @@
+# Pasal 17
+(1) Warga negara Indonesia dan lembagalbadan hukum Indonesia dapat memperoleh manfaat atas program layanan yang dilaksanakan menggunakan hasil pengembangan Dana Abadi di Bidang Pendidikani (21 Dalam SK No 081217 A _13_ (21 Dalam rangka mendukung dan melaksanakan politik luar negeri serta kerja sama internasional, penerima manfaat program layanan dapat diberikan kepada selain warga negara Indonesia atau lembaga/ badan hukum Indonesia.
+(3) Ketentiran lebih lanjut mengenai tata cara perencanaan, penganggarar,) penyaluran, dan pertanggungjawaban pemanfaatan hasil pengembangan Dana Abadi di Bidang Pendidikan ditetapkan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan negara.
