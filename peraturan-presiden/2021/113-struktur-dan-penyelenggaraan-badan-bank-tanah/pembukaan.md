@@ -1,0 +1,5 @@
+# Pembukaan
+Menimbang bahwa berdasarkan ketentuan Pasal 2 Peraturan Pemerintah Nomor 64 Tahun 2021 tentang Badan Bank Tanah telah dibentuk Badan Bank Tanah yang merupakan Badan Hukum Indonesia, yang selanjutnya berdasarkan ketentuan Pasal 26, Pasal 32, Pasal 33, Pasal 34, Pasal 44 ayat (21, dan Pasal 48 ayat (2) Peraturan Pemerintah Nomor 64 Tahun 2021 tentang Badan Bank Tanah, sebagai pelaksanaan ketentuan Pasal 134 Undang-Undang Nomor 11 Tahun 2O2O tentang Cipta Kerja, perlu menetapkan Peraturan Presiden tentang Struktur dan Penyelenggaraan Badan Bank Tanah;
+Mengingat I Pasal 4 ayat (1) Undang-Undang Dasar N6gara Republik Indonesia Tahun 1945; 2 Undang-Undang Nomor l1 Tahun 2020 tentang Cipta Kerja (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 245, Tambahan Lembaran Negara Republik Indonesia Nomor 6573); 3 Peraturan Pemerintah Nomor 64 Tahun 2O2l tentang Badan Bank Tanah (Lembaran Negara Republik Indonesia Tahun 2O2l Nomor 109, Tambahan Lembaran Negara Republik Indonesia Nomor 6683);
+MEMUTUSKAN:
+Menetapkan PERATURAN PRESIDEN TENTANG STRUKTUR DAN PENYELENGGARAAN BADAN BANK TANAH. BABI,.. SK No 098895 A
