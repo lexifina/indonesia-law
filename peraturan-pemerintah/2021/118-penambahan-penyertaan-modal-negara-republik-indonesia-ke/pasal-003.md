@@ -1,0 +1,2 @@
+# Pasal 3
+Dengan pengalihan seluruh saham Seri B sebagaimana dimaksud dalam Pasal 2, negara melakukan kontrol terhadap Perusahaan Perseroan (Persero) PT Perusahaan Perdagangan Indonesia, Perusahaan Perseroan (Persero) PT Garam, Perusahaan Perseroan (Persero) PT Sang Hyang Seri, Perusahaan Perseroan (Persero) PT Berdikari, dan Perusahaan Perseroan (Persero) PT Perikanan Indonesia melalui kepemilikan saham Seri A dwi warna dengan kewenangan sebagaimana diatur dalam Anggaran Dasar.
