@@ -1,0 +1,10 @@
+# Pembukaan
+Menimbang a bahwa untuk melaksanakan ketentuan pasal 2l ayat (21 Peraturan Pemerintah Nomor L7 Tahun 2OlT tentang Sinkronisasi Proses Perencanaan dan penganggaran Pembangunan Nasional, Pemerintah telah menetapkan Peraturan Presiden Nomor 85 Tahun 2O2l tentang Rencana Kerja Pemerintah Tahun 2022;
+b. bahwa dalam rangka mendukung terwujudnya perekonomian nasional berdasarkan demokrasi ekonomi dengan prinsip kebersamaan, efisiensi, berkeadilan, berkelanjutan, berwawasan lingkungan, kemandirian, serta dengan menjaga keseimbangan kemajuan dan kesatuan ekonomi nasional, telah disusun Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2022 yang termuat dalam Undang-Undang Nomor 6 Tahun 2O2l tentang Anggaratr Pendapatan dan Belanja Negara Tahun Anggaran 2022; peraturan c. bahwa berdasarkan ketentuan pasal 30 Pemerintah Nomor 17 Tahun 2ol7 tentang sinkronisasi Proses Perencanaan dan Penganggaran pembangunan Nasional, perlu dilakukan pemutakhiran Rencana Kerja Pemerintah Tahun 2022 berdasarkan Undang-Undang Nomor 6 Tahun 2O2l tentang Anggaran pendapatan dan Belanja Negara Tahun Anggaran 2022;
+d. bahwa SK No 131027 A
+d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, dipandang perlu menetapkan Peraturan Presiden tentang Pemutakhiran Rencana Kerja Pemerintah Tahun 2022;
+Mengingat 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 6 Tahun 2O2l tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2022 (Lembaran Negara Republik Indonesia Tahun 2O2l Nomor 245, Tambahan Lembaran Negara Republik Indonesia Nomor 6735);
+3. Peraturan Pemerintah Nomor 17 Tahun 2Ol7 tentang Sinkronisasi Proses Perencanaan dan Penganggaran Pembangunan Nasional (Lembaran Negara Republik Indonesia Tahun 2Ol7 Nomor 105, Tambahan Lembaran Negara Republik Indonesia Nomor 6056);
+4. Peraturan Presiden Nomor 85 Tahun 2O2l tentang Rencana Kerja Pemerintah Tahun 2022 (Lembaran Negara Republik Indonesia Tahun 2O2l Nomor 2lll; MEMUTUSI(AN:
+Menetapkan PERATURAN PRESIDEN TENTANG PEMUTAKHIRAN RENCANA KERJA PEMERINTAH TAHUN 2022.
