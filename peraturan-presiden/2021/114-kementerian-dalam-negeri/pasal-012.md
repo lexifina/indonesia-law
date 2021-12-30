@@ -1,0 +1,12 @@
+# Pasal 12
+Dalam melalqpanakan tugas sebagaimana dimaksud dalam Pasal 1 1, Direktorat Jenderal Politik dan Pemerintahan Umum menyelenggarakan fungsi:
+a. perumusan kebijakan di bidang politik dalam negeri dan kehidupan demokrasi, serta fasilitasi organisasi masyarakat sesuai dengan ketentuan peraturan perundang-undangan;
+b. pelaksanaan. SK Nlo 112720 A
+b. pelaksanaan kebijakan di bidang koordinasi penyelenggaraan politik dalam negeri dan kehidupan demokrasi, penerapan penghayatan dan pengamalan ideologi Pancasila, pembinaan wawasan kebangsaan dan ketahanan nasional, pembinaan kewaspadaan nasional, pembinaan kerukunan antar suku dan intra suku, umat beragama, ras, dan golongan lainnya sesuai dengan ketentuan peraturan perundang-undangan;
+c. pelaksanaan kebijakan di bidang fasilitasi organisasi masyarakat dan fasilitasi penanganan konflik sosial sesuai dengan ketentuan peraturan perundang-undangan;
+d. pelaksanaan pembinaan umum di bidang penyelenggaraan politik dalam negeri dan kehidupan demokrasi, fasilitasi organisasi masyarakat, penerapan penghayatan dan pengamalan ideologi Pancasila, pembinaan wawasan kebangsaan dan ketahanan nasional, pembinaan kewaspadaan nasional, pembinaan kerukunan antar suku dan intra suku, umat beragama, ras, dan golongan lainnya, serta fasilitasi penanganan konflik sosial sesuai dengan ketentuan peraturan perundang-undangan;
+e. pemberian bimbingan teknis dan supervisi di bidang penyelenggaraan politik dalam negeri dan kehidupan demokrasi, fasilitasi organisasi masyarakat, penerapan penghayatan dan pengamalan ideologi Pancasila, pembinaan wawasan kebangsaan dan ketahanan nasional, pembinaan kewaspadaan nasional, pembinaan kerukunan antar suku dan intra suku, umat beragama, ras, dan golongan lainnya, serta fasilitasi penanganan konflik sosial sesuai dengan ketentuan peraturan perundang-undangan;
+f. pelaksanaan. SK No ll2
+f. pelaksanaan pemantauan, evaluasi, dan pelaporan di bidang penyelenggaraan politik dalam negeri dan kehidupan demokrasi, fasilitasi organisasi masyarakat, penerapan penghayatan dan pengamalan ideologi Pancasila, pembinaan wawasan kebangsaan dan ketahanan nasional, pembinaan kewaspadaan nasional, pembinaan kerukunan antar suku dan intra suku, umat beragama, ras, dan golongan lainnya, serta fasilitasi penanganan konflik sosial;
+g. pelaksanaan administrasi Direktorat Jenderal; dan
+h. pelaksanaan fungsi lain yang diberikan oleh Menteri.
