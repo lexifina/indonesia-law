@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang a. bahwa untuk mendukung kebijakan Pemerintah dalam pembangunan perekonomian nasional khususnya di bidang industri pertahanan, perlu mengubah maksud dan tujuan Perusahaan Perseroan (Persero) Dalam Bidang Industri Elektronika Profesional dan Komponen, yang selanjutnya Perusahaan Perseroan dimaksud dalam Anggaran Dasar disebut Perusahaan Perseroan (Persero) PT Len Industri;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Pemerintah tentang Perubahan Atas Peraturan Pemerintah Nomor 16 Tahun 1991 tentang Penyertaan Modal Negara Republik Indonesia untuk Pendirian Perusahaan Perseroan (Persero) Dalam Bidang Industri Elektronika Profesional dan Komponen;
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang. SK No I14350 A
+2. Undang-Undang Nomor 19 Tahun 2003 tentang Badan Usaha Milik Negara (Lembaran Negara Republik Indonesia Tahun 2OO3 Nomor 70, Tambahan Lembaran Negara Republik Indonesia Nomor 4297);
+3. Peraturan Pemerintah Nomor 16 Tahun 1991 tentang Penyertaan Modal Negara Republik Indonesia untuk Pendirian Perusahaan Perseroan (Persero) Dalam Bidang Industri Elektronika Profesional dan Komponen (Lembaran Negara Republik Indonesia Tahun 1991 Nomor 22); 4, Peraturan Pemerintah Nomor 4I Tahun 2003 tentang Pelimpahan Kedudukan, T\rgas dan Kewenangan Menteri Keuangan pada Perusahaan Perseroan (PERSERO), Perusahaan Umum (PERUM) dan Perusahaan Jawatan (PERJAN) kepada Menteri Negara Badan Usaha Milik Negara (Lembaran Negara Republik Indonesia Tahun 2003 Nomor 82, Tambahan Lembaran Negara Republik Indonesia Nomor a305);
+MEMUTUSKAN:
+Menetapkan PERATURAN PEMERINTAH TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 16 TAHUN I99I TENTANG PENYERTAAN MODAL NEGARA REPUBLIK INDONESIA UNTUK PENDIRIAN PERUSAHAAN PERSEROAN (PERSERO) DALAM BIDANG INDUSTRI ELEKTRONIKA PROFESIONAL DAN KOMPONEN.
