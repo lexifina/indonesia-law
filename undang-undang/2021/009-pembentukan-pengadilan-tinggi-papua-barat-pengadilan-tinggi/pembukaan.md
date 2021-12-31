@@ -1,0 +1,11 @@
+# Pembukaan
+Menimbang a. bahwa peradilan umum merupakan lingkungan peradilan di bawah Mahkamah Agung sebagai pelaku kekuasaan kehakiman yang merdeka untuk menyelenggarakan peradilan guna menegakkan hukum dan keadilan sesuai dengan amanat Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+b. bahwa dengan terbentuknya Provinsi Papua Barat, Provinsi Kepulauan Riau, Provinsi Sulawesi Barat, dan Provinsi Kalimantan Utara, serta untuk meningkatkan pelayanan hukum kepada masyarakat dan demi tercapainya penyelesaian perkara secara sederhana, cepat, dan biaya ringan, perlu membentuk Pengadilan Tinggi di Ibu Kota Provinsi Papua Barat, Provinsi Kepulauan Riau, Provinsi Sulawesi Barat, dan Provinsi Kalimantan Utara;
+c. bahwa sesuai dengan ketentuan Pasal 9 Undang-Undang Nomor 2 Tahun 1986 tentang Peradilan Umum sebagaimana telah beberapa kali diubah, terakhir dengan Undang-Undang Nomor 49 Tahun 2OO9 tentang Perubahan Kedua atas Undang-Undang Nomor 2 Tahun 1986 tentang Peradilan Umum, pengadilan tinggi dibentuk dengan undang-undang;
+d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu membentuk Undang-Undang tentang Pembentukan Pengadilan Tinggi Papua Barat, Pengadilan Tinggi Kepulauan Riau, Pengadilan Tinggi Sulawesi Barat, dan Pengadilan Tinggi Kalimantan Utara;
+Mengingat SK No I12915 A
+Mengingat 1. Pasal 20, Pasal 2I, Pasal 24, dan Pasal 24A ayat (5) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 2 Tahun 1986 tentang Peradilan Umum (Lembaran Negara Republik Indonesia Tahun 1986 Nomor 20, Tambahan Lembaran Negara Republik Indonesia Nomor 3327) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-Undang Nomor 49 Tahun 2OO9 tentang Perubahan Kedua atas Undang-Undang Nomor 2 Tahun 1986 tentang Peradilan Umum (Lembaran Negara Republik Indonesia Tahun 2OO9 Nomor 158, Tambahan Lembaran Negara Republik Indonesia Nomor 5077);
+Dengan Persetujuan Bersama DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA
+MEMUTUSKAN
+Menetapkan UNDANG-UNDANG TENTANG PEMBENTUKAN PENGADILAN TINGGI PAPUA BARAT, PENGADILAN TINGGI KEPULAUAN RIAU, PENGADILAN TINGGI SULAWESI BARAT, DAN PENGADILAN TINGGI KALIMANTAN UTARA.
