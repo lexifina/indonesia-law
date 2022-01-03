@@ -1,0 +1,3 @@
+# Pasal 8
+(1) Pelaksanaan RUNK LLAJ, RAK LLAJ Kementerian/ Lembaga, RAK LLAJ Provinsi, dan RAK LLAJ Kabupaten lKota sebagaimana dimaksud dalam Pasal 7 dilakukan evaluasi secara berkala setiap 3 (tiga) bulan. (21 Evaluasi sebagaimana dimaksud pada ayat (1) dilakukan oleh masing-masing Penanggung Jawab Pilar melalui Forum LLAJ sebagaimana dimaksud dalam Pasal 7 ayat (31, ayat (41, dan ayat (5).
+(3) Hasil evaluasi sebagaimana dimaksud pada ayat (1) disampaikan oleh Penanggung Jawab Pilar kepada Menteri. (41 Menteri menyusun laporan tahunan evaluasi pelaksanaan RUNK LLAJ, RAK LLAJ Kementerian/Lembaga, RAK LLAJ Provinsi, dan RAK LLAJ Kabupaten/Kota berdasarkan hasil evaluasi sebagaimana dimaksud pada ayat (3).
