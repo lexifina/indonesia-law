@@ -1,0 +1,2 @@
+# Pasal 146
+Dalam melaksanakan Pengelolaan Kawasan Cagar Budaya, badan pengelola sebagaimana dimaksud dalam Pasal 145 berkoordinasi dengan kementerian/lembaga terkait, organisasi perangkat daerah yang menyelenggarakan urusan pemerintahan daerah di bidang kebudayaan pada Pemerintah Daerah provinsi, dan/atau organisasi perangkat daerah yang menyelenggarakan urusan pemerintahan daerah di bidang kebudayaan pada Pemerintah Daerah kabupaten/ kota.
