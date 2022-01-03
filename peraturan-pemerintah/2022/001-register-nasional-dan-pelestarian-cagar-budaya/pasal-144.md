@@ -1,0 +1,2 @@
+# Pasal 144
+SK No 132246 A Pasal 144 Badan pengelola sebagaimana dimaksud dalam Pasal 142 ayat (2) huruf b dilaksanakan oleh organisasi perangkat daerah yang menyelenggarakan urusan pemerintahan daerah di bidang kebudayaan pada Pemerintah Daerah provinsi dan organisasi perangkat daerah yang menyelenggarakan urusan pemerintahan daerah di bidang kebudayaan pada Pemerintah Daerah kabupaten/kota berdasarkan peringkat Kawasan Cagar Budaya.
