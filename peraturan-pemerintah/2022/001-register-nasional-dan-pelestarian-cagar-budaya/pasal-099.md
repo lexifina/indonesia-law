@@ -1,0 +1,2 @@
+# Pasal 99
+Setiap Orang yang melakukan Pemugaran Cagar Budaya didampingi oleh unit organisasi pada kementerian yang menyelenggarakan urusan pemerintahan di bidang kebudayaan danf atau organisasi perangkat daerah yang menyelenggarakan urusan pemerintahan daerah di bidang kebudayaan pada Pemerintah Daerah provinsi atau organisasi perangkat daerah yang menyelenggarakan urusan pemerintahan daerah di bidang kebudayaan pada Pemerintah Daerah kabupaten/ kota.
