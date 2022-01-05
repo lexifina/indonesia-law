@@ -1,0 +1,4 @@
+# Pembukaan
+Menimbang a. bahwa Kawasan Ekonomi Khusus Tanjung Api-Api yang ditetapkan dengan Peraturan Pemerintah Nomor 51 Tahun 2Ol4 tentang Kawasan Ekonomi Khusus Tanjung Api-Api tidak dapat beroperasi sesuai dengan jangka waktu yang ditetapkan herdasarkan ketentuan peraturan perundang-undangan; b bahwa berdasarkan pertimbangan sebagaimana Cimaksud dalam huruf a, perlu menetapkan Peraturan Pemerintah tentang Pencabutan Peraturan Pemerintah Nomor 5i Tahun 2Ol4 tentang Kawasan Ekonomi Khusus Tanjung Api-Api; Mengirrgat 1 Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; 2 Undang-Undang Nomor 39 Tahun 2OO9 tentang Kawasan Ekonomi Khusus (Lembaran Negara. Republik Indonesia Tahun 2OO9 Nomor 147, Tambahan Lembaran Negara Republik Indonesia Nomor 5056);
+MEMUTUSKAN:... SK No 114443 A MEMUT1JSKAN
+Menetapkan PERATURAN PEMERINTAH TENTANG PENCABUTAN PERATURAN PEMERINTAH NOMOR 51 TAHUN 2OI4 TENTANG KAWASAN EKONOMi KHUSUS TANJUNG API-API.
