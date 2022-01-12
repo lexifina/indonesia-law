@@ -1,0 +1,2 @@
+# Pasal 3
+Dengan pengalihan seluruh saham Seri B sebagaimana dimaksud dalam Pasal 2, negara melakukan kontrol terhadap Perusahaan Perseroan (Persero) PI Dirgantara Indonesia, Perusahaan Perseroan (Persero) PT PAL Indonesia, Perusahaan Perseroan (Persero) PI Pindad, dan Perusahaan Perseroan (Persero) PT Dahana melalui kepemilikan saham Seri A dwi warna dengan kewenangan sebagaimana diatur dalam Anggaran Dasar.
