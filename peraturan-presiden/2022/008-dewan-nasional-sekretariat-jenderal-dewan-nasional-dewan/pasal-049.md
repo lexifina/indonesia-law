@@ -1,0 +1,2 @@
+# Pasal 49
+Pada saat Peraturan Presiden ini mulai berlaku, Peraturan Presiden Nomor 33 Tahun 201O tentang Dewan Nasional dan Dewan Kawasan Kawasan Ekonomi Khusus sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Presiden Nomor 150 Tahun 2014 tentang Perubahan Kedua Atas Peraturan Presiden Nomor 33 Tahun 2O10 tentang Dewan Nasional dan Dewan Kawasan Kawasan Ekonomi Khusus (l,embaran Negara Republik Indonesia Tahun 2Ol4 Nomor 2771, dicabut dan dinyatakan tidak berlaku.
