@@ -1,0 +1,6 @@
+# Pasal 21
+Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 2O, Direktorat Jenderal Perundingan Perdagangan Internasional menyelenggarakan fungsi:
+a. perumusan kebijakan di bidang kerja sama dan perdagangan barang, perdagangan jasa, investasi perdagangan barang dan jasa, kerja sama ekonomi dan teknik perdagangan, fasilitasi perdagangan di forum bilateral, regional, dan multilateral, serta organisasi internasional lainnya;
+b. pelaksanaan kebijakan di bidang kerja sama dan perdagangan barang, perdagangan jasa, investasi perdagangan barang dan jasa, ke{a sama ekonomi dan teknik perdagangan, fasilitasi perdagangan di forum bilateral, regional, dan multilateral, serta organisasi internasional lainnya; pelaporan di bidang kerja c. pelaksanaan evaluasi dan sama dan perundingan perdagangan barang, perdagangan jasa, investasi perdagangan barang dan jasa, kerja sama ekonomi dan teknik perdagangan, fasilitasi perdagangan di forum bilateral, regional, dan multilateral, serta organisasi internasional lainnya;. d. pelaksanaan.. SK No 112872A -L2-
+d. pelaksanaan administrasi Direktorat Jenderal Perundingan Perdagangan Internasional; dan
+e. pelaksanaan fungsi lain yang diberikan oleh Menteri.
