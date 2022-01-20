@@ -1,0 +1,2 @@
+# Pasal 52
+Pada saat Peraturan Presiden ini mulai berlaku, tugas dan fungsi unit kerja yang melaksanakan fungsi penelitian, pengembangan, pengkajian, dan penerapan ilmu pengetahuan dan teknologi yang menghasilkan invensi dan inovasi di lingkungan Kementerian Perdagangan dikoordinasikan oleh Sekretariat Jenderal sampai dengan diintegrasikan ke dalam Badan Riset dan Inovasi Nasional dengan jangka waktu sesuai dengan ketentuan peraturan perundang-undangan.
