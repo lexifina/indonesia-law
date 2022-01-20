@@ -1,0 +1,10 @@
+# Pasal 12
+Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 11, Direktorat Jenderal Perdagangan Dalam Negeri menyelenggarakan fungsi:
+a. perumusan kebljakan di bidang pembinaan usaha perdagangan dan pelaku distribusi, pengembangan serta pengelolaan sarana perdagangan dan logistik, pengendalian distribusi dan ketersediaan barang kebutuhan pokok dan/ atau barang penting, peningkatan pemasaran produk dalam negeri serta perdagangan melalui sistem elektronik dan perdagangan jasa;
+b. pelaksanaan kebiiakan di bidang pembinaan usaha perdagangan dan pelaku distribusi, pengembangan serta pembinaan pengelolaan sarana perdagangan dan logistik, pengendalian distribusi dan ketersediaan barang kebutuhan pokok dan/atau barang penting, peningkatan pemasaran produk dalam negeri serta perdagangan melalui sistem elektronik dan perdagangan jasa;
+c. pen]rusunan... SK No l12867A
+c. penyusunan norna, standar, prosedur, dan kriteria di bidang pembinaan usaha perdagangan dan pelaku distribusi, pengembangan serta pengelolaan sarana perdagangan dan logistik, pengendalian distribusi dan ketersediaan barang kebutuhan pokok dan/atau barang penting, peningkatan pemasaran produk dalam negeri serta perdagangan melalui sistem elektronik;
+d. pemberian bimbingan teknis dan supervisi di bidang pembinaan usaha perdagangan dan pelaku distribusi, pengembangan serta pengelolaan sarana perdagangan dan logistik, pengendalian distribusi dan ketersediaan barang kebutuhan pokok dan/atau barang penting, peningkatan pemasaran produk dalam negeri serta perdagangan melalui sistem elektronik;
+e. pelaksanaan evaluasi dan pelaporan di bidang pembinaan usaha perdagangan dan pelaku distribusi, pengembangan serta pembinaan dan pengelolaan sarana perdagangan dan logistik, pengendalian distribusi dan ketersediaan barang kebutuhan pokok dan/ atau barang penting, peningkatan pemasaran produk dalam negeri, serta perdagangan melalui sistem elektronik dan perdagangan jasa;
+f. pelaksanaan administrasi Direktorat Jenderal Perdagangan Dalam Negeri; dan
+g. pelaksanaan fungsi lain yang diberikan oleh Menteri. Bagian SK No012979A
