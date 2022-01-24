@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Nilai pengurangan penyertaan modal negara sebagaimana dimaksud dalam Pasal I sebesar Rp499.997.421.0OO,O0 (empat ratus sembilan puluh sembilan miliar sembilan ratus sembilan puluh tujuh juta empat ratus dua puluh satu ribu rupiah), yang merupakan modal disetor Perusahaan Perseroan (Persero) PT Perusahaan Pengelola Aset pada Perusahaan Perseroan (Persero) PT Nindya Karya.
+(2) Modal... SK No I14484 A (21 Modal disetor sebagaimana dimaksud pada ayat (l), merupakan sebagian modal Perusahaan Perseroan (Persero) PT Perusahaan Pengelola Aset yang diperuntukkan untuk restrukturisasi dan/atau revitalisasi Badan Usaha Milik Negara.
