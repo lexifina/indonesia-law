@@ -1,0 +1,7 @@
+# Pembukaan
+Menimbang bahwa sebagai tindak lanjut ditetapkannya Keputusan Presiden Nomor 113/P Tahun 2OL9 tentang Pembentukan Kementerian Negara dan Pengangkatan Menteri Negara Kabinet Indonesia Maju Periode Tahun 2Ol9-2O24 dan untuk melaksanakan ketentuan Pasal l1 Undang-Undang Nomor 39 Tahun 2OO8 tentang Kementerian Negara, perlu menetapkan Peraturan Presiden tentang Kementerian Perhubungan; Dasar Mengingat l. Pasal 4 ayat (1) dan Pasal 17 Undang-Undang Negara Republik Indonesia Tahun 1945; 2OO8 tentang 2. Undang-Undang Nomor 39 Tahun Kementerian Negara (kmbaran Negara Republik Indonesia Tahun 2008 Nomor 166, Tambahan Lembaran Negara Republik Indonesia Nomor 4916);
+3. Peraturan Presiden Nomor 60 Tahun 2Ol2 tentarrg Wakil Menteri (kmbaran Negara Republik Indonesia Tahun 2012 Nomor 129) sebagaimana telah diubah dengan Peraturan Presiden Nomor 134 Tahun 2Ol4 tentang Perubahan atas Peraturan Presiden Nomor 60 Tahun 2Ol2 tentangWakil Menteri (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 272);
+4. Peraturan... SK No 1346544
+4. Peraturan Presiden Nomor 68 Tahun 2019 tentang Organisasi Kementerian Negara (Lembaran Negara Republik Indonesia Tahun 2Ol9 Nomor 2O3l sebagaimana telah diubah dengan Peraturan Presiden Nomor 32 Tahun 2O2l tentang Perubahan Atas Peraturan Presiden Nomor 68 Tahun 2019 tentang Organisasi Kementerian Negara (lembaran Negara Republik Indonesia Tahun 2021 Nomor 106);
+MEMUTUSKAN:
+Menetapkan PERATURAN PRESIDEN TENTANG KEMENTERIAN PERHUBUNGAN.
