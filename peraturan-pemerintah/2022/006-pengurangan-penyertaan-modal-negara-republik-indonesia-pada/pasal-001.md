@@ -1,0 +1,2 @@
+# Pasal 1
+Negara Republik Indonesia melakukan pengurangan penyertaan modal pada Perusahaan Perseroan (Persero) PT Perusahaan Pengelola Aset yang didirikan berdasarkan Peraturan Pemerintah Nomor 10 Tahun 2004 tentang Pendirian Perusahaan Perseroan (Persero) di Bidang Pengelolaan Aset ss$agaimana telah diubah dengan Peraturan Pemerintah Nomor 61 Tahun 2OO8 tentang Perubahan Atas Peraturan Pemerintah Nomor 10 Tahun 2OO4 tentang Pendirian Perusahaan Perseroan (Persero) di Bidang Pengelolaan Aset,
