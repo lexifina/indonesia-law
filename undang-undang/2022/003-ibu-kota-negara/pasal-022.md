@@ -1,0 +1,5 @@
+# Pasal 22
+(1) lembaga Negara berpindah kedudukan serta menjalankan tugas, fungsi, dan peran secara bertahap di Ibu Kota Nusantara.
+(2) Pemindahan kedudukan l,embaga Negara secara bertahap sebagaimana dimaksud pada ayat (1) dilakukan berdasarkan Rencana Induk Ibu Kota Nusantara.
+(3) Pemerintah Pusat menentukan Lembaga Pemerintah Non kementerian, Lembaga Non struktural, lembaga pemerintah lainnya, dan aparatur sipil negara yang tidak dipindahkan kedudukannya ke Ibu Kota Nusantara. (41 Perwakilan negara asing dan perwakilan organisasi/lembaga internasional akan berkedudukan di Ibu Kota Nusantara berdasarkan kesanggupan dari masing-masing perwakilan negara asing dan perwakilan organisasi/lembaga internasional tersebut.
+(5) Ketentuan lebih lanjut mengenai pemindahan Lembaga Negara, aparatur sipil negara, perwakilan negara asing, dan perwakilan organisasi/lembaga internasional sebagaimana dimaksud pada ayat (1), ayat (2), ayat (3), dan ayat (4) diatur dalam Peraturan Presiden. BABVII... SK No l16274A
