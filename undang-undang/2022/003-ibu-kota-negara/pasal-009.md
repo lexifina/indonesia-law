@@ -1,0 +1,2 @@
+# Pasal 9
+(l) Otorita Ibu Kota Nusantara dipimpin oleh Kepala Otorita Ibu Kota Nusantara dan dibantu oleh seorang Wakil Kepala Otorita Ibu Kota Nusantara yang ditunjuk, diangkat, dan diberhentikan langsung oleh Presiden setelah berkonsultasi dengan DPR. (21 Pelantikan Kepala Otorita Ibu Kota Nusantara dan Wakil Kepala Otorita Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) dilaksanakan oleh Presiden.

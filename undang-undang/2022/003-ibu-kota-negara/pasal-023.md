@@ -1,0 +1,2 @@
+# Pasal 23
+(1) Dalam rangka persiapan, pembangunan, dan pemindahan Ibu Kota Negara, serta penyelenggaraan Pemerintahan Daerah Khusus lbu Kota Nusantara, kekuasaan Presiden sebagai pengelola keuangan negara dikuasakan kepada Kepala Otorita Ibu Kota Nusantara. (21 Kepala Otorita Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) berkedudukan sebagai pengguna anggaran/pengguna barang untuk Ibu Kota Nusantara.

@@ -1,0 +1,2 @@
+# Pasal 21
+SK No 116273 A Pasal 21 Penataan ruang, pertanahan dan pengalihan hak atas tanah, lingkungan hidup, penanggulangan bencana, serta pertahanan dan keamanan sebagaimana dimaksud dalam Pasal 15 sampai dengan Pasal 20 dilaksanakan dengan memperhatikan dan memberikan perlindungan terhadap hak-hak individu atau hak-hak komunal masyarakat adat dan nilai-nilai budaya yang mencerminkan kearifan lokal.

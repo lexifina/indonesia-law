@@ -1,0 +1,8 @@
+# Pasal 5
+(1) Ibu Kota Nusantara berfungsi sebagai Ibu Kota Negara Kesatuan Republik Indonesia yang menjadi tempat penyelenggaraan kegiatan pemerintahan pusat, serta tempat kedudukan perwakilan negara asing dan perwakilan organisasi/lembaga internasional. (21 Sebagai satuan pemerintahan daerah yang bersifat khusus, Pemerintahan Daerah Khusus Ibu Kota Nusantara mengatur dan mengurus sendiri urusan pemerintahan sebagaimana ditetapkan dan diatur dengan Undang-Undang ini.
+(3) Dikecualikan dari satuan pemerintahan daerah lainnya, di Ibu Kota Nusantara hanya diselenggarakan pemilihan umum tingkat nasional.
+(4) Kepala Otorita Ibu Kota Nusantara merupakan kepala Pemerintah Daerah Khusus Ibu Kota Nusantara yang berkedudukan setingkat menteri, ditunjuk, diangkat, dan diberhentikan oleh Presiden setelah berkonsultasi dengan DPR.
+(5) Pemerintahan Daerah Khusus Ibu Kota Nusantara menjalankan fungsi dan peran pemerintahan daerah khusus yang diatur dalam Undang-Undang ini, kecuali yang oleh peraturan perundang-undangan ditentukan sebagai urusan pemerintahan pusat.
+(6) Otorita Ibu Kota Nusantara berhak menetapkan peraturan untuk menyelenggarakan Pemerintahan Daerah Khusus Ibu Kota Nusantara dan/atau melaksanakan kegiatan persiapan, pembangunan, dan pemindahan Ibu Kota Negara.
+(7) Ketentuan... SK No 116244 A
+(7) Ketentuan lebih lanjut mengenai susunan dan tata cara penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara, pembentukan peraturan Ibu Kota Negara selain mengenai pajak dan pungutan lain, serta pelaksanaan kegiatan persiapan, pembangunan, dan pemindahan Ibu Kota Negara oleh Otorita Ibu Kota Nusantara diatur dengan Peraturan Presiden.
