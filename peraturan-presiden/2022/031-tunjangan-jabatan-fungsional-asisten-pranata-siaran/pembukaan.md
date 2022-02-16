@@ -1,0 +1,11 @@
+# Pembukaan
+Menimbang a. bahwa untuk meningkatkan mutu, prestasi, pengabdian, dan produktivitas kinerja Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Asisten Pranata Siaran, perlu diberikan Tunjangan Jabatan Fungsional Asisten Pranata Siaran yang sesuai dengan beban kerja dan tanggung jawab pekerj aan;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a; perlu menetapkan Peraturan Presiden tentang Thnjangan Jabatan Fungsional Asisten Pranata Siaran;
+Mengingat 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik IndonesiaTahun 1945;
+2. Undang-Undang Nomor 5 Tahun 20 14 tentang Aparatur Sipil Negara (Lembaran Negara Republik Indonesia Tahun 2Ol4 Nomor 6, Tambahan Lembaran Negara Republik Indonesia Nomor 5494);
+3. Peraturan Pemerintah Nomor 7 Tahun Lg77 te tang Peraturan Gaji Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 1977 Nomor 11, Tambahan Lembaran Negara Republik Indonesia Nomor 3098) sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Pemerintah Nomor 15 Tahun 2Ol9 tentang Perubahan Kedelapan Belas atas Peraturan Pemerintah Nomor 7 Tahun 1977 tettang Peraturan Gaji Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2019 Nomor 43);
+4. Peraturan... SK No 134631A
+4. Peraturan Pemerintah Nomor 11 Tahun 2OL7 tentar:g Manajemen Pegawai Negeri Sipil (lembaran Negara Republik Indonesia Tahun 2Ol7 Nomor 63, Tambahan Lembaran Negara Republik Indonesia Nomor 6037) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 17 Tahun 2020 tentang Perubahan atas Peraturan Pemerintah Nomor 11 Tahun 2017 tentang Manajemen Pegawai Negeri Sipil (lembaran Negara Republik Indonesia Tahun 202O Nomor 68, Tambahan kmbaran Negara Republik Indonesia Nomor 6477);
+5. Keputusan Presiden Nomor 87 Tahun 1999 tentang Rumpun Jabatan F\rngsional Pegawai Negeri Sipil sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Presiden Nomor 116 Tahun 2014 tentang Perubahan Kedua atas Keputusan Presiden Nomor 87 Tahun 1999 tentang Rumpun Jabatan Fungsional Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 240);
+MEMUTUSKAN:
+Menetapkan PERATURAN PRESIDEN TEI{TANG TUNJANGAN JABATAN FUNGSIONAL ASISTEN PRANATA SIARAN.
