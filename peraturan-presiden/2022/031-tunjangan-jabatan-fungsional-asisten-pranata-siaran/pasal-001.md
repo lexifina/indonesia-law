@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan Tunjangan Jabatan Fungsional Asisten Pranata Siaran, yang selanjutnya disebut T\rnjangan Asisten Pranata Siaran adalah tunjangan yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Asisten Pranata Siaran sesuai dengan ketentuan peraturan perundang-undangan. Pasal 2... SK No 134632A
