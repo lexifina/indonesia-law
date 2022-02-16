@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan Tunjangan Jabatan Fungsional Asisten Teknisi Siaran, yang selanjutnya disebut Tunjangan Asisten Teknisi Siaran adalah tunjangan yang diberikan kepad-a. Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Asisten Teknisi Siaran sesuai dengan ketentuan peraturan perundang-undangan. Pasal 2... SK No 134638 A
