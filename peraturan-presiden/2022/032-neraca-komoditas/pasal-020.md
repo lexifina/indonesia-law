@@ -1,0 +1,4 @@
+# Pasal 20
+SK No 133795 A Pasal 20
+(1) Dalam hal barang Impor diperkirakan tiba di Indonesia melewati masa berlaku Persetqiuan Impor sebagaimana dimaksud dalam Pasal 18 ayat (4), Pelaku Usaha mengajukan permohonan perpanjangan Persetujuan Impor sebelum masa berlaku berakhir dengan melampirkan bukti barang dimuat pada alat angkut dari negara asal paling lambat tanggal 31 Desember pada saat masa berlaku Neraca Komoditas, (21 Bukti sebagaimana dimaksud pada ayat (1) paling sedikit meliputi Bill of Lading (B/L) atau Air Wag Bill (AwB).
+(3) Menteri yang menyelenggarakan urusan pemerintahan di bidang perdagangan menerbitkan perpanjangan permohonan Persetujuan Impor berdasarkan sebagaimana dimaksud pada ayat (1) dengan masa berlaku paling lama 3O (tiga puluh) hari sejak masa berlaku Neraca Komoditas berakhir.
