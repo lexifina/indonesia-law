@@ -1,0 +1,5 @@
+# Pasal 27
+(1) Menteri, menteri yang menyelenggarakan urusan pemerintahan di bidang perdagangan, menteri/ kepala lembaga pemerintah nonkementerian pembina sektor komoditas, dan menteri/kepala lembaga pemerintah nonkementerian terkait mendapatkan hak akses Neraca Komoditas pada SNANK.
+(2) Hak... SK No 133808A (21 Hak akses sebagaimana dimaksud pada ayat (1) dapat didelegasikan kepada pejabat yang ditunjuk untuk mewakili dan diberikan kewenangan untuk dan atas nama Menteri, menteri yang menyelenggarakan urusan pemerintahan di bidang perdagangan, menteri/kepala lembaga pemerintah nonkementerian pembina sektor komoditas, atau menteri/kepala lembaga pemerintah nonkementerian terkait.
+(3) Pemberian dan pendelegasian hak akses sebagaimana (21 dimaksud pada ayat (1) dan ayat mempertimbangkan prinsip kerahasiaan dan keamanan dokumen negara berdasarkan ketentuan peraturan perundang-undangan.
+(4) Menteri dapat melakukan evaluasi terhadap penggunaan hak akses sesuai prinsip kerahasiaan dan keamanan dokumen negara sebagaimana dimaksud pada ayat (3).
