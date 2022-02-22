@@ -1,0 +1,14 @@
+# Penutup
+Ditetapkan di Jakarta pada tanggal 22 Februari 2022
+PRESIDEN REPUBLIK INDONESIA,
+ttd
+JOKO WIDODO
+Diundangkan di Jakarta pada tanggal 22 Februan 2022
+MENTERI HUKUM DAN HAKASASI MANUSIA
+REPUBLIK INDONESIA,
+ttd
+YASONNA H. LAOLY
+NEGARA REPUBLIK INDONESIA TAHUN 2022 NOMOR 5I
+Salinan sesuai dengan aslinya
+SEKRETARIAT NEGARA
+REPUBLIK
