@@ -1,0 +1,4 @@
+# Pasal 7
+Pada saat Undang-Undang ini mulai berlaku, ketentuan yang mengatur mengenai Provinsi Kalimantan Timur dalam:
+a. Undang-Undang Nomor 25 Tahun 1956 tentang Pembentukan Daerah-Daerah Otonom Propinsi Kalimantan Barat Kalimantan Selatan Dan Kalimantan Timur (Lembaran Negara Republik Indonesia Tahun 1965 Nomor 65, Tambahan Lembaran Negara Republik Indonesia Nomor 1 106); dan
+b. Undang-Undang Nomor 21 Tahun 1958 tentang Penetapan Undang-Undang Darurat No. 10 Tahun 1957 tentang Pembentukan Daerah Swatantra Tingkat I Kalimantan Tengah dan Perubahan Undang-Undang No. 25 Tahun 1956 tentang Pembentukan Daerah-Daerah Swatantra Tingkat I Kalimantan Barat, Kalimantan Selatan Dan Kalimantan Timur (Lembaran-Negara Tahun 1957 No. 83) Sebagai Undang-Undang (Lembaran Negara Republik Indonesia Tahun 1958 Nomor 62, Tambahan Lembaran Negara Republik Indonesia Nomor 1622), dicabut dan dinyatakan tidak berlaku.
