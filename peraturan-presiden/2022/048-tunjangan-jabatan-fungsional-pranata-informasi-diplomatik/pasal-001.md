@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan T\rnjangan Jabatan Fungsionat Pranata Informasi Diplomatik yang selanjutnya disebut Tunjangan Pranata Informasi Diplomatik adalah tunjangan jabatan yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Pranata Informasi Diplomatik sesuai dengan ketentuan peraturan perundang-undangan. Pasal 2... SK No 134894 A a
