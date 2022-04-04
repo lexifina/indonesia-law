@@ -1,0 +1,12 @@
+# Pembukaan
+Menimbang a. bahwa untuk meningkatkan mutu, prestasi, pengabdian, dan produktivitas kinerja Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Diplomat, perlu diberikan Tunjangan Jabatan Fungsional Diplomat yang sesuai dengan beban kerja dan tanggungjawab pekerjaan;
+b. bahwa Peraturan Presiden Nomor 22 Tahun 2008 tentang Tunjangan Jabatan Fungsional Diplomat perlu disesuaikan dengan pengembangan dan pertumbuhan serta lingkup tugas, fungsi, dan kinerja Jabatan Fungsional Diplomat;
+c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Presiden tentang 1\njangan Jabatan Fungsional Diplomat;
+Mengingat l. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Unda,rg-Undang Nomor 5 Tahun 2OL4 tentangAparatur Sipil Negara (Iembaran Negara Republik Indonesia Tahun 2014 Nomor 6, Tambahan Lembaran Negara Republik Indonesia Nomor 5494);
+3. Peraturan Pemerintah Nomor 7 Tahun t977 tente;ng Peraturan Gaji Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 1977 Nomor 11, Tambahan Lembaran Negara Republik Indonesia Nomor 3098) sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Pemerintah Nomor 15 Tahun 2019 tentang Perubahan Kedelapan Belas atas Peraturan Pemerintah Nomor 7 Tahun 1977 tentang Peraturan Gaji Pegarvai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2019 Nomor 43);
+4. Perafuran... SK No 134885 A
+4. Peraturan Pemerintah Nomor 11 Tahun 2Ol7 tentang Manajemen Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2017 Nomor 63, Tambahan Lembaran Negara Republik Indonesia Nomor 6037) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 17 Tahun 2O2O tentang Perubahan atas Peraturan Pemerintah Nomor 1l Tahun 2017 tentang Manajemen Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2020 Nomor 68, Tambahan Lembaran Negara Republik Indonesia Nomor 6477);
+5. Keputusan Presiden Nomor 87 Tahun 1999 tentang Rumpun Jabatan Fungsional Pegawai Negeri Sipil sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Presiden Nomor 116 Tahun 2014 tentang Perubahan Kedua atas Keputusan Presiden Nomor 87 Tahun 1999 tentang Rumpun Jabatan Fungsional Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2014 Nomor 240);
+MEMUTUSKAN:
+Menetapkan PERATURAN PRESIDEN TENI'ANG TUNJANGAN JABATAN FUNGSIONAL DIPLOMAT.
