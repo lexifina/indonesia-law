@@ -1,0 +1,2 @@
+# Pasal 24
+SK No 134993 A -t2-Pasal 24 Organisasi Duta Pancasila Paskibraka Indonesia yang telah terbentuk berdasarkan Peraturan Presiden Nomor 13 Tahun 2O2l tentang Pembinaan Ideologi Pancasila kepada Generasi Muda melalui Program Pasukan Pengibar Bendera Pusaka tetap diakui dan wajib menyesuaikan susunan kepengurusannya paling lambat 12 (dua belas) bulan terhitung sejak Peraturan Presiden ini berlaku.
