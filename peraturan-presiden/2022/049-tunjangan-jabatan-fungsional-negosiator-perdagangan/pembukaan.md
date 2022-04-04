@@ -1,0 +1,11 @@
+# Pembukaan
+Menimbang a. bahwa untuk meningfi.ertkan mutu, prestasi, pengabdian, dan produktivitas kinerja Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Negosiator Perdagangan, perlu diberikan Tunjangan Jabatan Fungsional Negosiator Perdagangan yang sesuai dengan beban kerja dan tanqgung jawab pekerjaan;
+b. bahwa berdasarkan perti:nbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Presiden tentang Tunjangan Jabatan F\ngsional Negosiator Perdagangan:
+Mengingat l. Pasal 4 ayat (1) Undang-Undang Dasar Negara Reprrblik Indonesia Tahun 1945:
+2. Undang-Undang Nomor 5 Tahun 20 1 4 tentang Aparatur Sipil Negara (Lembaran Neg,ira Republik Indonesia Tahun 2C14 Nomor 6, Tambahan l,ernbaran Negara Republik irrdonesia Nomor 5494);
+3. Peraturan Pemerintah Nomor 7 Tahun L977 tentang Peraturan Gaji Pegawai Negeri Sipil (L,embaran Negara Republik Indonesia Tahrrn 1977 Nomor 11, Tambahan Lembaran Negara Republik indonesia Nomor 3098) sebagaimana telah l>eberapa kali diubah, tera-khrr dbngarr Peraturan Pemerintah Nomor 15 Tahun 2019 tentang Perubahan Kedelapan Belas atas Peraturan Pemerintah Nonror 7 Tahun 1977 tentatg Peraruran Gaii Pega'vai Negeri Sipil (Lembaran Negara Republik Indones'^a Tahun 2O19 Nomor 43);
+4. Peraturan... SK No 134903 A
+4. Peraturarr Pemerintah l,lomor 1 1 Tahun 2OL7 tenlartg Manajemen Pegawai Negeri Sipil (kmbaran Negara Republik Indonesia Tahun 2017 Nomor 63, Tambahan Lembaran Negara Republik Indonesia Nomor 6037) sebagaimana telah diubah dengan Peraturan Penrerinta.h Nomor 17 Tahun 2020 tentang Perubahan atas Peraturan Pemerintah Nonior 1 1 Tahun 20 17 tentang Manajemen Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2020 Nomor 68, Tambahan Lembaran Negara Republik Indonesia Nomor 6477);
+5. Keputusan Presiden Nomor 87 Tahun 1999 tentang Rumpun Jabatan Fungsional Pegawai Negeri Sipil sebagaimana telah beberapa ka.li diubah, terakhir dengan Peraturan Presiden Nomor 116 Tahun 2014 tenta!:g Perubahan Kedua atas Keputusan Presiden Nomor 87 Tahun 1999 tentang Rumpun Jabatan Fungsional Pegawai Negeri Sipil (l,embaran Negara Republik Indonesra Tahrrrr 2014 Nomor 240);
+MEMUTUSKAN:
+Menetapkan PERATURAN PRESIDEN TENTANG TUN]ANGAN JABATAN FUNGSIONAL NEGOSIATOR PERDAGANGAN.
