@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peratrrran Presiden ini vang dimaksud dengan: yang selanjutnya disingkat 1. Korrsil Kcdokteran Indonesia KKI adalah suatu badan otonom, mandiri, non struktural, dan bersifat independen, yang terdiri atas Konsil Kedokteran dan Konsil Kedokteran Gigi. yang 2. Majelis liehormatan Disiplitr Kedokteran Indonesia selanjutnya drsingkat MI.iDKI adalah lembaga yang berwenang, untuk menen.tukan ada tidaknya kesalahan yang dilakukan dokter dan dokter gigi dalam penerapan disiplin ilmu kedokteran dan kcdokteran gigi, dan menetapkan sanksi.
