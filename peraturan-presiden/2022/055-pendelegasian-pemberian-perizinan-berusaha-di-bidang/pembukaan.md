@@ -1,0 +1,3 @@
+# Pembukaan
+Menimbang bahwa untuk melaksanakan ketentuan Pasal Peraturan Pemerintah Nomor 96 Tahun 2O2L tentang Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara, perlu menetapkan Peraturan Presiden tentang Pendelegasian Pemberian Perizinan Berusaha di Bidang Pertambangan Mineral dan Batubara;
+(1) Undang-Undang Dasar Negara Republik Mengingat 1. Pasal 4 ayat IndonesiaTahun 1945; Tahun 2O2l t.entang 2. Peraturan Pemerintah Nomor 96 Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara (Lembaran Negara Republik Indonesia Tahun 2021 Nomor 208, Tambahan kmbaran Negara Republik Indonesia Nomor 6721); MEMUTUSI(AN: PERATURAN PRESIDEN TENTANG PENDELEGASIAN BIDANG PEMBERIAN PERIZINAN BERUSAHA DI PERTAMBANGAN MINERAL DAN BATUBARA, BABI.., SK No 132894 A
