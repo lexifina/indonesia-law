@@ -1,0 +1,3 @@
+# Pasal 1
+SK No 137533 A Pasal 1
+(1) Mengesahkan Persetujuan Umum antara Pemerintah Republik Indonesia dan Pemerintah Republik Angola tentang Kerja Sama Ekonomi, Ilmiah, Teknik dan tLE Kebudayaan (General Agreement behaeen the Gouernment of tle Republic of Indonesia and Economic, Gouemment of tte Republic of Angola on Scientijlc, Technical and Cultural Cooperationl yang telah ditandatangani oleh Pemerintah Republik Indonesia 1 I April dan Pemerintah Republik Angola pada tanggal 2017 di Jakarta, Indonesia. sebagaimana (2) Salinan naskah asli Persetujuan dimaksud pada ayat (1) dalam bahasa Indonesia, bahasa Inggris, dan bahasa Portugis sebagaimana tidak terlampir dan merupakan bagian yang terpisahkan dari Peraturan Presiden ini.
