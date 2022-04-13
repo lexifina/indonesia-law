@@ -1,0 +1,9 @@
+# Pasal 4
+(1) Pegawai Non-Pegawai Aparatur Sipil Negara sebagaimana dimaksud dalam Pasal 3 ayat (3) huruf j harus memenuhi persyaratan sebagai berikut:
+a. Warga Negara Indonesia;
+b. pada saat Peraturan Pemerintah ini diundangkan, telah melaksanakan tugas pokok organisasi secara penuh dan terus menerus paling singkat selama 1 (satu) tahun sejak pengangkatan atau penandatanganan perjanj ian kerja;
+c. pendanaan belanja pegawainya bersumber dari Anggaran Pendapatan dan Belanja Negara atau Anggaran Pendapatan dan Belanja Daerah; dan
+d. diangkat oleh pejabat yang memiliki kewenangan dan/atau telah menandatangani perj anjian kerja sesuai dengan ketentuan peraturan perundang-undangan. (21 Dalam hal Pegawai Non-Pegawai Aparatur Sipil Negara belum melaksanakan tugas pokok organisasi secara penuh dan terus menerus paling singkat selama 1 (satu) tahun sebagaimana dimaksud pada ayat (1) huruf b, Tunjangan Hari Raya dan/atau Gaji Ketiga Belas dapat diberikan apabila:
+a. telah menandatangani perjanjian kerja dengan pejabat yang memiliki kewenangan sesuai dengan ketentuan peraturan perundang-undangan dan dalam perjanjian kerja dimaksud telah dinyatakan berhak menerima T\rnjangan Hari Raya dan/atau Gaji Ketiga Belas; atau
+b. telah ditetapkan menerima Tunjangan Hari Raya dan/atau Gaji Ketiga Belas oleh Pejabat pembina Kepegawaian dalam surat keputusan pengangkatannya sesuai dengan ketentuan peraturan perundang-undangan.
+(3) Lembaga Nonstruktural yang Pimpinan, Anggota, dan Pegawai Non-Pegawai Aparatur Sipil Negara sebagaimana dimaksud dalam Pasal 3 ayat (3) huruf f dan huruf j yang diberikan Tunjangan Hari Raya dan/atau Gaji Ketiga Belas, ditetapkan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang pendayagunaan aparatur negara dan reformasi birokrasi. Pasal 5... SK No 134834A

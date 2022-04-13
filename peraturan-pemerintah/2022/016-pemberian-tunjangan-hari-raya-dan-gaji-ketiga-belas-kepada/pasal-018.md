@@ -1,0 +1,2 @@
+# Pasal 18
+Pada saat Peraturan Pemerintah ini mulai berlaku, Peraturan Pemerintah Nomor 63 Tahun 202 1 tentang Pemberian Tunjangan Hari Raya dan Gaji Ketiga Belas kepada Aparatur Negara, Pensiunan, Penerima Pensiun, dan Penerima T\rnjangan Tahun 2027 (Lembaran Negara Republik Indonesia Tahun 2021 Nomor 108, Tambahan Lembaran Negara Republik Indonesia Nomor 6682), dicabut dan dinyatakan tidak berlaku.
