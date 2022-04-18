@@ -1,0 +1,2 @@
+# Pasal 9
+Tahapan pelaksanaan dan tahapan penyerahan hasil sebagaimana dimaksud dalam Pasal 5 huruf c dan huruf d dilaksanakan oleh kementerian yang menyelenggarakan urusan pemerintahan di bidang agraria/pertanahan dan tata mang sesuai dengan ketentuan peraturan perundang-undangan di bidang Pengadaan Tanah bagi pembangunan untuk Kepentingan Umum. Paragraf2... SK No 141849A Pasal 2 Pengadaan Tanah Secara Langsung
