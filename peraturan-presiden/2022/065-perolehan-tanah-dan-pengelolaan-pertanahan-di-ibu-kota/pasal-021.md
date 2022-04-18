@@ -1,0 +1,2 @@
+# Pasal 21
+(1) Seluruh bidang Tanah di wilayah Ibu Kota Nusantara yang belum terdaftar tetap dapat didaftarkan sesuai dengan ketentuan peraturan perundang-undangan.. (2) Apabila.. SK No 141855 A (2t Apabila pendaftaran Tanah sebagaimana dimaksud pad" (1) diperoleh berdasarkan peralihan HAT "y"t wilayah Ibu Kota Nusantara maka sejak ditetapkannya hirus mendapat persetujuan dari Kepala Otorita Ibu Kota Nusantara.
