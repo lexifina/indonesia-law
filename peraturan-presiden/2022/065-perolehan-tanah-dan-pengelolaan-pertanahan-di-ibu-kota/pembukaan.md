@@ -1,0 +1,6 @@
+# Pembukaan
+Menimbang a. bahwa dalam rangka melaksanakan persiapan, pembangunan, dan pemindahan Ibu Kota Negara, serta Pemerintahan Daerah Khusus Ibu Kota Nusantara, perlu pengaturan mengenai perolehan tanah dan pengelolaan pertanahan; b bahwa pengaturan mengenai perolehan tanah dan pengelolaan pertanahan di Ibu Kota Nusantara perlu memperhatikan kepentingan hak atas tanah masyarakat di wilayah Ibu Kota Nusantara; c bahwa ketentuan mengenai perolehan tanah dan pengelolaan pertanahan di Ibu Kota Nusantara sebagaimana dimaksud dalam Undang-Undang Nomcr 3 Tahun 2022 tentang Ibu Kota Negara perlu diatur lebih rinci agar dapat dilaksanakin secara efektif, efisien, dan akuntabel; d bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan hurufl, perlu menetapkan Peraturan presiden tentang perolihan Tanah dan Pengelolaan pertanahan di Ibu Kota Nusantara;
+Mengingat 1 Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang... SK No l4l84l A 2 Undang-Undang Nomor 3 Tahun 2022 tentang lbu Kota Negara (kmbaran Negara Republik Indonesia Tahun 2022 Nomor 41, Tambahan Iembaran Negara Republik Indonesia Nomor 6766);
+MEMUTUSKAN:
+Menetapkan PERATURAN PRESIDEN TENTANG PEROLEHAN TANAH DAN PENGELOLAAN PERTANAHAN DI IBU KOTA NUSANTARA.
