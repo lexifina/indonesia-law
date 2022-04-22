@@ -1,0 +1,2 @@
+# Pasal 54
+(1) Zona LL yang merupakan kawasan resapan air sebagaimana dimaksud dalam Pasal 52 ayat (2) huruf b ditetapkan dengan kriteria kawasan yang mempunyai kemampuan tinggi untuk meresapkan air hujan dan sebagai pengontrol tata air permrrkaan. (2)Zona... SK No 135564A (21 Zona Ll yang merupakan kawasan resapan air sebagaimana dimaksud pada ayat (1) ditetapkan di sebagian wilayah Kecamatan Gondang, sebagian wilayah Kecamatan Pacet, sebagian wilayah Kecamatan Trawas, dan sebagian wilayah Kecamatan Jatirejo pada Kabupaten Mojokerto.

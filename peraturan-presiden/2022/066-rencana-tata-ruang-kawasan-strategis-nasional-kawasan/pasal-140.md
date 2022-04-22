@@ -1,0 +1,2 @@
+# Pasal 140
+(l) Arahan pengenaan sanksi sebagaimana dimaksud dalam Pasai 91 ayat (2) huruf c diberikan dalam bentuk sanksi administratif dan/atau sanksi pidana sesuai dengan ketentuan peraturan perundang-undangan di bidang Penataan Ruang. (21 Pengenaan sanksi sebagaimana dimaksud pada ayat (1) diberikan terhadap kegiatan pemanfaatan ruang vang tidak sesuai Peraturan Daerah mengenai rencana tata ruang w'ilayah kabupaten/kota beserta rencana rinci tata n-rang dan peraturan zonasinya yang didasarkan pada Peraturan Presiden ini.

@@ -1,0 +1,2 @@
+# Pasal 49
+Rencana Struktur Ruang KSN Kawasan Perkotaan Gerbangkertosusila sebagaimana dimaksud dalam BAB V digambarkan dalam peta rencana Struktur Ruang KSN Kawasan Perkotaan Gerbangkertosusila dengan tingkat ketelitian skala 1:50.000 sebagaimana tercantum dalam Lampiran IIA serta daftar koordinat Alur Pelayaran di laut, jaringan pipa bawah laut, dan jaringan kabel bawah laut dalam Lampiran IIB yang merupakan bagian tidak terpisahkan dari Peraturan Presiden ini.

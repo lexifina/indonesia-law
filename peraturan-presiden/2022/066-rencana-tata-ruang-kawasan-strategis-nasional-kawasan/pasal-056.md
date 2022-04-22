@@ -1,0 +1,6 @@
+# Pasal 56
+(1) Zona L2 yang merupakan sempadan pantai sebagaimana dimaksud dalam Pasal 55 ayat (2) huruf a meliputi:
+a. daratan sepanjang tepian laut dengan jarak paling sedikit 100 (seratus) meter dari titik pasang air laut tertinggi ke arah darat; atau
+b. dara tan sepanjang tepian laut yang bentuk dan kondisi fisik pantainya curam atau terjal dengan jarak proporsional terhadap bentuk dan kondisi fisik pantai. (21 Zona L2 yang merupakan sempadan pantai sebagaimana dimaksud pada ayat (1) ditetapkan di sebagian wilayah:
+a. Kecamatan Panceng, Kecamatan Ujung Pangkah, Kecamatan Siday:, Kecama.tan Bungah, Kecamatatr Manyar, Kecamatan Gresik, dan Kecamatan Kcbonra.s pada Kabupaten Gresik;
+b. Kecamatan... SK No 135565 A b Kecamatan Kamal, Kecamatan Labang, Kecamatan Kwanyar, Kecamatan Modung, Kecamatan Socah, Kecamatan Bangkalan, Kecamatan Arosbaya, Kecamatan Tanjung Bumi, Kecamatan Sepulu, dan Kecamatan Klampis pada Kabupaten Bangkalan; c Kecamatan Benowo, Kecamatan Asemrowo, Kecamatan Mulyorejo, Kecamatan Sukolilo, Kecamatan Rungkut, Kecamatan Bulak, Kecamatan Kenjeran, Kecamatan Krembangan, Kecamatan Pabean Cantikan, Kecamatan Semampir, dan Kecamatan Gunung Anyar pada Kota Surabaya; d Kecamatan Sedati, Kecamatan Buduran, Kecamatan Sidoarjo, dan Kecamatan Jabon pada Kabupaten Sidoarjo; dan e Kecamatan Paciran dan Kecamatan Brondong pada Kabupaten Lamongan.

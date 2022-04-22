@@ -1,0 +1,5 @@
+# Pasal 114
+Indikasi arahan zonasi sistem nasional untuk kawasan ekosistem mangrove sebagaimana dimaksud dalam Pasal 112 huruf b rneliputi:
+a. kegiatan diperbolehkan meliputi penelitian, -vang kegiatan pengembangan ilmu pengetahuan, kegiatan pendidikan, kegiatan konservasi, pengamanan abrasi pantai, pariwisata alam, Wisata Bahari, penyimpanan dan/atau penyerapan karbon, serta pemanfaatan air, energi air, panas, dan angin;
+b. kegiatan yang diperbolehkan dengan syarat meliputi kegiatan selain sebagaimana dimaksud pada huruf a yang tidak mengganggu fungsi kawasan ekosistem mangrove sebagai pelindturg pantai dari pengikisan air laut;
+c. kegiatan... SK No 135633 A -t34-c kegiatan yang tidak diperbolehkan meliputi kegiatan yang mengubah atau mengurangi luas dan/atau mencemari ekosistem mangrove, perusakan ekosistem mangrove, dan kegiatan lain yang mengganggu fungsi kawasan ekosistem mangrove; dan d penyediaan prasarana dan sarana minimum berupa sarana pembibitan dan perawatan untuk pelindungan dan pelestarian ekosistem mangrove.

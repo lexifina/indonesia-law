@@ -1,0 +1,28 @@
+# Pasal 128
+Indikasi arahan zonasi sistem nasional untuk z,ona R sebagaimana dimaksud dalam Pasal 103 ayat (3) huruf n terdiri atas:
+a. kegiatan yang diperbolehkan meliputi kegiatan penelitian dan/ atau pendidikan, permukiman kepadatan sedang sampai rendah, kegiatan perdagangan dan jasa skala regional, pengembangan bandar udara, kegiatan pendidikan, kegiatan olah raga, kegiatan Pariwisata., dan penunjang kegiatan Pariwisata, kegiatan industri, kegiatan transportasi laut, kegiatan perikanan, RTH dan ruang terbuka non hijau serta pendirian bangunan dan nrang terbuka dalam rangka mitigasi dan adaptasi terhadap anc:unan bencana rob dan gelombang pasang, pengusahaan Surnber Daya Kelautan melalui pengelolaan dan pengernbangan industri kelautan, pelaksanaan kegiatan industri kelautan yang tidak menganggu fungsi penyediaan tenaga listrik, keberadaan muara sungai, kegiatan di Alur Pelayaran, kegiatan lego jangkar kapal, pelaksanaan kegiatan industri kelautan yang tidak m.enyebabkan abrasi pantai, danlatau penyediaan tempat untuk aktifitas ekonomi Masyarakat lokal;
+b. kegiatan... SK No 135647A b kegiatan yang diperbolehkan dengan syarat meliputi kegiatan pemanfaatan Ruang untuk pembangunan pengaman pantai, penyelenggaran Reklamasi secara bertahap dengan tetap memperhatikan fungsinya dengan mempertimbangkan sirkulasi air, transpor sedimen, keberadaan tanggul laut, ekosistem pesisir, dan pola evolusi Garis Pantai, fasilitas penunjang sebagaimana dimaksrrd pada huruf a yang tidak menggarlggu fungsi kawasan pada zona R dan kegiatan adaptasi-mitigasi-Reklamasi sebagai bentuk adaptasi perubahan iklim; c kegiatan yang tidak diperbolehkan meliputi kegiatan pembuangan limbah padat dan cair, limbah 83, kegiatan yang menghalangi dan/ atau menutup lokasi dan jalur evakuasi bencana, kegiatan yang mengganggu akses nelayan kecil, serta kegiatan yarrg mengganggu fungsi kawasan pada zona R; d penerapan intensitas pemanfaatan Ruang meliputi:
+l. penerapan ketentuan tata bangunan dan lingkungan yang meliputi ketentuan KDB, KLB, KDH, KTB, serta ketinggian bangunan dan GSB terhadap jalan;
+2. penerapan ketentuan tata bangunan dan lingkungan yang berbasis mitigasi bencana;
+3. penerapan rekaya.sa teknik dengan KWT paling tinggi 7Oo/o (tqiuh puluh persen); dan
+4. intensitas pemanfaatan ruang pada kawasan keselamatan operasi penerbangan diatur sesuai dengan ketentuan peraturan perundang-undangan; e penyediaan RTH kota paling sedikit 30% (tiga puluh persen) dari luas Kawasan Perkotaan;
+f. penyediaan prasarana dan sarana minimum meliprtti:
+1. prasarana dan sarana pejalan kaki, angkutan umum, dan kegiatan sektor informal;
+2. penyediaan sumur resapan air hujan; 3.penyediaan... SK No 135648 A
+3. penyediaan sistem drainase yang antisipatif terhadap kemungkina.n bahaya banjir;
+4. penanggulangan banjir melalui penyediaan sistem penanganan banjir baik struktural maupun non struktural;
+5. tempat parkir untuk pengembangai zona dengan fungsi permukiman, perdagangan dan jasa, serta Pariwisata; dan
+6. penyediaan lokasi dan jalur evakuasi bencana, serta pendirian bangunan untLrk kepentingan pemantauan ancaman bencana;
+g. ketentuan iain berupa:
+1. kegiatan industri diarahkan pada Kawasan Industri sesuai ketentuan peraturan perundang-undangan;
+2. bangunan penunjang kegiatan yang menjorok ke laut terlebih dahulu melakukan kaiian terhadap dampak akresi dan abrasi pada kawasan pesisir;
+3. penerapan Prinsip Zero Delta Q Policy terhadap setiap kegiatan budi daya terbangun;
+4. fasilitas dan infrastruktur pengelolaan limbah 83 secara mandiri untuk kawasan industri, kegiatan industri dan/atau permukiman skala besar dalam rangka mendukung kegiatan pelayanan kesehatan dan kegiatan industri;
+5. konstruksi bangunan mempertinrbangkan dan memenuhi standar keselamatan bangunan gedung dari ancaman bencana gempa bumi, gerakan tanah, dan aspek kebencanaan lainnya;
+6. fasilitas dzrn infrastruktur pengelolaan sampah secara mandiri untuk Kawasan Industri, kegiatan industri dan/atau permukiman skala besar dengan penentuan lokasi yang mempertimbangkan aspek kegeologian;
+7. meminimalisir timbulnya bangkitan dan tarikan yang membebani daratan utama (mainlandl; dan 8 mempertimbangkan karakteristik lingkungan;
+h. ketentuan... SK No 135649 A h ketentuan lain untuk Kawasan Industri, kegiatan industri danlatau permukiman skala besar di kawasan pesisir antara lain:
+l. penyediaan air baku meialui sistem jaringan perpipaan dengan memanfaatkan potensi air permukaan dan air laut, dan tidak menggunakan air tanah sebagai sumber air;
+2. konstruksi bangunan yang herada di kawasan pesisir dibangun dengan mempertimbangkan penerapan rekayasa tanah dan/ atau teknologi bangunan untuk rrremitigasi dampak penurunan tanah dan aspek kebencanaan lainnya pada kawasan pesisir;
+3. penyediaarr sabuk hijau (green beltl berupa hutan bakau (mangrove) di sempadan pantai untuk melestarikan hutan bakau sebagai pembentuk ekosistem hutan bakau dan tempat berkembang biaknya berbagai biota laut, serta sebagai pelindung pantai dari pengikisan air laut dan pelindung usaha budidaya di belakangnya dengan kriteria teknis sesuai dengan ketentuan peraturan perundang-undangan; dan
+4. penyediaan sabuk hijau (green belt) berupa hutan bakau (mangrove) di sempadan sungai yang terpengaruh pasang air laut dari tepi kiri dan kanan palung sungai sepanjang alur sungai yang terpengaruh pasang air laut untuk melestarikan hutan bakau sebagai pembentuk ekosistem hutan bakau dan tempat berkembang bialnya berbagai biota, serta pelindung usaha budi daya di belakangnya dari daya rusak air sungai dengan kriteria teknis sesuai dengan ketentuan peraturan perundang-urrdangan.
