@@ -1,0 +1,2 @@
+# Pasal 60
+(1) Zona L3 yang merupakan Kawasan Konservasi sebagaimana dimaksud dalam Pasal 51 huruf c ditetapkan dalam rangka melindungi keanekaragaman tumbuhan dan satwa guna mencegah kepunahan spesies, melindungi sistem penyangga kehidupan, dan/atau pemanfaatan keanekaragaman hayati secara lestari. (21 Zona L3 yang merupakan Kawasan Konservasi sebagaimana dimaksud pada ayat (1) berupa zona L3 yang merupakan taman hutan raya.

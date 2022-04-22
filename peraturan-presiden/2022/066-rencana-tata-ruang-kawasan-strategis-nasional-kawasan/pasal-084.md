@@ -1,0 +1,2 @@
+# Pasal 84
+Rencana PoIa Ruang KSN Kawasan Perkotaan Gerbangkertosusila sebagaimana dimaksud dalam Bab VI digambarkan dalam peta rencana Pola Ruang KSN Kawasan Perkotaan Gerbangkertosusila dengan tingkat ketelitian skala 1:50.000 sebagaimana tercantum dalam Lampiran IIIA serta rincian luas beserta daftar koordinat Pola Ruang untuk zona U3, zona U4, zonaU5, zona Ul1, zona UL2, zonaUlS, zona Ul8, zona R, dan zona G dalam Lampiran IIIB yang merupakan bagian tidak terpisahkan dari Peraturan Presiden ini.
