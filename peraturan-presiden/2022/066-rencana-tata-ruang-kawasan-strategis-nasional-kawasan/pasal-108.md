@@ -1,0 +1,6 @@
+# Pasal 108
+Indikasi arahan zonasi sistem nasional untuk kawasan sekitar situ, danau, waduk, atau embung sebagaimana dimaksud dalam Pasal 105 huruf c meliputi:
+a. kegiatan yang diperbolehkan meliputi kegiatan pengelolaan badan air dan/atau pemanfaatan air, taman rekreasi beserta kegiatan penunjangnya, RTH, dan kegiatan sosial budaya;
+b. kegiatan yang diperbolehkan dengan syarat meliputi kegiatan selain sebagaimana dimaksud pada huruf a ya.ng tidak mengganggu fungsi kawasan sekitar situ, danau, embung, atau waduk sebagai kawasan pelindungan setempat antara lain kegiatan pendirian bangunan yang dibatasi hanya untuk bangunan penunjang kegiatan rekreasi air, jalan inspeksi, bangunan pengawas ketinggian air, dan bangunan pengolahan air baku;
+c. kegiatan yang tidak diperbolehkan meliputi kegiatan yang mengubah bentang alam, mengganggu kesuburan dan keawetan tanah, fungsi hidrologi, kelestarian flora dan fauna, kelestarian fungsi lingkungan hidup, dan kegiatan pemanfaatan hasil tegakan, serta kegiatan yang mengganggu dan/atau merusak kelestarian fungsi kawasan sekitar situ, danau, embung, atau waduk sebagai kawasan pelindungan setempat; dan
+d. penyediaan prasarana dan sarana minimum berupa jalan inspeksi dan akses publik.
