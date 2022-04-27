@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan T\rnjangan Jabatan Fungsional Pranata Sumber Daya Manusia Aparatur, yang selanjutnya disebut T\rnjangan Pranata Sumber Daya Manusia Aparatur adalah tunjangan jabatan yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Pranata Sumber Daya Manusia Aparatur sesuai dengan ketentuan peraturan perundang-undangan.
