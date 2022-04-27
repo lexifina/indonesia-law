@@ -1,0 +1,2 @@
+# Pasal 26
+(1) Pendanaan yang diperlukan bagi pelaksanaan revitalisasi Pendidikan Vokasi dan Pelatihan Vokasi bersumber dari: negara; a. anggaran pendapatan dan belanja daerah; b. anggaran pendapatan dan belanja dan/ atau c. sumber lain yang sah dan tidak mengikat, sesuai dengan ketentuan peraturan perundang-undangan. (21 Pendanaan yang bersumber dari anggaran pendapatan dan belanja negara dan anggaran pendapatan dan belanja daerah sesuai dengan kemampuan keuangan negara dan/ atau daerah.
