@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan T\:njangan Jabatan Fungsional Analis Sumber Daya Manusia Aparatur, yang selanjutnya disebut T\:njangan Analis Sumber Daya Manusia Aparatur adalah tunjangan jabatan yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Analis Sumber Daya Manusia Aparatur sesuai dengan ketentuan peraturan perundang-undangan.

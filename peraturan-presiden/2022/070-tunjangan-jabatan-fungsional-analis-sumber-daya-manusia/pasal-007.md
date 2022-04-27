@@ -1,0 +1,2 @@
+# Pasal 7
+Pada saat Peraturan Presiden ini mulai berlaku, ketentuan yang mengatur mengenai T\rnj angan Jabatan Fungsional Analis Kepegawaian Pertama, Analis Kepegawaian Muda, dan Analis Kepegawaian Madya sebagaimana diatur dalam Peraturan Presiden Nomor L7 Tahun 2Ol3 tentang T\rnjangan Jabatan Fungsional Analis Kepegawaian (Lembaran Negara Republik Indonesia Tahun 2013 Nomor 43), dicabut dan dinyatakan tidak berlaku.
