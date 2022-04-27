@@ -1,0 +1,2 @@
+# Pasal 17
+(1) Dalam rangka memperkuat penjaminan mutu Pendidikan Vokasi dan Pelatihan Vokasi, lembaga penyelenggara Pendidikan Vokasi dan Pelatihan Vokasi bekerja sama dengan dunia usaha, dunia industri, dan dunia kerja melaksana-kan proses penelusuran lulusan secara berkala. (21 Hasil penelusuran lulusan sebagaimana dimaksud pada ayat (1) dilaporkan kepada kementerian yang bertanggung jawab membina lembaga penyelenggara Pendidikan Vokasi dan Pelatihan Vokasi.
