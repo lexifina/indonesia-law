@@ -1,0 +1,2 @@
+# Pasal 22
+(1) Ketentuan mengenai tata cara pengelolaan dana penyelenggaraan Dekonsentrasi Kepada GWPP dan T\rgas Pembantuan Pusat diatur dalam Peraturan Menteri yang menyelenggarakan Urusan Pemerintahan bidang keuangan. (21 Ketentuan mengenai tata cara pengelolaan dana penyelenggaraan T\rgas Pembantuan Provinsi diatur dalam Peraturan Menteri yang menyelenggarakan Urusan Pemerintahan dalam negeri. BABV... SK No 140607 A
