@@ -1,0 +1,4 @@
+# Pembukaan
+Menimbang bahwa untuk melaksanakan ketentuan Pasal 23 Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Dacrah scbagaimana telah beberapa kali diubah teralhir dengan Undang-Undang Nomor 11 Tahun 2O2O tentang Cipta Kerja, perlu menetapkan Peraturan Pemerintah tentang Dekonsentrasi dan Ttrgas Pembantuan; Undang-Undang Dasar Negara Mengingat l. Pasal 5 ayat l2l Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 23 Tahun 2014 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2Ol4 Nomor 244, Tambahan kmbaran Negara Republik Indonesia Nomor 5587) sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 11 Tahun 2O2O tentang Cipta Kerja (lrmbaran Negara Republik Indonesia Tahun 2O2O Nomor 245, Tambahan Lembaran Negara Republik lndonesia Nomor 6573);
+Menetapkan PERATURAN PEMERINTAH TENTANG DEKONSENTRASI DAN TUGAS PEMBANTUAN. BABI... SK No l42l54A
