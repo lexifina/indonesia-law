@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang a. bahwa untuk membangun kawasan keda sama yang damai, aman, stabil dan sejahtera, Pemerintah Indonesia dan Pemerintah Negara-negara Anggota ASEAN perlu mengadakan kerja sama terkait mekanisme penyelesaian sengketa dalam rangka memajukan kesejahteraan umum yau;Lg dan ikut melaksanakan ketertiban dunia berdasarkan kemerdekaan, abadi dan keadilan sosial sebagaimana diamanatkan dalam Pembukaan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; b bahwa untuk mencapai tqiuan sebagaimana dimaksud dalam huruf a, Pemerintah Indonesia dan Pemerintah Negara-negara Anggota ASEAN telah ASEIW Proto@l on Enluned Dispute *ttlement Medhwdsm (Protokol ASEAN tentang Mekanisme Penyelesaian Sengketa yang Disempurnakan) pada tanggal 2O Desember 2019 di Manila, Fitipina;
+c. bahwa untuk melaksanakan ASEAN Protoat on Enhaned Dispute futtlemcnt Mednnism (Protokol ASEAN tentang Mekanisme Penyelesaian Sengketa yang Disempumakan), perlu mengesahkan ASETIIV Protoal on Enhaned Dbpute Settlement Meclnnbm (Protokol ASEAN tentang Mekanisme Penyelesaian Sengketa yang Disempurnakan);
+d. bahwa... SK No 137766A
+d. bahwa berdasarkan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu menetapkan Peraturan Presiden tentang Pengesahan ASEAJV Protocol on Enlwned Dispute Settlement Mechanism (Protokol ASEAN tentang Mekanisme Penyelesaian Sengketa yang Disempurnakan);
+Mengingat 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 24 Tahun 2OOO tentang Perjanjian Internasional (Lembaran Negara Republik Indonesia Tahun 2000 Nomor 185, Tambahan kmbaran Negara Republik Indonesia Nomor 4012);
+MEMUTUSKAN
+Menetapkan PERATURAN PRESIDEN TENTANG PENGESAHAN ASEIUV PROTOCOL Oil ENHANCED DISPWE SETTLEMENT MECHANISM (PROTOKOL ASEAN TENTANG MEKANISME PEI{YELESAIAN SENGKETA YANG DISEMPURNAKAN), Pasal i... SK No 137574A
