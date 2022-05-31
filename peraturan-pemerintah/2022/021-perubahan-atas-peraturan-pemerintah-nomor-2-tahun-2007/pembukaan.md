@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang a. bahwa negara menjamin pelindungan hak status kewarganegaraan bagi setiap orang berdasarkan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+b. bahwa untuk memberikan kepastian hukum dan keadilan dalam pemberian Indonesia sebagai bentuk kehadiran negara kepada anak yang belum mendaftar atau sudah mendaftar tetapi belum memilih kewarganegaraan sebagaimana dimaksud dalam Pasal 41 Undang-Undang Nomor L2 Tahun 2006 tentang Kewargane garaan Republik Indonesia, serta untuk menyempurnakan tata cara pelaporan kehilangan dan memperoleh kembali kewarganegaraan Indonesia bagi Warga Negara Indonesia, dan memperkuat basis data Pewarganegaraan, perlu mengubah Peraturan Pemerintah Nomor 2 Tahun 2007 tentang Tata Cara Memperoleh, Kehilangan, Pembatalan, dan Memperoleh Kembali Kewarganegaraan Republik Indonesia; c bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Pemerintah tentang Perubahan atas Peraturan Pemerintah Nomor 2 Tahun 2OO7 tentang Tata Cara Memperoleh, Kehilangan, Pembatalan, dan Memperoleh Kembali Kewarganegaraan Republik Indonesia;
+Mengingat... SK No 144820 A l-rlit FII-I5N K INDONESIA
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 12 Tahun 2O06 tentang Kewarganegaraan Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 2OO6 Nomor 63, Tambahan Lembaran Negara Republik Indonesia Nomor 4634);
+3. Peraturan Pemerintah Nomor 2 Tahun 2OO7 tentang Tata Cara Memperoleh, Kehilangan, Pembatalan, dan Memperoleh Kembali Kewarganegaraan Republik Indonesia (l,embaran Negara Republik Indonesia Tahun 2007 Nomor 2, Tambahan Lembaran Negara Republik Indonesia Nomor 4676);
+MEMUTUSKAN:
+Menetapkan PERATURAN PEMERINTAH TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 2 TAHUN 2OO7 TENTANG TATA CARA MEMPEROLEH, KEHILANGAN, PEMBATALAN, DAN MEMPEROLEH KEMBALI KEWARGANEGARAAN REPUBLIK INDONESIA.
