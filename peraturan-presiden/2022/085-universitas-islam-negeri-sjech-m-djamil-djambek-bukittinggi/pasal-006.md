@@ -1,0 +1,2 @@
+# Pasal 6
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan pelaksanaan dari Peraturan Presiden Nomor 181 Tahun 2Ol4 tentang Perubahan Sekolah Tinggi Agama Islam Negeri Bukittinggi menjadi Institut Agama islam Negeri Bukittinggi (Lembaran Negara Republik Indonesia Tahun 2Ol4 Nomor 385), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
