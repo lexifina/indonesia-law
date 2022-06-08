@@ -1,0 +1,5 @@
+# Pasal 42
+(l) Perwakilan Republik Indonesia memberikan bantuan evakuasi dalam hal terjadi perang, konflik bersenjata, kerusuhan massal, dan bencana alam/nonalam yang berskala masif yang menganc€rm keselamatan Awak Kapal Niaga Migran dan Awak Kapal Perikanan Migran.
+(2) Dalam... SK No 1453l0A (21 Dalam hal diperlukan, pemulangan Awak Kapal Niaga Migran dan Awak Kapal Perikanan Migran sebagaimana dimaksud pada ayat (1), Pemerintah Pusat, pemerintah daerah, dan P3MI bersama-sama melakukan pengurusan pemulangan sampai ke daerah asal.
+(3) Dalam hal tidak terdapat Perwakilan Republik Indonesia sslagaimana dimaksud pada ayat (1), Pemerintah Pusat melalui kementerian yang menyelenggarakan urusan pemerintahan di bidang luar negeri dapat menunjuk badan/lembaga untuk menjalankan fungsi pelindungan terhadap Awak Kapal Niaga Migran dan Awak Kapal Perikanan Migran.
+(4) Awak Kapal Niaga Migran dan Awak Ihpal Perikanan Migran sebagaimana dimaksud pada ayat (1) sampai dengan ayat (3) termasuk yang bekerja secara perseorangan sebagaimana dimaksud dalam Pasal 3 ayat (3) sampai dengan ayat (5).

@@ -1,0 +1,2 @@
+# Pasal 44
+(1) Pada saat Peraturan Pemerintah ini mulai berlaku, SIP3MI yang telah dimiliki oleh P3MI untuk Penempatan Awak Kapal Niaga Migran atau Awak Kapal Perikanan Migran dinyatakan masih tetap berlaku. sebagaimana l2l SIP3MI yang telah dimiliki oleh P3MI dimaksud pada ayat (1) wajib memenuhi ketentuan dan persyaratan penzinan SIP3MI sebagaimana diatur dalam Peraturan Pemerintah ini paling lama 2 (dua) tahun sejak Peraturan Pemerintah ini
