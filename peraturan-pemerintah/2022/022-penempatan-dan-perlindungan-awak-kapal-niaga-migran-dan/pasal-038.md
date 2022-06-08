@@ -1,0 +1,2 @@
+# Pasal 38
+(1) Penyelesaian dalam hal terjadi perselisihan xftxa Awak Ihpal Niaga Migran atau Awak Kapal Perikanan Migran dengan BP2MI, P3MI, atau perusahaan yang awak kapal untuk kepentingan perusahaan sendiri mengenai pelaksanaan Perjanjian Penempatan dilakukan secara musyawarah. (21 Dalam hal penyelesaian perselisihan sebagaimana dimaksud pada ayat (1) tidak tercapai kata sepakat, para pihak dapat mengajukan gugatan melalui pengadilan hubungan industrial sesuai dengan ketentuan peraturan perundang-undangan.
