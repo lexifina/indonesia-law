@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan T\rnjangan Jabatan Fungsional Penata Kelola Pemilihan Umum, yang selanjutnya disebut Tunjangan Penata Kelola Pemilihan Umum adalah tunjangan jabatan yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Penata Kelola Pemilihan Umum sesuai dengan ketentuan peraturan perundang-undangan.. Pasal 2.. SK No 143243 A
