@@ -1,0 +1,3 @@
+# Pasal 9
+(1) Pendidikan profesi sebagaimana dimaksud dalam Pasal 8 diselenggarakan oleh perguruan tinggi bekerja sama dengan induk organisasi profesi himpunan Psikologi yang bertanggung jawab atas mutu layanan profesi. (21 Program pada pendidikan profesi program spesialis dan program subspesialis sebagaimana dimaksud dalam Pasal 8 ayat (1) huruf b dan huruf c memiliki bidang keilmuan.
+(3) Bidang keilmuan sebagaimana dimaksud pada ayat (2) ditetapkan oleh Pemerintah Pusat berdasarkan usulan dari asosiasi penyelenggara pendidikan tinggi Psikologi di Indonesia dan induk organisasi profesi himpunan Psikologi.
