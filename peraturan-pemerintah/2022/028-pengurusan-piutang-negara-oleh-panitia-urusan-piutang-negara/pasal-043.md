@@ -1,0 +1,2 @@
+# Pasal 43
+(1) Penjamin Utang atau ahli warisnya dapat mengajukan permohonan untuk menebus barang jaminan miliknya sebesar nilai pembebanan hal tanggungan / fi dusia / hipotik dengan persetuj uan pUpN untuk penyelesaian utang. (2lPenebusan... SK No 135222 A (21 Penebusan sebesar nilai pembebanan hak tanggungan/fidusia/hipotik sebagaimana dimaksud pada ayat (1) tidak boleh diajukan oleh penanggung Utang atau Penjamin Utang yang menjamin seluruh utang Penanggung Utang.
