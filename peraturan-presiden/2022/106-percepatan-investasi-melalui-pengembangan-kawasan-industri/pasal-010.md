@@ -1,0 +1,3 @@
+# Pasal 10
+SK No 124741 A Pasal 10 untuk rnelaksanakan percepatan investasi melalui pengembangan Kawasan Industri Terpadu Batang Menteri iebagaimana dimaksud dalam Pasal 1, Perhubungan:
+a. memfasilitasi dan memastikan terbangunnya dry port dan prasarana kereta api untuk pengembangan Kawasan dengan Industri Terpadu Batang yang terkoneksi Kawasan Pelabuhan Tanjung Emas sesuai dengan ketentuan peraturan perundang-undangan; terbangunnya pelabuhan b. rrremfasilitasi dan memastikan dan fasilitas pendukung kepelabuhanan berdasarkan hasil kajian serta sesuai dengan ketentuan peraturan perundang-undangan; dan Kawasan c. menetapkan dry port dan/atau pelabuhan Industri Terpadu Batang pada Rencana Induk Pelabuhan perundang- sesuai dengan ketentuan peraturan undangan.

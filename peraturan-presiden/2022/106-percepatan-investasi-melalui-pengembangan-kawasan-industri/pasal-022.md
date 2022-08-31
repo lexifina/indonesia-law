@@ -1,0 +1,2 @@
+# Pasal 22
+Dalam pelaksanaan penugasan sebagaimana dimaksud dalam Pasal 20 ayat (1), perusahaan patungan sebagaimana dimaksud dalam Pasal 20 ayat (2) dapat bekerja sama dengan Badan Usaha Milik Negara, anak perusahaan Badan Usaha Milik Negara, perusahaan terafiliasi Badan Usaha Milik Negara, Badan Usaha Milik Daerah, dan badan usaha lain sesuai dengan kaidah bisnis dan tata kelola perusahaan yang baik.

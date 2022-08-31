@@ -1,0 +1,3 @@
+# Pasal 11
+Untuk melaksanakan percepatan investasi melalui pengembangan Kawasan Industri Terpadu Batang iebagaimana dimaksud dalam Pasal 1, Menteri Energi dan Sumber Daya Mineral: percepatan terbangunnya a. memfasilitasi dan memastikan infrastruktur gas, listrik, dan/atau sumber daya energi lain untuk pengembangan Kawasan Industri Terpadu Batang; dan
+b. memastikan percepatan pemenuhan kebutuhan 84S, listrik, dan/atau sumber daya energi lainnya di Kawasan Industri Terpadu Batang dengan hargaltarif kompetitif perundang- sesuai dengan ketentuan peraturan kawasan undangan untuk menunjang terciptanya industri yang ramah investasi, berkelanjutan, dan ramah lingkungan. Pashl 12... SK No 124742 A
