@@ -1,0 +1,2 @@
+# Pasal 29
+(1) Berdasarkan hasii monitoring dan evaluasi sebagaimana dimaksud dalam Pasal 26, dalam hal diperlukan, perubahan atas daftar kegiatan percepatan investasi sebagaimana dimaksud dalam Pasal 3 ayat (1) huruf b ditetapkan oleh Menteri Koordinator Bidang Perekonomian selaku Ketua Tim Koordinasi setelah mendapatkan persetujuan Presiden. (21 Perubahan atas daftar kegiatan percepatan investasi sebagaimana dimaksud pada ayat (1) disusun dengan melibatkan Kemen terian I Lembaga terkait.
