@@ -1,0 +1,2 @@
+# Pasal 32
+(1) Lelang dilaksanakan terhadap Barang Jaminan/Harta Kekayaan Lain yang telah dilakukan penyitaan terhadap Penanggung Utang yang tidak menyelesaikan utangnya. (21 Dalam hal lelang sebagaimana dimaksud pada ayat (1) tidak terjual, pada lelang berikutnya Penyerah piutang yang menyerahkan pengurusan piutangnya kepada PUPN dapat menjadi pembeli dalam pelaksanaan lelang tersebut dan hasilnya diperhitungkan sebagai pengurang utang Penanggung Utang.

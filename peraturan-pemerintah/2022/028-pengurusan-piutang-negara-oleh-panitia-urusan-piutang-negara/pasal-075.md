@@ -1,0 +1,2 @@
+# Pasal 75
+(1) Setiap orang dilarang dengan sengaja untuk tidak menuruti perintah atau permintaan yang dilakukan menurut undang-undang, atau dengan sengaja mencegah, menghalangi atau menggagalkan tindakan pengurursan Piutang Negara yang dilakukan oleh PUPN. (21 Setiap orang yang sengaja melanggar larangan sebagaimana dimaksud pada ayat (1) dikenai sanksi pidana sesuai dengan ketentuan peraturan perundang-undangan.
