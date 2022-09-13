@@ -1,0 +1,2 @@
+# Pasal 24
+Dalam hal pembelian Tenaga Listrik dari pembangkit Tenaga Listrik yang memanfaatkan sumber Energi Terbarukan sebagaimana dimaksud dalam Pasal 4 ayat (21 oleh PT PLN (Persero) menyebabkan peningkatan biaya pokok pembangkit Tenaga Listrik PT PLN (Persero), PT PLN (Persero) harus diberikan kompensasi atas semua biaya yang telah dikeluarkan dan pembayaran dilaksanakan sesuai kemampuan keuangan negara berdasarkan ketentuan peraturan perundang-undangan.

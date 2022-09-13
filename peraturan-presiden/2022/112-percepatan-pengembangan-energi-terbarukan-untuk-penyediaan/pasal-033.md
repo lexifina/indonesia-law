@@ -1,0 +1,7 @@
+# Pasal 33
+SK No 135437 A Pasal 33
+(1) Harga pembelian Tenaga Listrik dari PLTP dan harga pembelian tenaga uap untuk PLTP yang sedang proses renegosiasi antar para pihak sebelum Peraturan Presiden ini mulai berlaku, dapat berlanjut sampai dengan dihasilkan kesepakatan harga pembelian Tenaga Listrik atau harga pembelian tenaga uap untuk PLTP. (21 Dalam hal kesepakatan harga pembelian Tenaga Listrik atau harga pembelian tenaga uap sebagaimana dimaksud pada ayat (1):
+a. sama dengan atau lebih rendah dari harga pembelian Tenaga Listrik dari PLTP atau harga pembelian tenaga uap untuk PLTP dalam Peraturan Presiden ini, perubahan PJBL atau PJBU dapat ditandatangani para pihak tanpa persetujuan Menteri; atau
+b. lebih tinggi dari harga pembelian Tenaga Listrik dari PLTP atau harga pembelian tenaga uap untuk PLTP dalam Peraturan Presiden ini, kesepakatan harga pembelian Tenaga Listrik dari PLTP atau harga pembelian tenaga uap untuk PLTP harus mendapatkan persetujuan Menteri sebelum perubahan PJBL atau PJBU ditandatangani para pihak.
+(3) Kesepakatan harga pembelian Tenaga Listrik dari PLTP atau harga pembelian tenaga uap untuk PLTP sebagaimana dimaksud pada ayat (1) harus disepakati paling lambat 6 (enam) bulan sejak Peraturan Presiden ini mulai berlaku.
+(4) Dalam hal tidak disepakati dalam waktu 6 (enam) bulan sebagaimana dimaksud pada ayat (3) maka penyelesaian akan dilakukan sesuai dengan mekanisme renegosiasi yang disepakati dalam PJBL atau PJBU.
