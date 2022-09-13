@@ -1,0 +1,2 @@
+# Pasal 28
+(1) Dalam pelaksana€rn penawaran WKP atau penugasan pengusahaan panas bumi kepada badan usaha milik negara, harga pembelian Tenaga Listrik dari PLTP sebagaimana tercantum dalam Lampiran I yang merupakan bagian tidak terpisahkan dari Peraturan Presiden ini menjadi acuan. (21 Pelaksanaan penawaran WKP atau penugasan pengusahaan panas bumi kepada badan usaha milik negara sebagaimana dimaksud pada ayat (1) dilakukan sesuai dengan ketentuan peraturan perundang-undangan.

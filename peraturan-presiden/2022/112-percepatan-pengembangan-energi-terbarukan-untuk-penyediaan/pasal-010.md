@@ -1,0 +1,3 @@
+# Pasal 10
+(1) PLTS Fotovoltaik atau PLTB untuk semua kapasitas yang dilengkapi dengan fasilitas baterai atau fasilitas penyimpanan energi listrik lainnya, harga fasilitas baterai atau fasilitas penyimpanan energi listrik lainnya, ditetapkan berdasarkan harga patokan tertinggi sebesar 6O% (enam puluh persen) dari harga pembelian Tenaga Listrik. Harga fasilitas baterai atau fasilitas penyimpanan energi l2l listrik lainnya sebagaimana dimaksud pada ayat (1) berlaku sebagai persetujuan harga dari Menteri.
+(3) Dalam hal harga fasilitas baterai atau fasilitas penyimpanan energi listrik lainnya sebagaimana dimaksud pada ayat (1) lebih dan 600/o (enam puluh persen) dari harga pembelian Tenaga Listrik, wajib mendapatkan persetujuan harga dari Menteri.
