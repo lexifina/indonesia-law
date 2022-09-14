@@ -1,0 +1,2 @@
+# Pasal 25
+(1) Untuk mewujudkan penyelenggaraan Manajemen ASN di Instansi Pemerintah yang sesuai dengan NSPK Manajemen ASN, dalam hal terdapat kekosongan PPK, pejabat yang ditunjuk tidak dapat melakukan pengangk atar:-, pemindahan, pemberhentian, promosi, dan mutasi kepegawaian. (21 Dalam hal terdapat kebutuhan Instansi Pemerintah, pejabat yang ditunjuk sebagaimana dimaksud pada ayat (1) dapat melakukan pengangkatan, pemindahan, pemberhentian, promosi, dan mutasi kepegawaian setelah mendapat pertimbangan teknis Kepala BKN.
