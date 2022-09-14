@@ -1,0 +1,2 @@
+# Pasal 8
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Pemerintah Nomor 81 Tahun 2Ol9 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Energi dan Sumber Daya Mineral (Lembaran Negara Republik Indonesia Tahun 2olg Nomor 223, Tambahan Lembaran Negara Republik Indonesia Nomor 6421), dinyatakan masih berlaku sepanjang tidak bertentangan dengan Peraturan Pemerintah ini.
