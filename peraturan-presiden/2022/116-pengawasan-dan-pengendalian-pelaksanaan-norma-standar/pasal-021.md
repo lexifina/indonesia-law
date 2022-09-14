@@ -1,0 +1,2 @@
+# Pasal 21
+(1) Laporan hasil Wasdal Pelaksanaan NSPK Manajemen ASN disampaikan secara berkala oleh Kepala BKN kepada Presiden paling sedikit 1 (satu) kali dalam 1 (satu) tahun. (21 Laporan hasil Wasdal Pelaksanaan NSPK Manajemen ASN sebagaimana dimaksud pada ayat (1) ditembuskan kepada Menteri Pendayagunaan Aparatur Negara dan Reformasi Birokrasi dan menteri/ pimpinan lembaga terkait. BABIII... SK No 143339 A
