@@ -1,0 +1,3 @@
+# Pasal 2
+negara (1) Nilai penambahan penyertaan modal sebagaimana dimaksud dalam Pasal 1 sebesar paling banyak Rp 1.976.000.000.000,00 (satu triliun sembilan ratus tujuh puluh enam miliar rupiah). (21 Penambahan penyertaan modal negara sebagaimana dimaksud pada ayat (1) bersumber dari Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2022 sebagaimana ditetapkan kembali dalam Rincian Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2022.
+(3) Besarnya nilai penambahan penyertaan modal negara sebagaimana dimaksud pada ayat (1) ditetapkan oleh Menteri Keuangan berdasarkan hasil pelaksanaan penerbitan saham baru yang disampaikan oleh Menteri Badan Usaha Milik Negara.
