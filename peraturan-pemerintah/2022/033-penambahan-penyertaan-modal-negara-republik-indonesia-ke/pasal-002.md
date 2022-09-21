@@ -1,0 +1,3 @@
+# Pasal 2
+(1) Penambahan penyertaan modal negara sebagaimana dimaksud dalam Pasal 1 sebanyak 7.499.999.999 (tujuh miliar empat ratus sembilan puluh sembilan juta sembilan ratus sembilan puluh sembilan ribu sembilan ratus sembilan puluh sembilan) saham Seri B pada Perusahaan Perseroan (Persero) PI Semen Baturaja Tbk yang telah ditempatkan dan disetor penuh oleh Negara Republik Indonesia.
+(2) Nilai penambahan penyertaan modal negara sebagaimana dimaksud pada ayat (1) ditetapkan oleh Menteri Keuangan berdasarkan usulan dari Menteri Badan Usaha Milik Negara, dengan memperhatikan ketentuan peraturan perundang-undangan di bidang pasar modal.
