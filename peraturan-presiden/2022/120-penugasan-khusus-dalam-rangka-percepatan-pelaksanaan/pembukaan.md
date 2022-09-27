@@ -1,0 +1,5 @@
+# Pembukaan
+Menimbang a. bahwa untuk menjalankan fungsi lain Kementerian yang Pekerjaan Umum dan Perumahan Rakyat ditugaskan oleh Presiden sebagaimana yang diatur ddam Pasal 5 huruf i Peraturan Presiden Nomor 27 Tahun2O2O tentang Kementerian Pekerjaan Umum dan Pemmahan Rakyat dalam rangka percepatan pelaksanaan pembangunan infrastruktur di berbagai daerah darr mendorong pertumbuhan ekonomi negara, perlu penugasan khusus;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Perahrran Presiden tentang Penugasan Khusus Dalam Rangka Percepatan Pelaksanaan Pembangunan Infrastruktur;
+Mengingat t Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik IndonesiaTahun 1945; 2 Peraturan Presiden Nomor 27 Tahun 2O2O tentang Kementerian Pekerjaan Umum dan Perumahan Rak5rat (l,embaran Negara Republik Indonesia Tahun 2020 Nomor 4O); MEMUTUSI(AN:
+Menetapkan PERATURAN PRESIDEN TENTANG PENUGASAN KHUSUS DALAM RANGKA PERCEPATAN PEI",AKSANAAN PEMBANGUNAN INFRASTRUKTUR. Pasall.,. SK No 156001A
