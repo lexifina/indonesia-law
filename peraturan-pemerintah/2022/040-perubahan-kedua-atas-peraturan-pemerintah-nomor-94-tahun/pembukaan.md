@@ -1,0 +1,10 @@
+# Pembukaan
+Menimbang a. bahwa dengan adanya Putusan Mahkamah Agung Nomor 25 P/HVM|2017 tanggal 18 Desember 2018, perlu dilakukan perubahan terhadap Peraturan Pemerintah Nomor 94 Tahun 2Ol2 tentang Hak Keuangan dan Fasilitas Hakim yang Berada di Bawah Mahkamah Agung sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 74 Tahun 2O16 tentang Perubahan atas Peraturan Pemerintah Nomor 94 Tahun 2Ol2 tentang Hak Keuangan dan Fasilitas Hakim yang Berada di Bawah Mahkamah Agung;
+b. bahwa berdasarkan pertimbangan sebagaisl4p dimaksud dalam huruf a, perlu menetapkan peraturan Pemerintah tentang Perubahan Kedua atas Peraturan Pemerintah Nomor 94 Tahun 2Ol2 tentartg Hak Keuangan dan Fasilitas Hakim yang Berada di Bawah Mahkamah Agung;
+Mengingat l. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 14 Tahun 1985 tentang Mahkamah Agung (lrmbaran Negara Republik Indonesia Tahun 1985 Nomor 73, Tambahan Lembaran Negara Republik Indonesia Nomor 3316) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-perubahan Undang Nomor 3 Tahun 2009 tentang Kedua atas Undang-Undang Nomor 14 Tahun 1985 tentang Mahkamah Agung (Lembaran Negara Republik Indonesia Tahun 2OO9 Nomor 3, Tambahan Lembaran Negara Republik Indonesia Nomor 4958);
+3. Undang-Undang... SK No 155518A
+3. Undang-Undang Nomor 48 Tahun 2OO9 tentang Kekuasaan Kehakiman (Lembaran Negara Republik Indonesia Tahun 2OO9 Nomor 157, Tambahan Lembaran Negara Republik Indonesia Nomor 5076);
+4. Peraturan Pemerintah Nomor 94 Tahun 2Ol2 tentang Hak Keuangan dan Fasilitas Hakim yang Berada di Bawah Mahkamah Agung (kmbaran Negara Republik Indonesia Tahun 2012 Nomor 213) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 74 Tahun 2016 tentang Perubahan atas Peraturan Pemerintah Nomor 94 Tahun 2OL2 tentang Hak Keuangan dan Fasilitas Hakim yang Berada di Bawah Mahkamah Agung (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 327);
+MEMUTUSKAN:
+Menetapkan PERATURAN PEMERINTAH TENTANG PERUBAHAN KEDUA ATAS PERATURAN PEMERINTAH NOMOR 94 TAHUN 2OI2 TENTANG HAK KEUANGAN DAN FASILITAS HAKIM YANG BERADA DI BAWAH MAHKAMAH AGUNG.
