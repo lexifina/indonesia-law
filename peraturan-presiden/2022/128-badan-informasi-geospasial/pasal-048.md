@@ -1,0 +1,2 @@
+# Pasal 48
+Pada saat Peraturan Presiden ini mulai berlaku, Peraturan Presiden Nomor 94 Tahun 2Ol1 tentang Badan Informasi Geospasial (Lembaran Negara Republik Indonesia Tahun 2OIl Nomor l44l sebagaimana telah diubah dengan Peraturan Presiden Nomor 127 Tahun 2015 tentang Perubahan atas Peraturan Presiden Nomor 94 Tahun 201 I tentang Badan Informasi Geospasial (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 255), dicabut dan dinyatakan tidak berlaku.
