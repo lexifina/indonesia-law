@@ -1,0 +1,2 @@
+# Pasal 1
+Negara Republik Indonesia melakukan penambahan penyertaan modal ke dalam modal saham Perusahaan Perseroan (Persero) PI Perusahaan Penerbangan Garuda Indonesia Tbk yang statusnya sebagai Perusahaan Perseroan (Persero) ditetapkan berdasarkan Peraturan Pemerintah Nomor 67 Tahun l97l tentang Pengalihan Bentuk oGaruda Perusahaan Negara (P.N.) Perhubungan Udara Indonesian Airways" menjadi Perusahaan Perseroan (Persero).
