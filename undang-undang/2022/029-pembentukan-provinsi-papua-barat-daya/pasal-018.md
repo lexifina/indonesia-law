@@ -1,0 +1,5 @@
+# Pasal 18
+(1) Untuk mengefektilkan penyelenggaraan pemerintahan daerah, Pemerintah Pusat melakukan pembinaan dan fasilitasi terhadap Provinsi Papua Barat Daya dalam waktu 3 (tiga) tahun sejak diresmikan. l2l Menteri Dalam Negeri melakukan pengawasan dan evaluasi terhadap pelaksanaan kewajiban Pemerintah Provinsi Papua Barat, Pemerintah Provinsi Papua Barat Daya, Pemerintah Kabupaten Sorong, Pemerintah Kabupaten Sorong Selatan, Pemerintah Kabupaten Raja Ampat, Pemerintah Kabupaten Tambrauw, Pemerintah Kabupaten Maybrat, dan Pemerintah Kota Sorong sebagaimana diatur dalam Undang-Undang ini.
+(3) Menteri Dalam Negeri dalam melakukan pengawasan dan (21 evaluasi sebagaimana dimaksud pada ayat berkoordinasi dengan kementerian teknis terkait.
+(4) Menteri... SK No 145088 A
+(4) Menteri Dalam Negeri menyampaikan perkembangan pembinaan dan fasilitasi sebagaimana dimaksud pada ayat (1) serta perkembangan pengawasan dan evaluasi sebagaimana dimaksud pada ayat (2) kepada Dewan Perwakilan Ralryat Republik Indonesia dan Dewan Perwakilan Daerah Republik Indonesia.
