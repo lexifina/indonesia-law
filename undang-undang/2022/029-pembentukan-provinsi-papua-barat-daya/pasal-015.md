@@ -1,0 +1,2 @@
+# Pasal 15
+(1) Provinsi Papua Barat Daya berhak mendapatkan alokasi transfer ke daerah berdasarkan kemampuan keuangan negara dan dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan. rangka l2l Pembagian penerimaan khusus dalam pelaksanaan Otonomi Khusus kepada Provinsi Papua Barat Daya dan kabupaten/kota di Provinsi Papua Barat Daya dilakukan sesuai dengan ketentuan peraturan perundang-undangan.
