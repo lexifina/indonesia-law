@@ -1,0 +1,2 @@
+# Pasal 11
+(1) Untuk menyelenggarakan pemerintahan di Provinsi Papua Barat Daya dibentuk perangkat daerah yang meliputi sekretariat daerah, sekretariat DPR Papua Barat Daya, sekretariat MRP Provinsi Papua Barat Daya, dinas daerah, badan daerah serta unsur perangkat daerah lainnya dengan mem kekhususan, kebutuhan, dan kemampuan keuangan daerah sesuai dengan ketentuan peraturan perundang-undangan. (21 Perangkat daerah sebagaimana dimaksud pada ayat (l) wajib dibentuk oleh Penjabat Gubernur Papua Barat Daya paling lama 3 (tiga) bulan terhitung sejak tanggal pelantikan.
