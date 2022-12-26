@@ -1,0 +1,2 @@
+# Pasal 25
+Ketentuan lebih lanjut mengenai penyusunan RP2P diatur dengan Peraturan Menteri yang dikoordinasikan dengan kementerian yang menyelenggarakan urusan pemerintahan di bidang tata ratang, kementerian yang menyelenggarakan urusan pemerintahan di bidang perencanaan pembangunan nasional, dan kementerian yang menyelenggarakan urusan pemerintahan di bidang pekerjaan umum dan perrrmahan ralryat. Bagian SK No 145392 A
