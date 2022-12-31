@@ -1,0 +1,7 @@
+# Pembukaan
+Menimbang: a. bahwa dalam rangka pemenuhan modal Badan Bank Tanah sesuai ketentuan Pasal 43 ayat (l) Peraturan Pemerintah Nomor 64 Tahun 2O2L tentang Badan Bank Tanah, perlu melakukan penambahan modal Badan Bank Tanah yang bersumber dari Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2022 sebogaimana ditetapkan kembali dalam Rincian Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2022; b bahwa berdasarkan pertimbangan sslagaimana dimaksud dalam huruf a dan sesuai ketentuan Pasal 43 ayat (5) Peraturan Pemerintah Nomor 64 Tahlun 2O2l tentang Badan Bank Tanah, perlu menetapkan Peraturan Pemerintah tentang Penambahan Modal Badan Bank Tanah;
+Mengingat I Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor I Tahun 2OO4 tentang Negara (kmbaran Negara Republik Indonesia Tahun 2OO4 Nomor 5, Tambahan kmbaran Negara Republik Indonesia Nomor 4355);
+3. Undang-Undang... SK No 097228 A 3 Undang-Undang Nomor 6 Tahun 2O2l tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2022 (Lembaran Negara Republik Indonesia Tahun 2021 Nomor 245, Tambahan Lembaran Negara Republik Indonesia Nomor 6735); 4 Peraturan Pemerintah Nomor 64 Tahun 2O2l tentang Badan Bank Tanah (trmbaran Negara Republik Indonesia Tahun 2O2l Nomor 109, Tambahan Lembaran Negara Republik Indonesia Nomor 6683);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PENAMBAHAN MODAL BADAN BANK TANAH
