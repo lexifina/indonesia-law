@@ -1,0 +1,2 @@
+# Pasal 2
+(1) Nilai penambahan penyertaan modal negara sebagaimana dimaksud dalam Pasal I sebesar Rp7.500.O0O.000.000,0O (tujuh triliun lima ratus miliar rupiah). (21 Penambahan penyertaan modal negara sebagaimana dimaksud pada ayat (l) bersumber dari Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2022 sebagaimana ditetapkan kembali dalam Rincian Anggaran Pendapatan dan Belanja Negara Tahun Anggaraa 2022.
