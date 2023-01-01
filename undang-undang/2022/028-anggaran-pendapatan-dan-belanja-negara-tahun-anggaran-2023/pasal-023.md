@@ -1,0 +1,5 @@
+# Pasal 23
+(1) Anggaran Pendidikan direncanakan sebesar Rp6L2.235.268.892.00O,0O (enam ratus dua belas triliun dua ratus tiga puluh lima miliar dua ratus enam puluh delapan juta delapan ratus sembilan puluh dua ribu rupiah)..SK No 156854A (2) Anggaran.. (21 Anggaran Pendidikan sebagaimana dimaksud pada ayat (1) sebesar 2O,Ooh (dua puluh koma nol persen) dari total anggaran Belanja Negara sebesar Rp3.061.176.344.456.000,0O (tiga kuadriliun enam puluh satu triliun seratus tujuh puluh enam miliar tiga ratus empat puluh empat juta empat ratus lima puluh enam ribu rupiah).
+(3) Anggaran Pendidikan sebagaimana dimaksud pada ayat (1) termasuk investasi pemerintah pada pos pembiayaan untuk dana abadi di bidang pendidikan.
+(4) Hasil kelolaan dari dana abadi sebagaimana dimaksud pada ayat (3) digunakan oleh kementerian negara/lembaga terkait sesuai peruntukannya.
+(5) Ketentuan lebih lanjut mengenai rincian Anggaran Pendidikan dan penggunaan hasil kelolaan dana abadi diatur dalam Peraturan Presiden.
