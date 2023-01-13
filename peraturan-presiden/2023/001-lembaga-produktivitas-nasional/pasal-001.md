@@ -1,0 +1,5 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan: yang 1. Produktivitas adalah sikap mental dan etos kerja selalu berusaha melakukan perbaikan mutu kehidupan melalui peningkatan efisiensi, efektivitas, dan kualitas untuk menciptakan nilai tambah secara berkelanjutan.
+2. Produktivitas Nasional adalah tingkat efisiensi, efektivitas, dan kualitas secara total dari seluruh proses produksi barang dan/atau jasa yang dilakukan oleh seluruh komponen bangsa, baik pemerintah maupun swasta. Daya 3. Gerakan Nasional Peningkatan Produktivitas dan Saing adalah kegiatan yang dilakukan oleh seluruh komponen bangsa dalam rangka meningkatkan Produktivitas dan daya saing nasional secara terencana, terstruktur, sistematis, bersinergi, dan berkesinambungan.
+4. Jejaring Kelembagaan Pelayanan Peningkatan Produktivitas adalah pola hubungan fungsional di arttara para pemangku kepentingan dalam pencapaian peningkatan Produktivitas dan daya saing nasional.
+5. Menteri adalah menteri yang menyelenggarakan urusan pemerintahan di bidang ketenagakerjaan.
