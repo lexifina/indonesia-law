@@ -1,0 +1,5 @@
+# Pembukaan
+Menimbang bahwa untuk melaksanakan ketentuan Pasal 44 ayat (21 Peraturan Presiden Nomor 86 Tahun 2Ol9 tentang Perubahan atas Peraturan Presiden Nomor 9O Tahun 2OlT tentang Konsil Tenaga Kesehatan Indonesia, perlu menetapkan Peraturan Presiden tentang Hak Keuangan dan Fasilitas bagi Ketua, Wakil Ketua, dan Anggota Konsil Tenaga Kesehatan Indonesia, serta Anggota Konsil Masing-Masing Tenaga Kesehatan;
+Mengingat 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Peraturan Presiden Nomor 90 Tahun 2OLT tentang Konsil Tenaga Kesehatan Indonesia (Lembaran Negara Republik Indonesia Tahun 2OlT Nomor 2Og) sebagaimana telah diubah dengan peraturan presiden Nomor 86 Tahun 2Ol9 tentang perubahan atas Peraturan Presiden Nomor 90 Tahun 2OlT tentang Konsil renaga Kesehatan Indonesia (Lembaran Negara Republik Indonesia Tahun 2OL9 Nomor 2Sa\ MEMUTUSI(AN:
+Menetapkan PERATURAN PRESIDEN TENTANG HAK KEUANGAN DAN FASILITAS BAGI KETUA, WAKIL KETUA, DAN ANGGOTA KONSIL TENAGA KESEHATAN INDONESIA, SERTA ANGGOTA KONSIL MASING-MASING TENAGA KESEHATAN.
