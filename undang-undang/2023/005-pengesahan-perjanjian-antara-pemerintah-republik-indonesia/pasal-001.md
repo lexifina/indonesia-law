@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Perjanjian antara Pemerintah Republik Indonesia dan Pemerintah Republik Singapura tentang Ekstradisi Buronan (Treatg between th.e Gouentment of tlrc Republic of Indonesia and tle Gouemment of tlrc Republic of Fltgitiues) yang telah Singapore for the Extradition of ditandatangani pada tanggal 25 Januari 2022 di Bintan, Indonesia, yang salinan naskah aslinya dalam bahasa Indonesia dan bahasa Inggris sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Undang-Undang ini.
