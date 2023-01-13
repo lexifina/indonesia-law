@@ -1,0 +1,5 @@
+# Pasal 5
+(1) Perjalanan dinas bagi Ketua, Wakil Ketua, dan Anggota KTKI, serta Anggota Konsil Masing-Masing Tenaga Kesehatan sebagaimana dimaksud dalam Pasal 4 huruf a diberikan dengan ketentuan sebagai berikut:
+a. Ketua KTKI diberikan biaya perjalanan dinas setara dengan biaya perjalanan dinas jabatan pimpinan tinggi madya di lingkungan kementerian yang menyelenggarakan urusan pemerintahan di bidang kesehatan;
+b. Wakil Ketua KTKI diberikan biaya perjalanan dinas setara dengan biaya perjalanan dinas jabatan pimpinan tinggi pratama di lingkungan kementerian yang menyelenggarakan urusan pemerintahan di bidang kesehatan; dan
+c. Anggota KTKI dan Anggota Konsil Masing-Masing Tenaga Kesehatan diberikan biaya pedalanan dinas setara dengan biaya pedalanan dinas jabatan administrator di lingkungan kementerian yang menyelenggarakan urusan pemerintahan di bidang kesehatan. (21 Penggunaan biaya perjalanan dinas sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.. Pasal 6.. SK No 155123 A
