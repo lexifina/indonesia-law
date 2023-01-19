@@ -1,0 +1,2 @@
+# Pasal 18
+(1) Obat, Produk Biologi, dan Alat Kesehatan yang belum bersertifikat halal pada 17 Oktober 2021 tetap dapat masuk, beredar, dan diperdagangkan di wilayah Indonesia sesuai dengan tahapan jenis produk yang wajib bersertifikat halal. (21 Obat, Produk Biologi, dan Alat Kesehatan yang masuk, beredar, dan diperdagangkan sebagaimana dimaksud pada ayat (1) harus memiliki izin sesuai dengan ketentuan peraturan perundang-undangan.

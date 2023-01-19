@@ -1,0 +1,2 @@
+# Pasal 10
+(1) Pemantauan dan evaluasi sebagaimana dimaksud dalam Pasal 4 ayat (4) huruf e merupakan prosedur audit internal dan kaji ulang manajemen yang disiapkan, dilaksanakan, didokumentasikan, dipelihara, dan dilaporkan oleh Pelaku Usaha kepada Badan Penyelenggara Jaminan Produk Halal. (21 Pemantauan dan evaluasi sebagaimana dimaksud pada ayat (1) dilakukan dalam rangka memenuhi persyaratan pengajuan sertifikasi halal.
