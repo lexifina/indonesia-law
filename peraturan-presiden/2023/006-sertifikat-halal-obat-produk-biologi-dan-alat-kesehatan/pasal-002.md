@@ -1,0 +1,6 @@
+# Pasal 2
+(1) Obat, Produk Biologi, dan Alat Kesehatan yang masuk, beredar, dan diperdagangkan di wilayah Indonesia wajib bersertifikat halal.
+(2) Obat sebagaimana dimaksud pada ayat (1) mencakup bahan obat, obat bebas, obat bebas terbatas, obat keras, obat tradisional, suplemen kesehatan, dan obat kuasi.
+(3) Obat sebagaimana dimaksud pada ayat (1) dikecualikan untuk obat golongan narkotika dan psikotropika. (41 Produk Biologi sebagaimana dimaksud pada ayat (1) paling sedikit terdiri atas enzim, antibodi monoklonal, hormon, sel punca, terapi gen, vaksin, produk darah, produk rekombinan DNA, dan immunosera.
+(5) Alat Kesehatan sebagaimana dimaksud pada ayat (1) termasuk reagen in uitro dan kalibrator, perangkat lunak, dan bahan atau material yang digunakan tunggal atau kombinasi, untuk menghalangi pembuahan, desinfeksi Alat Kesehatan, dan pengujian in uitro terhadap spesimen dari tubuh manusia, dan dapat mengandung obat yang tidak mencapai kerja utama pada tubuh manusia melalui proses farmakologi, imunologi, atau metabolisme untuk dapat membantu fungsi atau kerja yang diinginkan.
+(6) Alat Kesehatan sebagaimana dimaksud pada ayat (1) dan ayat (5) hanya bagi yang berasal dari hewan dan/atau mengandung unsur hewan.
