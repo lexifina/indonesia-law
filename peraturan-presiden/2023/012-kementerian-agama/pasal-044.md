@@ -1,0 +1,5 @@
+# Pasal 44
+(1) Direktorat Jenderal terdiri atas Sekretariat Direktorat Jenderal dan paling banyak 6 (enam) Direktorat. (2t Sekretariat Direktorat Jenderal sebagaimana dimaksud pada ayat (1) terdiri atas Kelompok Jabatan Fungsional.
+(3) Dalam hal tugas dan fungsi Sekretariat Direktorat Jenderal tidak dapat dilaksanakan oleh Kelompok Jabatan Fungsional sebagaimana dimaksud pada ayat (2), dapat dibentuk paling banyak 5 (lima) Bagian. (41 Bagian sebagaimana dimaksud pada ayat (3) terdiri atas Kelompok Jabatan Fungsional dan/atau paling banyak 4 (empat) Subbagian. (s) Direktorat sebagaimana dimaksud pada ayat (1) terdiri atas Kelompok Jabatan Fungsional.
+(6) Dalam hal tugas dan fungsi Direktorat tidak dapat dilaksanakan oleh Kelompok Jabatan Fungsional sebagaimana dimaksud pada ayat (5), dapat dibentuk paling banyak 5 (lima) Subdirektorat, serta Subbagian yang menangani fungsi ketatausahaan.
+(7) Subdirektorat... SK No 155650A (71 Subdirektorat sebagaimana dimaksud pada ayat (6) terdiri atas Kelompok Jabatan Fungsional dan/atau paling banyak 4 (empat) Seksi.
