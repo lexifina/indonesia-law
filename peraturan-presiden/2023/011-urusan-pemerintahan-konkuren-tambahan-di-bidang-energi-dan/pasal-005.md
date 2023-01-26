@@ -1,0 +1,2 @@
+# Pasal 5
+(1) Pelaksanaan Urusan Pemerintahan Konkuren Tambahan di bidang energi dan sumber daya mineral pada subbidang Energi Baru Terbarukan yang menjadi kewenangan Pemerintah Pusat sebagaimana dimaksud dalam Pasal 3 dituangkan dalam RUEN. (21 Pelaksanaan Urusan Pemerintahan Konkuren Tambahan di bidang energi dan sumber daya mineral pada subbidang Energi Baru Terbarukan yang menjadi kewenangan Pemerintah Daerah provinsi sebagaimana dimaksud dalam Pasal 4 dituangkan dalam RUED-P.
