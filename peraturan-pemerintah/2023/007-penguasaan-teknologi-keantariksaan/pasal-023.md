@@ -1,0 +1,2 @@
+# Pasal 23
+(1) Penyelenggara Keantariksaan selain Badan yang mengimpor Teknologi Sensitif Keantariksaan wajib memenuhi perizinan berusaha dari kementerian yang menyelenggarakan urusan pemerintahan di bidang perdagangan setelah mendapatkan rekomendasi dari Badan. (21 Dalam hal Teknologi Sensitif Keantariksaan yang diimpor sebagaimana dimaksud pada ayat (1) tidak ditujukan untuk kegiatan berusaha, impor Teknologi Sensitif Keantariksaan perlu persetujuan teknis oleh Badan.
