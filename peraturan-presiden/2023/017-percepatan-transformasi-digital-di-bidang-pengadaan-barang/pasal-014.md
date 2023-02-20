@@ -1,0 +1,2 @@
+# Pasal 14
+Perrrsahaan F-erseroan (Persero) PT Telekomunikasi Indonesia Tbk merrlarrlpaikan laporan pelaksanaan penugasan kepada Kepala Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintati, Menteri Badan Usaha Milik Negara, Menteri Keuangan, dan Menteri Komunikasi dan Informatika 6 (enam) bulan sejak penugasan diberikan, secara berkala setiap 6 (enam) bulan, dan/atau sewaktu-waktu apabila diperlukan.
