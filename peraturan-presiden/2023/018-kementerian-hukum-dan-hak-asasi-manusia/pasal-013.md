@@ -1,0 +1,9 @@
+# Pasal 13
+Dalam melaksanakan tugas sebagaimana dimaksud dalann Pasal 12, Direktorat Jenderal Peraturan Perundang-undangan menyelenggarakan fungsi:
+a. perumusan kebijakan di bidang perancangan dan pengharmonisasian rancangan peraturan perundang-undangan, pembahasan rancangan undang-undang, pengundangan peraturan menteri/lembaga, penerjemahan, publikasi, dan litigasi peraturan perrrndang-undangan, serta fasilitasi perancangan peraturan perundang-undangan di daerah sesuai permintaan daerah, dan pembinaan perancang peraturan perundang-undangan;
+b. pelaksanaan SK No 155596 A -t-
+b. pelaksanaan kebijakan di bidang perancangan dan pengharmonisasian rancangan peraturan perrrndang-undangan, pembahasan rancangan undang-undang, pengundangan peraturan menteri/lembaga, penerjemahan, pubiikasi, dan litigasi peraturan perundang-undangan, serta fasilitasi perancangan peraturan perundang-undangan di daerah sesuai permintaan daerah, dan pembinaan perancang peraturan perundang-undangan;
+c. pemberian bimbingan teknis dan supervisi di bidang perancangan dan pengharmonisasian rancangan peraturan perundang-undangan, pembahasan rancangan undang-undang, pengundangan peraturan menteri/lembaga, penerjemahan, publikasi, dan litigasi peraturan perundang-undangan, serta fasilitasi perancangan peraturan perundang-undangan di daerah sesuai permintaan daerah, dan pembinaan perancang peraturan perundang-undangan;
+d. pelaksanaan pemantauan, evaluasi, dan pelaporan di bidang perancangan dan pengharmonisasian rancangan peraturan perundang-undangan, pembahasan rancangan undang-undang, pengundangan peraturan menteri/lembaga, penerjemahan, publikasi, <lan litigasi peraturan perundang-undangan, serta fasilitasi perancangan peraturan perundang-undangan cli daerah sesuai permintaan daerah, dan pembinaan perancang pera turan perundang-undangan;
+e. pelaksanaan administrasi Direktorat Jenderal; dan
+f. pelaksanaan fungsi lain yang diberikan oleh Menteri.
