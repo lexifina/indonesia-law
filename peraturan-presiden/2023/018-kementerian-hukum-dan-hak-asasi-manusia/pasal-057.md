@@ -1,0 +1,2 @@
+# Pasal 57
+(1) Untuk melaksanakan tugas teknis operasional dan/atau tugas teknis penunjang di lingkungan Kementerian Hukum dan Hak Asasi Manusia, dapat dibentuk Unit Pelaksana Teknis yang disesuaikan dengan kebutuhan dan beban kerja. (21 Organisasi dan tata kerja Unit Pelaksana Teknis sebagaimana dimaksud pada ayat (1) ditetapkan oleh Menteri setelah mendapat persetujuan tertulis dari menteri yang menyelenggarakan urusan pemerintahan di bidang aparatur negara.
