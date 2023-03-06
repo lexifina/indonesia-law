@@ -1,0 +1,9 @@
+# Pasal 63
+(1) Atas impor barang modal untuk industri yang menghasilkan barang dan/atau industri yang menghasilkan jasa yang dimasukkan ke Ibu Kota Nusantara dan Daerah Mitra untuk pembangunan dan pengembangan di Ibu Kota Nusantara sebagaimana dimaksud dalam Pasal 61 ayat (1) huruf b diberikan pembebasan bea masuk dan Fasilitas PDRI. (21 Atas impor barang dan bahan untuk industri yang menghasilkan barang yang dimasukkan ke wilayah tbu Kota Nusantara dan Daerah Mitra untuk pembangunan dan pengembangan di Ibu Kota Nusantara sebagaimana dimaksud dalam Pasal 6l ayat (1) huruf c diberikan pembebasan bea masuk.
+(3) Barang... SK No 142427 A -6t-
+(3) Barang modal sebagaimana dimaksud pada ayat (1) meliputi mesin, permesinan, alat perlengkapan instalasi pabrik, peralatan, atau perkakas yang digunakan untuk pembangunan dan pengembangan sektor industri termasuk industri yang menghasilkan jasa. (41 Barang dan bahan sebagaimana dimaksud pada ayat (21 meliputi semua barang atau bahan, tidak melihat jenis dan komposisinya, yang digunakan sebagai bahan atau komponen untuk menghasilkan barang jadi.
+(5) Pembebasan bea masuk dan/atau Fasilitas PDRI diberikan sepanjang barang modal serta barang dan bahan sebagaimana dimaksud pada ayat (1) dan ayat (2):
+a. belum diproduksi di dalam negeri;
+b. sudah diproduksi di dalam negeri namun belum memenuhi spesifikasi yang dibutuhkan; atau
+c. sudah diproduksi di dalam negeri n,unun jumlahnya belum mencukupi kebutuhan industri, berdasarkan daftar barang yang ditetapkan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang perindustrian.
+(6) Dalam hal atas impor barang dan bahan sebagaimana dimaksud pada ayat (21 diberikan fasilitas perpajakan, fasilitas perpajakan diberikan sesuai dengan ketentuan peraturan perundang-undangan di bidang perpajakan.

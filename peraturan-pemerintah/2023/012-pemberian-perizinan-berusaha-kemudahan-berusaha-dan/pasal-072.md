@@ -1,0 +1,2 @@
+# Pasal 72
+(1) Sepanjang tidak diatur secara khusus dalam Peraturan Pemerintah ini, semua fasilitas perpajakan sebagaimana diatur dalam peraturan perundang-undangan di bidang perpajakan berlaku secara mutatis mutandis di lbu Kota Nusantara. (21 Dalam hal terdapat pengaturan fasilitas perpajakan berdasarkan Peraturan Pemerintah ini yang mempunyai lingkup pemberian fasilitas yang sama yang berlaku di luar Ibu Kota Nusantara dan Daerah Mitra namun memiliki kemanfaatan yang berbeda, berlaku ketentuan fasilitas perpajakan yang lebih menguntungkan.

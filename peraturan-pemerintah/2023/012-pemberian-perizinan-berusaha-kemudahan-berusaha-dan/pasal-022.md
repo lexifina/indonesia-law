@@ -1,0 +1,6 @@
+# Pasal 22
+(1) Pelaku Usaha yang melaksanakan kegiatan usaha di wilayah Ibu Kota Nusantara dapat mempekerjakan tenaga kerja asing untuk jabatan tertentu sesuai dengan ketentuan peraturan perundang-undangan. Tenaga ke{a asing sebagaimana dimaksud pada ayat (1) l2l dapat diberikan pengesahan rencana penggunaan tenaga ke{a asing untuk jangka waktu 10 (sepuluh) tahun dan dapat diperpanjang.
+(3) Pelaku Usaha yang mempekerjakan tenaga kerja asing sebagaimana dimaksud pada ayat (1) termasuk Pelaku Usaha yang melakukan pekerjaan proyek strategis milik pemerintah di Ibu Kota Nusantara dibebaskan dari kewajiban pembayaran dana kompensasi penggunaa.n tenaga kerja asing untuk jangka waktu tertentu.
+(4) Kewajiban pembayaran dana kompensasi penggunaan tenaga kerja asing bagi instansi pemerintah, perwakilan negara asing, badan internasional, lembaga sosial, lembaga keagamaan, atau jabatan tertentu di lembaga pendidikan dibebaskan sesuai dengan ketentuan peraturan perundang-undangan.
+(5) Jangka... SK No 142355 A
+(5) Jangka waktu tertentu untuk pembebasan dari kewajiban pembayaran dana kompensasi penggunaan tenaga kerja asing sebagaimana dimaksud pada ayat (3) ditetapkan dengan Peraturan Kepala Otorita.
