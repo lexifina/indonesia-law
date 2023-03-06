@@ -1,0 +1,6 @@
+# Pasal 26
+Pada saat Peraturan Pemerintah ini mulai berlaku:
+a. surat izin usaha perikanan yang berlaku sebelum Peraturan Pemerintah ini, masih tetap berlaku sampai dengan diterbitkannya surat izin usaha perikanan berdasarkan ketentuan Peraturan Pemerintah ini;
+b. Setiap Orang yang telah memiliki Perizinan Berusaha subsektor penangkapan ikan dan Perizinan Berusaha subsektor pengangkutan ikan masih tetap berlaku sampai dengan diterbitkannya Perizinan Berusaha subsektor penangkapan ikan dan Perizinan Berusaha subsektor pengangkutan ikan berdasarkan ketentuan Peraturan Pemerintah ini;
+c. Nelayan Kecil tetap dapat melakukan kegiatan penangkapan ikan sesuai dengan ketentuan peraturan perundang-undangan sebelum berlakunya Peraturan Pemerintah ini sampai dengan pemberian Kuota Penangkapan Ikan berdasarkan ketentuan Peraturan Pemerintah ini; dan
+d. Kapat Perikanan yang Perizinan Berusaha atau persetujuannya diterbitkan oleh gubernur dan belum memenuhi kewajiban pemasangan dan pengaktifan transmiter SPKP sebagaimana dimaksud dalam Pasal t7 ayat (1), diberikan jangka waktu untuk memenuhi kewajiban pemasErngan dan pengaktifan transmiter SPKP paling lama 1 (satu) tahun sejak Peraturan Pemerintah ini diundangkan. BABIX... SK No 171020 A
