@@ -1,0 +1,7 @@
+# Pasal 40
+Wajib Pajakyang telah memperoleh fasilitas pengurangan Pajak Penghasilan badan sebagaimana dimaksud dalam Pasal 29 ayat (1) atau Pasal 31 ayat (1) dilarang:
+a. mengimpor, membeli, atau memperoleh barang modal bukan baru, untuk realisasi Penanaman Modal yang mendapatkan fasilitas pengurangan Pajak Penghasilan badan, kecuali barang modal bukan baru dimaksud merupakan bagian mesin peralatan yang diperlukan bagi pelaksanaan investasi pada sektor kesehatan, riset dan inovasi, dan konstruksi di Ibu Kota Nusantara dan Daerah Mitra;
+b. menggunakan barang modal yang mendapatkan fasilitas pengurangan Pajak Penghasilan badan selain untuk tujuan pemberian fasilitas selama jangka waktu pemanfaatan fasilitas pengurangan Pajak Penghasilan badan bagi pelaksanaan investasi di Ibu Kota Nusantara dan/atau Daerah Mitra;
+c. memindahtangankan barang modal yang mendapatkan fasilitas pengurangan Pajak Penghasilan badan selama jangka waktu pemanfaatan fasilitas pengurangan Pajak Penghasilan badan, kecuali pemindahtanganan tersebut tidak menyebabkan nilai realisasi Penanaman Modal kurang dari batas nilai Penanaman Modal sebagaimana dimaksud dalam Pasal 28 ayat (21 dan Pasal 30 ayat (2) dan:
+1. dilakukan untuk tujuan peningkatan efisiensi; dan/atau
+2. merupakan kewajiban yang harus dipenuhi sesuai dengan ketentuan peraturan perundang-undangan; atau d melakukan relokasi Penanaman Modal ke luar Ibu Kota Nusantara danlatau Daerah Mitra.

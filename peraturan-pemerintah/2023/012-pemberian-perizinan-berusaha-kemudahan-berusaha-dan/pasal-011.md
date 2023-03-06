@@ -1,0 +1,7 @@
+# Pasal 11
+fungsi itl Persetujuan bangunan gedung dan sertifikat laik sebagaimana dimaksud dalam Pasal 8 huruf c diberikan oleh Otorita Ibu Kota Nusantara kepada Pelaku Usaha yang telah mendapatkan kesesuaian kegiatan pemanfaatan ruang sebagaimana dimaksud dalam Pasal 9 dan persetujuan lingkungan sebagaimana dimaksud dalam Pasal 10.
+(2) Pelaku Usaha sebagaimana dimaksud pada ayat (1) secara paralel dapat melakukan pembangunan konstruksi, sesuai gambar konstrr,rksi yang disampaikan kepada Otorita lbu Kota Nusantara, dan pengurusan persetujuan bangunan gedung.
+(3) Pemberian persetujuan bangunan gedung dan sertifikat laik fungsi sebagaimana dimaksud pada ayat (1) dikenakan biaya Rp0,00 (nol rupiah) untuk jangka waktu tertentu. (41 Jangka waktu tertentu sebagaimana dimaksud pada ayat (3) ditetapkan dengan Peraturan Kepala Otorita.
+(5) Jangka waktu berlakunya sertifikat laik fungsi bangunan gedung sebagaimana dimaksud pada ayat (1) diberikan selama 20 (dua puluh) tahun dan dapat diperpanjang sesuai dengan kelaikan fungsi bangunan gedung.
+(6) Perpanjangan sebagaimana dimaksud pada ayat (5) dilakukan berdasarkan evaluasi sesuai dengan ketentuan peraturan perundang-undangan di bidang bangunan gedung.
+(7) Pemberian... SK No 142376 A (71 Pemberian persetujuan bangunan gedung dan sertifikat laik fungsi sebagaimana dimaksud pada ayat (1) dilakukan oleh Otorita Ibu Kota Nusantara sesuai dengan ketentuan peraturan perundang-undangan.

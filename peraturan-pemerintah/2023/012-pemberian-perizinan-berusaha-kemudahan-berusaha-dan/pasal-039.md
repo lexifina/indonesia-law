@@ -1,0 +1,8 @@
+# Pasal 39
+(1) Wajib Pajak yang telah memperoleh fasilitas pengurangan Pajak Penghasilan badan sebagaimana dimaksud dalam Pasal 29 ayat (1), Pasal 31 ayat (1), atau Pasal 32 ayat (1) wajib:
+a. merealisasikan rencana Penanaman Modal paling lama 2 (dua) tahun sejak persetujuan pemberian fasilitas pengurangan Pajak Penghasilan badan sebagaimana dimaksud dalam Pasal Z7 ayat (1) diterbitkan;
+b. menyampaikan laporan realisasi Penanaman Modal dan laporan realisasi kegiatan usaha; penanaman c. melakukan pembukuan terpisah antara Modal yang memperoleh fasilitas pengurangan pajak Penghasilan badan dan yang tidak memperoleh fasilitas pengurangan Pajak Penghasilan badan; dan pajak d. melakukan pemotongan dan pemungutan Penghasilan sesuai ketentuan peraturan pemndang-undangan di bidang Pajak Penghasilan.
+(2) Wajib Pajak yang telah memperoleh fasilitas pengurangan Pajak Penghasilan badan sebagaimana dimaksud dalam Pasal 35 ayat (1) atau Pasal 35 ayat (4) wajib:
+a. memulai realisasi pemindahan kantor pusat dan/atau kantor regional paling lama 1 (satu) tahun sejak persetujuan pemberian fasilitas pengurangan Pajak Penghasilan badan sebagaimana dimaksud dalam Pasal 37 ayat (1) diterbitkan;
+b. menyampaikan laporan realisasi pendirian dan/atau pemindahan kantor pusat dan/atau kantor regional;
+c. melakukan pembukuan terpisah antara penanaman Modal yang memperoleh fasilitas pengurangan pajak Penghasilan badan dan yang tidak memperoleh fasilitas pengurangan Pajak Penghasilan badan; dan d.melakukan... SK No 142403 A d melakukan pemotongan dan pemungutan Pajak Penghasilan sesuai dengan ketentuan peraturan perundang-undangan di bidang Pajak Penghasilan.
