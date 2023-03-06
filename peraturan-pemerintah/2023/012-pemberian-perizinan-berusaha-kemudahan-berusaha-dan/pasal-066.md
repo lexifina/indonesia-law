@@ -1,0 +1,6 @@
+# Pasal 66
+(1) Untuk mendapatkan fasilitas pembebasan bea masuk dan/atau Fasilitas PDRI sebagaimana dimaksud dalam Pasal 63 ayat (1) atau pembebasan bea masuk sebagaimana dimaksud dalam Pasal 63 ayat (2), Wajib Pajak mengajukan permohonan melalui Sistem OSS. (21 Pemberian persetujuan/penolakan fasilitas pembebasan bea masuk dan/atau Fasilitas PDRI atas permohonan sebagaimana dimaksud pada ayat (1) dilimpahkan kewenangannya dalam bentuk mandat oleh menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan negara kepada menteri yang menyelenggarakan urusan pemerintahan di bidang investasi/koordinasi penanaman modal.
+(3) Dalam... SK No 142430 A
+(3) Dalam hal permohonan disetujui, menteri yang menyelenggarakan urusan pemerintahan di bidang investasi/koordinasi penanaman modal menerbitkan keputusan pembebasan bea masuk dan/atau Fasilitas PDRI.
+(4) Dalam' hal permohonan ditolak, menteri yang menyelenggarakan urusan pemerintahan di bidang investasi/koordinasi penanaman modal membuat surat penolakan permohonan dengan menyebutkan alasan penolakan.
+(5) Ketentuan mengenai pelaksanaan dan tata cara pemberian fasilitas bea masuk dan/atau Fasilitas PDRI sebagaimana dimaksud dalam Pasal 63 diatur dalam peraturan menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan negara.

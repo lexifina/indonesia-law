@@ -1,0 +1,6 @@
+# Pasal 2
+(1) Peraturan Pemerintah ini bertujuan untuk memberikan kepastian, kesempatan, dan partisipasi yang lebih besar kepada Pelaku Usaha dalam rangka percepatan pembangunan di Ibu Kota Nusantara. (21 Dalam rangka percepatan pembangunan di Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1), Otorita Ibu Kota Nusantara berdasarkan kriteria dan sesuai dengan rencana detail tata ruang Ibu Kota Nusantara dan Rencana Induk Ibu Kota Nusantara menetapkan Daerah Mitra.
+(3) Pelaku... SK No 142372 A
+(3) Pelaku Usaha yang melakukan kegiatan usaha di Ibu Kota Nusantara sebagaimana dimaksud pada ayat (1) atau kegiatan usaha di Daerah Mitra sebagaimana dimaksud pada ayat (21 diberikan Perizinan Berusaha, kemudahan berusaha, dan Fasilitas Penanaman Modal. (41 Kegiatan usaha yang diberikan Perizinan Berusaha, kemudahan berusaha, dan Fasilitas Penanaman Modal, di Daerah Mitra sebagaimana dimaksud pada ayat (3) diatur dengan Peraturan Kepala Otorita.
+(5) Pemberian fasilitas fiskal yang menjadi kewenangan pemerintah daerah di Daerah Mitra dikoordinasikan oleh Otorita Ibu Kota Nusantara dengan pemerintah daerah di Daerah Mitra.
+(6) Pemberian fasilitas fiskal yang menjadi kewenangan pemerintah pusat dikoordinasikan oleh Otorita Ibu Kota Nusantara dengan pemerintah pusat.
