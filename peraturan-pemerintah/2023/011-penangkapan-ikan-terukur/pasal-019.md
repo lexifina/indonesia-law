@@ -1,0 +1,8 @@
+# Pasal 19
+(1) Kapal Pengangkut Ikan yang melakukan pengangkutan ikan dari Daerah Penangkapan lkan pada Zona Penangkapan Ikan Terukur wajib mendaratkan ikan hasil tangkapan di Pelabuhan Pangkalan yang sama dengan Pelabuhan Pangkalan dari Kapal Penangkap Ikan.
+(2) Kapal Pengangkut lkan yang melakukan pengangkutan ikan dari Pelabuhan Pangkalan atau Pelabuhan Muat ke Pelabuhan Pangkalan lain diberikan paling banyak 20 (dua puluh) Pelabuhan Muat dan 2 (dua) Pelabuhan Pangkalan.
+(3) Kapal Pengangkut Ikan yang melakukan pengangkutan ikan dari Pelabuhan Pangkalan ke pelabuhan negara 1 tujuan diberikan 1 (satu) Pelabuhan Pangkalan dan (satu) pelabuhan negara tujuan.
+(4) Kapal Pengangkut Ikan yang melakukan pengangkutan ikan dari Daerah Penangkapan Ikan diberikan paling banyak 5 (lima) Pelabuhan Pangkalan di Zona Penangkapan Ikan Terukur sesuai dengan Daerah Penangkapan Ikan dari Kapal Penangkap Ikan.
+(5) Dalam hal pada Zona Penangkapan Ikan Terukur sebagaimana dimaksud pada ayat (41 belum terdapat Pelabuhan Pangkalan, Kapal Pengangkut Ikan dari Daerah Penangkapan Ikan dapat mendaratkan ikan hasil Zona tangkapan di Pelabuhan Pangkalan pada Penangkapan Ikan Terukur lain yang terdekat.
+(6) Dalam hal pendaratan ikan hasil tangkapan tidak memungkinkan dilakukan di Pelabuhan Pangkalan yang ditentukan karena keadaan darurat yang mengakibatkan penurunan mutu ikan hasil tangkapan, Kapal Pengangkut Ikan dapat melakukan pendaratan ikan hasil tangkapan di Pelabuhan Pangkalan lain yang telah ditetapkan oleh Menteri.
+(7) Ketentuan... SK No 171015 A (71 Ketentuan lebih lanjut mengenai pendaratan ikan hasil tangkapan di Pelabuhan Pangkalan lain yang telah ditetapkan sebagaimana dimaksud pada ayat (6) diatur dalam Peraturan Menteri.
