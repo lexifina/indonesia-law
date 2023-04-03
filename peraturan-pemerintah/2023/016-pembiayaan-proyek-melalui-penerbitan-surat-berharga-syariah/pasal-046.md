@@ -1,0 +1,9 @@
+# Pasal 46
+(1) Pengalokasian anggaran Froyek dalam Undang-Undang APBN atau Undang-Undang APBN pembahan dalam hal untuk Proyek baru yang merupakan belanja Kementeri an I l,embaga sebagaimana dimaksud dalam Pasal 5 ayat (2) huruf a di tahun anggaran berjalan, dapat dilakukan melalui:
+a. pemanfaatan sisa dana SBSN dan/atau sisa kontraktual SBSN pada Kementerian/Lembaga bersangkutan, tanpa menambah total alokasi SBSN pada tahun anggaran berjalan;
+b. pelaksanaan sebagian alokasi belanja SBSN pada Kementerian/[,embaga bersangkutan di tahun anggaran bedalan ke tahun anggaran berikutnya, tanpa menambah total alokasi SBSN pada tahun anggaran berjalan; dan/ atau c. pelaksanaan sebagian alokasi belanja rupiah murni pada Kementerian/ Lembaga bersangkutan di tahun €rnggaran berjalan ke tahun anggaran berikutnya, untuk menambah alokasi SBSN pada Kementerian/ Lembaga bersangkutan pada tahun anggaran berjalan. (21 Proyek baru yang dapat diusulkan alokasinya pada tahun anggaran berjalan sebagaimana dimaksud pada ayat (1): a.merupakan... SK No 170768 A
+a. merupakan prioritas Proyek sesuai arahan Presiden atau hasil keputusan sidang kabinet; dan/atau
+b. diatur atau ditetapkan sesuai dengan ketentuan peraturan perundang-undangan.
+(3) Pelaksanaan belanja sebagaimana dimaksud pada ayat (1) huruf b dan huruf c dapat berupa penundaan atau perpanjangan waktu pelaksanaan Proyek pada Kementerian / kmbaga bersangkutan.
+(4) Pengalokasian belanja Kementerian/Lembaga untuk Proyek baru di tahun anggaran berjalan sebagaimana dimaksud pada ayat (U dilakukan oleh Menteri, setelah perubahan DPP SBSN untuk tahun €rnggara.n berjalan dimaksud ditetapkan oleh Menteri Perencanaan sesuai dengan ketentuan peraturan perundang-undangan.
+(5) Dalam rangka pendanaan Proyek baru di tahun anggaran berjalan sebagaimana dimaksud pada ayat (1), Menteri dapat menyesuaikan nilai batas maksimal penerbitan SBSN untuk pembiayaan Proyek pada tahun anggaran bersangkutan.
