@@ -1,0 +1,3 @@
+# Pasal 39
+(1) Menteri mengalokasikan anggaran Proyek dalam rancangan APBN atau rancang€rn APBN perubahan berdasarkan DPP SBSN yang disampaikan oleh Menteri Perencanaan. (21 Pengalokasian anggaran Proyek dalam rancangan APBN atau rancangan APBN perubahan sebagaimana dimaksud pada ayat (l) atas Proyek yang pendanaannya bersumber dari Penerusan SBSN dilakukan setelah diterbitkannya persetujuan Penerusan SBSN oleh Menteri.
+(3) Ketentuan lebih lanjut mengenai tata cara pengalokasian anggaran Proyek dalam rancangan APBN atau rancangan APBN Perubahan sebagaimana dimaksud pada ayat (1) dan ayat (2) diatur dengan Peraturan Menteri.

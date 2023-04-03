@@ -1,0 +1,2 @@
+# Pasal 58
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Pemerintah Nomor 56 Tahun 2071 tentang Pembiayaan Proyek Melalui Penerbitan Surat Berharga Syariah Negara (Lembaran Negara Republik Indonesia Tahun 2OLl Nomor 137, Tambahan Lembaran Negara Republik Indorresia Nomor 5265), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini.

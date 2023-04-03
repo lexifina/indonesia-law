@@ -1,0 +1,2 @@
+# Pasal 51
+(1) Menteri Dalam Negeri sesuai dengan kewenangannya, melakukan pemantauan dan evaluasi atas penarikan, penggunaan, dan pembayaran kembali Penerrrsan SBSN oleh Pemerintah Daerah. (21 Ketentuan lebih lanjut mengenai tata cara pemantauan dan evaluasi atas penarikan, penggunaan, dan pembayaran kembali Penerusan SBSN oleh Pemerintah Daerah sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Menteri Dalam Negeri.

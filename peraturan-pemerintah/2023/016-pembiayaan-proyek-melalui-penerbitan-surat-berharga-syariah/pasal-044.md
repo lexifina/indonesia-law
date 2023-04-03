@@ -1,0 +1,2 @@
+# Pasal 44
+(l) Penyediaan anggaran dalam rangka pelaksanaan anggara.n untuk Proyek yang telah mendapat alokasi anggaran dalam Undang-Undang APBN atau Undang-Undang APBN perubahan sebagaimana dimaksud dalam Pasal 42 dilakukan berdasarkan nilai nominal hasil penerbitan SBSN. (21 Nilai nominal hasil penerbitan SBSN sebagaimana dimaksud pada ayat (1) seluruhnya mempakan penerimaan pembiayaan dan diperhitungkan sebagai bagian dari tambahan utang Pemerintah pada tahun anggaran yang bersangkutan.
