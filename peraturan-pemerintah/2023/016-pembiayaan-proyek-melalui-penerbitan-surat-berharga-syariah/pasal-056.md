@@ -1,0 +1,2 @@
+# Pasal 56
+(1) Dalam hal dilakukan pemindahtanganan atau penghapusan atas objek hasil pembiayaan Proyek sebagaimana dimaksud dalam Pasal 55, Pemerintah melakukan penggantian dasar penerbitan SBSN dengan menggunakan dasar penerbitan SBSN lain yang memenuhi persyaratan dan mempunyai nilai paling sedikit sama dengan objek pembiayaan yang dipindahtangankan dan dihapuskan. (21 Ketentuan lebih lanjut mengenai tata cara penggantian dasar penerbitan SBSN sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Menteri. BABVIII... SK No 169806 A

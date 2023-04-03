@@ -1,0 +1,28 @@
+# Pasal 1
+Dalam Peraturan Pemerintah ini yang dimaksud dengan:
+1. Proyek adalah kegiatan yang merupakan bagian dari program yang dilaksanakan oleh Kementerian / kmb aga dan / atau Penerima Penenrsan Surat Berharga Syariah Negara, yang pembiayaannya bersumber dari penerbitan Surat Berharga Syariah Negara dalam Anggaran Pendapatan dan Belanja Negara.
+2. Surat Berharga Syariah Negara selanjutnya disingkat SBSN adalah surat berharga negara yang diterbitkan berdasarkan prinsip syariah, sebagai bukti atas bagian penyertaan terhadap aset SBSN, baik dalam mata uang rupiah maupun valuta asing.
+3. Anggaran Pendapatan dan Belanja Negara selanjutnya disingkat APBN adalah rencana keuangan tahunan pemerintahan negara yang disetujui oleh Dewan Perwakilan Rakyat.
+4. Perusahaan Penerbit SBSN adalah badan hukum yang didirikan berdasarkan ketentuan Undang-Undang Nomor 19 Tahun 2OO8 tentang Surat Berharga Syariah Negara untuk melaksanakan kegiatan penerbitan SBSN.
+5. Pemrakarsa... SK No 170773 A
+5. Pemrakarsa Proyek adalah Kementerian/Lembaga dan/atau penerima penerusan SBSN yang menyampaikan usulan Proyek.
+6. Daftar Prioritas Proyek SBSN yang selanjutnya disingkat DPP SBSN adalah daftar Proyek yang layak dan siap berdasarkan penilaian Menteri Perencanaan untuk diusulkan pembiayaannya melalui SBSN pada tahun anggaran tertentu kepada Menteri.
+7. Penerusan SBSN adalah pembiayaan yang bersumber dari penerbitan SBSN yang diberikan oleh Pemerintah kepada penerima Penerusan SBSN, yang diperuntukkan untuk penyelenggaraErn Proyek dan harus dibayar kembali oleh penerima Penerusan SBSN sesuai dengan ketentuan peraturan perundang-undangan.
+8. Penerima Penerusan SBSN adalah Pemerintah Daerah atau Badan Usaha Milik Negara yang menerima pembiayaan dari Pemerintah yang dananya bersumber dari penerbitan SBSN, untuk penyelenggara€rn Proyek.
+9. Perjanjian Penenrsan SBSN adalah kesepakatan tertulis yang dilakukan antara Pemerintah dan Penerima Penerusan SBSN.
+10. Investasi Pemerintah adalah penempatan sejumlah dana dan/atau aset keuangan dalam jangka panjang untuk investasi dalam bentuk saham, surat utang, dan/atau investasi langsung guna memperoleh manfaat ekonomi, sosial, dan/atau manfaat lainnya.
+11. Pembiayaan Terintegrasi adalah Proyek yang pembiayaannya menjadi satu kesatuan dengan sumber pendanaan lain sesuai dengan ketentuan peraturan perundang-undangan. 12.Kerjasama... SK No 170762 A
+12. Kerjasama Pemerintah dan Badan Usaha yang selanjutnya disingkat KPBU adalah kerjasama antara Pemerintah dan Badan Usaha dalam penyediaan infrastruktur untuk kepentingan umum dengan mengacu pada spesifikasi yang telah ditetapkan sebelumnya oleh Menteri/Kepala Lembaga/Kepala Daerah/Badan Usaha Milik Negara/Badan Usaha Milik Daerah, yang sebagian atau seluruhnya menggunakan sumber daya Badan Usaha dengan memperhatikan pembagian risiko diantara para pihak.
+13. Kerjasama Pemerintah Daerah dan Badan Usaha yang selanjutnya disingkat KPDBU adalah kerjasama antara Pemerintah Daerah dan Badan Usaha dalam penyediaan infrastruktur untuk kepentingan umum dengan mengacu pada spesifikasi yang telah ditetapkan sebelumnya oleh Menteri/Kepala Lembaga/Kepala Daerah/Badan Usaha Milik Negara/Badan Usaha Milik Daerah, yang sebagian atau seluruhnya menggunakan sumber daya Badan Usaha dengan memperhatikan pembagian risiko di antara para pihak. L4. Pinjaman Daerah adalah pembiayaan utang daerah yang diikat dalam suatu perjanjian pinjaman dan bukan dalam bentuk surat berharga, yang mengakibatkan daerah menerima sejumlah uang atau menerima manfaat yang bernilai uang dari pihak lain, sehingga daerah tersebut dibebani kewajiban untuk membayar kembali.
+15. Badan Usaha Milik Negara yang selanjutnya disingkat BUMN adalah badan usaha milik negara sebagaimana dimaksud dalam peraturan perundang-undangan mengenai BUMN.
+16. Badan Usaha Milik Daerah yang selanjutnya disingkat BUMD adalah badan usaha yang seluruh atau sebagian besar modalnya dimiliki oleh Daerah. 17.Pemerintah... SK No 169798 A
+17. Pemerintah hrsat yang selanjutnya disebut Pemerintah adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan Negara Republik Indonesia yang dibantu oleh Wakil Presiden dan menteri sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
+18. Pemerintah Daerah adalah kepala daerah sebagai unsur penyelenggara pemerintahan daerah yang memimpin pelaksana€rn urusan pemerintahan yang menjadi kewenangan daerah otonom.
+19. Kementerian Negara yang selanjutnya disebut Kementerian adalah perangkat pemerintah yang membidangi urusan tertentu dalam pemerintahan.
+20. L,embaga adalah organisasi non Kementerian dan instansi lain pengguna anggaran yang dibentuk untuk melaksanakan tugas tertentu berdasarkan Undang-Undang Dasar Negara Republik lndonesia Tahun 1945 atau peraturan perundang-undangan lainnya.
+21. Menteri/Pimpinan Lembaga adalah pejabat yang bertanggung jawab atas pengelolaan keuangan Kementerian / Lembaga yang bersangkutan.
+22. Kepala Daerah adalah pemegang kekuasaan pengelolaan keuangan daerah dan mewakili pemerintah daerah dalam kepemilikan kekayaan daerah yang dipisahkan.
+23. Menteri Keuangan yang selanjutnya disebut Menteri adalah menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan negara.
+24. Menteri Perencanaan Pembangunan NasionallKepala Badan Perencanaan Pembangunan Nasional yang selanjutnya disebut Menteri Perencanaan adalah menteri yan g menyelen ggarakan uru san pemerintahan di bidang perencanaan pembangunan nasional.
+25. Menteri... SK No 170771 A
+25. Menteri Dalam Negeri adalah menteri yang menyelenggarakan urusan di bidang pemerintahan dalam negeri.
