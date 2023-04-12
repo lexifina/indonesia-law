@@ -1,0 +1,2 @@
+# Pasal 10
+Ketentuan mengenai Hari Kerja Instansi Pemerintah, Jam Kerja lnstansi Pemerintah, dan Jam Kerja Pegawai ASN sebagaimana dimaksud dalam Pasal 3 sampai dengan Pasal8 berlaku secara mutatis mutandis terhadap hari kerja dan jam kerja bagi pegawai dan instansi yang pendanaannya bersumber dari Anggaran Pendapatan dan Belanja Negara dan/atau Anggaran Pendapatan dan Belanja Daerah yang dibentuk guna melaksanakan tugas tertentu berdasarkan ketentuan peraturan perundang-undangan.
