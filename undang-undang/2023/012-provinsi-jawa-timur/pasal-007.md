@@ -1,0 +1,2 @@
+# Pasal 7
+Pada saat Undang-Undang ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Undang-Undang Nomor 2 Tahun l95O tentang Pembentukan Propinsi Djawa Timur sebagaimana telah diubah dengan Undang-Undang Nomor 18 Tahun 1950 tentang Perubahan atas Undang-Undang Nomor 2 Tahun l95O tentang Pembentukan Propinsi Djawa Timur, dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Undang-Undang ini.
