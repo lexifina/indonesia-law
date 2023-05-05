@@ -1,0 +1,2 @@
+# Pasal 19
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan perundang-undangan yang merr.rpakan peraturan pelaksanaan dari Peraturan Pemerintah Nomor 52 Tahun 2OL2 tentang Sertifikasi Kompetensi dan Sertifikasi Usaha di Bidang Pariwisata (Lembaran Negara Republik Indonesia Tahun 2Ol2 Nomor 105, Tambahan Lembaran Negara Republik Indonesia Nomor 5311), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini.
