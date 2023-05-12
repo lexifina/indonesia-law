@@ -1,0 +1,13 @@
+# Pasal 1
+Dalam Undang-Undang ini yang dimaksud dengan:
+1. Landas Kontinen adalah dasar laut dan tanah di bawahnya dari area di bawah permukaan laut yang terletak di luar laut teritorial Indonesia, sepanjang kelanjutan alamiah wilayah daratan hingga pinggiran luar tepian kontinen, atau hingga suatu jarak 20O (dua ratus) mil laut dari garis pangkal dari mana lebar laut teritorial diukur, dalam hal pinggiran luar tepian kontinen tidak mencapai jarak tersebut, hingga paling jauh 350 (tiga ratus lima puluh) mil laut atau sampai dengan jarak 100 (seratus) mil laut dari garis kedalaman 2.500 (dua ribu lima ratus) meter, atau berdasarkan perjanjian internasional dengan negara yang pantainya berhadapan atau berdampingan dengan Indonesia.
+2. Tepian Kontinen adalah kelanjutan alamiah dari daratan Indonesia yang berada di bawah permukaan air, yang terdiri atas dasar laut dan tanah di bawahnya dari paparan, lereng, dan tanjakan kontinen yang tidak mencakup dasar samudera yang dalam dengan bukit-bukit samudera atau tanah di bawahnya.
+3. Sumber Daya Alam adalah sumber daya alam yang terdapat di Landas Kontinen, baik yang bersifat hayati maupun nonhayati. 4.Penelitian... SK No 167050A
+4. Penelitian Ilmiah Kelautan adalah semua kegiatan yang berhubungan dengan usaha untuk memperoleh data dan informasi yang dilakukan untuk tujuan damai serta pelindungan dan pelestarian lingkungan laut.
+5. Pulau Buatan, Instalasi, dan Bangunan Lainnya adalah setiap daratan, instalasi, dan/atau bangunan yang dibangun di Landas Kontinen.
+6. Pemerintah Pusat adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan negara Republik Indonesia yang dibantu oleh Wakil Presiden dan menteri sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
+7. Dumping adalah kegiatan membuang, menempatkan, dan/atau memasukkan limbah dan/atau bahan dalam jumlah, konsentrasi, waktu, dan lokasi tertentu dengan persyaratan tertentu ke Landas Kontinen.
+a. Setiap Orang adalah orang perseorangan atau badan.
+9. Konvensi adalah United Natiors Conuention on the Law of the Sea Tahun 1982, sebagaimana telah disahkan dengan Undang-Undang Nomor 17 Tahun 1985 tentang Pengesahan United Nations Conuention on tlrc Law of tlw Sea (Konvensi Perserikatan Bangsa-Bangsa tentang Hukum Laut).
+10. Komisi Batas Landas Kontinen adalah komisi yang dibentuk berdasarkan Konvensi yang memiliki mandat untuk mengevaluasi dan memberikan rekomendasi terhadap pengajuan batas Landas Kontinen di luar 2O0 (dua ratus) mil laut dari garis pangkal yang disampaikan oleh negara pihak.
+11. Garis Pangkal Kepulauan adalah garis pangkal sebagaimana dimaksud dalam Pasal 47 Konvensi. BABII... SK No 167051A
