@@ -1,0 +1,2 @@
+# Pasal 54
+Setiap Orang yang melihat, mendengar, atau mengetahui adanya kapal yang tenggelam yang dapat mengganggu keselamatan dan keamanan pelayaran di Landas Kontinen harus melaporkan dan/atau memberikan informasi secara jelas kepada kementerian/lembaga pemerintah nonkementerian sesuai dengan kewenangannya atau penyidik sebagaimana dimaksud dalam Pasal 44 ayat (2) sesuai dengan ketentuan peraturan perundang-undangan. BABX... SK No 167074A

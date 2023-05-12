@@ -1,0 +1,2 @@
+# Pasal 14
+(1) Pelaksanaan hak berdaulat sebagaimana dimaksud dalam Pasal 10 ayat (2) huruf a tidak memengaruhi status hukum perairan dan ruang udara di atasnya. (21 Dalam melaksanakan hak berdaulat di Landas Kontinen sebagaimana dimaksud dalam pasal 10 ayat (21 huruf a, negara Indonesia mengakui kebebasan pelayaran di laut di atas Landas Kontinen sesuai dengan ketentuan peraturan perundang-undangan dan hukum internasional.
