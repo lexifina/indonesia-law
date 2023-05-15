@@ -1,0 +1,2 @@
+# Pasal 12
+(1) Dalam rangka pelaksanaan kegiatan persiapan, pembangunan, dan pemindahan Ibu Kota Negara, serta penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara, kementerian/lembaga dan pemerintah daerah terkait menyerahkan arsip dan dokumen kepada Otorita Ibu Kota Nusantara paling lama 1 (satu) tahun sejak Peraturan Pemerintah ini diundangkan. (21 Arsip dan dokumen sebagaimana dimaksud pada ayat (1) mencakup arsip dan dokumen terkait pelimpahan Kewenangan Khusus kepada Otorita Ibu Kota Nusantara.

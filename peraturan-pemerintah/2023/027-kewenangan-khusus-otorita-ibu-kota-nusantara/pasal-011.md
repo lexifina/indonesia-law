@@ -1,0 +1,3 @@
+# Pasal 11
+SK No 181043 A Pasal 11
+(1) Dalam hal Otorita Ibu Kota Nusantara belum dapat melaksanakan Urusan Pemerintahan yang tercantum dalam Lampiran Peraturan Pemerintah ini, Urusan Pemerintahan dimaksud dilaksanakan oleh kementerian/lembaga. (21 Dalam hal pelepasan kawasan hutan dalam rangka persiapan, pembangunan, dan pemindahan Ibu Kota Negara, serta penyelenggaraan Pemerintahan Daerah Khusus Ibu Kota Nusantara belum selesai dalam jangka waktu 3 (tiga) bulan sejak tanggal permohonan Kepala Otorita Ibu Kota Nusantara kepada menteri yang menyelenggarakan urusan pemerintahan di bidang kehutanan, Otorita Ibu Kota Nusantara berwenang melakukan pelepasan kawasan hutan sesuai dengan ketentuan peraturan perundang-undangan.
