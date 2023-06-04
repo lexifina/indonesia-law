@@ -1,0 +1,2 @@
+# Pasal 6
+yang (1) Tarif atas jenis Penerimaan Negara Bukan Pajak berasal dari jasa fasilitasi peningkatan dan pemetaan mutu pendidikan sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf b tidak termasuk biaya konsumsi, akomodasi, dan transportasi. (21 Biaya konsumsi, akomodasi, dan transportasi sebagaimana dimaksud pada ayat (1) dibebankan pada wajib bayar sesuai dengan ketentuan peraturan perundang-undangan.
