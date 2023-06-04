@@ -1,0 +1,3 @@
+# Pasal 4
+(1) Selain jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal 1 ayat (1), Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi dapat menyelenggarakan jasa pelatihan struktural kepemimpinan pratama, pelatihan struktural kepemimpinan administrator, pelatihan struktural kepemimpinan pengawas, dan pelatihan dasar calon pegawai negeri sipil dan pelatihan prajabatan yang dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.
+(2) Tarif... SK No 1699244 (2t Tarif atas jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud pada ayat (1) mengacu pada Peraturan Pemerintah mengenai jenis dan tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Lembaga Administrasi Negara.

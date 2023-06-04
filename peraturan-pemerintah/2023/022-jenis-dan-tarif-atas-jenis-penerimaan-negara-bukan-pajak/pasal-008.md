@@ -1,0 +1,4 @@
+# Pasal 8
+SK No 170577 A Pasal 8 Pada saat Peraturan Pemerintah ini mulai berlaku:
+a. terhadap mahasiswa program diploma dan sarjana yang masih mengikuti ketentuan tarif sumbangan pembinaan pendidikan yang belum mengacu kepada ketentuan uang kuliah tunggal, tetap mengikuti ketentuan tarif penyelenggaraan pendidikan sebagaimana diatur dalam keputusan pemimpin perguruan tinggi negeri; dan
+b. ketentuan tarif penyelenggaraan pendidikan di luar uang kuliah tunggal untuk mahasiswa program diploma/ sarjana bagi mahasiswa asing, mahasiswa kelas internasional, mahasiswa yang melalui jalur kerja sarna, mahasiswa yang masuk melalui seleksi mandiri, mahasiswa program pascasarjana, dan mahasiswa program profesi yang telah ditetapkan berdasarkan keputusan pemimpin perguruan tinggi negeri sebelum Peraturan Pemerintah ini berlaku, masih berlaku paling lambat 6 (enam) bulan sejak Peraturan Pemerintah ini mulai berlaku.
