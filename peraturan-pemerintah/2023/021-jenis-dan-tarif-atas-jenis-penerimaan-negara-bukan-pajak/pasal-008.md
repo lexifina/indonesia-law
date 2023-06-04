@@ -1,0 +1,2 @@
+# Pasal 8
+(U Tarif atas jenis Penerimaan Negara Bukan Pajak yang berasal dari pelayanan pengkajian, pengujian, sertifikasi, dan advis teknis sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf a selain tercantum dalam Lampiran yang merupakan bagian yang tidak terpisahkan dari Peraturan Pemerintah ini dapat dilaksanakan berdasarkan kontrak kerja sama. (21 Tarif atas jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud pada ayat (U sebesar nilai nominal yang tercantum dalam kontrak kerja sama.
