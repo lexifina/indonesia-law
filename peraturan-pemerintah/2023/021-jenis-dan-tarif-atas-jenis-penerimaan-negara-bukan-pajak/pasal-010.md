@@ -1,0 +1,2 @@
+# Pasal 10
+(1) Tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku untuk pelayanan pengkajian, pengujian, sertifikasi, dan advis teknis sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf a sebagaimana tercantum dalam Lampiran Peraturan Pemerintah ini tidak termasuk biaya pedalanan dinas. pada l2l Biaya perjalanan dinas sebagaimana dimaksud ayat (1) dibebankan kepada wajib bayar sesuai dengan ketentuan peraturan perundang-undangan.

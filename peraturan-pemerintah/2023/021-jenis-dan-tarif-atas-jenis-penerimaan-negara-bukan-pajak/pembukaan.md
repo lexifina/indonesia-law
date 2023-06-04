@@ -1,0 +1,5 @@
+# Pembukaan
+Menimbang bahwa untuk melaksanakan ketentuan Pasal 4 ayat (21 Pasal 8 ayat (3), Pasal 1O ayat (21, dan Pasal L2 ayat Undang-Undang Nomor 9 Tahun 2OL8 tentang Penerimaan Peraturan Negara Bukan Pajak, perlu menetapkan Pemerintah tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Pekerjaan Umum dan Perumahan Ralryat;
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; tentang 2. Undang-Undang Nomor 9 Tahun 2018 Penerimaan Negara Bukan Pajak (Lembaran Negara Repubtik Indonesia Tahun 2OL8 Nomor 147, Tambatran Lembaran Negara Republik Indonesia Nomor 62aQ; 2O2O tentang Tata 3. Peraturan Pemerintah Nomor 69 Tatrun Negara Cara Penetapan Tarif atas Jenis Penerimaan Bukan Pajak (L,embaran Negara Republik lndonesia Tahun 2O2O Nomor 268, Tambahan Lembaran Negara Republik Indonesia Nomor 6584);
+MEMUTUSKAN SK No 170781A MEMUTUSI(AN:
+Menetapkan PERATURAN PEMERINTAH TENTANG JENIS DAN TARTF ATAS JENIS PENERIMAAN NEGARA BUKAN PAJAK YANG BERLAKU PADA KEMENTERIAN PEKERJAAN UMUM DAN PERUMAHAN RAI'YAT.
