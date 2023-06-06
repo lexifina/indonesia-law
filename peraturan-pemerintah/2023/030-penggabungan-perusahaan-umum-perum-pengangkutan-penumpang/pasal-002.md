@@ -1,0 +1,2 @@
+# Pasal 2
+(l) Dengan dilakukannya penggabungan sebagaimana dimaksud dalam Pasal 1, Perusahaan Umum (Perum) Pengangkutan Penumpang Djakarta dinyatakan bubar tanpa likuidasi dengan ketentuan segala hak dan kewajiban serta kekayaan Perusahaan Umum (Perum) Pengangkutan Penumpang Djakarta beralih karena hukum kepada Perusahaan Umum (Perum) DAMRT. (21 Nilai kekayaan Perusahaan Umum (Perum) Pengangkutan Penumpang Djakarta yang digabungkan ke dalam Perusahaan Umum (Perum) DAMRI ditetapkan oleh Menteri Keuangan berdasarkan usulan Menteri Badan Usaha Milik Negara.
