@@ -1,0 +1,2 @@
+# Pasal 13
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 128 Tahun 2Ol7 tentang Tunjangan Kinerja Pegawai di Lingkungan Badan Pengawasan Keuangan dan Pembangunan (Lembaran Negara Republik Indonesia Tahun 2Ol7 Nomor 272) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
