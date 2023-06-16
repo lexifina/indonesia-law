@@ -1,0 +1,2 @@
+# Pasal 23
+SK No 167413 A Pasal 23 sektor Strategi pembangunan Budaya Risiko lintas sebagaimana dimaksud dalam Pasal 22 paliry sedikit memuat aspek: dan a. kepemimpinan risiko, keteladanan, sikap, perilaku pimpinan Entitas MRPN; pengelolaan risiko, dan b. tata kelola risiko, akuntabilitas transparansi informasi risiko; dan c. pemberdayaan fungsi manajemen risiko kompetensi sumber daya manusia di bidang manajemen risiko; dan dan d. pengambilan keputusan terinformasi risiko penghargaan atas ketepatan pengelolaan risiko.
