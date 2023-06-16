@@ -1,0 +1,7 @@
+# Pembukaan
+Menimbang bahwa untuk melaksanakan ketentuan Pasal 39 ayat (4) Undang-Undang Nomor 9 Tahun 2O16 tentang Pencegahan dan Penanganan Krisis Sistem Keuangan sebagaimana telah diubah dengan Undang-Undang Nomor 4Tahun2O23 tentang Pengembangan dan Penguatan Sektor Keuangan, perlu menetapkan Peraturan Pemerintah tentang Besaran Bagran Premi untuk Pendanaan Program Restrukturisasi Perbankan;
+Mengingat l. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 24 Tahun 2OO4 tentang Lrmbaga Penjamin Simpanan (Lembaran Negara Republik Indonesia Tahun 2OO4 Nomor 96, Tambahan lembaran Negara Republik Indonesia Nomor 4420) sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 4 Tahun 2O23 tentang Pengembangan dan Penguatan Sektor Keuangan (Lcmbaran Negara Republik Indonesia Tahun 2023 Nomor 4, Tambahan kmbaran Negara Republik Indonesia Nomor 6845);
+3. Undang-Undang Nomor 9 Tahun 2016 tentang Pencegahan dan Penanganan Krisis Sistem Keuangan (Lembaran Negara Republik Indonesia Tahun 2O16 Nomor 7O, Tambahan kmbaran Negara Republik Indonesia Nomor 5872) sebagaimana telah diubah dengan Undang-Undang Nomor 4 Tahun 2O23 tentang Pengembangan dan Penguatan Sektor Keuangan (Lembaran Negara Republik Indonesia Tahun 2023 Nomor 4, Tambahan lrmbaran Negara Republik Indonesia Nomor 6845);. MEMUTUSKAN:.. SK No 167371A
+MEMUTUSKAN:
+Menetapkan PERATURAN PEMERINTAH TENTANG BESARAN BAGIAN PREMI UNTUK PENDANAAN PROGRAM RESTRUKTURISASI PERBANKAN.
