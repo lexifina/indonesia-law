@@ -1,0 +1,6 @@
+# Pasal 16
+(1) Pengawas Intern Lintas Sektor sebagaimana dimaksud dalam Pasal 12 huruf b melaksanakan tugas: serta a. memberikan atensi dan peringatan dini saran dan wawasan mendalam secara independen dan dan objektif berdasarkan informasi daPat pengetahuan ilmiah Yang dipertanggungjawabkan; penyelenggaraan b. melakukan reviu atas laporan MRPN lintas sektor; kecukupan desain dan c. melakukan evaluasi atas efektivitas penerapan Kebijakan MRPN lintas sektor;
+d. melakukan audit tujuan tertentu atas peristiwa risiko pada program, kegiatan, proyek, prioritas pembangunan, dan/atau jenis risiko tertentu yang dikategorikan sebagai lintas sektor; dan
+e. melakukan penilaian maturitas MRPN lintas sektor. (21 Pengawas Intern Lintas Sektor dapat berkolaborasi dengan inspektorat jenderal, inspektorat utama, inspektorat inspektorat Kementerian/ Lembaga, daerah, satuan pengawas intern pada Badan Usaha dan Badan Lainnya atau nama lain dengan fungsi sejenis untuk: atas efektivitas a. menghasilkan asurans terintegrasi penyelenggaraan MRPN;
+b. melakukan... SK No 167416A -t2-manajemen b. melakukan kegiatan konsultansi risiko kepada Entitas MRPN; dan
+c. memanfaatkan informasi risiko yang dihasilkan untuk dapat menerapkan dan mengembangkan pengawasan intern berbasis risiko.

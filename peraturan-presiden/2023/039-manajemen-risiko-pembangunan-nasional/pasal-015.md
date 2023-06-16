@@ -1,0 +1,3 @@
+# Pasal 15
+SK No 167417A Pasal 15
+(1) Pimpinan Entitas MRPN Sektor Utama sebagaimana dimaksud dalam Pasal 13 ayat (2) huruf b menetapkan unit kerja satu tingkat di bawahnya sebagai pelaksana fungsi unit pengelola risiko lintas sektor sebagaimana dimaksud dalam Pasal 13 ayat (2) huruf d. sebagaimana (2t Unit pengelola risiko lintas sektor tugas dimaksud pada ayat (l) mempunyai dan memfasilitasi, mengoordinasikan, MRPN mengadministrasikan penerapan Kebijakan lintas sektor pada program, kegiatan, proyek, prioritas pembangunan, dan/atau jenis risiko tertentu yang telah ditetapkan oleh komite MRPN.
