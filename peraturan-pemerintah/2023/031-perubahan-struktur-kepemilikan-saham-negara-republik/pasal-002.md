@@ -1,0 +1,3 @@
+# Pasal 2
+(l) Negara Republik Indonesia telah melakukan pengalihan sebagian saham Seri B milik Negara Republik Indonesia pada Perusahaan Perseroan (Persero) PT Bank Rakyat Indonesia Tbk sebagai tambahan penyertaan modal kepada Lembaga Pengelola Investasi yang ditetapkan dengan Peraturan Pemerintah Nomor 1 I 1 Tahun 2021 tentang Penambahan Penyertaan Modal Negara Republik Indonesia ke Dalam Modal Lembaga Pengelola Investasi.
+(2) Pengalihan... SK No 167010A (21 Pengalihan sebagian saham Seri B milik Negara Republik Indonesia sebagaimana dimaksud pada ayat (1) sebanyak 5.498.021.834 (lima miliar empat ratus sembilan puluh delapan juta dua puluh satu ribu delapan ratus tiga puluh empat) saham Seri B pada Perusahaan Perseroan (Persero) PT Bank Rakyat Indonesia Tbk.
