@@ -1,0 +1,2 @@
+# Pasal 45
+Pada saat Peraturan Presiden ini mulai berlaku, pelaksanaan tugas dan fungsi perkarantinaan pertanian dan pengawasan keamanan hayati yang dilaksanakan oleh Badan Karantina Pertanian Kementerian Pertanian sebagainrana diatur dalam Peraturan Presiden Nomor 117 Tahun 2022 tentarrg Kementerian Pertanian (Lembaran Negara Republik Indonesia Tahun 2022 Nomor 188), diintegrasikan menjadi tugas dan fungsi Badan Karantina Indonesia.
