@@ -1,0 +1,4 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan:
+1. Badan Karantina Indonesia adalah lembaga pemerintah yang menyelenggarakan tugas pemerintahan di bidang karantina hewan, ikan, dan tumbuhan.
+2. Karantina Hewan, Ikan, dan Tumbuhan yang selanjutnya disebut Karantina adalah sistem pencegahan masuk, keluar dan tersebarnya hama dan penyakit hewan karantina, hama dan penyakit ikan karantina, dan organisme pengganggu tumbuhan karantina, serta pengawasan dan/atau pengendalian terhadap keamanan pangan dan mutu pangan, keamanan pakan dan mutu pakan, produk rekayasa genetik, sumber daya genetik, agensia hayati, jenis asing invasif, tumbuhan dan satwa liar, serta tumbuhan dan satwa langka yang dimasukkan ke dalam, tersebarnya dari suatu area ke area lain, dan/atau dikeluarkan dari wilayah Negara Kesatuan Republik Indonesia.
