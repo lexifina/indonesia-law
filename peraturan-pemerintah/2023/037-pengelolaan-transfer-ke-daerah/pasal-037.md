@@ -1,0 +1,3 @@
+# Pasal 37
+(1) Pengalihan sebagaimana dimaksud dalam Pasal 36 huruf b dapat mempertimbangkan penugasan dari Presiden kepada kementerian/lembaga. (21 Pengalihan sebagaimana dimaksud pada ayat (1) mencakup kegiatan dan pendanaannya.
+(3) Pengalihan sebagaimana dimaksud pada ayat (l) dibahas bersama Kementerian dan kementerian yang menyelenggarakan Urusan Pemerintahan di bidang perencanaan pembangunan nasional untuk selanjutnya disepakati dengan kementerian/ lembaga. l4l Tata cara pengalihan sebagaimana dimaksud pada ayat (1) diatur lebih lanjut dalam Peraturan Menteri setelah berkoordinasi dengan kementerian yang menyelenggarakan Urusan Pemerintahan di bidang perencanaan pembangunan nasional.
