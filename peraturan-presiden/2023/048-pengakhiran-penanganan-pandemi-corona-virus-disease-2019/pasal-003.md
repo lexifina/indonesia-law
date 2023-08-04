@@ -1,0 +1,4 @@
+# Pasal 3
+SK No l80918A ELIK INDO Pasal 3
+(1) Obat dan Vaksin Corona Virus Disease 2019 (COVID- 19). yang telah dilakukan pengadaannya sebelum berlakunya Keputusan Presiden Nomor 17 Tahun 2023 tentang Penetapan Berakhirnya Status Pand emi Corona Virus Disease 2019 (COVID- 19) di Indonesia, tetap dapat digunakan sampai dengan batas kedaluwarsa. (21 Obat dan Vaksin Corona Virus Disease 2019 (COVID-I9) yang telah memperoleh persetujuan penggunaan pada masa darurat (emergency use authorization) sebelum berlakunya Keputusan Presiden Nomor 17 Tahun 2023 tentang Penetapan Berakhirnya Status Pandemi Corona Vints Disease 2019 (COVID- 19) di Indonesia, tetap dapat digunakan selama masih memenuhi persyaratan efikasi, keamanan, dan mutu.
+(3) Ketentuan lebih lanjut mengenai penggunaan Obat dan Vaksin Corona Vints Disease 2019 (COVID- 19) sebagaimana dimaksud pada ayat (2) diatur dengan Peraturan Kepala Badan Pengawas Obat dan Makanan.
