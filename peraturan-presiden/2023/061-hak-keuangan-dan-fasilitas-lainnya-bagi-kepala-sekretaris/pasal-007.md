@@ -1,0 +1,2 @@
+# Pasal 7
+Kepala, Sekretaris Badan, Deputi, Kelompok Kerja, dan Kelompok Ahli Badan Restorasi Gambut dan Mangrove yang telah dilantik/diangkat sebelum Peraturan Presiden ini mulai berlaku diberikan hak keuangan sebagaimana dimaksud dalam Pasal 2 dengan memperhitungkan hak keuangan yang telah diterima berdasarkan Peraturan Presiden Nomor 69 Tahun 2Ol7 tentang Hak Keuangan dan Fasilitas Lainnya bagi Kepala, Sekretaris Badan, Deputi, Kelompok Kerja, dan Kelompok Ahli Badan Restorasi Gambut.
