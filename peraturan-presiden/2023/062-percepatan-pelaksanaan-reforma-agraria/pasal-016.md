@@ -1,0 +1,2 @@
+# Pasal 16
+(1) Tanah alokasi dari Bank Tanah merupakan Tanah Negara yang diperuntukan Bank Tanah yang dialokasikan untuk TORA sesuai dengan ketentuan peraturan perundang-undangan mengenai Badan Bank Tanah. (21 TORA sebagaimana dimaksud pada ayat (1) ditetapkan oleh menteri yang menyelenggarakan unlsan pemerintahan di bidang pertanahan setelah berkoordinasi dengan tim percepatan Reforma Agraria nasional.

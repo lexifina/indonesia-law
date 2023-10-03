@@ -1,0 +1,4 @@
+# Pasal 13
+Dalam hal perusahaan perkebunan pemegang persetujuan pelepasan Kawasan Hutan tidak memenuhi kewajiban mengalokasikan 2Oo/o ldua puluh persen) dari total luas yang dilepaskan untuk sumber TORA, Menteri merekomendasikan:
+a. menteri yang menyelenggarakan urusan pemerintahan di bidang pertanahan untuk membatalkan hak guna usaha lahan perkebunan;
+b. menteri yang menyelenggarakan urusan pemerintahan di bidang pertanahan untuk tidak memberikan pelayanan administrasi pertanahan dan tata **g; c.menteri... SK No 181820 A c menteri yang menyelenggarakan urusan pemerintahan di bidang pertanian, gubernur, dan bupati/wali kota sesuai kewenangannya untuk melakukan pemberhentian sementara dari kegiatan usaha perkebunan dan/atau pencabut an perizinan beru saha perkebunan; dan / atau d sanksi administrasi lain sesuai dengan ketentuan peraturan perundang-undangan.

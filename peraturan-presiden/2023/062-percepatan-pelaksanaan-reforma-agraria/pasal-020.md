@@ -1,0 +1,2 @@
+# Pasal 20
+(1) Dalam hal terdapat kondisi jumlah Subjek Reforma Agraria melebihi bidang tanah Redistribusi Tanah yang tersedia, pelaksanaan Redistribusi Tanah memprioritaskan Subjek Reforma Agraria yang bertempat tinggal atau menggarap di lokasi objek Reforma Agraria. (21 Dalam hal Redistribusi Tanah hasil penyelesaian Konflik Agraria di lokasi transmigrasi, pelaksanaannya dilakukan dengan memprioritaskan hak transmigran sebagai Subjek Reforma Agraria.

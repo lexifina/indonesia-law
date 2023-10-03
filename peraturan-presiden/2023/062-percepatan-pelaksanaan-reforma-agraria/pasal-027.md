@@ -1,0 +1,4 @@
+# Pasal 27
+SK No 181828 A -L9-Pasal 27
+(1) Penetapan objek Redistribusi Tanah dari Kawasan HPK-TP dan program pencetakan sawah baru sebagaimana dimaksud dalam Pasal 5 ayat (1) huruf b dan hasil kegiatan penyelesaian penguasaan tanah dalam Kawasan Hutan Negara dengan penataan Kawasan Hutan dalam rangka pengukuhan Kawasan Hutan sebagaimana dimaksud dalam Pasal 5 ayat (1) huruf c dilakukan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang pertanahan berdasarkan keputusan menteri yang menyelenggarakan urusan pemerintahan di bidang kehutanan. (21 Objek Redistribusi Tanah diberikan kepada Subjek Reforma Agraria sesuai dengan ketersediaan TORA dengan luas maksimal 5 (lima) hektare.
+(3) Dalam hal Subjek Reforma Agraria berupa badan hukum sebagaimana dimaksud dalam Pasal 19 ayat (6) huruf a dan huruf b diberikan TORA paling sedikit dengan luas 25 (dua puluh lima) hektare.
