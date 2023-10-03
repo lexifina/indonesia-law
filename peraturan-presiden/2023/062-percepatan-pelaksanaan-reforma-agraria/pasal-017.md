@@ -1,0 +1,3 @@
+# Pasal 17
+(1) TORA yang berasal dari non-Kawasan Hutan sebagaimana dimaksud dalam Pasal 4 huruf b dituangkan dalam peta indikatif TORA non-Kawasan Hutan dan dapat direvisi setiap 6 (enam) bulan berdasarkan hasil evaluasi dan/atau usulan dari daerah. (21 Peta indikatif TORA non-Kawasan Hutan ditetapkan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang pertanahan, setelah berkoordinasi dengan tim percepatan Reforma Agraria nasional.
+(3) Peta indikatif TORA non-Kawasan Hutan disusun paling lambat 6 (enam) bulan setelah diterbitkannya Peraturan Presiden. Paragraf4... SK No 181823 A -t4-
