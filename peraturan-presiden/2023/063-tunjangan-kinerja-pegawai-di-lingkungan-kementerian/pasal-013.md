@@ -1,0 +1,2 @@
+# Pasal 13
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 117 Tahun 2Ol7 tentang T\rnjangan Kinerja Pegawai di Lingkungan Kementerian Koordinator Bidang Politik, Hukum, dan Keamanan (Lembaran Negara Republik Indonesia Tahun 2O17 Nomor 261) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
