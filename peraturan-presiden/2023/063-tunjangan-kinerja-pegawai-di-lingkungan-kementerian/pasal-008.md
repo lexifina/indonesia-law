@@ -1,0 +1,5 @@
+# Pasal 8
+(1) Kelas jabatan pada setiap jabatan di lingkungan Kementerian Koordinator Bidang Politik, Hukum, dan Keamanan sebagaimana tercantum dalam Lampiran yang merupakan bagian tidak terpisahkan dari Peraturan Presiden ini, ditetapkan oleh Menteri Koordinator Bidang Politik, Hukum, dan Keamanan.
+(2) Perubahan kelas jabatan pada setiap jabatan di lingkungan Kementerian Koordinator Bidang Politik, Hukum, dan Keamanan ditetapkan oleh Menteri Koordinator Bidang Politik, Hukum, dan Keamanan setelah:
+a. mendapat persetujuan dari menteri yang menyelenggarakan urusan pemerintahan di bidang pendayagunaan aparatur negara dan reformasi birokrasi, jika tidak mengakibatkan perubahan alokasi anggaran tunjangan kinerja; atau
+b. mendapat persetujuan dari menteri yang menyelenggarakan urusan pemerintahan di bidang pendayagunaan aparatur negara dan reformasi birokrasi dan persetujuan dari menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan negara, jika mengakibatkan perubahan alokasi anggaran tunjangan kinerja. Pasal 9... SK No 16l834A
