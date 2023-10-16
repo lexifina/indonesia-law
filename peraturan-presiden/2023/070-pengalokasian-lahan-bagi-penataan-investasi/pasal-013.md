@@ -1,0 +1,4 @@
+# Pasal 13
+(1) Pelaku Usaha yang telah mendapatkan Perizinan Berusaha sebagaimana dimaksud dalam Pasal 5 ayat (5), Pasal 6 ayat (7), Pasal 7 ayat (6), dan Pasal 8 ayat (71, harls memenuhi kewajiban kegiatan usaha sesuai dengan ketentuan peraturan perundang-undangan. (21 Pembina Sektor menjamin kesinambungan usaha melalui pengendalian pelaksanaan perizinan, pengalihan/pemindahan perizinan, dan pengawasan sesuai dengan ketentuan peraturan perundang-undangan.
+(3) Pembina Sektor menyampaikan hasil pengawasan sebagaimana dimaksud pada ayat (21 kepada Satuan T\rgas atas pengalokasian dan pemanfaatan Lahan di bidang pertambangan dan konsesi penggunaan kawasan hutan atau perkebunan.
+(4) Satuan T\rgas melaporkan hasil pengawasan sebagaimana dimaksud pada ayat (3) kepada Presiden paling sedikit 1 (satu) kali dalam 6 (enam) bulan atau sewaktu-waktu dalam hal diperlukan.
