@@ -1,0 +1,2 @@
+# Pasal 11
+(1) Lahan yang berasal dari pelepasan kawasan hutan dengan kondisi tutupan hutan kurang dari 7Oo/o (tujuh puluh persen) atau tidak memiliki potensi perlindungan lingkungan, dikategorikan sebagai tanah telantar. (21 Satuan Trrgas merekomendasikan tanah telantar sebagaimana dimaksud pada ayat (1) kepada badan yang oleh pemerintah pusat diberi kewenangan khusus mengelola tanah untuk masuk ke dalam pengelolaan Bank Tanah.
