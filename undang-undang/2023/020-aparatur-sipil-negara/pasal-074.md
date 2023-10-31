@@ -1,0 +1,2 @@
+# Pasal 74
+Pada saat Undang-Undang ini mulai berlaku, Undang-Undang Nomor 11 Tahun 1969 tentang Pensiun Pegawai dan Pensiun Janda/Duda Pegawai (Lembaran Negara Republik lndonesia Tahun 1969 Nomor 42, Tambahan Lembaran Negara Republik lndonesia Nomor 2906l. dan peraturan pelaksanaannya tetap berlaku sampai dengan ditetapkannya peraturan pelaksanaan dari Undang-Undang ini yang mengatur mengenai program pensiun Pegawai ASN.
