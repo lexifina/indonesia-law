@@ -1,0 +1,2 @@
+# Pasal 39
+(1) Nilai dasar ASN sebagaimana dimaksud dalam Pasal 3 dan kode etik dan kode perilaku ASN sebagaimana dimaksud dalam Pasal 4 digunakan sebagai panduan Pegawai ASN dalam berperilaku dan membangun budaya kerja dan citra institusi. (21 Setiap Instansi Pemerintah wajib melakukan upaya internalisasi nilai dasar ASN sebagaimana dimaksud dalam Pasal 3 dan kode etik dan kode perilaku ASN sebagaimana dimaksud dalam Pasal 4 di lingkungan instansinya.
