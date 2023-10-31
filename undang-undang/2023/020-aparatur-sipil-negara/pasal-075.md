@@ -1,0 +1,2 @@
+# Pasal 75
+Pada saat Undang-Undang ini mulai berlaku, semua peraturan pemndang-undangan yang merupakan peraturan pelaksanaan dari Undang-Undang Nomor 5 Tahun 2Ol4 tentang Aparatur Sipil Negara (Lembaran Negara Republik Indonesia Tahun 2Ol4 Nomor 6, Tambahan lrmbaran Negara Republik Indonesia Nomor 54941, dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Undang-Undang ini.
