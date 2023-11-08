@@ -1,0 +1,2 @@
+# Pasal 13
+SK No 202865 A Pasal 13 Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 7 Tahun 2O2O tentang Tunjangan Kinerja Pegawai di Lingkungan Kementerian Koordinator Bidang Kemaritiman dan Investasi (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 15) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
