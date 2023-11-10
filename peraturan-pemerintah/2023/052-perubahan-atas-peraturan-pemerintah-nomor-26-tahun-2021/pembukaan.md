@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang a. bahwa bidang pertanian mempunyai peran penting dalam pembangunan perekonomian nasional, mewujudkan kemandirian dan ketahanan pangan serta ketahanan energi sehingga perlu dilakukan peningkatan produksi, produktivitas, dan hilirisasi usaha perkebunan;
+b. bahwa peningkatan produksi, produktivitas, dan hilirisasi usaha perkebunan sebagaimana dimaksud dalam huruf a perlu dilakukan melalui peningkatan peran badan usaha milik negara dan/atau anak perusahaan badan usaha milik negara;
+c. bahwa untuk mencapai tujuan sebagaimana dimaksud dalam huruf a dan huruf b, perlu mengecualikan batasan luas maksimum penggunaan lahan untuk usaha perkebunan oleh badan usaha milik negara dan/atau anak perusahaan badan usaha milik negara yang mendapat penugasan dari pemerintah pusat;
+d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu menetapkan Peraturan Pemerintah tentang perubahan atas Peraturan Pemerintah Nomor 26 Tahun 2O2l tentang Penyelenggaraan Bidang pertanian;
+Mengingat:... SK No 189724A
+Mengingat 1 Pasal 5 ayat (21 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; 2 Undang-Undang Nomor 39 Tahun 2OI4 tentang Perkebunan (Lembaran Negara Republik Indonesia Tahun 2OI4 Nomor 308, Tambahan Lembaran Negara Republik Indonesia Nomor 5613) sebagaimana telah diubah dengan Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2023 Nomor 41, Tambahan Lembaran Negara Republik Indonesia Nomor 6856); 3 Peraturan Pemerintah Nomor 26 Tahun 2021 tentang Penyelenggaraan Bidang Pertanian (Lembaran Negara Republik Indonesia Tahun 2O2l Nomor 36, Tambahan Lembaran Negara Republik Indonesia Nomor 6638);
+MEMUTUSKAN:
+Menetapkan PERATURAN PEMERINTAH TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 26 TAHUN 2O2I TENTANG PENYELENGGARAAN BIDANG PERTANIAN.
