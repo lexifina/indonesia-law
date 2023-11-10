@@ -1,0 +1,8 @@
+# Pembukaan
+Menimbang a. bahwa untuk melakukan penyesuaian pendapatan negara, belanja negara, defisit anggaran, serta pembiayaan anggaran termasuk penggunaan dana Saldo Anggaran Lebih (SAL) sesuai kesimpulan rapat kerja antara Badan Anggaran Dewan perwakilan Ralryat, Pemerintah, dan Gubernur Bank lndonesia dalam rangka pembahasan laporan realisasi semester I dan prognosis semester II pelaksanaan Anggara.n Pendapatan dan Belanja Negara Tahun Anggaran 2023, perlu dilakukan pembahan rincian Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2023 sebagaimana telah diatur dalam peraturan Presiden Nomor 130 Tahun 2022 tentang Rincian Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2023; b bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Presiden tentang Perubahan atas peraturan Presiden Nomor 130 Tahun 2022 tentang Rincian Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2023;
+Mengingat SK No 189044 A
+Mengingat 1. Pasal 4 ayat (U Undang-Undang Dasar Negara Republik lndonesia Tahun 1945;
+2. Undang-Undang Nomor 28 Tahun 2022 tentang Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2023 (Lembaran Negara Republik Indonesia Tahun 2022 Nomor 208, Tambahan Lembaran Negara Republik Indonesia Nomor 68271;
+3. Peraturan Presiden Nomor 130 Tahun 2022 tentang Rincian Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2A23 (Lembaran Negara Republik Indonesia Tahun 2022 Nomor 2l5l;
+MEMUTUSKAN:
+Menetapkan PERATURAN PRESIDEN TENTANG PERUBAHAN ATAS PERATURAN PRESIDEN NOMOR 130 TAHUN 2022 TENTANG RINCIAN ANGGARAN PENDAPATA,N DAN BELANJA NEGARA TAHUN ANGGARAN 2023.
