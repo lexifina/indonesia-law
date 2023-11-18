@@ -1,0 +1,7 @@
+# Pasal 3
+(1) Tarif atas jenis Penerimaan Negara Bukan Pajak benrpa biaya hak penggunaan spektrum frekuensi radio untuk izin stasiun radio sebagaimana dimaksud dalam Pasal 2 huruf a dihitung dengan menggunakan formula sebagai berikut: biaya hak penggunaan spektrun frekuensi radio untuk izin stasiun radio (Rupiah) = (harga dasar daya {(harga dasar lebar pita x Ib x b) + pancarxlpxpl\/2
+(2) Harga... SK No 180941A T IEIiFtr{IIEN EEIIEITTNIII'ITFFIN
+(2) Harga dasar lebar pita dan harga dasar daya pancar sebagaimana dimaksud pada ayat (1) tercantum dalam Lampiran II yang merupakan bagian tidak terpisahkan dari Peraturan Pemerintah ini.
+(3) Jumlah lebar pita frekuensi dari seluruh kanal dalam I (satu) stasiun radio (b) dan jumlah daya pancar keluaran antena dalam I (satu) stasiun radio (p) sebagaimana dimaksud pada ayat (l) sesuai dengan jumlah yang tercantum dalam izin stasiun radio.
+(4) Dikecualikan dari ketentuan sebagaimana dimaksud pada ayat (1), tarif atas jenis Penerimaan Negara Bukan Pajak berupa biaya hak penggunaan spektrum frekuensi radio untuk iztn stasiun radio angkasa dihitung dengan menggunakan formula sebagai berikut: biaya hak penggunaan spektrum frekuensi radio untuk izin stasiun radio angkasa (Rupiah) = harga dasar lebar pitaxlbxb
+(5) Indeks biaya penggunaan lebar pita (Ib) dan indeks biaya daya pancar frekuensi (Ip) sebagaimana dimaksud pada ayat (1) dan ayat (4) ditetapkan oleh Menteri Komunikasi dan Informatika.
