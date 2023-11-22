@@ -1,0 +1,5 @@
+# Pembukaan
+Menimbang bahwa untuk melaksanakan ketentuan Pasal 64 ayat (9) Undang-Undang Nomor 11 Tahun 1995 tentang Cukai sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 7 Tahun 2O2l tentang Harmonisasi Peraturan Perpajakan, perlu menetapkan Peraturan Pemerintah tentang Penghentian Penyidikan Tindak Pidana di Bidang Cukai untuk Kepentingan Penerimaan Negara;
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 11 Tahun 1995 tentang Cukai (Lembaran Negara Republik Indonesia Tahun 1995 Nomor 76, Tambahan lembaran Negara Republik Indonesia Nomor 3613) sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 7 Tahun 2O2l tentang Harmonisasi Peraturan Perpajakan (Lembaran Negara Republik Indonesia Tahun 2O2l Nomor 246, Tambahan Lembaran Negara Republik Indonesia Nomor 67361; MEMUTUSI(AN:... SK No 189797 A MEMUTUSI(AN:
+Menetapkan PERATURAN PEMERINTAH TENTANG PENGHENTI.AN PET\TYIDIKAN TINDAK PIDANA DI BIDANG CUKAI UNTUK KEPENTINGAN PENERIMAAN NEGARA.

@@ -1,0 +1,2 @@
+# Pasal 12
+(U Menteri atau pejabat yang ditunjuk menyatakan status barang kena cukai sebagaimana dimaksud dalam Pasal 11 ayat (1) dan barang lain sebagaimana dimaksud dalam Pasal 11 ayat (21 menjadi barang milik negara dengan menerbitkan keputusan mengenai penetapan sebagai barang milik negara. (2t Penetapan sebagaimana dimaksud pada ayat (1) dilakukan paling lama 5 (lima) hari kerja terhitung sejak tanggal diterimanya keputusan Jaksa Agung atau pejabat yang ditunjuk mengenai penghentian Penyidikan tindak pidana di bidang cukai untuk kepentingan penerimaan negara.

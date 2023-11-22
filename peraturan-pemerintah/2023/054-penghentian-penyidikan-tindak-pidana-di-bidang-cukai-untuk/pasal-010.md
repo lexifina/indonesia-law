@@ -1,0 +1,2 @@
+# Pasal 10
+(1) Ketentuan lebih lanjut mengenai tata cara permohonan penghentian Penyidikan tindak pidana di bidang cukai pembayaran untuk kepentingan penerimaan negara, sanksi administratif berupa denda, dan permintaan penghentian Penyidikan tindak pidana di bidang cukai untuk kepentingan penerimaan negara diatur dengan Peraturan Menteri. (21 Ketentuan lebih lanjut mengenai tata cara penghentian Penyidikan tindak pidana di bidang cukai untuk kepentingan penerimaan negara diatur dengan Peraturan Kejaksaan.
