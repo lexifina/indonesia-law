@@ -1,0 +1,2 @@
+# Pasal 15
+Penyidikan atas tindak pidana dalam Pasal 50, Pasal 52, Pasal 54, Pasal 56, dan Pasal 58 Undang-Undang Nomor 11 Tahun 1995 tentang Cukai sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 7 Tahun 2O2L tentang Harmonisasi Peraturan Perpajakan yang belum dilakukan penyerahan tanggung jawab atas tersangka dan barang bukti kepada penuntut umum, proses penghentian Penyidikan tindak pidana di bidang cukai untuk kepentingan penerimaan negara dilaksanakan sesuai dengan ketentuan dalam Peraturan Pemerintah ini.
