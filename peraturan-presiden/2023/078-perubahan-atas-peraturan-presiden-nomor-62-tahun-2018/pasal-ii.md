@@ -1,0 +1,2 @@
+# Pasal II
+1 Penetapan gubernur, bupati/wali kota, atau Kepala Badan Pengusahaan Kawasan Perdagangan Bebas dan Pelabuhan Bebas mengenai besaran nilai santunan, daftar penduduk penerima santunan, dan tim yang ditetapkan sebelum diundangkannya Peraturan Presiden ini, dapat dilanjutkan dan dokumen yang telah ada menjadi bagian dokumen Penanganan Dampak Sosial Kemasyarakatan sebagaimana diatur dalam Peraturan Presiden ini. 2 Peraturan Presiden ini mulai berlaku pada tanggal diundangkan. Agar SK No l9ll42A
