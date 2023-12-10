@@ -1,0 +1,5 @@
+# Pasal 5
+(1) Jenis dan tarif atas jenis Penerimaan Negara Bukan Pajak yang berasal dari jasa sertifikasi sebagaimana dimaksud dalam Pasal I ayat (1) huruf c berlaku untuk skala usaha mikro, kecil, dan menengah. (2)Tarif... SK No l72l38A (21 Tarif atas jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud pada ayat (1) berlaku ketentuan sebagai berikut:
+a. Tarif Penerimaan Negara Bukan Pajak untuk usaha mikro dan kecil dapat ditetapkan sebesar RpO,OO (nol rupiah) atau O% (nol persen) dari tarif Jasa Sertifrkasi ssfagaimana tercantum dalam Lampiran angka III yang merupakan bagtan tidak terpisahkan dari Peraturan Pemerintah ini; dan
+b. Tarif Penerimaan Negara Bukan Pajak untuk usaha menengah dapat ditetapkan sebesar 70olo (tujuh puluh persen) dari tarif Jasa Sertifikasi sebagaimana tercantum dalam Lampiran angka III yang merupakan bagran tidak terpisahkan dari Peraturan Pemerintah ini.
+(3) Kriteria skala usaha mikro, kecil, dan menengah sebaga.imana dimaksud pada ayat (1) sesuai dengan ketentuan peraturan perundang-undangan.

@@ -1,0 +1,3 @@
+# Pasal 14
+(1) Sertifikat produk untuk usaha besar yang telah terbit dan masih berlaku, dilakukan layanan sertifikasi produk berupa asesmen, pengambilan contoh, sertifikasi, dan pemantauan mutu dengan tarif atas jenis sesuai dengan ketentuan dalam Peraturan Pemerintah ini sampai dengan berakhirnya masa berlaku sertifikat. (21 Pelayanan jasa sertifikasi produk usaha besar yang masih dalam proses pemberian layanan sebelum Peraturan Pemerintah ini mulai berlaku, tetap dilakukan pemrosesan dengan tarif mengacu pada Peraturan Pemerintah Nomor 31 Tahun 2017 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Perdagangan.
+(3) Sertifikasi produk sebagaimana dimaksud pada ayat (2) berlaku sampai dengan masa berlaku sertifikat berakhir.
