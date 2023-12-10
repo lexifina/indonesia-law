@@ -1,0 +1,2 @@
+# Pasal 13
+Dalam hal penyelenggaraan promosi dagang sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf i belum mencantumkan bagian pemerintah dalam Persentase tertentu pada kontrak kerja sama antara Kementerian Perdagangan dan pihak ketiga yang telah ditandatangani sebelum Peraturan Pemerintah ini ditetapkan, dinyatakan masih tetap berlaku sampai dengan berakhirnya kontrak kerja sama. Pasal 14... SK No l72l35A

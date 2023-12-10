@@ -1,0 +1,3 @@
+# Pasal 6
+(1) Tarif atas jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf c dikhususkan untuk usaha mikro, kecil, dan menengah serta diberlakukan untuk personil. Penerimaan Negara Bukan Pajak l2l Tarif atas jenis sslagaimana dimaksud pada ayat (1), untuk kegiatan di Iuar kantor Kementerian Perdagangan tidak termasuk biaya akomodasi, uang harian, biaya transportasi, biaya visa, biaya asuransi pedalanan dan/atau biaya tes kesehatan.
+(3) Biaya akomodasi, uang harian, biaya transportasi, biaya visa, biaya asuransi perjalanan dan/atau biaya tes (21 kesehatan sebagaimana dimaksud pada ayat dibebankan kepada wajib bayar sesuai dengan ketentuan peraturan perundang-undangan. Pasal 7... SK No l72l37A
