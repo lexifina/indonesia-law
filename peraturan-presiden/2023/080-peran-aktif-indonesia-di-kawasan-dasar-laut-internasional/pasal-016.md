@@ -1,0 +1,2 @@
+# Pasal 16
+Dalam hal pengajuan notifikasi berasal dari Badan Usaha atau BUMN yang ditugaskan sebagaimana dimaksud Pasal 13 ayat (1), Menteri menyampaikan pengembalian notifikasi atau penyampaian notifikasi yang telah dinyatakan tercatat dari sekretaris jenderal Otoritas kepada Badan Usaha atau BUMN yang ditugaskan sebagaimana dimaksud dalam Pasal 15 paling lama 5 (lima) hari kerja sejak notifikasi diterima.

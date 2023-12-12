@@ -1,0 +1,3 @@
+# Pasal 11
+(1) Kegiatan Prospeksi sebagaimana dimaksud dalam Pasal t harus didahului dengan pengajuan notifikasi kepada Otoritas. (21 Pengajuan notifikasi kepada Otoritas sebagaimana dimaksud pada ayat (1) dilaksanakan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang luar negeri.
+(3) Dalam pengajuan notifikasi kepada Otoritas sebagaimana dimaksud pada ayat (1), Menteri atau Badan Usaha harus melampirkan kelengkapan administratif dan dokumen pendukung sesuai dengan ketentuan Konvensi, Persetujuan Pelaksanaan, dan/atau Regulasi Otoritas. (41 Kegiatan Prospeksi sebagaimana dimaksud pada ayat (1) dilaksanakan setelah notifikasi yang diajukan telah tercatat oleh Otoritas dan diterima oleh Menteri.
