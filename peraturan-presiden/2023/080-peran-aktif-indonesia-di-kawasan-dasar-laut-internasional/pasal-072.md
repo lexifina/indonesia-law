@@ -1,0 +1,2 @@
+# Pasal 72
+Dalam hal Sertifikat Dukungan telah dicabut sebagaimana dimaksud dalam Pasal 69 ayat (5) dan Pasal 70, Pemerintah Pusat tidak bertanggung jawab atas tuntutan ganti kerugian yang diakibatkan oleh kelalaian dan kegagalan Kontraktor dalam memenuhi kewajibannya terhadap ketentuan Konvensi, Persetujuan Pelaksanaan, Regulasi Otoritas, dan/atau Perjanjian Kerja Sama selama pelaksanaan kegiatan Eksplorasi dan Eksploitasi.
