@@ -1,0 +1,2 @@
+# Pasal 1
+(1) Mengesahkan Treatg on tle Prohibition of Nuclear Weapons (Traktat mengenai Pelarangan Senjata Nuklir) yang telah ditandatangani Pemerintah Republik Indonesia pada tanggal 20 September 2OL7 di New York, Amerika Serikat. (21 Salinan naskah asli Treatg on tle Prohibition of Nuclear Weapons (Traktat mengenai Pelarangan Senjata Nuklir) dalam bahasa Inggris, bahasa Arab, bahasa Mandarin, bahasa Prancis, bahasa Rusia, dan bahasa Spanyol, serta terjemahannya dalam bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Undang-Undang ini.
