@@ -1,0 +1,3 @@
+# Pasal 2
+negara (1) Nilai penambahan penyertaan modal sebagaimana dimaksud dalam Pasal 1 sebesar Rp3.000.OO0.000.000,00 (tiga triliun rupiah). t2t Penambahan penyertaan modal negara sebagaimana dimaksud pada ayat (1) selanjutnya diteruskan seluruhnya menjadi penambahan penyertaan modal Perusahaan Perseroan (Persero) PI Bahana Pembinaan Usaha Indonesia ke dalam modal saham PT Asuransi Jiwa IFG.
+(3) Penambahan penyertaan modal negara sebagaimana dimaksud pada ayat (1) bersumber dari Anggaran Pendapatan dan Belanja Negara Tahun Ar:ggaran 2023 sebagaimana ditetapkan kembali dalam Rincian Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2023.
