@@ -1,0 +1,2 @@
+# Pasal 2
+(1) Nilai penambahan penyertaan modal negara ss$agaimana dimaksud dalam Pasal 1 sebesar Rp892. O09.99 6. 47 1,7 7 (delapan ratus sembilan puluh dua miliar sembilan juta sembilan ratus sembilan puluh enam ribu empat ratus tujuh puluh satu rupiah tujuh puluh tujuh sen). sebagaimana l2l Penambahan penyertaan modal negara dimaksud pada ayat (1) berasal dari pengalihan Barang Milik Negara pada Kementerian Perhubungan dengan rincian sebagaimana tercantum dalam Lampiran yang merupakan bagran tidak terpisahkan dari Peraturan Pemerintah ini.
