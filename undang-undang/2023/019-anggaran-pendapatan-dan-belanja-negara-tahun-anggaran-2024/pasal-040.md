@@ -1,0 +1,2 @@
+# Pasal 40
+(1) Menteri Keuangan diberikan wewenang untuk menyelesaikan piutang instansi Pemerintah Rrsat/ Daerah yang diurus/dikelola oleh Panitia Urusan Piutang Negara/Direktorat Jenderal Kekayaan Negara, dengan jumlah sampai dengan Rp2.000.OOO.0OO,O0 (dua miliar pada rupiah), meliputi namun tidak terbatas restrukturisasi dan pemberian keringanan utang pokok sampai dengan tOOo/o (seratus persen). (21 Ketentuan lebih lanjut mengenai tata cara dan kriteria penyelesaian piutang instansi Pemerintah sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Menteri Keuangan.
