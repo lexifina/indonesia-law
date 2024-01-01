@@ -1,0 +1,2 @@
+# Pasal 50
+Segala kebdakan yang telah dilakukan di bidang keuangan negara oleh pemerintah pusat dan/atau pemerintah daerah untuk penang€rnan pandemi Corona Virus Disease 2Ol9 dan pemulihan ekonomi nasional beserta hak dan kewajiban yang ditimbulkan sebelum berlakunya ketentuan mengenai penetapan berakhirnya status pandemi Corona Virus Disease 2Ol9 di Indonesia, dinyatakan masih tetap berlaku sampai dengan terpenuhinya hak dan kewajiban tersebut sesuai dengan ketentuan peraturan perundang-undangan.
