@@ -1,0 +1,5 @@
+# Pasal 47
+(L) Peraturan Presiden mengenai Rincian APBN Tahun Anggaran 2024 yang merupakan pelaksanaan dari Undang-Undang ini ditetapkan paling lambat tanggal 3O November 2023.
+(2) Rincian APBN, sebagaimana dimaksud pada ayat (1), antara lain berisikan rincian prograrn, kegiatan, klasifikasi rincian keluaran (outputl, keluaran (outputl, rincian jenis belanja, serta Kerangka Pengeluaran Jangka Menengah (KPJM) untuk Belanja Pemerintah Pusat, dan/atau pengaturan earrnarking belanja dalam rangka menghadapi ancaman terhadap perekonomian dan/atau instabilitas sistem keuangan.
+(3) Menteri... SK No 189541 A
+(3) Menteri Keuangan menetapkan standardisasi keluaran (output) dan hasil (outcome) dari belanja negara serta kriteria yang jelas terkait outprtt/ outcome, untuk mewujudkan kinerja anggaran yang lebih tepat guna dan tepat sasaran dan meningkatkan kesejahteraan ralqlat, serta menciptakan kemudahan akses atas pelayanan kesehatan, pendidikan, perumahan, pekerjaan, dan/atau bantuan dari Pemerintah.
