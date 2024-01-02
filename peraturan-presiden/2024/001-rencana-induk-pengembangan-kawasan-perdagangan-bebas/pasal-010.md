@@ -1,0 +1,3 @@
+# Pasal 10
+(1) Dewan KPBPB BBK melakukan pengawasan atas pelaksanaan Peraturan Presiden ini dengan memperhatikan perkembangan dan peningkatan ekosistem investasi serta kegiatan berusaha di KPBPB Batam, Bintan, dan Karimun. (21 Pengawasan sebagaimana dimaksud pada ayat (1) dilakukan melalui monitoring dan evaluasi serta penyelesaian permasalahan dan hambatan dalam pengelolaan, pengembangan dan pembangunan di Kawasan BBK.
+(3) Hasil monitoring dan evaluasi sebagaimana dimaksud pada ayat (1) dan ayat (2) dilaporkan oleh Menteri selaku Ketua Dewan KPBPB BBK kepada Presiden paling sedikit 1 (satu) kali dalam 6 (enam) bulan atau sewaktu-waktu apabila diperlukan.
