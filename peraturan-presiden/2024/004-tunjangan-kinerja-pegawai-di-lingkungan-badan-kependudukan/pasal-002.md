@@ -1,0 +1,2 @@
+# Pasal 2
+(1) Pegawai di Lingkungan Badan Kependudukan dan Keluarga Berencana Nasional, selain diberikan penghasilan sesuai dengan ketentuan peraturan perrrndang-undangan, diberikan tunjangan kinerja setiap bulan. (21 Pemberian tunjangan kinerja bagi Pegawai di Lingkungan Badan Kependudukan dan Keluarga Berencana Nasional sebagaimana dimaksud pada ayat (1) mempertimbangkan capaian kinerja pegawai sesuai dengan ketentuan peraturan perr.rndang-undangan.
