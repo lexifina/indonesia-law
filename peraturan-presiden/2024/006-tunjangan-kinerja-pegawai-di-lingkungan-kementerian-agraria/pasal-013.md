@@ -1,0 +1,2 @@
+# Pasal 13
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merrrpakan peraturan pelaksanaan dari Peraturan Presiden Nomor 9 Tahun 2O2O tentang Tunjangan Kinerja Pegawai di Lingkungan Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 17) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
