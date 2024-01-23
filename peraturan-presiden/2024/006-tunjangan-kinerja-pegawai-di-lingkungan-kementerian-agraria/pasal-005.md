@@ -1,0 +1,2 @@
+# Pasal 5
+(1) Menteri Agraria dan Tata Ruang/Kepala Badan Pertanahan Nasional yang mengepalai dan memimpin Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional diberikan tunjangan kinerja sebesar 150% (seratus lima puluh persen) dari tunjangan kinerja tertinggi di lingkungan Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional. (21 Tunjangan kincrja bagi Menteri Agraria dan Tata Ruang/Kepala Badan Pertanahan Nasional sebagaimana dimaksud pada ayat (1) diberikan terhitung sejak Peraturan Presiden ini berlaku.
