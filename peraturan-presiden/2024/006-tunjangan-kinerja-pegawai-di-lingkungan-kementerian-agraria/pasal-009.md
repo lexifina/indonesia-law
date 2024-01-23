@@ -1,0 +1,2 @@
+# Pasal 9
+(1) Dalam hal Pegawai di Lingkungan Kementerian Agraria dan Tata Ruang/Badan Pertanahan Nasional diangkat sebagai pejabat fungsional dan mendapatkan tunjangan profesi maka tunjangan kinerja dibayarkan sebesar selisih antara tunjangan kinerja pada kelas jabatannya dengan tunjangan profesi pada jenjangnya. (21 Jika tunjangan profesi yang diterima sebagaimana dimaksud pada ayat (1) Iebih besar dari tunjangan kinerja pada kelas jabatannya maka yang dibayarkan yaitu tunjangan profesi pada jenjangnya.
