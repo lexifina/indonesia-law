@@ -1,0 +1,2 @@
+# Pasal 8
+(1) Pen5rusunan kurikulum, metode, dan modul pelatihan sebagaimana dimaksud dalam Pasal 2 dilaksanakan oleh Menteri dengan mengikutsertakan kementerian yang menyelenggarakan urusan pemerintahan di bidang hukum dan hak asasi manusia, lembaga penegak hukum, lembaga peradilan, dan kementerian / lembaga terkait. (21 Ketentuan lebih lanjut mengenai kurikulum, metode, dan modul pelatihan sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Menteri. Pasal9... SK No 187873 A
