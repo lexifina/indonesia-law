@@ -1,0 +1,2 @@
+# Pasal 1
+Pensiun pokok Purnawirawan, Warakawuri/ Duda, tunjangan Anak Yatim/Piatu, Anak Yatim Piatu, dan tunjangan Orang Tua Anggota Kepolisian Negara Republik Indonesia yang ditetapkan berdasarkan Peraturan Pemerintah Nomor 7 Tahun 2024 tentang Perubahan Ketiga Belas atas Peraturan Pemerintah Nomor 29 Tahun 2OOl tentang Peraturan Gaji Anggota Kepolisian Negara Republik Indonesia, ditetapkan menjadi sebagaimana tercantum dalam Lampiran I, Lampiran II, Lampiran III, Lampiran IV, dan Lampiran V yang merupakan bagian tidak terpisahkan dari Peraturan Pemerintah ini,
