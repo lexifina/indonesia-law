@@ -1,0 +1,7 @@
+# Pasal 2
+Terhitung mulai tanggal 1 Januari 2024:
+a. bagi Pensiunan Pegawai Negeri Sipil yang dipensiunkan sampai dengan tanggal 1 Januari 2024, pensiun pokoknya disesuaikan menj adi sebagaimana tercantum dalam lajur 3 segaris dengan pensiun pokok lama sebagaimana tercantum dalam lajur 2 Daftar V-A sampai dengan Daftar V-Q Lampiran V yang merupakan bagian tidak terpisahkan dari Peraturan Pemerintah ini;
+b. bagi... SK No 202559 A
+b. bagi Pensiunan Janda/Duda dari Pegawai Negeri Sipil yang dipensiunkan sampai dengan tanggal 1 Januari 2024, pensiun pokoknya disesuaikan menjadi sebagaimana tercantum dalam lajur 3 segaris dengan pensiun pokok lama sebagaimana tercantum dalam lajur 2 Daftar VI-A sampai dengan Daftar VI-Q Lampiran VI yang merupakan bagian tidak terpisahkan dari Peraturan Pemerintah ini;
+c. bagi Pensiunan Janda/Duda dari Pegawai Negeri Sipil yang tewas yang dipensiunkan sampai dengan tanggal 1 Januari 2024, pensiun pokoknya disesuaikan menjadi sebagaimana tercantum dalam lajur 3 segaris dengan pensiun pokok lama sebagaimana tercantum dalam lajur 2 Daftar VII-A sampai dengan Daftar VII-Q Lampiran VII yang merupakan bagian tidak terpisahkan dari Peraturan Pemerintah ini; dan
+d. pensiun yang diberikan kepada Orang T\ra dari Pegawai Negeri Sipil yang tewas sampai dengan tanggal 1 Januari 2024, pensiun pokoknya disesuaikan menjadi sebagaimana tercantum dalam lajur 2 Daftar VIII-A sampai dengan Daftar VIII-Q Lampiran VIII yang merupakan bagian tidak terpisahkan dari Peraturan Pemerintah ini.
