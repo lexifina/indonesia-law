@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang a. bahwa dalam rangka meningkatkan kinerja dan kesejahteraan Pegawai Negeri Sipil serta mengakselerasi transformasi ekonomi dan pembangunan nasional, perlu menyesuaikan gaji pokok Pegawai Negeri Sipil;
+b. bahwa besaran gaji pokok pegawai Negeri Sipil sebagaimana tercantum dalam Lampiran II peraturan Pemerintah Nomor 7 Tahun lgTT tentang peraturan Gaji Pegawai Negeri Sipil sebagaimana telah beberapa kali diubah, terakhir dengan peraturan pemerintah Nomor 15 Tahun 2Ol9 tentang Perubahan Kedelapan Belas atas Peraturan Pemerintah Nomor 7 Tahun lgZT tentang Peraturan Gaji Pegawai Negeri Sipil perlu diubah;
+c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Pemerintah tentang perubahan Kesembilan Belas atas Peraturan pemerintah Nomor 7 Tahun 1977 tentang Peraturan Gaji pegawai Negeri Sipil;
+Mengingat 1' Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 20 Tahun 2O2g tentang Aparatur Sipil Negara (Lembaran Negara Republi[ Indonesia Tahun 2O2g Nomor l4l, Tambahan Lembaran Negara Republik Indonesia Nomor 6g97l; 3.Peraturan... SK No 209569 A
+3. Peraturan Pemerintah Nomor 7 Tahun 1977 tentang Peraturan Gaji Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 1977 Nomor 1 1, Tambahan Lembaran Negara Republik lndonesia Nomor 3098) sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Pemerintah Nomor 15 Tahun 2Ol9 tentang Perubahan Kedelapan Belas atas Peraturan Pemerintah Nomor 7 Tahun 1977 tentang Peraturan Gaji Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2OL9 Nomor 43);
+MEMUTUSKAN:
+Menetapkan PERATURAN PEMERINTAH TENTANG PERUBAHAN KESEMBILAN BELAS ATAS PERATURAN PEMERTNTAH NOMOR 7 TAHUN 1977 TENTANG PERATURAN GAJI PEGAWAI NEGERI SIPIL.
