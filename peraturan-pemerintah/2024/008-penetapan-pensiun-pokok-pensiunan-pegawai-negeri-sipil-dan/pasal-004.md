@@ -1,0 +1,6 @@
+# Pasal 4
+(1) Bagi Pensiunan Pegawai Negeri Sipil, Pensiunan Janda/Duda Pegawai Negeri Sipil, pensiun yang diberikan kepada Anak, bagian pensiun Janda/Anak (anak-anak) dan pensiun yang diberikan kepada Orang Tua dari Pegawai Negeri Sipil yang tewas yang dipensiunkan sebelum tanggal 1 Juli 2OOl, setelah pensiun pokoknya disesuaikan menurut Peraturan Pemerintah ini ternyata:
+a. tidak mengalami kenaikan atau mengalami penurunan penghasilan, kepadanya diberikan tambahan penghasilan sebesar jumlah penurLrnan penghasilannya ditambah dengan l2o/o (dua belas persen) dari penghasilan; atau
+b. mengalami kenaikan penghasilan kurang dari l2o/o (dua belas persen) dari penghasilan, kepadanya diberikan tambahan penghasilan sehingga kenaikan penghasilannya menjadi sebesar l2o/o (dua belas persen). (21 Penghasilan sebagaimana dimaksud pada ayat (1) adalah penghasilan yang diterima pada bulan Desember 2023, tidak termasuk tunjangan pangan.
+(3) Apabila terjadi mutasi keluarga sejak Januari 2024, maka penghasilan sebagaimana dimaksud pada ayat (1) dibayarkan dengan memperhitungkan perubahan penghasilan sesuai dengan mutasi keluarga.
+(4) Pemberian Tambahan Penghasilan sebagaimana dimaksud pada ayat (1) berlaku sejak 1 Januari 2024.
