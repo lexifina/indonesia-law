@@ -1,0 +1,2 @@
+# Pasal 10
+Pada saat Peraturan Presiden ini mulai berlaku, peraturan perundang-undangan yang merupakan pelaksanaan dari Peraturan Presiden Nomor 34 Tahun 2Ol3 tentang Honorarium Ketua, Wakil Ketua, dan Anggota Komisi Nasional Hak Asasi Manusia (Lembaran Negara Republik Indonesia Tahun 2Ol3 Nomor 86), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
