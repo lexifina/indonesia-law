@@ -1,0 +1,2 @@
+# Pasal 12
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 122 Tahun 2Ol7 tentang Tunjangan Kinerja Pegawai di Lingkungan Sekretariat Jenderal Badan Pengawas Pemilihan Umum (Lembaran Negara Republik Indonesia Tahun 2Ol7 Nomor 266) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
