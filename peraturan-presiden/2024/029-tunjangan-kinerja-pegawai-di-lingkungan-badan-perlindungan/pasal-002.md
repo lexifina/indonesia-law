@@ -1,0 +1,2 @@
+# Pasal 2
+(1) Pegawai di Lingkungan Badan Pelindungan Pekerja Migran Indonesia, selain diberikan penghasilan sesuai dengan ketentuan peraturan perundang-undangan, diberikan tunjangan kinerja setiap bulan. (21 Pemberian tunjangan kinerja bagi Pegawai di Lingkungan Badan Pelindungan Pekerja Migran Indonesia sebagaimana dimaksud pada ayat (1) mempertimbangkan capaian kinerja pegawai sesuai dengan ketentuan peraturan perundang-undangan. Pasal3... SK No 209757 A
