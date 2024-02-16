@@ -1,0 +1,12 @@
+# Pembukaan
+Menimbang a. bahwa untuk meningkatkan mutu, prestasi, pengabdian, dan produktivitas kinerja pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Surveyor pemetaan, perlu diberikan Tunjangan Jabatan Fungsional Surveyor Pemetaan yang sesuai dengan beban kerja, tanggung jawab, dan risiko pekerjaan;
+b. bahwa Peraturan Presiden Nomor 3Z Tahun 2OOT tentang Tunjangan Jabatan Fungsional Surveyor Pemetaan sudah tidak sesuai dengan perkembangan mutu, prestasi, pengabdian, dan produktivitas kinerja sehingga perlu diganti;
+c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Presiden tentang Tunjangan Jabatan Fungsional Surveyor Pemetaan;
+Mengingat 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 20 Tahun 2O2A tentang Aparatur Sipil Negara (lembaran Negara Republik Indonesia Tahun 2023 Nomor l4I, Tambahan Lembaran Negara Republik Indonesia Nomor 68921;
+3. Peraturan Pemerintah Nomor 7 Tahun L9TT tentang Peraturan Gaji Pegawai Negeri Sipil (lembaran Negara Republik Indonesia Tahun L9TT Nomor 11, Tambahan Lembaran Negara Republik Indonesia Nomor 3ogg) sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Pemerintah Nomor 5 Tahun 2024 tentang Perubahan Kesembilan Belas atas peraturan Pemerintah Nomor 7 Tahun L9TZ tentang peraturan Gaji Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2024 Nomor lS);
+4. Peraturan.. SK No 209868 A
+4. Peraturan Pemerintah Nomor 11 Tahun 2Ol7 tentang Manajemen Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2Ol7 Nomor 63, Tambahan Lembaran Negara Republik Indonesia Nomor 6037)' sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 17 Tal:un 2O2O tentang Perubahan atas Peraturan Pemerintah Nomor 11 Tahun 2Ol7 tentang Manajemen Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 68, Tambahan Lembaran Negara Republik Indonesia Nomor 6a77);
+5. Keputusan Presiden Nomor 87 Tahun 1999 tentang Rumpun Jabatan Fungsional Pegawai Negeri Sipil sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Presiden Nomor 116 Tahun 2Ol4 tentang Perubahan Kedua atas Keputusan Presiden Nomor 87 Tahun 1999 tentang Rumpun Jabatan Fungsional Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2Ol4 Nomor 2aQ;
+MEMUTUSKAN:
+Menetapkan PERATURAN PRESIDEN TENTANG TUNJANGAN JABATAN FUNGSIONAL SURVEYOR PEMETAAN.
