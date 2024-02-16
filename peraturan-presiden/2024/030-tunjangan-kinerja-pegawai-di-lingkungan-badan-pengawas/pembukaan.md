@@ -1,0 +1,12 @@
+# Pembukaan
+Menimbang a. bahwa sesuai dengan capaian hasil pelaksanaan reformasi birokrasi, Badan Pengawas Tenaga Nuklrr telah memenuhi kriteria untuk diberikan penyesuaian tunjangan kinerja;
+b. bahwa Peraturan Presiden Nomor 34 Tahun 2016 tentangTfinjangan Kinerja Pegawai di Lingkungan Badan Pengawas Tenaga Nuklir sudah tidak sesuai dengan perkembangan capaian hasil pelaksanaan reformasi birokrasi sehingga perlu diganti;
+c. bahwa berdasarkan pertimbangan sebagaimrrna dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Presiden tentang T\rnjangan Kinerja Pegawai di Lingkungan Badan Pengawas Tenaga Nuklir;
+Mengingat 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 20 Tahun 2023 tenrang Aparatur Sipil Negara (Lembaran Negara Republik Indonesia Tahun 2023 Nomor 141, Tambahan Lembaran Negara Republik Indonesia Nomor 6897);
+3. Peraturan Pemerintah Nomor 11 Tahun 2Ol7 tentang Manajemen Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2Ol7 Nomor 63, Tambahan lembaran Negara Republik Indonesia Nomor 6037) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 17 Tahun 2O2O tentang Perubahan atas Peraturan Pemerrntah Nomor 11 Tahun 2Ol7 tenang Manajemen Pegawai Negeri Sipil (l,embaran Negara Republik Indonesia Tahun 2O2O Nomor 68, Tambahan Lembaran Negara Republik Indonesia Nomor 6a771;
+4. Keputusan... SK No 209845 A
+4. Keputusan Presiden Nomor 103 Tahun 2001 tentang Kedudukan, Tugas, Fungsi, Kewenangan, Susunan Organisasi, dan Tata Kerja Lembaga Pemerintah Non Departemen sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Presiden Nomor 145 Tahun 2015 tentang Perubahan Kedelapan atas Keputusan Presiden Nomor 103 Tahun 2001 tentang Kedudukan, Tugas, Fungsi, Kewenangan, Susunan Organisasi, dan Tata Kerja Lembaga Pemerintah Non Kementerian (Lembaran Negara Republik Indonesia Tahun 2Ol5 Nomor 322)';
+5. Keputusan Presiden Nomor 110 Tahun 2OOl tentang Unit Organisasi dan Tugas Eselon I Lembaga Pemerintah Non Departemen sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Presiden Nomor 4 Tahun 2Ol3 tentang Perubahan Kedelapan atas Keputusan Presiden Nomor 110 Tahun 2001 tentang Unit Organisasi dan Tugas Eselon I Lembaga Pemerintah Non Kementerian (Lembaran Negara Republik Indonesia Tahun 2OI3 Nomor 1 1);
+MEMUTUSKAN:
+Menetapkan PERATURAN PRESIDEN TENTANG TUNJANGAN KINERJA PEGAWAI DI LINGKUNGAN BADAN PENGAWAS TENAGA NUKLIR.
