@@ -1,0 +1,11 @@
+# Pembukaan
+Menimbang a. bahwa untuk meningkatkan mutu, prestasi, pengabdian, dan produktivitas kinerja Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Penata Pertanahan, perlu diberikan Tfinjangan Jabatan Fungsional Penata Pertanahan yang sesuai dengan beban kerja, tanggung jawab, dan risiko pekerjaan;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan peraturan Presiden tentang T\rnjangan Jabatan Fungsional Penata Pertanahan;
+Mengingat 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 20 Tahun 2023 tentang Aparatur Sipil Negara (Lembaran Negara Republik Indonesia Tahun 2023 Nomor L4L, Tambahan Lembaran Negara Republik Indonesia Nomor 6S9Z);
+3. Peraturan Pemerintah Nomor 7 Tahun lgTT tentang Peraturan Gaji Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 1977 Nomor 11, Tambahan Lembaran Negara Republik Indonesia Nomor 3099) sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Pemerintah Nomor S Tahun 2024 tentang Perubahan Kesembilan Belas atas peraturan Pemerintah Nomor 7 Tahun lgTT tentang peraturan Gaji Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2024 Nomor l5);
+4. Peraturan.. SK No 209875 A
+4. Peraturan Pemerintah Nomor 11 Tahun 2017 tentang Manajemen Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2Ol7 Nomor 63, Tambahan Lembaran Negara Republik Indonesia Nomor 6037) sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 17 Tahun 2O2O tentang Perubahan atas Peraturan Pemerintah Nomor 11 Tahun 2OI7 tentang Manajemen Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 68, Tambahan Lembaran Negara Republik Indonesia Nomor 6a771;
+5. Keputusan Presiden Nomor 87 Tahun 1999 tentang Rumpun Jabatan Fungsional Pegawai Negeri Sipil sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Presiden Nomor 116 Tahun 2Ol4 tentang Perubahan Kedua atas Keputusan Presiden Nomor 87 Tahun 1999 tentang Rumpun Jabatan Fungsional Pegawai Negeri Sipil (Lembaran Negara Republik Indonesia Tahun 2Ol4 Nomor 2aO\
+MEMUTUSKAN
+Menetapkan PERATURAN PRESIDEN TENTANG TUNJANGAN JABATAN FUNGSIONAL PENATA PERTANAHAN.
