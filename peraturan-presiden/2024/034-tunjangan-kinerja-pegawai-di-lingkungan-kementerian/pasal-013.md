@@ -1,0 +1,2 @@
+# Pasal 13
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 59 Tahun 2Ol8 tentang Tunjangan Kinerja Pegawai di Lingkungan Kementerian Lingkungan Hidup dan Kehutanan (Lembaran Negara Republik Indonesia Tahun 2Ol8 Nomor l23l dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
