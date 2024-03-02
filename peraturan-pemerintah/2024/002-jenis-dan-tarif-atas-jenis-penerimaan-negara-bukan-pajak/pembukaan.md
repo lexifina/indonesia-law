@@ -1,0 +1,7 @@
+# Pembukaan
+Menimbang: a. bahwa untuk melakukan penyesuaian jenis dan tarif atas jenis Penerimaan Negara Bukan pajak yang berlaku pada Badan Kepegawaian Negara sebagaimana telah diatur dalam Peraturan Pemerintah Nomor 63 Tahun 2016 tentang Jenis dan Tarif atas Jenis penerimaan Negara Bukan Pajak yang Berlaku pada Badan Kepegawaian Negara, perlu mengatur kembali peraturan pemerintah tentang Jenis dan Tarif atas Jenis penerimaan Negara Bukan Pajak yang Berlaku pada Badan Kepegawaian Negara;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a serta untuk melaksanakan ketentuan pasal 4 ayat (3), Pasal 8 ayat (3), dan pasal 10 ayat (2) Undang_ Undang Nomor 9 Tahun 2018 tentang penerimaan Negara Bukan Pajak, perlu menetapkan peraturan pemerintatr tentang Jenis dan Tarif atas Jenis penerimaan Negara Bukan Pajak yang Berlaku pada Badan Kepegawiian Negara;
+Mengingat: 1. 5 ayat (2) Undang-Undang Dasar Negara Republik fa_sal Indonesia Tahun 1945;
+2. Undang-undang Nomor 9 Tahun 20l8 tentang penerimaan Negara Bukan Pajak (Lembaran Negara Republik Indonesia Tahun 2OL8 Nomor L4T, Tambahan Lembaran Negara Republik Indonesia Nomor 62a1l; 3.Peraturan... SK No 190250 A
+3. Peraturan Pemerintah Nomor 69 Tahun 2O2O tentang Tata Cara Penetapan Tarif atas Jenis Penerimaan Negara Bukan Pajak (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 268, Tambahan Lembaran Negara Republik Indonesia Nomor 658a); MEMUTUSI(AN:
+Menetapkan PERATURAN PEMERINTAH TENTANG JENIS DAN TARIF ATAS JENIS PENERIMAAN NEGARA BUKAN PAJAK YANG BERLAKU PADA BADAN KEPEGAWATAN NEGARA.
