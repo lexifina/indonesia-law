@@ -1,0 +1,2 @@
+# Pasal 8
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua Peraturan Perundang-undangan yang merupakan peraturan pelaksanaan Peraturan Pemerintah Nomor 63 Tahun 2016 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Kepegawaian Negara (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 309, Tambahan Lembaran Negara Republik Indonesia Nomor 5999), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini.
