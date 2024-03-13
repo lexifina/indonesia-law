@@ -1,0 +1,2 @@
+# Pasal 17
+(1) Ketentuan lebih lanjut mengenai teknis pemberian tunjangan Hari Raya dan gaji ketiga belas yang bersumber dari Anggaran Pendapatan dan Belanja Negara diatur dengan Peraturan Menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan. (21 Ketentuan lebih lanjut mengenai teknis pemberian tunjangan Hari Raya dan gaji ketiga belas yang bersumber dari Anggaran Pendapatan dan Belanja Daerah diatur dengan Peraturan Kepala Daerah.

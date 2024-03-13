@@ -1,0 +1,2 @@
+# Pasal 18
+Pada saat Peraturan Pemerintah ini mulai berlaku, Peraturan Pemerintah Nomor 15 Tahun 2023 tentang Pemberian Tunjangan Hari Raya dan Gaji Ketiga Belas kepada Aparatur Negara, Pensiunan, Penerima Pensiun, dan Penerima Tunjangan Tahun 2023 (Lembaran Negara Republik Indonesia Tahun 2023 Nomor 40, Tambahan Lembaran Negara Republik Indonesia Nomor 6855), dicabut dan dinyatakan tidak berlaku.
