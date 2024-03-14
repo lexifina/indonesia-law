@@ -1,0 +1,2 @@
+# Pasal 6
+Pada saat Peraturan Pemerintah ini mulai berlaku, terhadap permohonan pembelian atas penjualan jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf a sampai dengan huruf c, yang telah diajukan sebelum Peraturan Pemerintah ini mulai berlaku, atas permohonan pembelian atas penjualan jenis Penerimaan Negara Bukan Pajak tersebut berlaku ketentuan tarif sebagaimana diatur dalam Peraturan Pemerintah Nomor 7 Tahun 2015 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Pusat Statistik.
