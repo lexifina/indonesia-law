@@ -1,0 +1,2 @@
+# Pasal 7
+SK No 198408 A Pasal 7 Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Pemerintah Nomor 7 Tahun 2015 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Pusat Statistik (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 37, Tambahan Lembaran Negara Republik Indonesia Nomor 56641dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalarn Peraturan Pemerintah ini.
