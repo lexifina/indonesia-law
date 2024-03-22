@@ -1,0 +1,2 @@
+# Pasal 1
+(1) Mengesahkan Charter of the Organisation of Islamic Cooperation(Piagam Organisasi Kerja Sama Islam) yang telah ditandatangani pada tanggal 18 Juni 2008 di Kampala, Uganda. (21 Salinan naskah asli Charter of the Organisation of Islamic Cooperation (Piagam Organisasi Kerja Sama Islam) dalam bahasa lnggris dan terjemahannya dalam bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
