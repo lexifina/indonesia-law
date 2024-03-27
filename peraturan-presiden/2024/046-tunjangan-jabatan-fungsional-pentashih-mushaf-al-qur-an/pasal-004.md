@@ -1,0 +1,2 @@
+# Pasal 4
+Pemberian Tunjangan Pentashih Mushaf AI-Qur'an bagi Pegawai Negeri Sipil yang bekerja pada instansi pusat bersumber dari Anggaran Pendapatan dan Belanja Negara.
