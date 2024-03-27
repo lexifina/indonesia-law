@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan T\rnjangan Jabatan Fungsional Penata Kelola Perusahaan Negara yang selanjutnya disebut Tunjangan Penata Kelola Perusahaan Negara adalah tunjangan jabatan yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Penata Kelola Perusahaan Negara sesuai dengan ketentuan peraturan perundang-undangan.
