@@ -1,0 +1,3 @@
+# Pasal 2
+negara (1) Nilai penambahan penyertaan modal sebagaimana dimaksud dalam Pasal 1 sebesar paling banyak Rp6.0O0.00O,0O0.000,O0 (enam triliun rupiah). (21 Penambahan penyertaan modal negara sebagaimana dimaksud pada ayat (1) bersumber dari Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2024 sebagaimana ditetapkan kembali dalam Rincian Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2024.
+(3) Besarnya nilai penambahan penyertaan modal negara sebagaimana dimaksud pada ayat (1) ditetapkan oleh Menteri Keuangan berdasarkan hasil pelaksanaan penerbitan saham baru yang disampaikan oleh Menteri Badan Usaha Milik Negara.
