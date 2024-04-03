@@ -1,0 +1,3 @@
+# Pasal 7
+(1) Kementerian/lembaga, pemerintah daerah, dan instansi terkait melaksanakan STRANAS-Perlindungan Konsumen dan Rencana Aksi Nasional Perlindungan Konsumen sesuai dengan tugas, fungsi, dan kewenangannya. (21 Kementerian/lembaga, pemerintah daerah, dan instansi terkait dapat melibatkan pelaku usaha, masyarakat, dan pemangku kepentingan dalam melaksanakan STRANAS-Perlindungan Konsumen dan Rencana Aksi Nasional Perlindungan Konsumen.
+(3) Pelaksanaan STRANAS-Perlindungan Konsumen dan Rencana Aksi Nasional Perlindungan Konsumen oleh Bank Indonesia dan Otoritas Jasa Keuangan tidak mengurangi wewenang dan independensi pelaksanaan tugas dan fungsi sesuai dengan ketentuan peraturan perundang-undangan. Pasal8... SK No 167311A
