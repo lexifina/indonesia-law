@@ -1,0 +1,4 @@
+# Pasal 8
+(1) Kementerian/lembaga, pemerintah daerah, dan instansi terkait melakukan pemantauan, evaluasi, dan pelaporan pelaksanaan Rencana Aksi Nasional Perlindungan Konsumen secara berkala setelah akhir periode Rencana Aksi Nasional Perlindungan Konsumen dan sewaktu-waktu apabila dibutuhkan. (21 Dalam melakukan pemantauan, evaluasi, dan pelaporan sebagaimana dimaksud pada ayat (1) kementerian/lembaga, pemerintah daerah, dan instansi terkait dapat melibatkan pelaku usaha, masyarakat, dan pemangku kepentingan.
+(3) Kementerian yang menyelenggarakan urusan pemerintahan di bidang perdagangan mengoordinasikan pemantauan, evaluasi, dan pelaporan sebagaimana dimaksud pada ayat (1).
+(4) Hasil pemantauan, evaluasi, dan pelaporan pelaksanaan Rencana Aksi Nasional Perlindungan Konsumen sebagaimana dimaksud pada ayat (3) digunakan sebagai bahan evaluasi pelaksanaan STRANAS-Perlindungan Konsumen.
