@@ -1,0 +1,2 @@
+# Pasal 12
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 124 Tahun 2Ol7 tentang Ttrnjangan Kinerja Pegawai di Lingkungan Badan Nasional Pengelola Perbatasan (Lembaran Negara Republik Indonesia Tahun 2OtT Nomor 268l. dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
