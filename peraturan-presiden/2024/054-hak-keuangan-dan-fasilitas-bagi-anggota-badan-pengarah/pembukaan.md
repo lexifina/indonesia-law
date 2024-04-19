@@ -1,0 +1,5 @@
+# Pembukaan
+Menimbang bahwa untuk melaksanakan ketentuan pasal 2s ayat (3) Peraturan Presiden Nomor 121 Tahun 2022 tentang-Badan Pengarah Percepatan pembangunan otonomi khu"us Papua, perlu menetapkan peraturan presiden tentang Hak Keuangan dan tr'asilitas bagi Anggota Badan pengarah Percepatan Pembangunan otonomi Khusus papua yang Berasal dari Perwakilan dari setiap provinsi ai provins-i Papua serta Hak Keuangan bagi Sekretaris Eksekutif dan percepatan Kepala Sekretariat Badan pengarah Pembangunan Otonomi Khusus papua;
+Mengingat 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Peraturan Presiden Nomor r2l rahun 2022 tentang Badan Pengarah percepatan pembangunan otonomi Kh-usus Papua (Lembaran Negara nepuutit< Indonesia Tahun 2022 Nomor 2OIl; MEMUTUSI(AN:
+Menetapkan PERATURAN PRESIDEN TENTANG HAK KEUANGAN DAN FASILITAS BAGI ANGGOTA BADAN PENGARAH PERCEPATAN PEMBANGUNAN OTONOMI KHUSUS PAPUA YANG BERASAL DARI PERWAKILAN DARI SETIAP PROVINSI DI PROVINSI PAPUA SERTA HAK KEUANGAN BAGI SEKRETARIS EKSEKUTIF DAN KEPALA SEKRETARIAT BADAN PENGARAH PERCEPATAN PEMBANGUNAN OTONOMI KHUSUS PAPUA.
