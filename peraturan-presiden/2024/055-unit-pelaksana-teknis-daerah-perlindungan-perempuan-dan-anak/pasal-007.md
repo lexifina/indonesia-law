@@ -1,0 +1,4 @@
+# Pasal 7
+(1) Dalam melaksanakan tugas menerima laporan sebagaimana dimaksud dalam Pasal 5 ayat (2) huruf a, UPTD PPA provinsi dan UPTD PPA kabupaten/kota menerima laporan secara langsung dan/atau tidak langsung melalui media elektronik atau nonelektronik. (21 Laporan sebagaimana dimaksud pada ayat (1) dapat berasal dari Korban, Keluarga Korban, Pendamping, wali Korban, dan orang yang mengetahui, melihat, dan/atau menyaksikan peristiwa Tindak Pidana Kekerasan Seksual.
+(3) Dalam hal Korban menyampaikan laporan sebagaimana dimaksud pada ayat (2), UPTD PPA provinsi atau UPTD PPA kabupatenlkota wajib menyelenggarakan layanan penguatan psikologis.
+(4) Selain menerima laporan sebagaimana dimaksud pada ayat (21 UPTD PPA provinsi atau UPTD PPA kabupaten/kota juga bisa mendapatkan informasi tentang adanya dugaan terjadinya Tindak Pidana Kekerasan Seksual dari tenaga medis atau tenaga kesehatan.

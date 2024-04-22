@@ -1,0 +1,3 @@
+# Pasal 27
+(1) UPTD PPA provinsi atau UPTD PPA kabupaten/kota dapat meminta Bantuan Kedinasan kepada kementerian/lembaga atau Pemerintah Daerah sesuai dengan kebutuhan Korban. (21 Permintaan Bantuan Kedinasan kepada kementerian/lembaga atau Pemerintah Daerah sebagaimana dimaksud pada ayat (1) dilaksanakan oleh kepala daerah melalui kepala satuan kerja yang menyelenggarakan urusan pemerintahan di bidang pemberdayaan perempuan dan perlindungan anak provinsi atau kabupaten/ kota.
+(3) Bantuan Kedinasan sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan. BagianKeempat... SK No 205158 A
