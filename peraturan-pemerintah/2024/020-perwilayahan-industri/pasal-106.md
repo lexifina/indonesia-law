@@ -1,0 +1,2 @@
+# Pasal 106
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan pemndang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Pemerintah Nomor t42 Tahun 2Ol5 tentang Kawasan Industri (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 365, Tambahan I-embaran Negara Republik Indonesia Nomor 5806), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini.

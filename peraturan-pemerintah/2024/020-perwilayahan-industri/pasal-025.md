@@ -1,0 +1,6 @@
+# Pasal 25
+(1) Pemerintah Pusat dan Pemerintah Daerah melakukan pengembangan dan pemanfaatan teknologi Industri yang mendukung Industri prioritas di dalam WPPI. {21 Pengembangan dan pemanfaatan teknologi Industri sebagaimana dimaksud pada ayat (1) dapat dilakukan melalui:
+a. pembangunan fasilitas penelitian dan pengembangan di bidang Industri; di b. pelaksanaan penelitian dan pengembangan bidang Industri; dan c. fasilitasi kerja sama penelitian pengembangan ilmu pengetahuan dan teknologi antara Perusahaan Industri atau Perusahaan Kawasan Industri dengan perguru€rn tinggi atau lembaga penelitian dan pengembangan Industri dalam negeri dan luar negeri;
+d. fasilitasi promosi alih teknologi Industri; dan/atau WPPI. e. proyek putar kunci di fasilitas (3) Dalam melaksanakan pembangunan penelitian dan pengembangan di bidang Industri sebagaimana dimaksud pada ayat (21 huruf a dan pelaksanaan penelitian dan pengembangan di bidang Industri sebagaimana dimaksud pada ayat l2l huruf b, Pemerintah hrsat dan Pemerintah Daerah dapat melakukan kerja sama dengan: a.perguruan... SK No 189135 A -L7-
+a. perguruan tinggi dalam negeri dan/atau luar negeri; atau
+b. lembaga penelitian dan pengembangan Industri dalam negeri dan/atau luar negeri.
