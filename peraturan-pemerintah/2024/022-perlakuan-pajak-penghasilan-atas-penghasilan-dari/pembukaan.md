@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang a. bahwa untuk mendukung kebijakan pemasukan dan penempatan devisa hasil ekspor yang berasal dari barang ekspor sumber daya alam ke dalam sistem keuangan Indonesia, perlu memberikan kebijakan khusus di bidang Pajak Penghasilan;
+b. bahwa kebijakan khusus di bidang pajak penghasilan sebagaimana dimaksud dalam huruf a dapat diberikan melalui pengenaan Pajak Penghasilan bersifat final atas penghasilan dari penempatan devisa hasil ekspor sumber daya alam pada instmmen moneter dan/atau instmmen keuangan tertentu;
+c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, serta untuk melaksanakan ketentuan Pasal 4 ayat (21 huruf e Undang-Undang Nomor 7 Tahun 1983 tentang pajak Penghasilan sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 7 Tahun 2O2l tentang Harmonisasi Peraturan Perpajakan, perlu menetapkan Peraturan Pemerintah tentang perlakuan Pajak Penghasilan atas Penghasilan dari penempatan Devisa Hasil Ekspor Sumber Daya Alam pada Instrumen Moneter dan/atau Instmmen Keuangan Tertentu di Indonesia;
+Mengingat... SK No 170500 A
+Mengingat 1. Pasal 5 ayat (21 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 7 Tahun 1983 tentang Pajak Penghasilan (Lembaran Negara Republik Indonesia Tahun 1983 Nomor 50, Tambahan kmbaran Negara Republik Indonesia Nomor 3263l, sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 7 Tahun 2O2l tentang Harmonisasi Peraturan Perpajakan (Lembaran Negara Republik Indonesia Tahun 2O2l Nomor 246, Tarrbahan l,embaran Negara Republik Indonesia Nomor 67361;
+MEMUTUSKAN:
+Menetapkan PERATURAN PEMERINTAH TENTANG PERI.AKUAN PAJAK PENGHASILAN ATAS PENGHASILAN DARI PENEMPATAN DEVISA HASIL EKSPOR SUMBER DAYA ALAM PADA INSTRUMEN MONETER DAN/ATAU INSTRUMEN KEUANGAN TERTENTU DI INDONESIA.
