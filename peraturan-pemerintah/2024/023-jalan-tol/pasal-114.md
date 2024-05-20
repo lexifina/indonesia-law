@@ -1,0 +1,2 @@
+# Pasal 114
+Pada saat Peraturan Pemerintah ini mulai berlaku, Peraturan Pemerintah Nomor 15 Tahun 2OO5 (Lembaran Negara Republik Indonesia Tahun 2OO5 Nomor 32, Tambahan Lembaran Negara Republik Indonesia Nomor 44891 sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Pemerintah Nomor 17 Tahun 2O2l tentang Perubahan Keempat atas Peraturan Pemerintah Nomor 15 Tahun 2005 tentang Jalan Tol (Lembaran Negara Republik Indonesia Tahun 2O2l Nomor 27, Tambahan Lembaran Negara Republik Indonesia Nomor 66291, dicabut dan dinyatakan tidak berlaku.

@@ -1,0 +1,3 @@
+# Pasal 80
+(1) Selain tanah yang sudah ditetapkan dalam perencanaan teknis untuk keperluan badan jalan, tanah di nrang milik Jalan Tol di luar ruang manfaat Jalan To1, dapat diusahakan sebagai tempat istirahat dan pelayanan sepanjang hal ini masih menrpakan sarana penunjang dalam pengusahaan Jalan Tol dan memenuhi ketentuan teknis Jalan To1. dan l2l Pengusahaan tanah untuk tempat istirahat pelayanan sebagaimana dimaksud pada ayat (1) dapat dilakukan oleh Badan Usaha bekeda s€rma dengan pihak lain atas persetujuan BPJT.
+(3) Ketentuan lebih lanjut mengenai pengusahaan tanah untuk tempat istirahat dan pelayanan sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Menteri. Paragraf 10... SK No 189301 A

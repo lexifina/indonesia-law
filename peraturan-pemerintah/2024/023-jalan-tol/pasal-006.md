@@ -1,0 +1,8 @@
+# Pasal 6
+(1) Jalan Tol mempunyai tingkat pelayanan keamanan dan kenyamanan yang lebih tinggi daripada Jalan Umum non To1 yang ada dan dapat melayani a.rus lalu lintas jarak jauh dengan mobilitas tinggi. (21 Jalan To1 sebagaimana dimaksud pada ayat (1) merupakan jalan kelas I dan mempunyai spesifikasi penyediaan prasarana jalan sebagai Jalan Bebas Hambatan.
+(3) Jalan Tol yang digunakan untuk lalu lintas antarkota didesain berdasarkan kecepatan rencana paling rendah 80 km/jam (delapan puluh kilometer per jam) dan untuk Jalan Tol di wilayah perkotaan didesain dengan kecepatan rencana paling rendah 60 kmljam (enam puluh kilometer per jam). (41 Kecepatan rencana paling rendah Jalan Tol sebagaimana dimaksud pada ayat (3) ditetapkan dengan memperhatikan paling sedikit kondisi topografi, keselamatan lalu lintas, kebutuhan biaya investasi, dan implementasi Pembangunan Jalan Berkelanjutan.
+(5) Setiap... SK No 189259 A
+(5) Setiap Ruas Jalan Tol harus dilakukan pemagaran sesuai dengan ruang milik jalan dan dilengkapi dengan fasilitas penyeberangan jalan dalam bentuk jembatan atau terowongan.
+(6) Pada tempat yang dapat membahayakan Pengguna Jalan To1, Jalan Tol harus diberi bangunan pengaman yang mempunyai kekuatan dan struktur yang dapat menyerap energi benturan kendaraan. (71 Setiap Jalan Tol paling sedikit wajib dilengkapi dengan aturan perintah dan larangan yang dinyatakan dengan rambu lalu lintas, marka jalan, dan alat pemberi isyarat lalu lintas.
+(8) Ketentuan sebagaimana dimaksud pada ayat (71 dilaksanakan berdasarkan ketentuan peraturan perundang-undangan di bidang lalu lintas dan angkutan jalan.
+(9) Ketentuan lebih lanjut mengenai persyaratan teknis sebagaimana dimaksud pada ayat (1) sampai dengan ayat (6) diatur dengan Peraturan Menteri.
