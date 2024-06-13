@@ -1,0 +1,8 @@
+# Pembukaan
+Menimbang a. bahwa untuk mempercepat penciptaan lapangan kerja dan pengembangan wilayah Kabupaten Tanah Bumbu, Provinsi Kalimantan Selatan dalam mendukung pengembangan ekonomi wilayah dan ekonomi nasional, perlu dikembangkan kawasan ekonomi khusus;
+b. bahwa wilayah Setangga sebagai bagian wilayah Kabupaten Tanah Bumbu, Provinsi Kalimantan Selatan telah memenuhi kriteria dan persyaratan untuk ditetapkan sebagai kawasan ekonomi khusus;
+c. bahwa berdasarkan ketentuan Pasal 7 ayat (4) Undang-Undang Nomor 39 Tahun 2OO9 tentang Kawasan Ekonomi Khusus sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja menjadi Undang-Undang, pembentukan kawasan ekonomi khusus ditetapkan dengan Peraturan Pemerintah;
+d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, humf b, dan huruf c, perlu menetapkan Peraturan Pemerintah tentang Kawasan Ekonomi Khusus Setangga;
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; 2.Undang-Undang... SK No230080A 2 Undang-Undang Nomor 39 Tahun 2OO9 tentang Kawasan Ekonomi Khusus (Lembaran Negara Republik Indonesia Tahun 2OO9 Nomor 147, Tambahan Lembaran Negara Republik Indonesia Nomor 5066) sebagaimana telah beberapa kali diubah terakhir dengan Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja menjadi Undang-Undang (Lembaran Negara Republik Indonesia Tahun 2023 Nomor 41, Tambahan Lembaran Negara Republik Indonesia Nomor 6856);
+MEMUTUSKAN:
+Menetapkan PERATURAN PEMERINTAH TENTANG KAWASAN EKONOMI KHUSUS SETANGGA.
