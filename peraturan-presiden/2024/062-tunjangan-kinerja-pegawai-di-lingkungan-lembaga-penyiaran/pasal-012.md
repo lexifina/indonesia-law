@@ -1,0 +1,2 @@
+# Pasal 12
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 89 Tahun 2Ol9 tentang Tunjangan Kinerja Pegawai di Lingkungan Lembaga Penyiaran Publik Televisi Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 2Ot9 Nomor 262), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
