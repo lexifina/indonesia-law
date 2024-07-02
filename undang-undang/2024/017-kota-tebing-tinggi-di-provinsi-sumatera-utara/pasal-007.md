@@ -1,0 +1,2 @@
+# Pasal 7
+Pada saat Undang-Undang ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan g pelaksanaan dari Undang-Undang Darurat Nomor Tahun 1956 tentang Pembentukan Daerah otonom Kota-Kota Kecil Dalam Lingkungan Daerah Propinsi Sumatera Utara (Lembaran Negara Nomor 60 Tahun 1956, Tambahan Lembaran Negara Nomor lO92), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Undang-Undang ini.

@@ -1,0 +1,2 @@
+# Pasal 5
+Kota Tebing Tinggi memiliki karakteristik, yaitu: geografis sebagian besar wilayah a. kewilayahan dengan ciri merupakan dataran rendah; berupa perdagangan, jasa, industri, b. memiliki sumber daya dan pertanian; dan agarrra, dan budaya secara umum c. terdiri atas suku bangsa, religius, heterogen yang menunjukkan karakter menjunjung tinggi adat istiadat dan kearifan lokal' BABIII... SK No 205919 A
