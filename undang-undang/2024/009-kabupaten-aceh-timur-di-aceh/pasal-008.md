@@ -1,0 +1,2 @@
+# Pasal 8
+Pada saat Undang-Undang ini mulai berlaku semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Undang-Undang Darurat Nomor 7 Tahun 1956 tentang Pembentukan Daerah Otonom Kabupaten-Kabupaten Dalam Lingkungan Daerah Propinsi Sumatera Utara (Lembaran Negara Nomor 58 Tahun 1956, Tambahan Lembaran Negara Nomor lO92), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Undang-Undang ini.
