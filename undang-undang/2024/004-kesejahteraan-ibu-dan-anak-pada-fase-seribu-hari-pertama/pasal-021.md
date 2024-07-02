@@ -1,0 +1,3 @@
+# Pasal 21
+(1) Pelayanan kesehatan dan gizi sebagaimana dimaksud dalam Pasal 18 ayat (2) huruf a dilaksanakan di fasilitas pelayanan kesehatan berdasarkan standar pelayanan sesuai dengan ketentuan peraturan perundang-undangan. (21 Selain di fasilitas pelayanan kesehatan, pelayanan gizi dapat dilakukan di institusi/fasilitas lainnya, lokasi situasi darurat, dan masyarakat.
+(3) Pemerintah Pusat dan Pemerintah Daerah memberikan kemudahan akses pelayanan kesehatan dan gizi bagi Ibu dan Anak dari keluarga tidak mampu dan/atau lbu dan Anak dengan kerentanan khusus berupa pembiayaan dan transportasi secara cuma-cuma.
