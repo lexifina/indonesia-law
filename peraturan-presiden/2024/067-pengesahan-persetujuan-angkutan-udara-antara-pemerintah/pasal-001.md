@@ -1,0 +1,3 @@
+# Pasal 1
+(1) Mengesahkan Persetujuan Angkutan Udara antara Pemerintah Republik Indonesia dan Pemerintah Kesultanan Oman (Air Tfansport Agreement between the Gouernment of tle Republic of Indonesia and the Gouerrtment of the Sultanate of Omanl yang telah ditandatangani pada tanggal 15 Juni 2022 di Muscat, Oman.
+(2) Salinan naskah asli Persetujuan Angkutan Udara antara Pemerintah Republik Indonesia dan Pemerintah Kesultanan Oman (Air Transport Agreement between the Gouemment of tlrc Republic of Indonesia and the Gouernment of the Sultanate of Omanl dalam bahasa Indonesia, bahasa Arab, dan bahasa Inggris sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
