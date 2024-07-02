@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang a. bahwa sesuai dengan capaian hasil pelaksanaan pemberdayaan reformasi birokrasi, Kementerian Perempuan dan Perlindungan Anak telah memenuhi kriteria untuk diberikan penyesuaian tunjangan kinerja;
+b. bahwa Peraturan Presiden Nomor 153 Tahun 2O1S tentang Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pemberdayaan Perempuan dan Perlindungan Anak sebagaimana telah diubah dengan Perattrran Presiden Nomor 89 Tahun 2OlB tentang Perubahan atas Peraturan Presiden Nomor 153 Tahun 2OLS tentang Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pemberdayaan Perempuan dan Perlindungan Anak sudah tidak sesuai dengan perkenrbangan capaian hasil pelaksanaan reformasi birokrasi sehingga perlu diganti;
+c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Presiden tentang Tunjangan Kinerja Pegawai di Lingkungan Kementerian Pemberdayaan Perempuan dan Perlindungan Anak;
+Mengingat 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 20 Tahun 2023 tentang Aparatur Sipil Negara (Lembaran Negara Republik Indonesia Tahun 2023 Nomor 141, Tambahan Lembaran Negara Republik lndonesia Nomor 68971; 3.Peraturan... SK No 211575 A
+3. Peraturan Presiden Nomor 65 Tahun 2O2O tentang Kementerian Pemberdayaan Perempuan dan Perlindungan Anak (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 133) sebagaimana telah diubah dengan Peraturan Presiden Nomor 7 Tahun 2023 tentang Perr.rbahan atas Peraturan Presiden Nomor 65 Tahun 2O2O tentang Kementerian Pemberdayaan Perempuan dan Perlindungan Anak (Lembaran Negara Republik Indonesia Tahun 2023 Nomor 15);
+MEMUTUSKAN:
+Menetapkan PERATURAN PRESIDEN TENTANG TUNJANGAN KINERJA PEGAWAI DI LINGKUNGAN KEMENTERIAN PEMBERDAYAAN PEREMPUAN DAN PERLINDUNGAN ANAK.
