@@ -1,0 +1,3 @@
+# Pasal 10
+SK No200451 A Pasal 10
+(1) Dalam rangka percepatan penetapan pajak bumi dan bangunan perdesaan dan perkotaan di lbu Kota Nusantara, Pemerintah Daerah Kabupaten Penajam Paser Utara dan Pemerintah Daerah Kabupaten Kutai Kartanegara menetapkan NJOP dalam wilayah daerahnya masing-masing yang berada di kawasan delineasi lbu Kota Nusantara berdasarkan Zona Nilai Tanah sebagaimana dimaksud dalam Pasal 6 ayat (3). (21 Penetapan NJOP sebagaimana dimaksud pada ayat (1) dilaksanakan sampai dengan ditetapkannya NJOP oleh Otorita Ibu Kota Nusantara pada saat menyelenggarakan pemerintahan daerah khusus.
