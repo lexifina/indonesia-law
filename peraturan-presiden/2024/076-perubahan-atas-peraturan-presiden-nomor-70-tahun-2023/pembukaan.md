@@ -1,0 +1,8 @@
+# Pembukaan
+Menimbang:4. bahwa untuk mendukung kelancarhn penataan penggunaan dan pemanfaatan lahan bagi pemerataan investasi, perlu dilakukan penyesuaian mengenai mekanisme pengalokasian lahan kegiatan pertambangan dalam Peraturan Presiden Nomor 70 Tahun 2023 tentang Pengalokasian Lahan Bagi Penataan Investasi;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan melaksanakan ketentuan Pasal 83A ayat (71 Peraturan Pemerintah Nomor 25 Tahun 2024 tentang Perubahan Atas Peraturan Pemerintah Nomor 96 Tahun 2O2l tentang Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara, perlu menetapkan Peraturan Presiden tentang Perubahan Atas Peraturan Presiden Nomor 70 Tahun 2023 tentang Pengalokasian Lahan Bagi Penataan Investasi;
+Mengingat: 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Peraturan Pemerintah Nomor 96 Tahun 2O2I tentang Pelaksanaan Kegiatan Usaha Pertambanga.n Mineral dan Batubara (lembaran Negara Republik Indonesia Tahun 2O2l Nomor 208, Tambahan lembaran Negara Republik Indonesia Nomor 6721lr sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 25 Tahun 2024 tentang Perubahan Atas Peraturan Pemerintah Nomor 96 Tahun 2021 tentang Pelaksanaan Kegiatan Usaha Pertambangan Mineral dan Batubara (Lembaran Negara Republik Indonesia Tahun 2024 Nomor 89, Tambahan Lembaran Negara Republik Indonesia Nomor 69211; 3.Peraturan... SK No 189492 A
+3. Peraturan Presiden Nomor 70 Tahun 2023 tentang Pengalokasian Lahan Bagi Penataan Investasi (Lembaran Negara Republik Indonesia Tahun 2023 Nomor 138);
+MEMUTUSKAN:
+Menetapkan PERATURAN PRESIDEN TENTANG PERUBAHAN ATAS PERATURAN PRESIDEN NOMOR 70 TAHUN 2023 TENTANG PENGALOKASIAN LAHAN BAGI PENATAAN INVESTASI.
