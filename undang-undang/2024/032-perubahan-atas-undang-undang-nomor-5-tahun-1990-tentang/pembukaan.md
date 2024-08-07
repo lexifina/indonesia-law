@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang a. bahwa sumber daya alam hayati Indonesia dan ekosistemnya yang mempunyai kedudukan serta Peranan penting bagi kehidupan adalah kamnia T\rhan Yang Maha Esa sehingga perlu dikelola dan dimanfaatkan secara lestari, selaras, serasi, dan seimbang bagi kesejahteraan masyarakat Indonesia pada khususnya dan umat manusia pada umumnya, baik masa kini maupun masa depan;
+b. bahwa penyelenggaraan konservasi sumber daya alam hayati dan ekosistemnya perlu penguatan dan penyelarasan aspek perlindungan, pengawetan, dan pemanfaatan secara lestari, dukungan pendanaan di bidang konservasi, penegakan hukum, serta partisipasi masyarakat;
+c. bahwa Undang-Undang Nomor 5 Tahun 1990 tentang Konservasi Sumber Daya Alam Hayati dan Ekosistemnya memerlukan penyempurnaan untuk menampung perkembangan hukum dan kebutuhan hukum masyarakat dalam penyelenggaraan konservasi sumber daya alam hayati dan ekosistemnya sehingga perlu diubah;
+d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, hunrf b, dan huruf c, perlu membentuk Undang-Undang tentang Perubatran atas Undang-Undang Nomor 5 Tahun l99O tentang Konservasi Sumber Daya Alam Hayati dan Ekosistemnya;
+(3) dan ayat (4) Mengingat l. Pasal 20, Pasal 21, darr Pasal 33 ayat Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; 2.Undang-Undang... SK No 190393A
+2. Undang-Undang Nomor 5 Tahun 1990 tentang Konservasi Sumber Daya Alam Hayati dan Ekosistemnya (kmbaran Negara Republik Indonesia Tahun 1990 Nomor 49, Tambahan Lembaran Negara Republik Indonesia Nomor 3al9l;
+Dengan Persetujuan Bersama DEWAN PERWAKILAN RAIffAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA MEMUTUSI(AN:
+Menetapkan UNDANG-UNDANG TENTANG PERUBAHAN ATAS UNDANG.UNDANG NOMOR 5 TAHUN 1990 TENTANG KONSERVASI SUMBER DAYA ALAM HAYATI DAN EKOSISTEMNYA.
