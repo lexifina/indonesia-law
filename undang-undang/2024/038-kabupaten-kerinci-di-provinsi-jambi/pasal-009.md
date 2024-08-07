@@ -1,0 +1,2 @@
+# Pasal 9
+Pada saat Undang-Undang ini mulai berlaku, ketentuan yang mengatur mengenai Kabupaten Kerinci dalam Undang-undang Nomor 58 Tahun 1958 tentang penetapan "Undang-undang Darrrrat Nomor 21 Tahun 1957 tentang Pengubahan Undang-undang Nomor 12 Tahun 1956 tentang Pembentukan Daerah Swatantra Tingkat II dalam lingkungan Daerah Swatantra tingkat I Sumatera Tengah" (Lembaran-Negara tahun 1957 No.77) sebagai Undang-undang (Lembaran Negara Republik Indonesia Tahun 1958 Nomor 108, Tambahan Lembaran Negera Republik Indonesia Nomor 16431, dicabut dan dinyatakan tidak berlaku.
