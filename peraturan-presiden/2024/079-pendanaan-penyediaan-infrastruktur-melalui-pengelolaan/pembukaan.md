@@ -1,0 +1,6 @@
+# Pembukaan
+Menimbang a. bahwa dalam rangka mendorong pelaksanaan pembangunan nasional yang berkelanjutan dan berkesinambungan, diperlukan optimalisasi skema pendanaan alternatif untuk pembangunan infrastruktur sehingga dapat mengurangi beban Anggaran Pendapatan dan Belanja Negara dan Anggaran Pendapatan dan Belanja Daerah; pendanaan b. bahwa telah dikembangkan salah satu skema alternatif berbasis kewilayahan untuk pendanaan infrastruktur suatu kawasan melalui perolehan peningkatan nilai yang dihasilkan dari dampak penyediaan infrastruktur di suatu kawasan yang dikenal dengan skema perolehan peningkatan nilai kawasan;
+c. bahwa dalam rangka pengelolaan perolehan peningkatan nilai kawasan, diperlukan pengaturan yang komprehensif untuk memberikan perlindungan dan kepastian hukum bagi para pemangku kepentingan;
+d. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan hunrf c, perlu menetapkan Peraturan Presiden tentang Pendanaan Penyediaan Infrastruktur melalui Pengelolaan Perolehan Peningkatan Nilai Kawasan;
+Mengingat Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; MEMUTUSI(AN:... SK No 189338A r=lillF{E'I{il LIK INDONESIA MEMUTUSI(AN:
+Menetapkan PERATURAN PRESIDEN TENTANG PENDANAAN PENYEDIAAN INFRASTRUKTUR MELALUI PENGELOLAAN PEROLEHAN PENINGKATAN NILAI KAWASAN.

@@ -1,0 +1,2 @@
+# Pasal 34
+(U Pemanfaatan BMN/BMD hasil penciptaan nilai kawasan sebagaimana dimaksud dalam Pasal 18 ayat (2) huruf a dapat dilakukan dengan mengoptimalkan pemanfaatan BMN/BMD hasil penciptaan nilai kawasan yang berada di dalam Wilayah Tangkapan kepada Penerima Manfaat. {21 Pemanfaatan BMN/BMD hasil penciptaan nilai kawasan dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan di bidang pengelolaan BMN / BMD. Paragraf... SK No 189926 A
