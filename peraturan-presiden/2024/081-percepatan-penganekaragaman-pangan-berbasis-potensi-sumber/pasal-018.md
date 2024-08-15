@@ -1,0 +1,4 @@
+# Pasal 18
+(1) Pelaporan capaian serta hasil pemantauan, evaluasi, pengawasan, dan pengendalian penyelenggaraan percepatan Penganekaragaman Pangan berbasis potensi sumber daya lokal dilakukan oleh kementerian / lembaga penanggung jawab kegiatan serta kementerian/lembaga pendukung dan disampaikan kepada Kepala Badan. evaluasi, l2l Pelaporan capaian serta hasil pemantauan, pengawasan, dan pengendalian percepatan Penganekaragaman Pangan berbasis potensi sumber daya lokal dilakukan secara berjenjang oleh bupati/wali kota kepada gubernur dan gubernur kepada Kepala Badan.
+(3) Laporan... SK No 191942 A -t2-(21 (3) Laporan sebagaimana dimaksud pada ayat disampaikan kepada menteri yang menyelenggarakan urusan pemerintahan dalam negeri sebagai tembusan.
+(4) Kepala Badan melaporkan hasil laporan sebagaimana dimaksud pada ayat (1) dan ayat (21kepada Presiden.
