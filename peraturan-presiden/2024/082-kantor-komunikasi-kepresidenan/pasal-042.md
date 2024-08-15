@@ -1,0 +1,3 @@
+# Pasal 42
+(1) Setiap pimpinan unit organisasi bertanggung jawab memimpin dan mengoordinasikan bawahan dan memberikan pengarahan serta petunjuk bhgi pelaksanaan tugas sesuai dengan uraian tugas yang telah ditetapkan.
+(2) Pengarahan dan petunjuk sebagaimana dimaksud pada ayat (1) diikuti dan dipattrhi oleh bawahan secara bertanggung jawab serta dilaporkan secara berkala sesuai dengan ketentuan peraturan perundang-undangan.

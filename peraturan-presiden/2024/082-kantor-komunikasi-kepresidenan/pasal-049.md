@@ -1,0 +1,3 @@
+# Pasal 49
+(1) Pegawai, perlengkapan, pendanaan, dan dokumen di bidang pengelolaan strategi komunikasi di lingkungan lembaga kepresidenan, serta pengelolaan strategi komunikasi politik dan diseminasi informasi yang dilaksanakan oleh Kantor Staf Presiden, dialihkan menjadi pegawai, perlengkapan, pendanaan, dan dokumen Kantor Komunikasi Kepresidenan. (21 Pengalihan pegawai, perlengkapan, pendanaan, dan dokumen sebagaimana dimaksud pada ayat (1) dilaksanakan dalam jangka waktu paling lambat 1 (satu) tahun sejak Peraturan Presiden ini mulai berlaku.
+(3) Pengalihan sebagaimana dimaksud pada ayat (1) dikoordinasikan oleh kementerian yang menyelenggarakan urusan pemerintahan di bidang kesekretariatan negara dengan melibatkan kementerian / lembaga terkait.
