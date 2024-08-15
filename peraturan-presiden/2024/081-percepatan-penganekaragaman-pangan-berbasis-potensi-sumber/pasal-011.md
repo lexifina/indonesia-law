@@ -1,0 +1,2 @@
+# Pasal 11
+(1) Pelaksanaan dan pengorganisasian strategi nasional maupun rencana aksi percepatan Penganekaragaman Pangan berbasis potensi sumber daya lokal pada tingkat nasional dikoordinasikan dan dilakukan oleh Badan. (21 Pelaksanaan dan pengorganisasian strategi nasional maupun rencana aksi percepatan Penganekaragaman Pangan berbasis potensi sumber daya lokal pada tingkat daerah dikoordinasikan dan dilakukan oleh gubernur dan/atau bupati/wali kota sesuai dengan kewenangannya.
