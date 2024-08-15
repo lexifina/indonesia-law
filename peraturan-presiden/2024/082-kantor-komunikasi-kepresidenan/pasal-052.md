@@ -1,0 +1,2 @@
+# Pasal 52
+Pada saat Peraturan Presiden ini mulai berlaku, ketentuan yang mengatur mengenai fungsi pengelolaan strategi komunikasi di lingkungan lembaga kepresidenan, serta pengelolaan strategi komunikasi politik dan diseminasi informasi dalam Peraturan Presiden Nomor 83 Tahun 2OL9 tentang Kantor Staf Presiden (Lembaran Negara Republik Indonesia Tahun 2OL9 Nomor 2++1, dicabut dan dinyatakan tidak berlaku.
