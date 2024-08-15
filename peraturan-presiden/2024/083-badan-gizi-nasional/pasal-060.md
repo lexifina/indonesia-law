@@ -1,0 +1,2 @@
+# Pasal 60
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 66 Tahun 2O2l tentang Badan Pangan Nasional (Lembaran Negara Republik Indonesia Tahun 2O2L Nomor 162l., yang berkaitan dengan ketentuan mengenai tugas dan fungsi di bidang kerawanan gizi, dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.

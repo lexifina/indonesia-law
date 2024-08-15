@@ -1,0 +1,2 @@
+# Pasal 58
+Pada saat Peraturan Presiden ini mulai berlaku, seluruh jabatan yang ada beserta pejabat yang memangku jabatan di lingkungan Deputi Bidang Kerawanan Pangan dan Gizi Badan Pangan Nasional berdasarkan Peraturan Presiden Nomor 66 Tahun 2021 tentang Badan Pangan Nasional (Lembaran Negara Republik Indonesia Tahun 2O2l Nomor 162)', tetap melaksanakan tugas dan fungsinya sampai dengan dibentuknya jabatan baru dan diangkat pejabat baru berdasarkan Peraturan Presiden ini.
