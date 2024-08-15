@@ -1,0 +1,2 @@
+# Pasal 51
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 83 Tahun 2OI9 tentang Kantor Staf Presiden (Lembaran Negara Republik Indonesia Tahun 2Ol9 Nomor 244l., yang berkaitan dengan ketentuan mengenai fungsi pengelolaan strategi komunikasi di lingkungan lembaga kepresidenan, serta pengelolaan strategi komunikasi politik dan diseminasi informasi, dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
