@@ -1,0 +1,6 @@
+# Pasal I
+SK No 211769 A Pasal I Beberapa ketentuan dalam Peraturan Presiden Nomor 65 Tahun 2Ol9 tentang T\rnjangan Penghidupan Luar Negeri dan Fasilitas bagi Duta Besar Luar Biasa dan Berkuasa Penuh, Pegawai Negeri Sipil, Prajurit Tentara Nasional Indonesia, dan Anggota Kepolisian Negara Republik Indonesia pada Perwakilan Republik Indonesia di Luar Negeri (Lembaran Negara Republik lndonesia Tahun 2Ol9 Nomor 196), diubah sebagai berikut:
+1. Ketentuan ayat (1) Pasal 5 diubah sehingga Pasal 5 berbunyi sebagai berikut: Pasal 5
+(1) ADTLN sebagaimana dimaksud dalam Pasal 3 merupakan angka dasar suatu kota dimana Perwakilan berkedudukan dengan memperhatikan paritas daya beli pada kota tersebut.
+(2) Besaran ADTLN sebagaimana dimaksud pada ayat (1) tercantum dalam Lampiran II yang merupakan bagian tidak terpisahkan dari Peraturan Presiden ini.
+2. Ketentuan dalam Lampiran II Peraturan Presiden Nomor 65 Tahun 2OI9 tentang Tunjangan Penghidupan Luar Negeri dan Fasilitas bagi Duta Besar Luar Biasa dan Berkuasa Penuh, Pegawai Negeri Sipil, Prajurit Tentara Nasional Indonesia, dan Anggota Kepolisian Negara Republik Indonesia pada Perwakilan Republik Indonesia di Luar Negeri diubah, sehingga menjadi sebagaimana tercantum dalam Lampiran II yang merupakan bagian tidak terpisahkan dari Peraturan Presiden ini.
