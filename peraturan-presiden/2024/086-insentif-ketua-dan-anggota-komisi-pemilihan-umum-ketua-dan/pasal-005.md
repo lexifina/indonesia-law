@@ -1,0 +1,2 @@
+# Pasal 5
+Dalam hal Ketua dan Anggota Komisi Pemilihan Umum, Ketua dan Anggota Komisi Pemilihan Umum Provinsi/Komisi Independen Pemilihan Aceh, Ketua dan Anggota Komisi Pemilihan Umum KabupatenlKotalKomisi Independen Pemilihan KabupatenfKota, dan Pegawai Aparatur Sipil Negara di lingkungan Sekretariat Jenderal Komisi Pemilihan Umum sebagai penyelenggara pemilihan umum tahun 2024 meninggal dunia, insentif diberikan kepada janda/duda atau ahli warisnya.
