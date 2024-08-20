@@ -1,0 +1,2 @@
+# Pasal 8
+(1) Dalam hal terjadi se-ngketa antara Perusahaan Platform Digital dengan Perusahaan Pers, para pihak secara sendiri-sendiri atau secara bersama dapat mengajukan upaya hukum di luar peradilan umum dalam bentuk arbitrase atau alternatif penyelesaian sengketa. (21 Penyelesaian sengketa sebagaimana dimaksud pada ayat (1) dilaksanakan secara independen sesuai dengan ketentuan peraturan perLlndang-undangan. BABIV... SK No l9l876A
