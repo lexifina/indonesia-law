@@ -1,0 +1,3 @@
+# Pasal 10
+(1) RIDPN Raja Ampat ditinjau setiap 5 (lima) tahun pada akhir tahap berdasarkan hasil evaluasi sebagaimana dimaksud dalam Pasal 8 ayat (3). (21 Peninjauan kembali RIDPN Raja Ampat tahap pertama sebagaimana dimaksud dalam Pasal 5 ayat (1) huruf a dilaksanakan pada akhir tahap pertama.
+(3) Peninjauan kembali RIDPN Raja Ampat sebagaimana dimaksud pada ayat (1) dan ayat (2) dikoordinasikan oleh menteri yang menyelenggarakan koordinasi, sinkronisasi, dan pengendalian bidang Kepariwisataan. (41 Ketentuan lebih lanjut mengenai tata cara peninjauan kembali RIDPN Raja Ampat sebagaimana dimaksud pada ayat (1), ayat (21, dan ayat (3) diatur dengan peraturan menteri yang menyelenggarakan koordinasi, sinkronisasi, dan pengendalian bidang Kepariwisataan.
