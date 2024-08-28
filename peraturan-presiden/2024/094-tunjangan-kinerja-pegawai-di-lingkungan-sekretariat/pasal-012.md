@@ -1,0 +1,2 @@
+# Pasal 12
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 5l Tahun 2Ol9 tentang T\rnjangan Kinerja Pegawai di Lingkungan Sekretariat Jenderal Komisi Nasional Hak Asasi Manusia (Lembaran Negara Republik Indonesia Tahun 2Ol9 Nomor 136) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
