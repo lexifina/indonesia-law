@@ -1,0 +1,2 @@
+# Pasal 12
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 95 Tahun 2013 tentang T\rnjangan Kinerja Pegawai di Lingkungan Badan Koordinasi Keamanan Laut (Lembaran Negara Republik Indonesia Tahun 2OL3 Nomor 2l4l dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
