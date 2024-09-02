@@ -1,0 +1,3 @@
+# Pasal 14
+dimaksud (1) Penyediaan infrastrrrktur cPE sebagaimana negara dalam Pasal 11 huruf b yang dimiliki oleh dilakukan dengan: ada a. mengoptimalkan infrastruktur Energi yang telah melalui mekanisme pengelolaan barang milik negara; dan/atau baru. b. penyediaan infrastnrktur negara (21 Mekanisme pengelolaan barang milik a sebagaimana dimaksud pada ayat (1) huruf dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan di bidang pengelolaan barang milik negara.
+(3) Penyediaan infrastruktur cPE sebagaimana dimaksud dalam Pasal 11 humf b yang dimiliki dan/atau dikuasai oleh BUMN, Badan Usaha, dan Bentuk Usaha Tetap dilakukan dengan kerja sarna dan/atau sewa sesuai dengan ketentuan peraturan perundang-undangan.. Pasal 15.. SK No 213763 A
