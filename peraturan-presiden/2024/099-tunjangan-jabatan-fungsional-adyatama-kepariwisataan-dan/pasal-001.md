@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan Tunjangan Jabatan Fungsional Adyatama Kepariwisataan dan Ekonomi Kreatif yang selanjutnya disebut Tunjangan Adyatama Kepariwisataan dan Ekonomi Kreatif adalah tunjangan jabatan yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Adyatama Kepariwisataan dan Ekonomi Kreatif sesuai dengan ketentuan peraturan perundang-undangan.
