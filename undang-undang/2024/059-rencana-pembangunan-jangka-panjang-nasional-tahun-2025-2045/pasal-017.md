@@ -1,0 +1,2 @@
+# Pasal 17
+(U Hasil pengendalian dan evaluasi sebagaimana dimaksud dalam Pasal 16 digunakan oleh Pemerintah Pusat untuk melakukan peninjauan kembali terhadap RPJP Nasional Tahun 2025-2045. (21 Dalam hal hasil peninjauan kembali sebagaimana dimaksud pada ayat (1) memerlukan perubahan terhadap Lampiran Undang-Undang ini, perubahan tersebut diatur dengan Peraturan Presiden setelah dikonsultasikan terlebih dahulu dengan Dewan Perwakilan Rakyat Republik Indonesia.

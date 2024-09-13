@@ -1,0 +1,6 @@
+# Pasal 10
+(1) RPJP Daerah merupakan penjabaran dari visi, misi, arah kebijakan, dan sasaran pokok Pembangunan Daerah jangka panjang untuk 20 (dua puluh) tahun. (21 Penyusunan RPJP Daerah sebagaimana dimaksud pada ayat (1) wajib selaras dan berdasarkan pada RPJP Nasional Tahun 2025-2045 dan rencana tata ruang wilayah.
+(3) RPJM Daerah merupakan penjabaran dari visi, misi, dan program kepala daerah yang memuat tujuan, sasaran, strategi, arah kebijakan, Pembangunan Daerah dan keuangan daerah, serta program perangkat daerah dan lintas perangkat daerah yang disertai dengan kerangka pendanaan bersifat indikatif untuk jangka waktu 5 (lima) tahun.
+(4) Penyusunan RPJM Daerah sebagaimana dimaksud pada ayat (3) wajib selaras dan berdasarkan pada RPJP Daerah dan RPJM Nasional dengan mempertimbangkan semangat otonomi daerah, potensi daerah, dan kearifan lokal.
+(5) RKP Daerah merupakan penjabaran dari RPJM Daerah yang memuat rancangan kerangka ekonomi daerah, prioritas Pembangunan Daerah, serta rencana kerja dan pendanaan untuk jangka waktu 1 (satu) tahun.
+(6) Pen5rusunan RKP Daerah sebagaimana dimaksud pada ayat (5) wajib selaras dan berdasarkan pada RKP dan program strategis nasional yang ditetapkan oleh Pemerintah Pusat. Pasal 11... SK No 2186744 -t2-
