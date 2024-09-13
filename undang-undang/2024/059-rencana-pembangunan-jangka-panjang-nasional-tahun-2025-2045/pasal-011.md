@@ -1,0 +1,5 @@
+# Pasal 11
+(1) Dalam rangka penyusunan RPJP Daerah provinsi dan RPJP Daerah kabupaten/kota, Pemerintah Pusat melakukan fasilitasi, koordinasi, dan asistensi terhadap Pemerintah Daerah provinsi untuk memastikan keselarasan materi muatan RPJP Daerah provinsi dengan RPJP Nasional. (21 Dalam rangka pen5rusunan RPJP Daerah provinsi, pemerintah provinsi wajib berkoordinasi dengan Pemerintah h.rsat.
+(3) Dalam rangka penyusunan RPJP Daerah kabupatenf kota, pemerintah kabupaten/kota wajib berkoordinasi dengan gubernur sebagai wakil Pemerintah Pusat di provinsi yang bersangkutan.
+(4) Tata cara penyusunan RPJP Daerah provinsi dan RPJP Daerah kabupaten/kota dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan yang mengatur mengenai Pemerintahan Daerah.
+(5) Dalam hal RPJP Daerah provinsi dan RPJP Daerah kabupaten/kota tidak disusun sesuai dengan ketentuan sebagaimana dimaksud pada ayat (41 kepala daerah provinsi dan anggota Dewan Perwakilan Ralryat Daerah Provinsi serta kepala daerah kabupatenlkota dan anggota Dewan Perwakilan Ralryat Daerah kabupaten/kota dikenai sanksi sesuai dengan ketentuan peraturan perundang-undangan.
