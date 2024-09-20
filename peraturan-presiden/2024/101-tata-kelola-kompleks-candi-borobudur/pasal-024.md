@@ -1,0 +1,2 @@
+# Pasal 24
+(1) Perjanjian yang telah dilakukan oleh PT TWC dalam rangka pengelolaan Kompleks Candi Borobudur berdasarkan Keputusan Presiden Nomor 1 Tahun L992 tentang Pengelolaan Taman Wisata Candi Borobudur dan Taman Wisata Candi Prambanan serta Pengendalian Lingkungan Kawasannya dengan pihak lain tetap berlaku sampai berakhirnya jangka waktu perjanjian. (21 PT TWC dapat melakukan penyesuaian terhadap perjanjian yang telah dilakukan dengan pihak lain sebagaimana dimaksud pada ayat (1) sesuai dengan Peraturan Presiden ini atas kesepakatan bersama.
