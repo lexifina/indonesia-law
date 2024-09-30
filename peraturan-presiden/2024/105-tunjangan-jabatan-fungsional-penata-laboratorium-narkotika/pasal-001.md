@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan T\rnjangan Jabatan Fungsional Penata Laboratorium Narkotika yang selanjutnya disebut T\rnjangan Penata [.a.boratorium Narkotika adalah tunjangan jabatan yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Penata l.a.boratorium Narkotika sesuai dengan ketentuan peraturan perundang-undangan.
