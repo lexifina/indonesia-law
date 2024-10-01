@@ -1,0 +1,2 @@
+# Pasal 4
+(1) Kerangka ekonomi makro sebagaimana dimaksud dalam Pasal 3 ayat (1) huruf a angka 2 mencakup sasaran pertumbuhan ekonomi nasional, sasaran pertumbuhan ekonomi wilayah, dan sasaran pertumbuhan ekonomi provinsi. Menteri Perencanaan Pembangunan Nasional/ Kepala l2l Badan Perencanaan Pembangunan Nasional menyampaikan sasaran ekonomi wilayah dan sasaran pertumbuhan ekonomi provinsi sebagaimana dimaksud pada ayat (l) kepada gubernur dalam rangka mengawal sasaran kerangka ekonomi makro dan pengembangan wilayah.
