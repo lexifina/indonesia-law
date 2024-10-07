@@ -1,0 +1,2 @@
+# Pasal 5
+(1) Dewan Nasional Kawasan Ekonomi Khusus menerbitkan surat keputusan kepada badan usaha pembangun dan pengelola Kawasan untuk melakukan pembangunan dan pehgelolaan Kawasan Ekonomi Khusus Edukasi, Teknologi, dan Kesehatan Internasional Banten dalam jangka waktu 7 (tujuh) hari sejak Peraturan Pemerintah ini mulai berlaku. (21 Badan usaha sebagaimana dimaksud pada ayat (1) bertanggung jawab atas pembiayaan pembangunan dan pengelolaan Kawasan Ekonomi Khusus Edukasi, Teknologi, dan Kesehatan Internasional Banten.
