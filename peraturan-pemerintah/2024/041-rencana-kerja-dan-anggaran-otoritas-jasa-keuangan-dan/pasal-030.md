@@ -1,0 +1,2 @@
+# Pasal 30
+(1) Otoritas Jasa Keuangan dapat mengenakan Pungutan sampai dengan 0%o (nol persen) dari besaran Pungutan sebagaimana tercantum dalam Lampiran yang merupakan bagian tidak terpisahkan dari Peraturan Pemerintah ini terhadap lembaga jasa keuangan yang secara khusus dibentuk Undang-Undang atau dibentuk oleh Pemerintah. (21 Pengenaan Pungutan sebagaimana dimaksud pada ayat (1) dilakukan Otoritas Jasa Keuangan setelah mendapat persetujuan Menteri. Paragraf6... SK No 210935 A _15_
