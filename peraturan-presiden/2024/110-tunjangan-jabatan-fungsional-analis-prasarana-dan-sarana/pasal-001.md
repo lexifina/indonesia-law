@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan Tunjangan Jabatan Fungsional Analis Prasarana dan Sarana Pertanian yang selanjutnya disebut Tunjangan Analis Prasarana dan Sarana Pertanian adalah tunjangan jabatan yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Analis Prasarana dan Sarana Pertanian sesuai dengan ketentuan peraturan perundang-undangan.
