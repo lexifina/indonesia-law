@@ -1,0 +1,2 @@
+# Pasal 12
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 165 Tahun 2015 tentang T\rnjangan Kinerja Pegawai di Lingkungan Badan SAR Nasional (Lembaran Negara Republik Indonesia Tahun 2015 Nomor 391) dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
