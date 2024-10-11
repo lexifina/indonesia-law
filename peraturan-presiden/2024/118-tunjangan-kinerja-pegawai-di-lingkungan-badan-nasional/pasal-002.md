@@ -1,0 +1,2 @@
+# Pasal 2
+(1) Pegawai di Lingkungan Badan Nasional Pencarian dan Pertolongan, selain diberikan penghasilan sesuai dengan ketentuan peraturan perundang-undangan, diberikan tunjangan kinerja setiap bulan. (21 Pemberian tunjangan kineda bagi Pegawai di Lingkungan Badan Nasional Pencarian dan Pertolongan sebagaimana dimaksud pada ayat (1) mempertimbangkan capaian kinerja pegawai sesuai dengan ketentuan peraturan perundang-undangan.
