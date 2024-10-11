@@ -1,0 +1,4 @@
+# Pasal 88
+Program utama sebagaimana dimaksud dalam Pasal 87 ayat (21huruf a dan lokasi program sebagaimana dimaksud dalam Pasal 87 ayat (2) huruf b ditujukan untuk mewujudkan:
+a. rencana Struktur Ruang Laut yang ditetapkan melalui penjabaran dan keterkaitan kebijakan dan strategi pengelolaan dengan rencana Struktur Ruang Laut; dan
+b. rencana Pola Ruang Laut yang ditetapkan melalui penjabaran dan keterkaitan kebijakan dan strategi pengelolaan dengan rencana Pola Ruang Laut.
