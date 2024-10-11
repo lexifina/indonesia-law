@@ -1,0 +1,2 @@
+# Pasal 109
+Pada saat Peraturan Presiden ini mulai berlaku, ketentuan mengenai rencana zonasi KSNT, rencana zonasi wilayah pesisir dan pulau-pulau kecil, rencana tata rrrang KSN, dan rencana tata ruang wilayah provinsi, yang bertentangan dengan Peraturan Presiden ini tetap berlaku dan harus menyesuaikan paling lambat dalam jangka waktu 5 (lima) tahun terhitung sejak tanggal Peraturan Presiden ini diundangkan atau pada saat peninjauan kembali.
