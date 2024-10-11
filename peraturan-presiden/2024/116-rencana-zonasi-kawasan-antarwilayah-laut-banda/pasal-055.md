@@ -1,0 +1,3 @@
+# Pasal 55
+(1) Kawasan Pemanfaatan Umum yang memiliki nilai strategis nasional di wilayah perencanaan rencana zonasi Kawasan Antarwilayah Laut Banda dialokasikan untuk kegiatan yang bernilai strategis nasional. (21 Kegiatan yang bernilai strategis nasional sebagaimana dimaksud pada ayat (1) tercantum dalam Lampiran IV yang merupakan bagian tidak terpisahkan dari Peraturan Presiden ini.
+(3) Dalam hal terdapat perubahan ketentuan peraturan perundang-undangan yang menjadi acuan dalam penetapan Lampiran IV sebagaimana dimaksud pada ayat (2), kegiatan tersebut dilaksanakan sesuai dengan ketentuan perubahan kegiatan yang bernilai strategis nasional berdasarkan ketentuan peraturan perundang-undangan. Bagian SK No 194836 A

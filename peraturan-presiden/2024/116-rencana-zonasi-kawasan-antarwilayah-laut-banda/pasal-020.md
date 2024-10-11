@@ -1,0 +1,2 @@
+# Pasal 20
+SK No 194814 A Pasal 20 Pelabuhan Perikanan dengan tahap penyiapan rencana pembangunan Pelabuhan Perikanan sebagaimana dimaksud dalam Pasal 19 ayat (2) huruf a, Pelabuhan Perikanan dengan tahap penyediaan fasilitas dasar Pelabuhan Perikanan sebagaimana dimaksud dalam Pasal L9 ayat (2) huruf b, dan Pelabuhan Perikanan dengan tahap penyelenggaraan pelayanan dasar kepelabuhanan perikanan dengan target mencapai kelas PPI sebagaimana dimaksud dalam Pasal 19 ayat (21 huruf c dilaksanakan berdasarkan rencana tata ruang.
