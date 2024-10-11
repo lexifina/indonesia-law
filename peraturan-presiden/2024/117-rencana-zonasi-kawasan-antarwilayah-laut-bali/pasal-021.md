@@ -1,0 +1,2 @@
+# Pasal 21
+Sentra kegiatan perikanan tangkap dan/atau perikanan budi daya sebagaimana dimaksud dalam Pasal 17 ayat (2) huruf b meliputi Kabupaten Ban5ruwangi, Kabupaten Sumenep, Kabupaten Pangkajene dan Kepulauan, Kabupaten Klungkung, Kabupaten Tabanan, Kabupaten Jembrana, Kabupaten Badung, Kabupaten Buleleng, Kabupaten Gianyar, Kabupaten Karangasem, Kota Denpasar, Kabupaten Sumbawa, Kabupaten Sumbawa Barat, Kabupaten lombok Barat, dan Kabupaten lombok Timur.
