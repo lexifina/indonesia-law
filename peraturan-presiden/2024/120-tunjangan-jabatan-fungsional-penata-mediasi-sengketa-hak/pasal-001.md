@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan T\.rnjangan Jabatan Fungsional Penata Mediasi Sengketa Hak Asasi Manusia yang selanjutnya disebut Tunjangan Penata Mediasi Sengketa Hak Asasi Manusia adalah tunjangan jabatan yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Penata Mediasi Sengketa Hak Asasi Manusia sesuai dengan ketentuan peraturan perundang-undangan.
