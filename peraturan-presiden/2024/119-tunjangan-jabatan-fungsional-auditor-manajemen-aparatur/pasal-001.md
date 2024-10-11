@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan T\rnjangan Jabatan Fungsional Auditor Manajemen Aparatur Sipil Negara yang selanjutnya disebut Tunjangan Auditor Manajemen Aparatur Sipil Negara adalah tunjangan jabatan yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Auditor Manajemen Aparatur Sipil Negara sesuai dengan ketentuan peraturan perundang-undangan.
