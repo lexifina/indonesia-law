@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang a. bahwa dalam rangka optimalisasi pelaksanaan tugas pemberantasan tindak pidana konrpsi, perlu melakukan penataan organisasi dan tata kerja Kepolisian Negara Republik Indonesia;
+b. bahwa Peraturan Presiden Nomor 52 Tahun 2010 tentang Susunan Organisasi dan Tata Kerja Kepolisian Negara Republik Indonesia sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Presiden Nomor 90 Tahun 2024 tentang Perubahan Keempat atas Peraturan Presiden Nomor 52 Tahun 2010 tentang Susrlnan Organisasi dan Tata Kerja Kepolisian Negara Republik Indonesia masih memerlukan penyempurnaan untuk memperkuat pemberantasan tindak pidana korupsi;
+c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Presiden tentang Perubahan Kelima atas Peraturan Presiden Nomor 52 Tahun 2010 tentang Susunan Organisasi dan Tata Kerja Kepolisian Negara Republik Indonesia;
+Mengingat 1. Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang... SK No 211496 A
+2. Undang-Undang Nomor 2 Tahun 2OO2 tentang Kepolisian Negara Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 2OO2 Nomor 2, Tambahan Lembaran Negara Republik Indonesia Nomor a168);
+3. Peraturan Presiden Nomor 52 Tahun 2010 tentang Susunan Organisasi dan Tata Kerja Kepolisian Negara Republik Indonesia sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Presiden Nomor 90 Tahun 2024 tentang Perubahan Keempat atas Peraturan Presiden Nomor 52 Tahun 2OLO tentang Susunan Organisasi dan Tata Kerja Kepolisian Negara Republik Indonesia (Lembaran Negara Republik Indonesia Tahun 2024 Nomor 181); MEMUTUSI(AN:
+Menetapkan PERATURAN PRESIDEN TENTANG PERUBAHAN KELIMA ATAS PERATURAN PRESIDEN NOMOR 52 TAHUN 2OIO TENTANG SUSUNAN ORGANISASI DAN TATA KERJA KEPOLISIAN NEGARA REPUBLIK INDONESIA.
