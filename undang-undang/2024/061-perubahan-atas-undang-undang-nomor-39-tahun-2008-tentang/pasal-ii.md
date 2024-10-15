@@ -1,0 +1,4 @@
+# Pasal II
+1. Pemerintah dan Dewan Perwakilan Ra[yat melalui alat kelengkapan yang menangani bidang legislasi wajib melakukan pemantauan dan peninjauan terhadap pelaksanaan Undang-Undang ini paling lambat 2 (dua) tahun setelah Undang-Undang ini mulai berlaku berdasarkan mekanisme yang diatur dalam Undang-Undang mengenai Pembentukan Peraturan Perundang-undangan dan peraturan pelaksanaannya.
+2. Dalam hal dilakukan perubahan unsur organisasi yang melaksanakan ketentuan sebagaimana dimaksud dalam Pasal9A, ketentuan mengenai unsur organisasi, jabatan nomenklatur unsur organisasi, atau sebagaimana diatur dalam Undang-Undang yang mengatur mengenai unsur organisasi, nomenklatur unsur organisasi, atau jabatan dimaksud dinyatakan dicabut dan tidak berlaku.
+3. Undang-Undang ini mulai berlaku pada tanggal diundangkan. Agar SK No 243526 A
