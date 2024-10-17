@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan T\rnjangan Jabatan Fungsional Analis Pemanfaatan Ilmu Pengetahuan dan Teknologl yang selanjutnya disebut Tunjangan Analis Pemanfaatan Ilmu Pengetahuan dan Teknologi adalah tunjangan jabatan yang diberikan kepada Pegawai Negeri Sipil yang diangkat dan ditugaskan secara penuh dalam Jabatan Fungsional Analis Pemanfaatan Ilmu Pengetahuan dan Teknologi sesuai dengan ketentuan peraturan perundang-undangan.
