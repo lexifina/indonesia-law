@@ -1,0 +1,2 @@
+# Pasal 10
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 26 Tahun 2OL6 tentang Hak Keuangan dan Fasilitas Bagi Ketua dan Anggota Dewan Jaminan Sosial Nasional (Lembaran Negara Republik Indonesia Tahun 2016 Nomor 63), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
