@@ -1,0 +1,2 @@
+# Pasal 8
+Hak Keuangan bagi Ketua dan/atau Anggota Dewan Jaminan Sosial Nasional yang berasal dari Pegawai Negeri Sipil, dibayarkan sebesar selisih antara hak keuangan sebagaimana dimaksud dalam Pasal 3 dengan penghasilan sebagai Pegawai Negeri Sipil berupa gaji pokok, tunjangan yang melekat pada gaji pokok, dan tunjangan jabatan sesuai dengan ketentuan peraturan perundang-undangan. Pasalg... SK No 21136l A
