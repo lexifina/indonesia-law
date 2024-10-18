@@ -1,0 +1,2 @@
+# Pasal 33
+Pada saat Peraturan Presiden ini mulai berlaku, Peraturan Presiden Nomor 61 Tahun 2015 tentang Penghimpunan dan Penggunaan Dana Perkebunan Kelapa Sawit (Lembaran Negara Republik Indonesia Tahun 2Ol5 Nomor 105) sebagaimana telah beberapa kali diubah terakhir dengan Peraturan Presiden Nomor 66 Tahun 2O18 tentang Perubahan Kedua atas Peraturan Presiden Nomor 61 Tahun 2015 tentang Penghimpunan dan Penggunaan Dana Perkebunan Kelapa Sawit (Lembaran Negara Republik Indonesia Tahun 2018 Nomor 134), dicabut dan dinyatakan tidak berlaku.
