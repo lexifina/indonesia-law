@@ -1,0 +1,11 @@
+# Pasal II
+1. Pada saat Peraturan Pemerintah ini mulai berlaku:
+a. ketentuan mengenai pemberian gaji pokok dan tunjangan keluarga bagi pegawai negeri sipil tetap berlaku bagi Hakim sampai dengan ditetapkannya Peraturan Mahkamah Agu.ng mengenai pemberian gaji pokok dan tunjangan keluarga Hakim; b, ketentuan mengenai tunjangan beras/pangan bagi pegawai negeri sipil tetap berlaku bagi Hakim sampai dengan ditetapkannya besaran tunjangan beras bagi Hakim dalam bentuk uang oleh menteri yang urusan pemerintahan di bidang keuangan negara; dan
+c. ketentuan... SK No243587A c ketentuan mengenai penetapan pensiun bagi pegawai negeri sipil dan janda/dudanya tetap berlaku bagi Hakim dan janda/dudanya sam pai dengan Peraturan Pemerintah mengenai pensiun Hakim dan janda/dudanya.
+2. Pada saat Peraturan Pemerintah ini mulai berlaku:
+a. Peraturan Pemerintah Nomor 8 Tahun 2000 tentang Peraturan Gaji Hakim Peradilan Umum, peradilan Tata Usaha Negara dan Peradilan Agama (Lembaran Negara Republik Indonesia Tahun 2OOO Nomor 16);
+b. Peraturan Pemerintah Nomor 27 Tahun 2001 tentang Perubahan atas Peraturan Pemerintah Nomor 8 Tahun 2000 tentang Peraturan Gaji Hakim Peradilan Umum, Peradilan Tata Usaha Negara, dan Peradilan Agama (Lembaran Negara Republik Indonesia Tahun 2001 Nomor 5O);
+c. Peraturan Pemerintah Nomor 12 Tahun 2003 tentang Perubahan atas Peraturan Pemerintah Nomor 8 Tahun 2OO0 tentang Peraturan Gaji Hakim Peradilan Umum, Peradilan Tata Usaha Negara, dan peradilan Agama sebagaimana telah diubah dengan Peraturan Pemerintah Nomor 27 Tahun 2001 (Lembaran Negara Republik Indonesia Tahun 2OO3 Nomor 18);
+d. Peraturan Pemerintah Nomor 70 Tahun 2OO5 tentang Perubahan Ketiga atas Peraturan Pemerintah Nomor 8 Tahun 2000 tentang Peraturan Gaji Hakim Peradilan Umum, Peradilan Tata Usaha Negara, dan Peradilan Agama (Lembaran Negara Republik Indonesia Tahun 2005 Nomor 155); dan
+e. Peraturan Pemerintah Nomor 10 Tahun 2007 tentang Perubahan Keempat atas Peraturan Pemerintah Nomor 8 Tahun 2000 tentang Peraturan Gaji Hakim Peradilan Umum, Peradilan Tata Usaha Negara, dan Peradilan Agama (Lembaran Negara Republik Indonesia Tahun 2007 Nomor 26), dicabut dan dinyatakan tidak berlaku.
+3. Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan. Agar SK No243578A - 1l -
