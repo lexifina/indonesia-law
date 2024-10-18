@@ -1,0 +1,2 @@
+# Pasal 14
+Pada saat Peraturan Presiden ini mulai berlaku, Peraturan Presiden Nomor 67 Tahun 2Ol7 tentang T\rnjangan Kinerja Pegawai di Lingkungan Kementerian Ketenagakerjaan (Lembaran Negara Republik Indonesia Tahun 2Ol7 Nomor 160) sebagaimana telah diubah dengan Peraturan Presiden Nomor 93 Tahun 2Ol8 tentang Perubahan atas Peraturan Presiden Nomor 67 Tahun 2Ol7 tentang I\rnjangan Kinerja Pegawai di Lingkungan Kementerian Ketenagakerjaan (Lembaran Negara Republik Indonesia Tahun 2018 Nomor 180), dicabut dan dinyatakan tidak berlaku.
