@@ -1,0 +1,4 @@
+# Pasal 23
+Menteri Ekonomi Kreatif/Kepala Badan Ekonomi Kreatif pada Kementerian sebagaimana dimaksud dalam Pasal I angka 46 memimpin dan mengoordinasikan:
+a. penyelenggara€rn suburusan pemerintahan ekonomi kreatif yang merupalan lingkup urusan pemerintahan di bidang pariwisata yang dilaksanakan oleh Kementerian Pariwisata dan Ekonomi Kreatif/ Badan Pariwisata dan Ekonomi Kreatif sebagaimana dimaksud dalam Peraturan Presiden Nomor 96 Tahun 2Ol9 tentang Kementerian Pariwisata dan Ekonomi Kreatif dan Peraturan Presiden Nomor 97 Tahun 2019 tentang Badan Pariwisata dan Ekonomi Kreatif; dan
+b. penyelenggaraan tugas pemerintahan di bidang ekonomi kreatif yang dilaksanakan oleh Kementerian Pariwisata dan Ekonomi Kreatif/Badan Pariwisata dan Ekonomi Kreatif sebagaimana dimaksud dalam Peraturan Presiden Nomor 96 Tahun 2019 tentang Kementerian Pariwisata dan Ekonomi Kreatif dan Peraturan Presiden Nomor 97 Tahun 2Ol9 tentang Badan Pariwisata dan Ekonomi Kreatif.

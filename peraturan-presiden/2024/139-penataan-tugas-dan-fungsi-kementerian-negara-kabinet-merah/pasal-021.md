@@ -1,0 +1,2 @@
+# Pasal 21
+Menteri Usaha Mikro, Kecil, dan Menengah pada Kementerian sebagaimana dimaksud dalam Pasal 1 angka 44 memimpin dan mengoordinasikan penyelenggaraan urusan pemerintahan di bidang usaha kecil dan menengah yang dilaksanakan oleh Kementerian Koperasi dan Usaha Kecil dan Menengah sebagaimana dimaksud dalam Peraturan Presiden Nomor 96 Tahun 2O20 tentang Kementerian Koperasi dan Usaha Kecil dan Menengah. Pasal 22... SK No243912A

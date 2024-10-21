@@ -1,0 +1,6 @@
+# Pembukaan
+Menimbang a. bahwa dengan ditetapkannya pembentukan Kementerian Negara Kabinet Merah Putih Periode Tahun 2024-2029 terjadi pergeseran tugas dan fungsi pada beberapa kementerian/ lembaga;
+b. bahwa dengan terjadinya pergeseran tugas dan fungsi sebagaimana dimaksud dalam huruf a, perlu dilakukan penataan sementara guna menjaga keberlangsungan pelaksanaan tugas dan fungsi pada beberapa kementerian/ lembaga dimaksud;
+c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan peraturan Presiden tentang Penataan Tugas dan Fungsi Kementerian Negara Kabinet Merah Putih Periode Tahun 2024-2029;
+Mengingat I Pasal 4 ayat (l) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; 2 Undang-Undang Nomor 39 Tahun 2OO8 tentang Kementerian Negara (Lembaran Negara Republif Indonesia Tahun 2OO8 Nomor 166, Tambahan Lembaran Negara Republik Indonesia Nomor 4916) sebagaimana telah diubah dengan Undang-Undang Nomor 6l Tahun 2_0-24 tentang Perubahan atas Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Neg"r" (l.embaran Negara Republik Indonesia Tahun 2024 Nomor 225, Tambahan Lembaran Negara Republik Indonesia Nomor 6994); MEMUTUSI(AN:... SK No 243903 A MEMUTUSI(AN:
+Menetapkan PERATURAN PRESIDEN TENTANG PENATAAN TUGAS DAN FUNGSI KEMENTERIAN NEGARA KABINET MERAH PUTIH PERIODE TAHUN 2024-2029.

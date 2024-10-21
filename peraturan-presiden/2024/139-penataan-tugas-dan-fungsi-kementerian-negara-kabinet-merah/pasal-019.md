@@ -1,0 +1,5 @@
+# Pasal 19
+Menteri Kependudukan dan Pembangunan Keluarga/ Kepala Badan Kependudukan dan Keluarga Berencana Nasional pada Kementerian sebagaimana dimaksud dalam Pasal 1 angka 40 memimpin dan mengoordinasikan:
+a. penyelenggaraan... SK No243911A _10_
+a. penyelenggaraan suburusan pemerintahan pembangunan keluarga yang merupakan lingkup urusan pemerintahan di bidang kependudukan; dan
+b. penyelenggaraan tugas pemerintahan di bidang pengendalian penduduk dan penyelenggaraan keluarga berencana, yang dilaksanakan oleh Badan Kependudukan dan Keluarga Berencana Nasional, sebagaimana dimaksud dalam Keputusan Presiden Nomor 103 Tahun 2OOl tentang Kedudukan, T\rgas, Fungsi, Kewenangan, Susunan Organisasi, dan Tata Kerja Lembaga Pemerintah Non-Departemen sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Presiden Nomor 145 Tahun 2015 tentang Perubahan Kedelapan atas Keputusan Presiden Nomor 103 Tahun 2001 tentang Kedudukan, T\rgas, Fungsi, Kewenangan, Susunan Organisasi, dan Tata Kerja kmbaga Pemerintah Non Kementerian.
