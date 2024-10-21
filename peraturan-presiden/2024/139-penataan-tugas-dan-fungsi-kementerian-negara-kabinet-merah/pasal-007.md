@@ -1,0 +1,2 @@
+# Pasal 7
+Menteri Imigrasi dan Pemasyarakatan pada Kementerian sebagaimana dimaksud dalam Pasal 1 angka 15 memimpin dan mengoordinasikan penyelenggaraan suburusan pemerintahan imigrasi dan pemasyarakatan yang merupakan lingkup dari urusan pemerintahan di bidang hukum yang dilaksanakan oleh Kementerian Hukum dan Hak Asasi Manusia sebagaimana dimaksud dalam Peraturan Presiden Nomor 18 Tahun 2023 tentang Kementerian Hukum dan Hak Asasi Manusia.
