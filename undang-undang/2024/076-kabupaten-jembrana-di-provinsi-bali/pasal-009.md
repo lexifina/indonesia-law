@@ -1,0 +1,2 @@
+# Pasal 9
+Pada saat Undang-Undang ini mulai berlaku, ketentuan yang mengatur mengenai Kabupaten Jembrana dalam Undang-undang Nomor 69 Tahun 1958 tentang pembentukan Daerah-daerah tingkat II dalam wilayah Daerah-daerah tingkat I Bali, Nusa Tenggara Barat dan Nusa Tenggara Timur (Lembaran Negara Republik Indonesia Tahun 1958 Nomor l22,Tambahan Lembaga Negara Republik Indonesia Nomor 1655), dicabut dan dinyatakan tidak berlaku.
