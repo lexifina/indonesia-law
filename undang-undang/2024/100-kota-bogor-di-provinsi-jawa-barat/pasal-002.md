@@ -1,0 +1,2 @@
+# Pasal 2
+SK No 200079 A Pasal 2 Tanggal 15 Agustus 1950 merupakan tanggal pembentukan Kota Bogor berdasarkan Undang-Undang Nomor 16 Tahun 1950 tentang pembentukan daerah-daerah Kota Besar dalam lingkungan Propinsi jawa Timur, jawa Tengah, jawa Barat, dan dalam Daerah Istimewa Jogjakarta (Berita Negara Republik Indonesia Tahun 195O Nomor 45) sebagaimana telah diubah dengan Undang-Undang Nomor 13 Tahun 1954 tentang Perubahan Undang-Undang Nr 16 dan Nr 17 Tahun-1950 tentang Pembentukan Kota-Kota Besar dan Kota-Kota Kecil di Jawa.
