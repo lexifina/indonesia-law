@@ -1,0 +1,2 @@
+# Pasal 8
+Pada saat Undang-Undang ini mulai berlaku, ketentuan yang mengatur mengenai Kota Bogor dalam Undang-Undang Nomor 16 Tahun 1950 tentang pembentukan daerah-daerah Kota Besar dalam lingkungan Propinsi jawa Timur, jawa Tengah, jawa Barat, dan Dalam Daerah Istimewa Jogjakarta (Berita Negara Republik Indonesia Tahun 1950 Nomor 45) sebagaimana telah diubah dengan Undang-Undang Nomor 13 Tahun 1954 tentang Perubahan Undang-Undang Nr 16 Dan Nr 17 Tahun-1950 tentang Pembentukan Kota-Kota Besar dan Kota-Kota Kecil di Jawa, dicabut dan dinyatakan tidak berlaku.
