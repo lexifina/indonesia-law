@@ -1,0 +1,6 @@
+# Pembukaan
+Menimbang a bahwa Kabupaten Klungkung di provinsi Bali merupakan salah satu daerah di wilayah Negara Kesatuan Republik Indonesia yang dibentuk untuk meningkatkan penyelenggaraan pemerintahan dan pembangunan yang efektif sesuai amanat Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; b bahwa pembangunan Kabupaten Klungkung diselenggarakan secara berkelanjutan dalam satu kesatuan wilayahtengan memperhatikan karakteristik daerah untuk -..r."p"i kesej ahteraan masyarakat Kabupaten Klungkung di provinsi Bali; c bahwa undang-undang Nomor 69 rahun 195g tentang pembentukan Daerah-daerah tingkat II dalam wilayah Daerah-daerah tingkat I Bali, Nusa Tenggara Barat dan Nusa Tenggara Timur, yang menjadi dasar pembentukan Kabupaten Klungkung, sudah tidak sesuai lagi dengan perkembangan hukum sehingga perlu diganti; d bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perru membentuk Un_dang-Undang tentang Kabupaten Krungkung di provinsi Bali;
+Mengingat Pasal 18, Pasal l8A, pasal lgB ayat (21, pasal 2O, pasal 21, dan Pasal 22D ayat (21 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; Dengan SK No 209187 A
+Dengan Persetujuan Bersama DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA
+MEMUTUSKAN
+Menetapkan UNDANG-UNDANG TENTANG KABUPATEN KLUNGKUNG DI PROVINSI BALI.
