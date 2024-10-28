@@ -1,0 +1,2 @@
+# Pasal 8
+Pada saat Undang-Undang ini mulai berlaku, ketentuan yang mengatur mengenai Kota Sukabumi dalam Undang-Undang Nomor 17 Tahun 1950 tentang pembentukan daerah-daerah Kota Kecil dalam lingkungan Propinsi Jawa Timur, Jawa Tengah dan Jawa Barat (Berita Negara tanggal 14 Agustus 1950) sebagaimana telah diubah dengan Undang-Undang Nomor 13 Tahun 1954 tentang Perubahan Undang-Undang Nr 16 dan Nr 17 Tahun-195O tentang Pembentukan Kota-Kota Besar dan Kota-Kota Kecil di Jawa, dicabut dan dinyatakan tidak berlaku.
