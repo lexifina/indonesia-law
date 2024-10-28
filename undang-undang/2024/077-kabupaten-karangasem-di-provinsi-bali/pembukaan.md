@@ -1,0 +1,6 @@
+# Pembukaan
+Menimbang a. bahwa Kabupaten Karangasem di provinsi Bari merupakan salah satu daerah di wilayah Negara Kesatuan Republik Indonesia yang dibentuk untuk meningkatkan penyelenggaraan pemerintahan dan pembangunan yang efektif sesuai amanat Undang-Undang Dasar rtegara Republik Indonesia Tahun l94S; b bahwa pembangunan Kabupaten Karangasem diselenggarakan secara berkelanjutan dalam satu kesatuan wilayah dengan memperhatikan karakteristik daerah untuk mencapai kesejahteraan masyarakat Kabupaten Karangasem di provinsi Bali; c bahwa Undang-undang Nomor 69 Tahun 195g tentang pembentukan Daerah-daerah tingkat II dalam wilayah Daerah-daerah tingkat I Bali, Nusa Tenggara Barat dan Nusa Tenggara Timur, yang menjadi dasar pembentukan Kabupaten Karangasem, sudah tidak sesuai lagi dengan perkembangan hukum sehingga perlu diganti; d bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu membentuk undang-Undang tentang Kabupaten Karangasem di provinsi Bali;
+Mengingat Pasal 18, Pasal 18A, Pasal 18B ayat (2), pasal 20, pasal 2r, dan Pasal 22D ayat (21 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; Dengan... SK No 209183 A
+Dengan Persetujuan Bersama DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA
+MEMUTUSKAN:
+Menetapkan UNDANG-UNDANG TENTANG KABUPATEN KARANGASEM DI PROVINSI BALI.
