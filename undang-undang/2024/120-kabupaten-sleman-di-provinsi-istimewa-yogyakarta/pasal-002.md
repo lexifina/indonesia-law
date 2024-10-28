@@ -1,0 +1,2 @@
+# Pasal 2
+Tanggal 8 Agustus 1950 merupakan tanggal pembentukan Kabupaten Sleman berdasarkan Undang-Undang Nomor 15 Tahun 1950 tentang pembentukan Daerah-Daerah Kabupaten dalam lingkungan Daerah Istimewa Jogiakarta (Berita Negara RI No. 44 Tahun 1950) sebagaimana telah diubah dengan Undang-Undang Nomor 18 Tahun 1951 tentang Perubahan Undang-Undang No. 15 Tahun l95O Republik Indonesia untuk Penggabungan Daerah-Daerah Kabupaten Kulon-Progo dan Adikarto dalam Lingkungan Daerah Istimewa Yogzakarta Menjadi Satu Kabupaten dengan Nama Kabupaten Kulon-Progo (LN 1951/ 1O1).
