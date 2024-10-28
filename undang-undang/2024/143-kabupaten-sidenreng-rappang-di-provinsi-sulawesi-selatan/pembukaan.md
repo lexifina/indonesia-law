@@ -1,0 +1,6 @@
+# Pembukaan
+Menimbang a bahwa Kabupaten Sidenreng Rappang di provinsi Sulawesi Selatan merupakan salah satu daerah di wilayah Negara Kesatuan Republik Indonesia yang dibentuk untuk meningka[k"., penyelenggaraan pemerintahan dan pembangunan yang efektif sesuai amanat Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; b bahwa pembangunan Kabupaten Sidenreng Rappang diselenggarakan secara berkelanjutan dalam satu kesatuan wilayah dengan memperhatikan karakteristik daerah untuk mencapai kesejahteraan masyarakat Kabupaten Sidenreng Rappang di provinsi Sulawesi Selatan; c bahwa Undang-Undang Nomor 29 Tahun l9S9 tentang Pembentukan Daerah Tingkat II di Sulawesi, yang menjadi dasar pembentukan Kabupaten Sidenreng Rappang, sudah tidak sesuai lagi dengan perkembangan hukum sehingga perlu diganti; d bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, huruf b, dan huruf c, perlu membentuk Undang-Undang tentang Kabupaten Sidenreng Rappang di Provinsi Sulawesi Selatan;
+Mengingat Pasal 18, Pasal 18A, Pasal 18B ayat (21, pasal 20, pasal 21, dan Pasal 22D ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; Dengan SK No 209357 A
+Dengan Persetujuan Bersama DEWAN PERWAKILAN RAKYAT REPUBLIK INDONESIA dan PRESIDEN REPUBLIK INDONESIA
+MEMUTUSKAN:
+Menetapkan UNDANG-UNDANG TENTANG KABUPATEN SIDENRENG RAPPANG DI PROVINSI SULAWESI SELATAN.
