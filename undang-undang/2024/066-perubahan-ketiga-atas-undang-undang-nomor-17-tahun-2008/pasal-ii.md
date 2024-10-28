@@ -1,0 +1,2 @@
+# Pasal II
+1 Pemerintah dan Dewan Perwakilan Rakyat Republik Indonesia melalui alat kelengkapan yang menangani bidang legislasi wajib melakukan pemantauan dan peninjauan terhadap pelaksanaan Undang-Undang ini 2 (dua) tahun setelah Undang-Undang ini diundangkan berdasarkan mekanisme yang diatur dalam Undang-Undang mengenai Pembentukan Peraturan Perundang-undangan. 2 Undang-Undang ini mulai berlaku pada tanggal diundangkan. Agar... SK No237160A _40 _
