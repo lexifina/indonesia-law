@@ -1,0 +1,2 @@
+# Pasal 2
+Pada saat Undang-Undang ini mulai berlaku, Undang-Undang Nomor 21 Tahun 2O06 tentang Pengesahan Persetujuan antara Pemerintah Republik Indonesia dan Pemerintah Republik India tentang Kegiatan Kerja Sama di Bidang Pertahanan (Agreement behpeen tle Gouernment of the Republic of Indonesia and the Gouernment of the Republic of India on Cooperatiue Actiuities in the Field of Defenel, (Lembaran Negara Republik Indonesia Tahun 2006 Nomor L22, Tambahan Lembaran Negara Nomor 4672), dicabut dan dinyatakan tidak berlaku.
