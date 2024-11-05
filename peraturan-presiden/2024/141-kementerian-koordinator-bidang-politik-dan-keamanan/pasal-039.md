@@ -1,0 +1,2 @@
+# Pasal 39
+(U Setiap unsur di lingkungan Kementerian Koordinator dalam melaksanakan tugas dan fungsi menerapkan prinsip koordinasi, integrasi, sinkronisasi, dan kolaborasi di lingkungan Kementerian Koordinator, antarinstansi pemerintah, dan dengan lembaga lain yang terkait. (21 Prinsip koordinasi, integrasi, sinkronisasi, dan kolaborasi sebagaimana dimaksud pada ayat (l) didukung dengan melakukan interoperabilitas data dan informasi.
