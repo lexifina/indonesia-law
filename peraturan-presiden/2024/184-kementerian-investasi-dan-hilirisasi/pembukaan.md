@@ -1,0 +1,5 @@
+# Pembukaan
+Menimbang bahwa untuk melaksanakan ketentuan Pasal 11 Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan Undang-Undang Nomor 6l Tahun 2024 terrt:;ng Perubahan atas Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara, perlu Peraturan Presiden tentang Kementerian Investasi dan Hilirisasi;
+Mengingat 1 Pasal 4 ayat (1) dan Pasal 17 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; 2 Undang-Undang Nomor 39 Tahun 2OO8 tentang Kementerian Negara (lembaran Negara Republik Indonesia Tahun 2008 Nomor 166, Tambahan Lembaran Negara Republik Indonesia Nomor 4916) sebagaimana telah diubah dengan Undang-Undang Nomor 61 Tahun 2024 tentangperubahan atas Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara (Lembaran Negara Republik Indonesia Tahun 2024 Nomor 225, Tambahan Lembaran Negara Republik Indonesia Nomor 6994);
+3. Peraturan Presiden Nomor l4O Tahun 2024 tentang Organisasi Kementerian Negara Negara Republik Indonesia Tahun 2024 Nomor 2SO);
+MEMUTUSKAN:: PERATURAN PRESIDEN TENTANG INVESTASI DAN HILIRISASI. BABI... SK No247766A
