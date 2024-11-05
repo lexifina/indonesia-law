@@ -1,0 +1,3 @@
+# Pasal 44
+(1) Seluruh sumber daya manusia yang menduduki jabatan sesuai dengan nomenklatur jabatannya pada Badan Pelindungan Pekerja Migran Indonesia berdasarkan Peraturan Presiden Nomor 90 Tahun 2019 tentang Badan Pelindungan Pekerja Migran Indonesia (lembaran Negara Republik Indonesia Tahun 2019 Nomor 263) menjadi sumber daya manusia Kementerian Pelindungan Pekerja Migran Indonesia.
+(2) Aset, anggaran, dan dokumen pada Badan Pelindungan Pekerja Migran Indonesia berdasarkan Peraturan Presiden Nomor 90 Tahun 2O19 tentang Badan Pelindungan Pekerja Migran Indonesia (Lembaran Negara Republik Indonesia Tahun 2019 Nomor 263) menjadi aset, anggaran, dan dokumen Kementerian Pelindungan Pekerja Migran Indonesia.
