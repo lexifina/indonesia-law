@@ -1,0 +1,3 @@
+# Pasal 46
+SK No 248066 A Pasal 46 Pada saat Peraturan Presiden ini mulai berlaku, pelaksanaan tugas dan fungsi yang dilaksanakan oleh Kementerian Koordinator sebagaimana dimaksud dalam Pasal 45, menggunakan sumber daya manusia, aset, anggaran, dan dokumen dari:
+a. Kementerian Koordinator Bidang Kemaritiman dan Investasi berdasarkan Peraturan presiden Nomor 92 Tahun 2Ol9 tentang Kementerian Koordinator Bidang Kemaritiman dan Investasi (Lembaran Negara Republik Indonesia Tahun 2OI9 Nomor 265); dan perekonomian b. Kementerian Koordinator Bidang berdasarkan Peraturan Presiden Nomor 37 Tahun 2O2O tentang Kementerian Koordinator Bidang Perekonomian (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 64), berdasarkan dengan tugas dan fungsi yang bersesuaian.
