@@ -1,0 +1,2 @@
+# Pasal 43
+Pada saat Peraturan Presiden ini mulai berlaku, seluruh jabatan yang ada beserta pejabat yang memangku jabatan di lingkungan Badan Pelindungan Pekeda Migran Indonesia berdasarkan Peraturan Presiden Nomor 9O Tahun 2O19 tentang Badan Pelindungan Pekerja Migran Indonesia (lembaran Negara Republik Indonesia Tahun 2OL9 Nomor 263), tetap melaksanakan tugas dan fi.mgsinya sampai dengan dibentuknya jabatan baru dan diangkat pejabat baru berdasarkan Peraturan Presiden ini. BAB IX... SK No247715A -L4-
