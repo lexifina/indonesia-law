@@ -1,0 +1,2 @@
+# Pasal 44
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 73 Tahun 2O2O tentang Kementerian Koordinator Bidang Politik, Hukum, dan Keamanan (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 159), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
