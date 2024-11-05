@@ -1,0 +1,2 @@
+# Pasal 37
+(1) Pendanaan dalam pelaksanaan tugas dan fungsi Badan Pengendalian Pembangunan dan Investigasi Khusus bersumber dari Anggaran Pendapatan dan Belanja Negara. (21 Pendanaan dalam pelaksanaan tugas dan fungsi Badan Pengendalian Pembangunan dan Investigasi Khusus sebagaimana dimaksud pada ayat (1) ditempatkan pada anggaran kementerian yang menyelenggarakan urusan pemerintahan di bidang kesekretariatan negara.
