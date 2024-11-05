@@ -1,0 +1,2 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan: 1 Kementerian Koordinator Bidang Politik dan Keamanan yang selanjutnya disebut Kementerian Koordinator adalah kementerian yang menyelenggarakan sinkronisasi dan koordinasi pelaksanaan urusan kementerian dalam penyelenggaraan pemerintahan di bidang politik dan keamanan. 2 Menteri Koordinator Bidang Politik dan Keamanan yang selanjutnya disebut Menteri Koordinator adalah unsur pemimpin Kementerian Koordinator yang bertanggung jawab atas pelaksanaan tugas dan fungsi Kementerian Koordinator.
