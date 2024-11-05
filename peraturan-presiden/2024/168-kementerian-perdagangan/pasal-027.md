@@ -1,0 +1,2 @@
+# Pasal 27
+Inspektorat Jenderal mempunyai tugas menyelenggarakan pengawasan intern di lingkungan Kementerian.
