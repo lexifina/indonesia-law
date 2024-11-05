@@ -1,0 +1,3 @@
+# Pasal 29
+(1) Staf Ahli Bidang Hubungan Antar Lembaga mempunyai tugas memberikan rekomendasi terhadap isu-isu strategis kepada Menteri terkait dengan bidang hubungan antarlembaga serta hubungan luar negeri dan wilayah perbatasan. (21 Staf Ahli Bidang Pelayanan Publik dan Reformasi Hukum mempunyai tugas memberikan rekomendasi terhadap isu-isu strategis kepada Menteri terkait dengan bidang pelayanan publik dan reformasi hukum.
+(3) Staf Ahli Bidang Penguatan Reformasi Birokrasi mempunyai tugas memberikan rekomendasi terhadap isu-isu strategis kepada Menteri terkait dengan bidang penguatan reformasi birokrasi dan transformasi digital.
