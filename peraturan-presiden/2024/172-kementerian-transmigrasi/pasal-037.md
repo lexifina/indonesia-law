@@ -1,0 +1,2 @@
+# Pasal 37
+Pada saat Peraturan Presiden ini mulai berlaku, pelaksanaan tugas dan fungsi di bidang transmigrasi yang dilaksanakan oleh Kementerian Desa, Pembangunan Daerah Tertinggal, dan Transmigrasi berdasarkan Peraturan Presiden Nomor 85 Tahun 2O2O tentang Kementerian Desa, Pembangunan Daerah Tertinggal, dan Transmigrasi (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 1921, dilaksanakan oleh Kementerian. Pasal 38... SK No 247827 A

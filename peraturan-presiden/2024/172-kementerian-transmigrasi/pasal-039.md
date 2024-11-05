@@ -1,0 +1,2 @@
+# Pasal 39
+Pada saat Peraturan Presiden ini mulai berlaku, seluruh sumber daya manusia yang menduduki jabatan sesuai dengan nomenklatur jabatan yang berkaitan dengan tugas dan fungsi di bidang transmigrasi pada Kementerian Desa, Pembangunan Daerah Tertinggal, dan Transmigrasi berdasarkan Peraturan Presiden Nomor 85 Tahun 2O2O tentang Kementerian Desa, Pembangunan Daerah Tertinggal, dan Transmigrasi (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 192),, melaksanakan tugas dan fungsinya pada Kementerian.
