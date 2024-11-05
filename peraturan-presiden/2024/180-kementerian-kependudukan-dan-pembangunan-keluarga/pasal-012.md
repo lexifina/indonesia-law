@@ -1,0 +1,3 @@
+# Pasal 12
+(1) Staf Ahli Bidang Hukum, Kelembagaan, dan Reformasi Birokrasi mempunyai tugas memberikan rekomendasi terhadap isu strategis kepada Menteri terkait dengan bidang hukum, kelembagaan, reformasi birokrasi, dan transformasi digital. (21 Staf Ahli Bidang Pembangunan Kependudukan Berkelanjutan mempunyai tugas memberikan rekomendasi terhadap isu strategis kepada Menteri terkait bidang pembangunan kependudukan berkelanjutan.
+(3) Staf Ahli Bidang Rekayasa Sosial Keluarga mempunyai tugas memberikan rekomendasi terhadap isu strategis kepada Menteri terkait bidang rekayasa sosial keluarga. Bagran Keempat Jabatan F\rngsional dan Jabatan Pelaksana
