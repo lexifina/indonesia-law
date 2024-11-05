@@ -1,0 +1,3 @@
+# Pasal 24
+(1) Staf Ahli Bidang Partisipasi dan Lingkungan Strategis mempunyai tugas memberikan rekomendasi terhadap isu-isu strategis kepada Menteri terkait bidang partisipasi dan lingkungan strategis. (21 Staf Ahli Bidang Hubungan Kelembagaan mempunyai tugas memberikan rekomendasi terhadap isu-isu strategis kepada Menteri terkait bidang hubungan kelembagaan dan transformasi digital.
+(3) Staf Ahli Bidang Hukum dan Hak Asasi Manusia mempunyai tugas memberikan rekomendasi terhadap isu-isu strategis kepada Menteri pada bidang hukum dan hak asasi manusia yang terkait dengan pemberdayaan perempuan dan perlindungan anak. Bagian... SK No 247855 A
