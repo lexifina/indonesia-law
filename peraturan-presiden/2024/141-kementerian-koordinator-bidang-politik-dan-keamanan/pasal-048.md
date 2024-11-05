@@ -1,0 +1,2 @@
+# Pasal 48
+Pelaksanaan tugas dan fungsi Kementerian Koordinator dan Kementerian Koordinator Bidang Hukum, Hak Asasi Manusia, Imigrasi, dan Pemasyarakatan, tetap menggunakan sumber daya manusia, aset, anggaran, dan dokumen Kementerian Koordinator Bidang Politik, Hukum, dan Keamanan berdasarkan Peraturan Presiden Nomor 73 Tahtn 2O2O tentang Kementerian Koordinator Bidang Politik, Hukum, dan Keamanan (Lembaran Negara Republik Indonesia Tahun 2020 Nomor 159) berdasarkan tugas dan fungsi sesuai dengan ketentuan peraturan perundang-undangan.

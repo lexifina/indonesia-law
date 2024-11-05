@@ -1,0 +1,2 @@
+# Pasal 47
+Seluruh jabatan yang ada beserta pejabat yang memangku jabatan di lingkungan Kementerian Koordinator Bidang Politik, Hukum, dan Keamanan berdasarkan Peraturan Presiden Nomor 73 Tahun 2O2O ter:tang Kementerian Koordinator Bidang Politik, Hukum, dan Keamanan (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 159) tetap melaksanakan tugas dan fungsinya sampai dengan dibentuknya jabatan baru dan diangkat pejabat baru berdasarkan Peraturan Presiden ini.
