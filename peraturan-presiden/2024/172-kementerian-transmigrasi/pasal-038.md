@@ -1,0 +1,2 @@
+# Pasal 38
+Pada saat Peraturan Presiden ini mulai berlaku, pelaksanaan tugas dan fungsi yang dilaksanakan sebagaimana dimaksud dalam Pasal 37, menggunakan sumber daya manusia, aset, anggaran, dan dokumen Kementerian Desa, Pembangunan Daerah Tertinggal, dan Transmigrasi berdasarkan Peraturan Presiden Nomor 85 Tahun 2O2O tentang Kementerian Desa, Pembangunan Daerah Tertinggal, dan Transmigrasi (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor l92l sesuai dengan tugas dan fungsi yang bersesuaian.

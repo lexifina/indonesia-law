@@ -1,0 +1,2 @@
+# Pasal 40
+Pada saat Peraturan Presiden ini mulai berlaku, aset, anggaran, dan dokumen yang berkaitan dengan tugas dan fungsi di bidang transmigrasi pada Kementerian Desa, Pembangunan Daerah Tertinggal, dan Transmigrasi berdasarkan Peraturan Presiden Nomor 85 Tahun 2O2O tentang Kementerian Desa, Pembangunan Daerah Tertinggal, dan Transmigrasi (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 192lr, menjadi aset, anggaran, dan dokumen Kementerian.
