@@ -1,0 +1,7 @@
+# Pasal 11
+SK No 247883 A Pasal 11
+(1) Sekretariat Jenderal terdiri atas paling banyak 5 (lima) biro. (21 Biro sebagaimana dimaksud pada ayat (l) terdiri atas kelompok jabatan fungsional dan jabatan pelaksana.
+(3) Dalam hal tugas dan fungsi biro sebagaimana dimaksud pada ayat (21 tidak dapat dilaksanakan oleh kelompok jabatan fungsional, dapat dibentuk paling banyak 3 (tiga) bagian. (41 Bagian sebagaimana dimaksud pada ayat (3) terdiri atas kelompok jabatan fungsional dan jabatan pelaksana.
+(5) Dalam hal tugas dan fungsi bagian sebagaimana dimaksud pada ayat (4) tidak dapat dilaksanakan oleh kelompok jabatan fungsional, dapat dibentuk paling banyak 2 (dua) subbagian.
+(6) Ketentuan sebagaimana dimaksud pada ayat (S) dikecualikan untuk bagian yang menangani fungsi ketatausahaan pimpinan yang terdiri atas kelompok jabatan fungsional, jabatan pelaksana, danf atau sejumlah subbagian sesuai kebutuhan. (71 Fungsi ketatausahaan pimpinan sebagaimana dimaksud pada ayat (6) memberikan dukungan administrasi kepada unsur pemimpin, unsur pembantu pemimpin, dan staf ahli.
+(8) Pembentukan bagian sebagaimana dimaksud pada ayat (3) dan subbagian sebagaimana dimaksud pada ayat (5) dan ayat (6) dilakukan secara selektif dan didasarkan pada kriteria sesuai dengan ketentuan peraturan perundang-undangan.
