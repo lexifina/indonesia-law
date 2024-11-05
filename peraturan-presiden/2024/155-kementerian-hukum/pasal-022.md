@@ -1,0 +1,9 @@
+# Pasal 22
+Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 21, Direktorat Jenderal Kekayaan Intelektual menyelenggarakan fungsi:
+a. perumusan kebijakan di bidang pelindungan kekayaan intelektual, penyelesaian permohonan pendaftaran kekayaan intelektual, pencegahan, penanganan pengaduan, penyidikan, dan penyelesaian sengketa alternatif pelanggaran kekayaan intelektual, kerja sama dan pendukung pemberdayaan kekayaan intelektual, dan teknologi informasi kekayaan intelektual, serta pelayanan kekayaan intelektual lainnya;
+b. pelaksanaan... SK No 248240 A
+b. pelaksanaan kebijakan di bidang pelindungan kekayaan intelektual, penyelesaian permohonan pendaftaran kekayaan intelektual, pencegahan, penanganan pengaduan, penyidikan dan penyelesaian sengketa alternatif pelanggaran kekayaan intelektual, kerja sama dan pendukung pemberdayaan kekayaan intelektual, dan teknologi informasi kekayaan intelektual, serta pelayanan kekayaan intelektual lainnya;
+c. pemberian bimbingan teknis dan supervisi di bidang pelindungan kekayaan intelektual, penyelesaian permohonan pendaftaran kekayaan intelektual, pencegahan, penanganan pengaduan, penyidikan dan penyelesaian sengketa alternatif pelanggaran kekayaan intelektual, kerja sama dan pendukung pemberdayaarr kekayaan intelektual, dan teknologi informasi kekayaan intelektual, serta pelayanan kekayaan intelektual lainnya;
+d. pelaksanaan pemantauan, analisis, evaluasi, dan pelaporan di bidang pelindungan kekayaan intelektual, penyelesaian permohonan pendaftaran kekayaan intelektual, pencegahan, penanganan pengaduan, penyidikan dan penyelesaian sengketa alternatif pelanggaran kekayaan intelektual, kerja sama dan pendukung pemberdayaan kekayaan intelektual, dan teknologi informasi kekayaan intelektual, serta pelayanan kekayaan intelektual lainnya;
+e. pelaksanaan administrasi Direktorat Jenderal; dan
+f. pelaksanaan fungsi lain yang diberikan oleh Menteri.
