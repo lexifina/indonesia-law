@@ -1,0 +1,2 @@
+# Pasal 53
+Seluruh jabatan yang ada beserta pejabat yang memangku jabatan di lingkungan Kementerian Lingkungan Hidup dan Kehutanan berdasarkan Peraturan Presiden Nomor 92 Tahun 2020 tentang Kementerian Lingkungan Hidup dan Kehutanan, sepanjang berkaitan dengan tugas dan fungsi di bidang kehutanan tetap melaksanakan tugas dan fungsinya sampai dengan dibentuknya jabatan baru dan diangkat pejabat baru berdasarkan Peraturan Presiden ini.
