@@ -1,0 +1,2 @@
+# Pasal 71
+Seluruh sumber daya manusia yang memangku jabatan di lingkungan Kantor Wilayah Kementerian Hukum dan Hak Asasi Manusia berdasarkan Peraturan Presiden Nomor 83 Tahun 2Ol2 tentang Organisasi dan Tata Kerja Instansi Vertikal Kementerian Hukum dan Hak Asasi Manusia (Lembaran Negara Republik Indonesia Tahun 2012 Nomor 194) tetap melaksanakan tugas dan fungsi sampai dengan dibentuk jabatan baru dan diangkat pejabat baru berdasarkan Peraturan Menteri masing-masing yang mengatur mengenai organisasi dan tata kerja instansi vertikal.
