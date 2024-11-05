@@ -1,0 +1,2 @@
+# Pasal 55
+SK No222985A -2L-Pasal 55 Pelaksanaan tugas dan fungsi Kementerian serta tugas dan fungsi kementerian yang diintegrasikan sebagaimana dimaksud dalam Pasal 54, tetap menggunakan sumber daya manusia, aset, anggarErn, dan dokumen pada Kementerian Lingkungan Hidup dan Kehutanan berdasarkan Peraturan Presiden Nomor 92 Tal:un 2O2O tentang Kementerian Lingkungan Hidup dan Kehutanan sesuai dengan tugas dan fungsi yang bersesuaian, sampai dengan selesainya proses pengalihan sumber daya manusia, aset, anggaran, dan dokumen.
