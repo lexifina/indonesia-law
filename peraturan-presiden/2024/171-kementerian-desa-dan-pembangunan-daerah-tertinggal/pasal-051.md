@@ -1,0 +1,2 @@
+# Pasal 51
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 85 Tahun 2O20 tentang Kementerian Desa, Pembangunan Daerah Tertinggal, dan Transmigrasi (kmbaran Negara Republik Indonesia Tahun 2O2O Nomor 1921, dinyatakan masih berlaku sepanjang tidak bertentsngan dengan ketentuan dalam Peraturan Presiden ini.

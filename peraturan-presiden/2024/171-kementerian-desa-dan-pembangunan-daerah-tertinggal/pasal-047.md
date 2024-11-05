@@ -1,0 +1,2 @@
+# Pasal 47
+Pelaksanaan tugas dan fungsi Kementerian dan Kementerian Transmigrasi tetap menggunakan sumber daya manusia, aset, anggaran, dan dokumen pada Kementerian Desa, Pembangunan Daerah Tertinggal, dan Transmigrasi berdasarkan Peraturan Presiden Nomor 85 Tahun 2O2O tentang Kementerian Desa, Pembangunan Daerah Tertinggal, dan Transmigrasi (Lembaran Negara Republik Indonesia Tahun 2020 Nomor 192), berdasarkan tugas dan fungsi sesuai dengan ketentuan peraturan perundang-undangan.
