@@ -1,0 +1,4 @@
+# Pasal 76
+(1) Fungsi pengelolaan benda sitaan dan barang rampasan negara yang sebelum Peraturan Presiden ini mulai berlaku menjadi fungsi Direktorat Jenderal Pemasyarakatan sebagaimana diatur dalam Peraturan Presiden Nomor 18 Tahun 2023 tentang Kementerian Hukum dan Hak Asasi Manusia (Lembaran Negara Republik Indonesia Tahun 2023 Nomor 32), dialihkan fungsinya dan unit pelaksana teknis yang melaksanakan fungsi dimaksud menjadi fungsi dan bagian dari unit organisasi yang membidangi pemulihan aset di lingkungan Kejaksaan Republik Indonesia.
+(2) Pengalihan SK No 248259 A (21 Pengalihan sebagaimana dimaksud pada ayat (1) meliputi sumber daya manusia, perlengkapan, aset, anggaran, dan dokumen.
+(3) Pengalihan sebagaimana dimaksud pada ayat (2) dilakukan paling lama I (satu) tahun sejak tanggal Peraturan Presiden ini diundangkan.
