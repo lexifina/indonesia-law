@@ -1,0 +1,2 @@
+# Pasal 4
+Menteri dan wakil menteri merupakan satu kesatuan unsur pemimpin Kementerian.
