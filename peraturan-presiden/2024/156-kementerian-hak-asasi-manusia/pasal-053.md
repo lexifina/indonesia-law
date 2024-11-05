@@ -1,0 +1,2 @@
+# Pasal 53
+Pada saat Peraturan Presiden ini mulai berlaku, semua ketentuan yang mengatur mengenai hak asasi manusia dalam peraturan pelaksanaan dari Peraturan Presiden Nomor 18 Tahun 2023 tentang Kementerian Hukum dan Hak Asasi Manusia (Lembaran Negara Republik Indonesia Tahun 2023 Nomor 32), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
