@@ -1,0 +1,2 @@
+# Pasal 19
+Deputi Bidang Koordinasi Pemberdayaan Masyarakat Desa, Daerah Tertinggal, dan Daerah Tertentu mempunyai tugas menyelenggarakan sinkronisasi dan koordinasi perumusan, penetapan, dan pelaksanaan kebijakan serta pengendalian pelaksanaan kebijakan kementerian/lembaga yang terkait dengan isu dan agenda pembangunan nasional di bidang pemberdayaan masyarakat desa, daerah tertinggal, dan daerah tertentu.
