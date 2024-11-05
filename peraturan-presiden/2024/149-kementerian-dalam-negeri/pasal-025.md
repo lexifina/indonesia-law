@@ -1,0 +1,10 @@
+# Pasal 25
+Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 24, Direktorat Jenderal Bina Pemerintahan Desa menyelenggarakan fungsi:
+a. perumusErn kebijakan di bidang fasilitasi penataan desa, penyelenggaraan administrasi pemerintahan desa, pengelolaan keuangan dan aset desa, produk hukum desa, pemilihan kepala desa, perangkat desa, pelaksanaan penugasan urusan pemerintahan, kelembagaan desa, kerja sama pemerintahan, serta evaluasi perkembangan desa;
+b. pelaksanaan kebijakan di bidang fasilitasi penataan desa, penyelenggaraan administrasi pemerintahan desa, pengelolaan keuangan dan aset desa, produk hukum desa, pemilihan kepala desa, perangkat desa, pelaksanaan penugasan urusan pemerintahan, kelembagaan desa, kerja sama pemerintahan, serta evaluasi perkembangan desa;
+c. pelaksanaan pembinaan umum dan koordinasi di bidang fasilitasi penataan desa, penyelenggaraan administrasi pemerintahan desa, pengelolaan keuangan dan aset desa, produk hukum desa, pemilihan kepala desa, perangkat desa, pelaksanaan penugasan urusan pemerintahan, kelembagaan desa, ke{a sama pemerintahan, serta evaluasi perkembangan desa;
+d. pen5rusunan norrna, standar, prosedur, dan kriteria di bidang penataan desa, penyelenggErrEran administrasi pemerintahan desa, pengelolaan keuangan dan aset desa, kelembagaan desa, dan kerja sama desa;
+e. pelaksanaan pemantauan, analisis, evaluasi, dan pelaporan di bidang fasilitasi penataan desa, penyelenggaraan administrasi pemerintahan desa, pengelolaan keuangan dan aset desa, produk hukum desa, pemilihan kepala desa, perangkat desa, pelaksanaan penugasan urusan pemerintahan, kelembagaan desa, kerja sama pemerintahan, serta evaluasi perkembangan desa; f.pemberian... SK No2478674
+f. pemberian bimbingan teknis dan supervisi di bidang fasilitasi penataan desa, penyelenggaraan administrasi pemerintahan desa, pengelolaan keuangan dan aset desa, produk hukum desa, pemilihan kepala desa, perangkat desa, pelaksanaan penugasan urusan pemerintahan, kelembagaan desa, kerja sama pemerintahan, serta evaluasi perkembangan desa;
+g. pelaksanaan administrasi Direktorat Jenderal; dan
+h. pelaksanaan fungsi lain yang diberikan oleh Menteri.

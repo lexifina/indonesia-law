@@ -1,0 +1,10 @@
+# Pasal 31
+Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 30, Direktorat Jenderal Kependudukan dan Pencatatan Sipil menyelenggarakan fungsi:
+a. perumusan kebijakan di bidang pendaftaran penduduk, pencatatan sipil, pengelolaan informasi administrasi kependudukan, penyelenggaraan integrasi data kependudukan secara nasional, dan standar kualifikasi sumber daya manusia pelaksana Administrasi Kependudukan;
+b. pelaksanaan kebijakan di bidang pendaftaran penduduk dan pencatatan sipil, pengelolaan informasi administrasi kependudukan, penyelenggaraan integrasi data kependudukan secara nasional, dan standar kualifikasi sumber daya manusia pelaksana Administrasi Kependudukan;
+c. pelaksanaan pembinaan umum dan koordinasi di bidang pendaftaran penduduk dan pencatatan sipil, pengelolaan informasi administrasi kependudukan, penyelenggaraan integrasi data kependudukan secara nasional, dan standar kualifikasi sumber daya manusia pelaksana Administrasi Kependudukan;
+d. penJrusunan norma, standar, prosedur, dan kriteria di bidang pendaftaran penduduk dan pencatatan sipil, pengelolaan informasi administrasi kependudukan, penyelenggaraan integrasi data kependudukan secara nasional, dan standar kualifikasi sumber daya manusia pelaksana Administrasi Kependudukan;
+e. pemberian bimbingan teknis dan supervisi di bidang pendaftaran penduduk dan pencatatan sipil, pengelolaan informasi administrasi kependudukan, penyelenggaraan integrasi data kependudukan secara nasional, dan standar kualifikasi sumber daya manusia pelaksana Administrasi Kependudukan;
+f. pelaksanaan pemantauan, analisis, evaluasi, dan pelaporan di bidang penyelenggaraan pendaftaran penduduk dan pencatatan sipil, pengelolaan informasi administrasi kependudukan, penyelenggaraan integrasi data kependudukan secara nasional, dan standar kualiEkasi sumber daya manusia pelaksana Administrasi Kependudukan;
+g. pelaksanaan administrasi Direktorat Jenderal; dan
+h. pelaksanaan fungsi lain yang diberikan oleh Menteri. BagianKesepuluh... SK No 28165 A Bagan Kesepuluh Inspektorat Jenderal
