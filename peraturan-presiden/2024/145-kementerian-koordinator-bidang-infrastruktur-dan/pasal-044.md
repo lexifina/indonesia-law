@@ -1,0 +1,2 @@
+# Pasal 44
+Pelaksanaan tugas dan fungsi sinkronisasi dan koordinasi serta pengendalian pelaksanaan urusan kementerian dalam penyelenggaraan pemerintahan di bidang pekerjaan llmtrm, perumahan dan kawasan permukiman, dan perhubungan yang dilaksanakan oleh Kementerian Koordinator Bidang Kemaritiman dan Investasi berdasarkan Peraturan Presiden Nomor 92 Tahun 2Ol9 tentang Kementerian Koordinator Bidang Kemaritiman dan Investasi (Lembaran Negara Republik Indonesia Tahun 2Ol9 Nomor 2651, dialihkan menjadi tugas dan fungsi Kementerian Koordinator.

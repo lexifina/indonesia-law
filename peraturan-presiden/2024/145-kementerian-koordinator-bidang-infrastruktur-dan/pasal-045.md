@@ -1,0 +1,2 @@
+# Pasal 45
+Sekretaris Kementerian Koordinator pada Kementerian Koordinator Bidang Kemaritiman dan Investasi yang diangkat dan dilantik berdasarkan Peraturan Presiden Nomor 92 Ta}rwn 2Ol9 tentang Kementerian Koordinator Bidang Kemaritiman dan Investasi (Lembaran Negara Republik Indonesia Tahun 2Ol9 Nomor 265), dialihkan, ditetapkan, dan/atau diangkat menjadi Sekretaris Kementerian Koordinator berdasarkan Peraturan Presiden ini.
