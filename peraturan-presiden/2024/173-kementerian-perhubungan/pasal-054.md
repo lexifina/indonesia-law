@@ -1,0 +1,2 @@
+# Pasal 54
+Penyelenggaraan tugas mengembangkan, mengelola, dan meningkatkan pelayanan transportasi secara terintegrasi di wilayah Jakarta, Bogor, Depok, Tangerang, dan Bekasi yang dilaksanakan Badan Pengelola Transportasi Jakarta, Bogor, Depok, Tangerang, dan Bekasi berdasarkan Peraturan Presiden Nomor 103 Tahun 2015 tentang Badan Pengelola Transportasi Jakarta, Bogor, Depok, Tangerang, dan Bekasi, dialihkan menjadi fungsi direktorat jenderal sesuai dengan kewenangannya.
