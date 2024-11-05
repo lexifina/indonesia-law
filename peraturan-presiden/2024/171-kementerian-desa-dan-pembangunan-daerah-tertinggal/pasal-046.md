@@ -1,0 +1,2 @@
+# Pasal 46
+Seluruh jabatan yang ada beserta pejabat yang memangku jabatan di lingkungan Kementerian Desa, Pembangunan Daerah Tertinggal, dan Transmigrasi berdasarkan Peraturan Presiden Nomor 85 Tahun 2O2O tentarLg Kementerian Desa, Pembangunan Daerah Tertinggal, dan Transmigrasi (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 192), tetap melaksanakan tugas dan fungsinya sampai dengan dibentuknyajabatan baru dan diangkat pejabat baru berdasarkan Peraturan Presiden ini.
