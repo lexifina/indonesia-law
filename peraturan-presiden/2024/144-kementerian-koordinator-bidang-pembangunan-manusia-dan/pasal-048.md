@@ -1,0 +1,2 @@
+# Pasal 48
+SK No 248147 A Pasal 48 Pelaksanaan tugas dan fungsi Kementerian Koordinator tetap menggunakan sumber daya manusia, aset, anggaran, dan dokumen dari Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan berdasarkan Peraturan Presiden Nomor 35 Tahun 2O2O tentang Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 60) berdasarkan tugas dan fungsi sesuai dengan ketentuan peraturan perundang-undangan.

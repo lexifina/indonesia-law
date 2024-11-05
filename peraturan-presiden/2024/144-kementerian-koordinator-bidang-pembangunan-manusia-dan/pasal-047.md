@@ -1,0 +1,2 @@
+# Pasal 47
+Seluruh jabatan yang ada beserta pejabat yang memangku jabatan di lingkungan Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan berdasarkan Peraturan Presiden Nomor 35 Tahun 2O2O tentang Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 60) tetap melaksanakan tugas dan fungsinya sampai dengan terbentuknya jabatan baru dan diangkat pejabat baru berdasarkan Peraturan Presiden ini.
