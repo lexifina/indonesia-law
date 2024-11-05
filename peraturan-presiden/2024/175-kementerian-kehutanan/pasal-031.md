@@ -1,0 +1,3 @@
+# Pasal 31
+Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 30, Inspektorat Jenderal menyelenggaralan fungsi: a- penJ rsunan kebijakan teknis pengawas€rn intern di lingkungan Kementerian; h pelaksanaan pengawasan intern terhadap kinerja dan keuangan melalui audit, reviu, evaluasi, pemantauan, dan kegiatan pengawasan lainnya di lingkungan Kementerian; c pelaksanaan pengawasan untuk tqjuan tertentu atas penugasan Menteri; d.penyusunan... SK No222969A _15_ d pen5 rsunan laporan hasil pengawasan di lingkungan Kementerian;
+e. pelaksanaan administrasi Inspektorat Jenderal; dan f pelaksanaan fungsi lain yang diberikan oleh Menteri. Bagran Kesepuluh Badan Penyu.luhan dan Pengembangan Sumber Daya Manusia
