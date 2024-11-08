@@ -1,0 +1,5 @@
+# Pasal 51
+Pada saat Peraturan Presiden ini mulai berlaku:
+1. seluruh sumber daya manusia yang menduduki jabatan sesuai dengan nomenklatur jabatannya yang berkaitan dengan tugas dan fungsi di bidang pariwisata yang dilaksanakan oleh Badan Pariwisata dan Ekonomi Kreatif berdasarkan Peraturan Presiden Nomor 97 Tahun 2OI9 tentang Badan Pariwisata dan Ekonomi Kreatif (Lembaran Negara Republik Indonesia Tahun 2Ol9 Nomor 27O), dialihkan menjadi sumber daya manusia Kementerian Pariwisata;
+2. aset, anggaran, dan dokumen yang berkaitan dengan tugas dan fungsi di bidang pariwisata yang dilaksanakan oleh Badan Pariwisata dan Ekonomi Kreatif berdasarkan Peraturan Presiden Nomor 97 Tahun 2Ol9 tentang Badan Pariwisata dan Ekonomi Kreatif (Lembaran Negara Republik Indonesia Tahun 2Ol9 Nomor 27O), dialihkan menjadi aset, anggaran, dan dokumen Kementerian Pariwisata; dan
+3. pengalihan sumber daya manusia, aset, anggaran, dan dokumen sebagaimana dimaksud pada angka 1 dan angka 2 dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.
