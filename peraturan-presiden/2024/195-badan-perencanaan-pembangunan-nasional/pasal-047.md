@@ -1,0 +1,5 @@
+# Pasal 47
+(1) Sekretariat Utama terdiri atas paling banyak 5 (lima) biro. (21 Biro terdiri atas jabatan fungsional dan jabatan pelaksana.
+(3) Dalam hal tugas dan fungsi biro sebagaimana dimaksud pada ayat (2) tidak dapat dilaksanakan oleh jabatan fungsional, dapat dibentuk paling banyak 4 (empat) bagian. (41 Bagian sebagaimana dimaksud pada ayat (3) terdiri atas jabatan fungsional dan jabatan pelaksana.
+(5) Dalam hal tugas dan fungsi bagian sebagaimana dimaksud pada ayat (4) tidak dapat dilaksanakan oleh jabatan fungsional, dapat dibentuk paling banyak 3 (tiga) subbagian.
+(6) Ketentuan sebagaimana dimaksud pada ayat (5) dikecualikan untuk bagian yang menangani fungsi ketatausahaan pimpinan yang terdiri atas jabatan fungsional dan jabatan pelaksana danlatau sejumlah subbagian sesuai kebutuhan. (71 Pembentukan bagian sebagaimana dimaksud pada ayat (3) dan subbagian sebagaimana dimaksud pada ayat (5) dan ayat (6) dilakukan secara selektif dan didasarkan pada kriteria sesuai dengan ketentuan peraturan perundang-undangan. Pasal48... SK No 242540 A
