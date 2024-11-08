@@ -1,0 +1,2 @@
+# Pasal 48
+Seluruh jabatan yang ada beserta pejabat yang memangku jabatan di Badan Pariwisata dan Ekonomi Kreatif berdasarkan Peraturan Presiden Nomor 97 Tahun 2Ol9 tentang Badan Pariwisata dan Ekonomi Kreatif (Lembaran Negara Republik Indonesia Tahun 2Ol9 Nomor 2701, tetap melaksanakan tugas dan fungsinya sampai dengan dibentuknya jabatan baru dan diangkat pejabat baru berdasarkan Peraturan Presiden ini.

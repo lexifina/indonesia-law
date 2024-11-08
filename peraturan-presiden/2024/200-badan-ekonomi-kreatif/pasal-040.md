@@ -1,0 +1,2 @@
+# Pasal 40
+(1) Setiap unsur di lingkungan Bekraf dalam melaksanakan tugas dan fungsi menerapkan prinsip koordinasi, integrasi, sinkronisasi, dan kolaborasi di lingkungan Bekraf, antarinstansi pemerintah, dan dengan lembaga lain yang terkait. (21 Prinsip koordinasi, integrasi, sinkronisasi, dan kolaborasi sebagaimana dimaksud pada ayat (1) didukung dengan melakukan interoperabilitas data dan informasi.

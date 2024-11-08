@@ -1,0 +1,2 @@
+# Pasal 49
+Pelaksanaan tugas dan fungsi Bekraf dan Kementerian Pariwisata tetap menggunakan sumber daya manusia, aset, anggaran, dan dokumen pada Badan Pariwisata dan Ekonomi Kreatif berdasarkan Peraturan Presiden Nomor 97 Tahun 2Ol9 tentang Badan Pariwisata dan Ekonomi Kreatif (Lembaran Negara Republik Indonesia Tahun 2019 Nomor 2701, berdasarkan tugas dan fungsi sesuai dengan ketentuan peraturan perllndang-undangan. BABIX... SK No 242716A -t7-
