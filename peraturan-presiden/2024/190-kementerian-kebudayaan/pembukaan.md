@@ -1,0 +1,5 @@
+# Pembukaan
+Menimbang bahwa untuk melaksanakan ketentuan Pasal 11 Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara sebagaimana telah diubah dengan Undang-Undang Nomor 61 Tahun 2024 tentang Perubahan atas Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara, perlu menetapkan Peraturan Presiden tentang Kementerian Kebudayaan;
+Mengingat 1 Pasal 4 ayat (l) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; 2 Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara (Lembaran Negara Republik Indonesia Tahun 2OO8 Nomor 166, Tambahan Lembaran Negara Republik Indonesia Nomor 4916l. sebagaimana telah diubah dengan Undang-Undang Nomor 61 Tahun 2024 tentang Perubahan atas Undang-Undang Nomor 39 Tahun 2OO8 tentang Kementerian Negara (Lembaran Negara Republik Indonesia Tahun 2024 Nomor 225, Tambahan Lembaran Negara Republik Indonesia Nomor 69941; 3 Peraturan Presiden Nomor 140 Tahun 2024 tentang Organisasi Kementerian Negara (Lembaran Negara Republik Indonesia Tahun 2024 Nomor 250);
+MEMUTUSKAN:
+Menetapkan PERATURAN PRESIDEN TENTANG KEMENTERIAN KEBUDAYAAN. BAB I SK No 242682 A

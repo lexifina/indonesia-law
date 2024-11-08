@@ -1,0 +1,2 @@
+# Pasal 40
+Pada saat Peraturan Presiden ini mulai berlaku, pelaksanaan tugas dan fungsi di bidang kebudayaan oleh Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi sebagaimana diatur dalam Peraturan Presiden Nomor 62 Tahun 2O2l tentang Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi (Lembaran Negara Republik Indonesia Tahun 2O2l Nomor 156), dialihkan menjadi tugas dan fungsi yang dilaksanakan oleh Kementerian.
