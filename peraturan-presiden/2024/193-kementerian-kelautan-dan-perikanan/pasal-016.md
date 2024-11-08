@@ -1,0 +1,9 @@
+# Pasal 16
+SK No 222948 A Pasal 16 Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 15, Direktorat Jenderal Pengelolaan Kelautan menyelenggarakan fungsi:
+a. perurmusan kebijakan di bidang pengelolaan, pelestarian, rehabilitasi, restorasi, pengusahaan, pemanfaatan, dan pengendalian pemanfaatan sumber daya kelautan, pesisir, dan pulau-pulau kecil, konservasi ekosistem dan biota perairan, adaptasi dan mitigasi bencana laut, serta perlindungan dan pemberdayaan petambak garam;
+b. pelaksanaan kebijakan di bidang pengelolaan, pelestarian, rehabilitasi, restorasi, pengusahaan, pemanfaatan, dan pengendalian pemanfaatan sumber daya kelautan, pesisir, dan pulau-pulau kecil, konservasi ekosistem dan biota perairan, adaptasi dan mitigasi bencana laut, serta perlindungan dan pemberdayaan petambak garam;
+c. pen5rusunan norma, standar, prosedur, dan kriteria di bidang pengelolaan, pelestarian, rehabilitasi, restorasi, pengusahaan, pemanfaatan, dan pengendalian pemanfaatan sumber daya kelautan, pesisir, dan pulau-pulau kecil, konservasi ekosistem dan biota perairan, adaptasi dan mitigasi bencana laut, serta perlindungan dan pemberdayaan petambak garam;
+d. pemberian bimbingan teknis dan supervisi di bidang pengelolaan, pelestarian, rehabilitasi, restorasi, pengusahaan, pemanfaatan, dan pengendalian pemanfaatan sumber daya kelautan, pesisir, dan pulau-pulau kecil, konservasi ekosistem dan biota perairan, adaptasi dan mitigasi bencana laut, serta perlindungan dan pemberdayaan petambak garam;
+e. pelaksanaan pemantauan, analisis, evaluasi, dan pelaporan di bidang pengelolaan, pelestarian, rehabilitasi, restorasi, pengusahaan, pemanfaatan, dan pengendalian pemanfaatan sumber daya kelautan, pesisir, dan pulau-pulau kecil, konservasi ekosistem dan biota perairan, adaptasi dan mitigasi bencana laut, serta perlindungan dan pemberdayaan petambak garam;
+f. pelaksanaan administrasi Direktorat Jenderal; dan
+g. pelaksanaan fungsi lain yang diberikan oleh Menteri.
