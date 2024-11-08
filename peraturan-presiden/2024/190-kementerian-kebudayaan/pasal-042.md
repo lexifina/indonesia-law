@@ -1,0 +1,2 @@
+# Pasal 42
+SK No 247482 A Pasal 42 Pada saat Peraturan Presiden ini mulai berlaku, seluruh sumber daya manusia yang menduduki jabatan sesuai dengan nomenklatur jabatan yang berkaitan dengan tugas dan fungsi di bidang kebudayaan pada Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi berdasarkan Peraturan Presiden Nomor 62 Tahun 2O2l tentang Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi (Lembaran Negara Republik Indonesia Tahun 2O2l Nomor 156), melaksanakan tugas dan fungsinya pada Kementerian.
