@@ -1,0 +1,2 @@
+# Pasal 43
+Pelaksanaan tugas dan fungsi Kementerian dan Kementerian Koperasi, tetap menggunakan sumber daya manusia, aset, anggaran, dan dokumen pada Kementerian Koperasi dan Usaha Kecil dan Menengah berdasarkan Peraturan Presiden Nomor 96 Tahun 2O2O tentang Kementerian Koperasi dan Usaha Kecil dan Menengah (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 2141, berdasarkan tugas dan fungsi sesuai dengan ketentuan peraturan perundang-undangan.
