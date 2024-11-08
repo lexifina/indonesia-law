@@ -1,0 +1,2 @@
+# Pasal 43
+SK No 242593 A Pasal 43 Pada saat Peraturan Presiden ini mulai berlaku, seluruh sumber daya manusia yang menduduki jabatan sesuai dengan nomenklatur jabatan yang berkaitan dengan tugas dan fungsi di bidang koperasi pada Kementerian Koperasi dan Usaha Kecil dan Menengah berdasarkan peraturan Presiden Nomor 96 Tahun 2O2O tentang Kementerian Koperasi dan Usaha Kecil dan Menengah (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 214), melaksanakan tugas dan fungsinya di Kementerian.
