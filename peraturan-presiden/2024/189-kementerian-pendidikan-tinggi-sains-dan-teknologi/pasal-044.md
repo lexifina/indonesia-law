@@ -1,0 +1,2 @@
+# Pasal 44
+Pada saat Peraturan Presiden ini mulai berlaku, aset, anggaran, dan dokumen yang berkaitan dengan tugas dan fungsi di bidang pendidikan tinggi, pendidikan tinggi vokasi, riset, dan teknologi pada Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi berdasarkan Peraturan Presiden Nomor 62 Tahun 2O2I tentang Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi (Lembaran Negara Republik Indonesia Tahun 2O2l Nomor 156), menjadi aset, anggaran, dan dokumen Kementerian.

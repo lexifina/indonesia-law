@@ -1,0 +1,2 @@
+# Pasal 36
+SK No 247488 A Pasal 36 Dalam hal perumusan dan pelaksanaan kebijakan yang berkaitan dengan penyelenggaraan pendidikan profesi guru, penyelenggaraan pendidikan vokasi, dan penyelenggaraan sekolah unggulan berbasis sains, teknologi, teknik, dan matematika, Menteri berkoordinasi dengan menteri yang menyelenggarakan suburusan pemerintahan pendidikan dasar dan pendidikan menengah yang merupakan lingkup urusan pemerintahan di bidang pendidikan.

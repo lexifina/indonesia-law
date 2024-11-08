@@ -1,0 +1,2 @@
+# Pasal 24
+(1) Staf Ahli Bidang Regulasi mempunyai tugas memberikan rekomendasi terhadap isu-isu strategis kepada Menteri terkait dengan bidang regulasi. (21 Staf Ahli Bidang Penguatan Ekosistem Pendidikan Tinggi, Sains, dan Teknologi mempunyai tugas memberikan rekomendasi terhadap isu-isu strategis kepada Menteri terkait dengan bidang penguatan ekosistem pendidikan tinggi, sains, dan teknologi serta transformasi digital.

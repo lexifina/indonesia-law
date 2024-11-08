@@ -1,0 +1,2 @@
+# Pasal 43
+SK No 247468 A Pasal 43 Pada saat Peraturan Presiden ini mulai berlaku, seluruh sumber daya manusia yang menduduki jabatan sesuai dengan nomenklatur jabatan yang berkaitan dengan tugas dan fungsi di bidang pendidikan tinggi, pendidikan tinggi vokasi, riset, dan teknologi pada Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi berdasarkan Peraturan Presiden Nomor 62 Tahun 2O2I tentang Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi (Lembaran Negara Republik Indonesia Tahun 2O2l Nomor 156), melaksanakan tugas dan fungsinya pada Kementerian.

@@ -1,0 +1,2 @@
+# Pasal 42
+Pada saat Peraturan Presiden ini mulai berlaku, pelaksanaan tugas dan fungsi yang dilaksanakan sebagaimana dimaksud dalam Pasal 4I, menggunakan sumber daya manusia, aset, anggaran, dan dokumen Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi berdasarkan Peraturan Presiden Nomor 62 Tahun 2O2l tentang Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi (Lembaran Negara Republik Indonesia Tahun 2O2l Nomor 156), sesuai dengan tugas dan fungsi yang bersesuaian.
