@@ -1,0 +1,2 @@
+# Pasal 42
+Pada saat Peraturan Presiden ini mulai berlaku, pelaksanaan tugas dan fungsi yang dilaksanakan sebagaimana dimaksud dalam Pasal 41, menggunakan sumber daya manusia, aset, anggaran, dan dokumen Kementerian Koperasi dan Usaha Kecil dan Menengah berdasarkan Peraturan Presiden Nomor 96 Tahun 2O2O tentang Kementerian Koperasi dan Usaha Kecil dan Menengah (Lembaran Negara Republik Indonesia Tahun 2O2O Nomor 214), sesuai dengan tugas dan fungsi yang bersesuaian.
