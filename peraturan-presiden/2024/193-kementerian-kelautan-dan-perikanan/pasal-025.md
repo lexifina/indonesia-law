@@ -1,0 +1,10 @@
+# Pasal 25
+Dalam melaksanakan tugas sebagaimana dimaksud dalam Pasal 24, Direktorat Jenderal Penguatan Daya Saing Produk Kelautan dan Perikanan menyelenggarakan fungsi:
+a. perLlmusan kebijakan di bidang standardisasi, peningkatan nilai tambah, dan pengelolaan ketertelusuran produk kelautan dan perikanan, pengelolaan logistik ikan nasional, fasilitasi pemberdayaan usaha kelautan dan perikanan, serta pengolahan dan pemasaran hasil kelautan dan perikanan sesuai dengan ketentuan peraturan perundang-undangan;
+b. pelaksanaan kebijakan di bidang standardisasi, peningkatan nilai tambah, dan pengelolaan ketertelusuran produk kelautan dan perikanan, pengelolaan logistik ikan nasional, fasilitasi pemberdayaan usaha kelautan dan perikanan, serta pengolahan dan pemasaran hasil kelautan dan perikanan sesuai dengan ketentuan peraturan perundang-undangan;
+c. pen]rusunan. SK No 222954 A
+c. pen5rusunan norma, standar, prosedur, dan kriteria di bidang standardisasi, peningkatan nilai tambah, dan pengelolaan ketertelusuran produk kelautan dan perikanan, pengelolaan logistik ikan nasional, fasilitasi pemberdayaan usaha kelautan dan perikanan, serta pengolahan dan pemasaran hasil kelautan dan perikanan sesuai dengan ketentuan peraturan perundang-undangan;
+d. pemberian bimbingan teknis dan supervisi di bidang standardisasi, peningkatan nilai tambah, dan pengelolaan ketertelusuran produk kelautan dan perikanan, pengelolaan logistik ikan nasional, fasilitasi pemberdayaan usaha kelautan dan perikanan, serta pengolahan dan pemasaran hasil kelautan dan perikanan sesuai dengan ketentuan peraturan perundang-undangan;
+e. pelaksanaan pemantattan, analisis, evaluasi, dan pelaporan di bidang standardisasi, peningkatan nilai tambah, dan pengelolaan ketertelusuran produk kelautan dan perikanan, pengelolaan logistik ikan nasional, fasilitasi pemberdayaan usaha kelautan dan perikanan, serta pengolahan dan pemasaran hasil kelautan dan perikanan sesuai dengan ketentuan peraturan perundang-undangan;
+f. pelaksanaan administrasi Direktorat Jenderal; dan
+g. pelaksanaan fungsi lain yang diberikan oleh Menteri.
