@@ -1,0 +1,2 @@
+# Pasal 53
+Pada saat Peraturan Presiden ini mulai berlaku, semua merupakan peraturan perundang-undangan yang peraturan pelaksanaan dari Peraturan Presiden Nomor 62 Tahun 2O2l tentang Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi (Lembaran Negara Republik Indonesia Tahun 2O2l Nomor 156), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
