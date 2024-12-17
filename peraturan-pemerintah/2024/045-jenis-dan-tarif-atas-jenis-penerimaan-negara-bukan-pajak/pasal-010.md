@@ -1,0 +1,4 @@
+# Pasal 10
+Pada saat Peraturan Pemerintah ini mulai berlaku, terhadap jenis dan tarif Penerimaan Negara Bukan Pajak yang berasal dari: a, layanan... SK No236126A - lo-
+a. Iayanan keimigrasian berupa dokumen perjalanan Republik Indonesia, visa, izin keimigrasian, dan Penerimaan Negara Bukan Pajak lainnya yang telah diajukan sebelum Peraturan Pemerintah ini mulai berlaku, diselesaikan sesuai dengan ketentuan peraturan perundang-undangan saat perrnohonan diajukan; dan
+b. penerimaan kekayaan intelektual berupa biaya fiasa) penerbitan sertilikat hak cipta, biaya (iasa) penerbitan sertifikat desain industri, biaya (jasa) penerbitan sertifikat paten, dan biaya (iasa) penerbitan sertifikat merek, yang permohonannya telah diajukan sebelum Peraturan Pemerintah ini mulai berlaku, diselesaikan sesuai dengan ketentuan peraturan perundang-undangan saat permohonan diajukan.
