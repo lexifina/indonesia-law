@@ -1,0 +1,2 @@
+# Pasal 11
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan Peraturan Pemerintah Nomor 28 Tahun 2019 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Hukum dan Hak Asasi Manusia (Lembaran Negara Republik Indonesia Tahun 2O19 Nomor 71, Tambahan kmbaran Negara Republik Indonesia Nomor 6335) dinyatakan masih tetap berlaku sepanjang ddat( bertentangan dengan ketentuan dalam Peraturan Pemerintah ini.

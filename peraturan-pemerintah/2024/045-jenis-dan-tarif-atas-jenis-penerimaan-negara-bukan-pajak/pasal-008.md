@@ -1,0 +1,3 @@
+# Pasal 8
+jenis (1) Dengan pertimbangan tertentu tarif atas Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal 1 dapat ditetapkan sampai dengan RpO,OO (nol rupiah) atau Oo/o (nol persen) kecuali tarif atas jenis Penerimaan Negara Bukan Pajak yang sudah diatur sebagaimana dimaksud dalam ketentuan Pasal 4 sampai dengan Pasal 7. (21 Ketentuan mengenai besatan, persyaratan, dan tata cara pengenaan tarif sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Menteri Hukum dan Hak Asasi Manusia.
+(3) Besaran, persyaratan, dan tata cara pengenaan tarif sebagaimana dimaksud pada ayat (2) harus terlebih dahulu mendapat persetujuan Menteri Keuangan.
