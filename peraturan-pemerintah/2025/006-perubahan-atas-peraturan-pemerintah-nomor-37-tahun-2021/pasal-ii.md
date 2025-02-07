@@ -1,0 +1,4 @@
+# Pasal II
+l. Kementerian yang menyelenggarakan urusan BPJS pemerintahan di bidang, Ketenagakerjaan, dan BPJS Kesehatan menyesuaikan kepesertaan JKP paling lambat 15 (lima belas) hari kerja setelah berlakunya Peraturan Pemerintah ini. 2 Manfaat JKP disesuaikan dengan Peraturan Pemerintah ini terhitung sejak Peraturan Pemerintah ini
+3. Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan pelaksanaan dari Peraturan Pemerintah Nomor 37 Tahun 2021 tentang Penyelenggaraan Program Jaminan Kehilangan Pekerjaan (kmbaran Negara Republik Indonesia Tahun 2O21 Nomor 47, Tambahan Lembaran Negara Republik Indonesia Nomor 6649), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini.
+4. Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan. Agar SK No 230453 A Agar se"ap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah ini dengan penempatannya dalam kmbaran Negara Republik Indonesia.
