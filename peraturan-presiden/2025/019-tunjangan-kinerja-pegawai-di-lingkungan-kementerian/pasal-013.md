@@ -1,0 +1,2 @@
+# Pasal 13
+Pada saat Peraturan Presiden ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Presiden Nomor 136 Tahun 2018 tentang T\rnjangan Kinerja Pegawai di Lingkungan Kementerian Pendidikan dan Kebudayaan (Irmbaran Negara Republik Indonesia Tahun 2Ol8 Nomor 254), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Presiden ini.
