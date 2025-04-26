@@ -1,0 +1,2 @@
+# Pasal 9
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan perundang-undangan yang merupakan Peraturan pelaksanaan dari Peraturan Pemerintah Nomor 26 Tahun 2022 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Kementerian Energi dan Sumber Daya Mineral (Lembaran Negara Republik Indonesia Tahun 2O22 Nomor 167, Tambahan Lembaran Negara Republik Indonesia Nomor 6813), dinyatakan masih berlaku sepanjang tidak bertentangan dengan Peraturan Peme rintah 1nl.

@@ -1,0 +1,2 @@
+# Pasal 6
+Tarif atas jenis PNBP sebagaimana dimaksud dalam Pasal 1 ayat ( 1) huruf b subbidang ketenagalistrikan berupa penerbitan Nomor Registrasi Sertifikat Kompetensi Asesor Kompetensi Ketengalistrikan (NRSKAKK), Nomor Registrasi Sertifikat Kompetensi Asesor Kompetensi Badan Usaha (NRSKABU), dan penerbitan Sertilikat Kompetensi Tenaga Teknik Ketenagalistrikan dan Asesor Ketenagalistrikan yang diberikan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang energi dan sumber daya mineral, dikecualikan untuk jenderal asesor aparatur sipil negara direktorat
