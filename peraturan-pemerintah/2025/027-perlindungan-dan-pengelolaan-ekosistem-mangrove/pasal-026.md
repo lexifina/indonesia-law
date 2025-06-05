@@ -1,0 +1,2 @@
+# Pasal 26
+Dalam hal Penanggung Jawab Usaha dan/atau Kegiatan tidak melakukan penanggulangan kerusakan Ekosistem Mangrove sebagaimana dimaksud Pasal 25 ayat (3), dalam waktu paling lama 24 (dua puluh empat) jarn sejak diketahuinya terjadi kerusakan, Menteri, gubernur, atau bupati/wali kota sesuai dengan kewenangannya menetapkan pihak ketiga untuk melakukan penanggulangan kerusakan Ekosistem Mangrove atas biaya Penanggung Jawab Usaha dan/atau Kegiatan.
