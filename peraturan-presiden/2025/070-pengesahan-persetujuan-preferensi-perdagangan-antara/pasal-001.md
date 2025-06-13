@@ -1,0 +1,4 @@
+# Pasal 1
+SK No 2295764 -\,-e Pasal 1
+(1) Mengesahkan Persetujuan Preferensi Perdagangan antara Pemerintah Republik Indonesia dan Pemerintah Republik Islam Iran (Preferential Trade Agreement between the Gouernment of the Republic of Indonesia and the Gouernment of ttrc Islamic Republic of Iran) yang telah ditandatangani oleh Pemerintah Republik Indonesia dan Pemerintah Republik Islam Iran pada tanggal 23 Mei 2023 di Bogor, Indonesia.
+(2) Salinan naskah asli Persetujuan Preferensi Perdagangan antara Pemerintah Republik Indonesia dan Pemerintah Republik Islam Iran (Preferential Trade Agreement betueen the Gouernment of the Republic of Indonesia and the Gouernment of tle Islamic Republic of lran) dalam bahasa Indonesia, bahasa Persia, dan bahasa Inggris, sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
