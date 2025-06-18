@@ -1,0 +1,2 @@
+# Pasal 5
+(1) Penghimpunan sumber pendanaan yang diperoleh dari filantropi, masyarakat, individu, tanggung jawab sosial dan lingkungan perusahaan, dan sumber lain yang sah dan tidak mengikat sebagaimana dimaksud dalam Pasal 2 ayat (1) dilakukan sesuai dengan mekanisme hibah yang dikelola oleh LPSK. (21 Penghimpunan sumber pendanaan melalui mekanisme hibah sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.
