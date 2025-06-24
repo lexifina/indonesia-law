@@ -1,0 +1,2 @@
+# Pasal 17
+Deputi Bidang Pengelolaan Wilayah Banten, Jakarta, dan Jawa Barat mempunyai tugas melaksanakan penyiapan perumusan dan pelaksanaan kebijakan, koordinasi dan sinkronisasi kebijakan, serta pemantauan dan evaluasi di bidang persiapan, perencanaan, pembangunan, dan pengembangan Pantura Jawa pada Pemerintah Daerah di Wilayah Provinsi Banten, Provinsi Daerah Khusus Ibukota Jakarta, dan Provinsi Jawa Barat.
