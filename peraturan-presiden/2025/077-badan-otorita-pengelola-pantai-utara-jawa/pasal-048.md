@@ -1,0 +1,2 @@
+# Pasal 48
+Pembinaan dan pengelolaan sumber daya manusia, keuangan, perlengkapan, kearsipan, dokumentasi, dan persandian diselenggarakan oleh BOP Pantura Jawa dengan menerapkan sistem pemerintahan berbasis elektronik dalam rangka mendukung transformasi digital.
