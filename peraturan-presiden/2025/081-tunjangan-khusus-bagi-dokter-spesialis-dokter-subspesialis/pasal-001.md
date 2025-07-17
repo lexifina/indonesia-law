@@ -1,0 +1,4 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan: I. T\rnjangan Khusus bagi Dokter Spesialis, Dokter Subspesialis, Dokter Gigi Spesialis, dan Dokter Gigi Subspesialis yang bertugas di Daerah Tertinggal, Perbatasan, dan Kepulauan yang selanjutnya disebut T\rnjangan Khusus adalah tunjangan yang khusus diberikan kepada dokter spesialis, dokter subspesialis, dokter gigi spesialis, dan dokter grgr subspesialis yang bertugas di daerah tertinggal, perbatasan, dan kepulauan sebagai bentuk penghargaan dalam melaksanakan pelayanan kesehatan pada fasilitas pelayanan kesehatan.
+2. Daerah Tertinggal, Perbatasan, dan Kepulauan selanjutnya disingkat DTPK adalah kabupaten/kota pada daerah tertinggal, perbatasan, dan/ atau kepulauan yang ditetapkan sesuai dengan ketentuan peraturan perundang-undangan yang memenuhi kriteria tertentu.
+3. Menteri adalah menteri yang menyelenggarakan urusan pemerintahan di bidang kesehatan.
