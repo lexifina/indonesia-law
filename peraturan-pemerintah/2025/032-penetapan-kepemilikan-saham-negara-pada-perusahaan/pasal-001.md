@@ -1,0 +1,2 @@
+# Pasal 1
+Negara Republik Indonesia menetapkan kepemilikan saham negara pada Perusahaan Perseroan (Persero) PT Bahana Mitra Investa sebagai akibat hibah saham milik Perusahaan Perseroan (Persero) PI Bahana Pembinaan Usaha Indonesia kepada Negara sebesar l% (satu persen) saham ekuivalen dengan Rp40.0O0.000,00 (empat puluh juta rupiah) yang selanjutnya telah diklasifikasikan sebagai saham seri A Dwiwarna pada Perusahaan Perseroan (Persero) PI Bahana Mitra Investa.
