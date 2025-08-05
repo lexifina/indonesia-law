@@ -1,0 +1,5 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan: 1 Peta Jalan Pelindungan Anak di Ranah Dalam Jaringan Tahun 2025-2029 yang selanjutnya disebut Peta Jalan adalah dokumen perencErnaan pembangunan yang memuat panduan pelaksanaan pelindungan anak dari segala bentuk penyalahgunaan teknologi informasi dan komunikasi di ranah dalam jaringan. 2 Pelindungan Anak adalah segala kegiatan untuk menjamin dan melindungi anak dan hak-halnya agar dapat hidup, tumbuh, berkembang, dan secara optimal sesuai dengan harkat dan martabat kemanusiaan, serta mendapat pelindungan dari kekerasan dan diskriminasi.
+3. Anak adalah seseorang yang belum berusia 18 (delapan belas) tahun, termasuk anak yang masih dalam kandungan.
+4. Ranah Dalam Jaringan adalah lingkungan yang terhubung dengan jaringan internet, jaringan komputer, dan/ atau jaringan sistem elektronik.
+5. Menteri adalah menteri yang menyelenggarakan urusan pemerintahan di bidang pemberdayaan perempuan dan suburusan pemerintahan di bidang perlindungan anak yang merupakan lingkup urusan pemerintahan di bidang pemberdayaan perempuan.
