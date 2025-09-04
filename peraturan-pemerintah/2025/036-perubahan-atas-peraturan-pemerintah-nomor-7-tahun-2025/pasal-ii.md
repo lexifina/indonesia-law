@@ -1,0 +1,2 @@
+# Pasal II
+1 Perusahaan industri padat karya tertentu yang telah melunasi Iuran JKK bulan Agustus 2O25 dan/ atau Iuran bulan berikutnya dan terdapat kelebihan maka kelebihan pembayaran Iuran JKK tersebut diperhitungkan untuk Iuran JKK bulan berikutnya. 2 Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan. Agar SK No272490A gl LIK-5 Agar setiap orang memerintahkan Peraturan Pemerintah ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.
