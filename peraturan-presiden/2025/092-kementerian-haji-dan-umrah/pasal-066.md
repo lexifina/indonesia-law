@@ -1,0 +1,2 @@
+# Pasal 66
+SK No 249681A Pasal 66 Pengalihan pegawai sebagaimana dimaksud dalam Pasal 62, pengalihan aset sebagaimana dimaksud dalam Pasal 64, penggunaan dan pengalihan program dan anggaran sebagaimana dimaksud dalam Pasal 65, serta dokumen dikoordinasikan oleh Kementerian Koordinator Bidang Pembangunan Manusia dan Kebudayaan yang dalam pelaksanaurnnya berkoordinasi dengan melibatkan kementerian / lembaga terkait.
