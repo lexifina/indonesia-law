@@ -1,0 +1,2 @@
+# Pasal 12
+SK No257750A Pasal 12 Dalam l,ayanan Digital Terpadu Minerba, menteri yang menyelenggarakan urusan pemerintahan di bidang lingkungan hidup/kepala badan pengendalian lingkungan hidup dan menteri yang menyelenggarakan urusan pemerintahan di bidang kehutanan melaksanakan layanan pemberian notifikasi kepada layanan Digital Terpadu Minerba mengenai pelanggaran di bidang lingkungan hidup dan kehutanan oleh Pelaku Usaha.
