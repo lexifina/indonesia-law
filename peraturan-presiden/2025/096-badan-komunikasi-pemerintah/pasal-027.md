@@ -1,0 +1,2 @@
+# Pasal 27
+Ketentuan lebih lanjut mengenai tugas, fungsi, susunan organisasi, dan tata kerja Sekretariat ditetapkan oleh menteri yang menyelenggarakan urusan pemerintahan di bidang kesekretariatan negara atas usul Kepala setelah mendapat persetujuan tertulis dari menteri yang menyelenggarakan urusan pemerintahan di bidang aparatur negara.
