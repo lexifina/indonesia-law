@@ -1,0 +1,2 @@
+# Pasal II
+I Pada saat Peraturan Pemerintah ini mulai berlaku, terhadap Setiap Orang yang sedang berproses dan telah memenuhi persyaratan sesuai dengan ketentuan Peraturan Pemerintah ini, dilakukan verifikasi oleh Satuan T\rgas Penertiban Kawasan Hutan untuk menentukan kelanjutan proses berikutnya. 2 Peraturan Pemerintah ini mulai berlaku pada tanggal diundangkan. Agar SK No 085960A Agar setiap orang memerintahkan Peraturan Pemerintah ini dengan penempatannya dalam l,embaran Negara Republik Indonesia.
