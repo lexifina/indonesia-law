@@ -1,0 +1,2 @@
+# Pasal 1
+the Pacific Settlement of (1) Mengesahkan 1907 Conuention for International Di-sputes (Konvensi tentang Penyelesaian Sengketa Internasional Secara Damai 1907) yang telah ditandatangani pada tanggal 18 Oktober l9O7 di Den Haag, Belanda. Pacific (21 Salinan naskah asli 19O7 Conuention for tle Settlement of International Disputes (Konvensi tentang Penyelesaian Sengketa Internasional Secara Damai 19O7) dalam bahasa Inggris dan terjemahannya dalam bahasa Indonesia sebagaimana terlampir dan merupakan bagian tidak terpisahkan dari Peraturan Presiden ini.
