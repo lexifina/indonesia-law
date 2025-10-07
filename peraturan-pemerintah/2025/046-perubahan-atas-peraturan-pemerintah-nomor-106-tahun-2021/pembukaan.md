@@ -1,0 +1,10 @@
+# Pembukaan
+Menimbang a. bahwa dalam rangka mewujudkan percepatan pembangunan dan pelaksanaan otonomi khusus di wilayah Provinsi Papua, Peraturan Pemerintah Nomor 106 Tahun 2O21 tentang Kewenangan dan Kelembagaan Pelaksanaan Kebijakan Otonomi Khusus Provinsi Papua perlu diubah;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu menetapkan Peraturan Pemerintah tentang Perubahan atas Peraturan Pemerintah Nomor 106 Tahun 2O2l lentang Kewenangan dan Kelembagaan Pelaksanaan Kebijakan Otonomi Khusus Provinsi Papua;
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 2l Tahun 2OOl tentang Otonomi Khusus bagi Provinsi Papua (Lembaran Negara Republik Indonesia Tahun 2OOl Nomor 135, Tambahan Lcmbaran Negara Republik Indonesia Nomor 4151) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-Undang Nomor 2 Tahun 2O2l tentang Perubahan Kedua atas Undang-Undang Nomor 2l Tahun 2001 tentang Otonomi Khusus bagi Provinsi Papua (Lembaran Negara Republik Indonesia Tahun 2O2l Nomor 155, Tambahan kmbaran Negara Republik Indonesia Nomor 6697);
+3. Undang-Undang... SK No249029A
+3. Undang-Undang Nomor 23 Tahun 2OL4 tentang Pemerintahan Daerah (Lembaran Negara Republik Indonesia Tahun 2O14 Nomor 244, Tarl:bahan Lembaran Negara Republik Indonesia Nomor 5587) sebagaimana telah beberapa kali diubah, terakhir dengan Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Peraturan Pemerintah Pengganti Undang-Undang Nomor 2 Tahun 2022 tentang Cipta Kerja Menjadi Undang-Undang (kmbaran Negara Republik Indonesia Tahun 2O23 Nomor 41, Tambahan Lembaran Negara Republik Indonesia Nomor 6856);
+4. Peraturan Pemerintah Nomor 106 Tahun 2O2L lentang Kewenangan dan Kelembagaan Pelaksanaan Kebijakan Otonomi Khusus Provinsi Papua (Lembaran Negara Republik Indonesia Tahun 2021 Nomor 238, Tambahan kmbaran Negara Republik Indonesia Nomor 6730);
+MEMUTUSKAN:
+Menetapkan: PERATURAN PEMERINTAH TENTANG PERUBAHAN ATAS PERATURAN PEMERINTAH NOMOR 106 TAHUN 2O2I TENTANG KEWENANGAN DAN KELEMBAGAAN PELAKSANAAN KEBIJAKAN OTONOMI KHUSUS PROVINSI PAPUA.
