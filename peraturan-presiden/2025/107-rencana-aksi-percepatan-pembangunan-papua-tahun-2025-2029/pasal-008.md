@@ -1,0 +1,2 @@
+# Pasal 8
+Menteri yang menyelenggarakan urusan pemerintahan di bidang perencanaan pembangunan nasional, menteri yang menyelenggarakan urusan pemerintahan dalam negeri, dan menteri yang menyelenggarakan urusan pemerintahan di bidang keuangan negara memastikan keselarasan pelaksanaan RAPPP dengan perencanaan pembangunan nasional, perencanaan pembangunan daerah, dan RAP sesuai dengan tugas, fungsi, dan kewenangannya. Pasal 9... SK No 263915 A
