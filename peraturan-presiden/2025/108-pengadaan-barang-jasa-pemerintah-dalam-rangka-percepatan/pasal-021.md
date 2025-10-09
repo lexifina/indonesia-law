@@ -1,0 +1,3 @@
+# Pasal 21
+(1) Pemenuhan Pengelola Pengadaan Barang/Jasa dan sumber daya manusia Pengadaan Barang/Jasa di Papua dilaksanalan sesuai dengan ketentuan peraturan perundang-undangan mengenai Pengadaan Barang/ Jasa Pemerintah. (21 Selain ketentuan sebagaimana dimaksud pada ayat (1), diberlakukan ketentuan khusus untuk pemenuhan Pengelola Pengadaan Barang/Jasa dan sumber daya manusia Pengadaan Barang/Jasa bersertifikat kompetensi di bidang Pengadaan Barang/Jasa sesuai dengan tipologinya bagi aparatur sipil negara pemerintah daerah di Papua.
+(3) Ketentuan mengenai ketentuan khusus sebagaimana dimaksud pada ayat (2) diatur dalam peraturan kepala lembaga pemerintah yang bertugas mengembangkan dan merumuskan kebijakan Pengadaan Barang/Jasa Pemerintah. BABV... SK No254754A
