@@ -1,0 +1,2 @@
+# Pasal 20
+Dalam hal penugasan pembelian tenaga listrik dari PSEL sebagaimana dimaksud dalam Pasal 5 ayat (21 oleh PT PLN (Persero) menyebabkan peningkatan biaya pokok pembangkit tenaga listrik PT PLN (Persero), termasuk pembangunan jaringan ketenagalistrikan dari lokasi PSEL sampai ke jaringan listrik PT PLN (Persero), PT PLN (Persero) diberikan kompensasi atas semua biaya yang telah dikeluarkan dan pembayaran dilaksanakan berdasarkan ketentuan peraturan perundang-undangan.
