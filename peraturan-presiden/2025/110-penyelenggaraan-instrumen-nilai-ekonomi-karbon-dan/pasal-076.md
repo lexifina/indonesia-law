@@ -1,0 +1,3 @@
+# Pasal 76
+(1) MRV untuk Aksi Mitigasi Perubahan Iklim, Aksi Adaptasi Perubahan Iklim, dan instrumen NEK dilaksanakan secara terintegrasi. (21 Integrasi sebagaimana dimaksud pada ayat (l) dilakukan dengan prinsip elisien, efektif, dan transparan.
+(3) Pedoman pelaksanaan MRV untuk Aksi Mitigasi Perubahan Iklim dan Aksi Adaptasi Perubahan Iklim sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Menteri setelah berkoordinasi dengan Menteri Terkait. (41 Pedoman pelaksanaan MRV untuk penyelenggaraan instrumen NEK sebagaimana dimaksud pada ayat (1) diatur dalam Peraturan Menteri Terkait setelah berkoordinasi dengan komite pengarah.

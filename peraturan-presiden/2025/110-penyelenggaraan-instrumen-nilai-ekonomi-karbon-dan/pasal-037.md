@@ -1,0 +1,2 @@
+# Pasal 37
+(1) Adaptasi Perubahan Iklim bidang lain untuk bidang kelautan dan perikanan dilaksanakan oleh kementerian yang menyelenggarakan urusan pemerintahan di bidang kelautan dan perikanan. (21 Kebijakan bidang kelautan dan perikanan sebagaimana dimaksud pada ayat (l) dilaksanakan sesuai dengan perkembangan ilmu pengetahuan dan teknologi dan dapat dipertimbangkan dalam Aksi Adaptasi Perubahan Iklim bidang lain untuk bidang kelautan dan perikanan dalam rangka pencapaian target NDC.
