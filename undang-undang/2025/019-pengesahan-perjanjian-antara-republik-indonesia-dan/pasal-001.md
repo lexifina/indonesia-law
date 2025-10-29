@@ -1,0 +1,2 @@
+# Pasal 1
+Mengesahkan Perjanjian antara Republik Indonesia da-ri Federasi Rusia tentang Ekstradisi (Treatg behaeen tle Republic of Indonesia and the Russian Federation on Ex-tradition) yang telah ditandatangani pada tanggal 31 Maret 2023 di Bali, Indonesia, yang salinan naskah aslinya dalam bahasa Indonesia, bahasa Rusia, dan bahasa Inggris sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Undang-Undang ini.
