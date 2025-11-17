@@ -1,0 +1,3 @@
+# Pasal 11
+(1) Perencanaan pemanfaatan data dan sistem informasi sebagaimana dimaksud dalam Pasal 7 ayat (2) huruf d dilakukan untuk mendukung pemetaan, pendataan, pelaporan, dan pemantauan penyelenggaraan Program Makan Bergizi Gratis secara waktu nyata dan digital. (21 Perencanaan pemanfaatan data dan sistem informasi sebagaimana dimaksud pada ayat (1) juga dilakukan untuk keperluan verifikasi dan pembaharuan data penerima manfaat secara berkala.
+(3) Pemanfaatan data dan sistem informasi dilakukan oleh kementerian/lembaga sesuai dengan tugas dan kewenangan masing-masing. Pasal 12... SK No 268793 A

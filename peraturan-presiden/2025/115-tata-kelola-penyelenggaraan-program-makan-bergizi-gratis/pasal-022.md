@@ -1,0 +1,2 @@
+# Pasal 22
+(1) Dalam hal penyelenggaraan Program Makan Bergizi Gratis dilaksanakan di kawasan tertinggal, terluar, terdepan, perbatasan, terpencil, kepulauan, dan/atau rawan konflik, Badan Gizi Nasional dapat melibatkan Kepolisian Negara Republik Indonesia dan/atau meminta perbantuan kepada Tentara Nasional Indonesia. (21 Mekanisme perbantuan sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan. Paragraf 3... SK No268796A E:FFITII,N REPI.JBLIK INDONESIA
