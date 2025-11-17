@@ -1,0 +1,3 @@
+# Pasal 26
+(1) Badan Gizi Nasional menjamin standar gizi dalam penyediaan makanan bergizi secara gratis. (2t Standar gizi sebagaimana dimaksud pada ayat (l) memperhatikan pola konsumsi pangan yang beragam, bergizi seimbang, dan aman serta sesuai dengan potensi dan kearifan lokal.
+(3) Ketentuan lebih lanjut mengenai standar gizi sebagaimana dimaksud pada ayat (1) dan ayat (21 diatur dengan Peraturan Badan Gizi Nasional setelah berkoordinasi dengan menteri yang menyelenggarakan urusan pemerintahan di bidang kesehatan dan kepala lembaga pemerintah yang melaksanakan tugas pemerintahan di bidang pangan.
