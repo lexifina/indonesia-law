@@ -1,0 +1,2 @@
+# Pasal 30
+(1) Dalam pelaksanaan penyelenggaraan Program Makan Bergizi Gratis harus melibatkan tim koordinasi penyelenggaraan Program Makan Bergizi. Gratis yang ditetapkan oleh Presiden. (21 Ketentuan mengenai keterlibatan tim koordinasi penyelenggaraan Program Makan Bergizi Gratis sebagaimana dimaksud pada ayat (l) diatur dengan Peraturan Menteri Koordinator selaku ketua tim koordinasi penyelenggaraan Program Makan BergSzi Gratis. Bagian SK No 047151 A
