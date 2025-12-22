@@ -1,0 +1,2 @@
+# Pasal 9
+Hak keuangan bagi Kelompok Pakar Strategis dan Industri Pertahanan, Deputi, dan Tenaga Ahli Dewan Pertahanan Nasional yang berasal dari Pegawai Negeri Sipil atau prajurit Tentara Nasional Indonesia dibayarkan sebesar selisih antara hak keuangan sebagaimana dimaksud dalam Pasal 3 dan penghasilan yang diterima sebagai Pegawai Negeri Sipil atau prajurit Tentara Nasional Indonesia sesuai dengan ketentuan peraturan perundang-undangan.
