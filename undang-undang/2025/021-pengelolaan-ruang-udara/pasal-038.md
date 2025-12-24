@@ -1,0 +1,4 @@
+# Pasal 38
+(1) Kawasan udara di atas objek vital nasional sebagaimana dimaksud dalam Pasal 33 ayat (1) huruf e merupakan kawasan udara tertentu di Wilayah Udara dan/ atau di Ruang Udara internasional di wilayah yurisdiksi Indonesia.
+(2) Kawasan... SK No248826A (21 Kawasan udara di atas objek vital nasional yang berada di Wilayah Udara sebagaimana dimaksud pada ayat (1) dapat ditetapkan statusnya sebagai kawasan udara terlarang, kawasan udara terbatas, atau kawasan udara berbahaya berdasarkan kebutuhan dan/ atau kategori ancarnan.
+(3) Kawasan udara di atas objek vital nasional yang berada di Ruang Udara internasional di wilayah yurisdiksi Indonesia sebagaimana dimalsud pada ayat (1) dapat ditetapkan kawasan udara keselamatan. mengenai penetapan kawasan l4l Ketentuan lebih lanjut udara di atas objek vital nasional diatur dengan Peraturan Pemerintah.

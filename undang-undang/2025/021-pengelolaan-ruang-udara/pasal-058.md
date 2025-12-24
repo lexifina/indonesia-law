@@ -1,0 +1,2 @@
+# Pasal 58
+Dalam hal tindak pidana sebagaimana dimaksud dalam Pasal 53 sampai dengan Pasal 57 dilakukan oleh korporasi, tuntutan dan sanksi pidananya dijatuhkan terhadap korporasi, pengurus korporasi yang mempunyai kedudukan fungsional, pemberi perintah, pemegang kendali, dan/atau pemilik manfaat korporasi, berupa pidana denda dengan tambahan pemberatan I / 3 (sepertiga) dari pidana denda yang dijatuhkan. BABVII... SK No 248835 A
