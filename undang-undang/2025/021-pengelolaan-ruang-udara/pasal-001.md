@@ -1,0 +1,15 @@
+# Pasal 1
+Dalam Undang-Undang ini yang dimaksud dengan:
+1. Ruang Udara adalah ruang yang mengelilingi dan melingkupi seluruh permukaan bumi yang mengandung udara yang bersifat gas.
+2. Pengelolaan Ruang Udara adalah kegiatan perencanaan, pemanfaatan, pengendalian, dan pengawas€rn Ruang Udara.
+3. Wilayah Udara adalah wilayah kedaulatan udara di atas wilayah daratan dan perairan Indonesia sebagai suatu negara kepulauan.
+4. Pesawat... SK No 248810A
+4. Pesawat Udara adalah setiap mesin atau alat yang dapat terbang di atmosfer karena gaya angkat dari reaksi udara, teteFi bukan karena reaksi udara terhadap permukaan bumi yang digunakan untuk penerbangan. pesawat 5. Pesawat Udara Sipil Indonesia adalah Udara yang digunalan untuk kepentingan angkutan udara niaga dan bukan niaga yang memiliki tanda pendaftaran Indonesia dan tanda kebangsaan Indonesia, termasuk pesawat udara sipil asing yang disewa tanpa awak Pesawat Udara dan/atau dioperasikan oleh operator penerbangan Indonesia.
+6. Pesawat Udara Sipil Asing adalah Pesawat Udara yang digunakan untuk kepentingan angkutan udara niaga dan bukan niaga yang memiliki tanda pendaftaran asing dan tanda kebangsaan asing. pesawat 7. Pesawat Udara Negara Indonesia adalah Udara yang digunakan oleh Tentara Nasional Indonesia, Kepolisian Negara Republik Indonesia, kepabeanan, dan instansi pemerintah tertentu untuk menjalankan fungsi dan kewenangan penegakan kedaulatan, penegalan hukum, dan tugas lainnya sesuai dengan ketentuan peraturan perundang-undangan. pesawat 8. Pesawat Udara Negara Asing adalah Udara yang dioperasikan sebagai Pesawat Udara negara oleh pemerintah negara asing.
+9. Wahana Udara adalah setiap mesin atau alat selain Pesawat Udara, yang menggunakan Ruang Udara sebagai tempat dan/atau media gerak. 1O. Wahana Udara Sipil Indonesia adalah Wahana Udara yang mempunyai tanda pendaftaran Indonesia, tanda kebangsaan Indonesia, dan/ atau yang dioperasikan oleh operator Indonesia untuk menyelenggarakan kegiatan sipil.
+11. Wahana Udara Negara Indonesia adalah Wahana Udara yang digunakan oleh Tentara Nasional Indonesia, Kepolisian Negara Republik Indonesia, kepabeanan, dan instansi pemerintah tertentu untuk menjalankan fungsi dan kewenangan penegakan kedaulatan, penegakan hukum, dan tugas lainnya sesuai dengan ketentuan peraturan perundang-undangan.
+12. Wahana... SK No2488ll A
+12. Wahana Udara Sipil Asing adalah Wahana Udara yang mempunyai tanda pendaftaran asing, tanda kebangsaan asing, dan/ atau yang dioperasikan oleh operator asing untuk menyelenggarakan kegiatan untuk kepentingan sipil.
+13. Wahana Udara Negara Asing adalah Wahana Udara yang dioperasikan sebagai Wahana Udara negara oleh pemerintah negara asing.
+14. Pemerintah Pusat yang selanjutnya disebut Pemerintah adalah Presiden Republik Indonesia yang memegang kekuasaan pemerintahan Negara Republik Indonesia yang dibantu oleh Wakil Presiden dan menteri sebagaimana dimaksud dalam Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.
+15. Setiap Orang adalah perseorangan, termasuk korporasi.
