@@ -1,0 +1,2 @@
+# Pasal 3
+(1) Nilai penambahan penyertaan modal negara sebagaimana dimaksud dalam Pasal 2 sebesar Rp6.684.O22.705.000,O0 (enam triliun enam ratus delapan puluh empat miliar dua puluh dua juta tu-iuh ratus lima ribu rupiah). (21 Penambahan penyertaan modal negara sebagaimana dimaksud pada ayat (1) bersumber dari Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2025 sebagaimana ditetapkan kembali dalam Rincian Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2025.
