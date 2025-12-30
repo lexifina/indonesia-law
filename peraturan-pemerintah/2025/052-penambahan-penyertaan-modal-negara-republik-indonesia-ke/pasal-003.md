@@ -1,0 +1,4 @@
+# Pasal 3
+SK No 275688 A Pasal 3
+(1) Nilai penambahan penyertaan modal negara sebagaimana dimaksud dalam Pasal 2 sebesar Rp473.000.00O.000,0O (empat ratus tqiuh puluh tiga miliar rupiah). (21 Penambahan penyertaan modal negara sebagaimana dimaksud pada ayat (1) selanjutnya diteruskan menjadi penambahan penyertaan modal ke dalam modal saham Perusahaan Perseroan (Persero) PT Industri Kereta Api dengan tetap mempertahankan l% (satu persen) saham seri A Dwiwarna milik Negara Republik Indonesia pada Perusahaan Perseroan (Persero) PT Industri Kereta Api.
+(3) Penambahan penyertaan modal negara sebagaimana dimaksud pada ayat (1) bersumber dari Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2025 sebagaimana ditetapkan kembali dalam rincian Anggaran Pendapatan dan Belanja Negara Tahun Anggaran 2025.
