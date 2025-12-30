@@ -1,0 +1,2 @@
+# Pasal 1
+(1) Pemerintah Pusat memberikan penugasan kepada Perusahaan Perseroan (Persero) PT Kereta Api Indonesia untuk menyediakan sarana perkeretaapian berupa kereta rel listrik untuk meningkatkan pelayanan angkutan kereta api kepada masyarakat. perkeretaapian l2l Penugasan penyediaan sarana sebagaimana dimaksud pada ayat (1) dilaksanakan melalui pengadaan dan retrofit sarana perkeretaapian dengan mengutamakan produk dalam negeri dan mempertimbangkan kapasitas produksi industri dalam negeri sesuai dengan ketentuan peraturan perundang-undangan.
