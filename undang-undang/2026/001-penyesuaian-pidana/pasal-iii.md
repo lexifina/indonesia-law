@@ -1,0 +1,3 @@
+# Pasal III
+(l) Ketentuan pidana di luar Undang-Undang Nomor I Tahun 2O23 tentanlg Kitab Undang-Undang Hukum Pidana yang ancaman pidana penjaranya di atas 15 (lima belas) tahun tanpa alternatif pidana seumur hidup atau pidana mati, diubah menjadi pidana penjara paling lama 15 (lima belas) tahun.
+(2) Ketentuan pidana di luar Undang-Undang Nomor 1 Tahun 2O23 tentang Kitab Undang-Undang Hukum Pidana yang ancaman pidana penjaranya seumur hidup tanpa alternatif pidana penjara maksimum atau pidana mati, diubah menjadi pidana penjara seumur hidup atau paling lama 20 (dua puluh) tahun. BAB II PENYESUAIAN PIDANA DALAM PERATURAN DAERAH
