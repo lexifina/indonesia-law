@@ -1,0 +1,1 @@
+Pada saat Undang-Undang ini mulai berlaku Undang-Undang Nomor 8 Tahun 1981 tentang Hukum Acara Pidana (Lembaran Negara Republik Indonesia Tahun 1981 Nomor 76, Tambahan Lembaran Negara Republik Indonesia Nomor 3209) dicabut dan dinyatakan tidak berlaku.

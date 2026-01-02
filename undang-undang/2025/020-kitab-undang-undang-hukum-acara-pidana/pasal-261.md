@@ -1,0 +1,1 @@
+Untuk perkara lalu lintas jalan, tidak diperlukan berita acara pemeriksaan, namun catatan sebagaimana dimaksud dalam Pasal 260 ayat (1) segera diserahkan kepada pengadilan paling lambat pada kesempatan hari sidang pertama berikutnya.

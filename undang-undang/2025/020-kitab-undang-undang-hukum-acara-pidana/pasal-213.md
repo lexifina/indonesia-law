@@ -1,0 +1,1 @@
+Jika Keterangan Saksi di sidang berbeda dengan keterangan yang terdapat dalam berita acara, Hakim ketua sidang mengingatkan Saksi mengenai hal tersebut dan meminta keterangan mengenai perbedaan yang ada dan dicatat dalam berita acara pemeriksaan sidang.

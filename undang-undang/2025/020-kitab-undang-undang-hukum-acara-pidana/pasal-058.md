@@ -1,0 +1,1 @@
+Penanganan setiap tindak pidana dilaksanakan oleh Penyidik dengan melibatkan Penuntut Umum dengan cara berkoordinasi sesuai dengan kewenangan masing-masing dalam kerangka sistem peradilan pidana terpadu.

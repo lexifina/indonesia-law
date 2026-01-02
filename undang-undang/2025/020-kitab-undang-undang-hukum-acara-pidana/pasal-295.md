@@ -1,0 +1,2 @@
+(1) Jika pengadilan tinggi berpendapat bahwa dalam pemeriksaan tingkat pertama ternyata terdapat kelalaian dalam penerapan hukum acara, kekeliruan, atau kurang lengkap, pengadilan tinggi dapat memerintahkan pengadilan negeri untuk memperbaiki hal tersebut atau pengadilan tinggi melakukannya sendiri melalui putusan.
+(2) Dalam hal diperlukan, pengadilan tinggi dapat membatalkan penetapan dari pengadilan negeri sebelum putusan pengadilan tinggi dijatuhkan.

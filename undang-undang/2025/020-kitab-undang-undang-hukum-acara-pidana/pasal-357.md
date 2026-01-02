@@ -1,0 +1,1 @@
+Kepala lembaga pemasyarakatan menyampaikan kepada Hakim pengawas dan pengamat mengenai informasi secara berkala mengenai perilaku narapidana tertentu yang ada dalam pengamatan Hakim pengawas dan pengamat tersebut.

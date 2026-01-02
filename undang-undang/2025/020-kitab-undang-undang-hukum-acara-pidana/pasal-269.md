@@ -1,0 +1,2 @@
+(1) Dalam ruang sidang, setiap orang wajib menunjukkan sikap hormat kepada pengadilan dan mematuhi perintah pengadilan yang dikeluarkan untuk kepentingan proses peradilan.
+(2) Setiap orang yang berada di sidang pengadilan bersikap tidak sesuai dengan martabat pengadilan, menyerang integritas aparat penegak hukum, petugas pengadilan, atau persidangan dalam sidang pengadilan dan tidak menaati tata tertib setelah mendapat peringatan dari Hakim ketua sidang, atas perintah Hakim ketua sidang, yang bersangkutan dikeluarkan dari ruang sidang.

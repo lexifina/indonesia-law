@@ -1,0 +1,2 @@
+(1) Kecuali untuk pelaksanaan pidana mati, pemusnahan, perusakan barang bukti, permohonan peninjauan kembali atas suatu putusan tidak menangguhkan atau menghentikan pelaksanaan dari putusan tersebut.
+(2) Dalam hal permohonan peninjauan kembali sudah diterima oleh Mahkamah Agung dan pemohon meninggal dunia, mengenai diteruskan atau tidaknya peninjauan kembali tersebut diserahkan kepada ahli warisnya.

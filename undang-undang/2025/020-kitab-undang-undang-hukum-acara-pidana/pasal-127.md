@@ -1,0 +1,2 @@
+(1) Dalam hal Tertangkap Tangan, Penyidik berwenang menyita paket, surat, atau benda yang pengangkutannya atau pengirimannya dilakukan oleh kantor pos dan telekomunikasi, perusahaan komunikasi, atau perusahaan jasa pengangkutan sepanjang paket, surat, atau benda tersebut diperuntukkan bagi Tersangka atau yang berasal dari Tersangka.
+(2) Setelah melakukan Penyitaan sebagaimana dimaksud pada ayat (1), Penyidik memberikan surat tanda penerimaan kepada Tersangka dan pejabat kantor pos dan telekomunikasi, perusahaan komunikasi, atau perusahaan jasa pengangkutan.

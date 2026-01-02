@@ -1,0 +1,4 @@
+(1) Dalam hal ketua pengadilan negeri menolak untuk memberikan izin sebagaimana dimaksud dalam Pasal 119 ayat (5) atau persetujuan Penyitaan sebagaimana dimaksud dalam Pasal 120 ayat (3), penetapan penolakan harus disertai dengan alasan.
+(2) Terhadap penetapan penolakan sebagaimana dimaksud pada ayat (1), Penyidik dapat mengajukan kembali permohonan Penyitaan terhadap benda yang sama kepada ketua pengadilan negeri hanya 1 (satu) kali.
+(3) Penetapan penolakan sebagaimana dimaksud pada ayat (1) mengakibatkan hasil Penyitaan tidak dapat dijadikan alat bukti.
+(4) Setelah memperoleh penetapan penolakan sebagaimana dimaksud pada ayat (1), Penyidik wajib segera mengembalikan benda yang disita kepada pemilik atau pihak yang menguasai benda pada saat dilakukan Penyitaan dalam jangka waktu paling lama 3 (tiga) Hari terhitung sejak penetapan penolakan diterima.

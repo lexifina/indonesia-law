@@ -1,0 +1,3 @@
+(1) Dalam hal salah satu pihak berpendapat masih ada sesuatu yang perlu ditambahkan dalam memori kasasi atau kontra memori kasasi, pihak yang bersangkutan diberikan kesempatan untuk mengajukan tambahan tersebut dalam jangka waktu paling lama 14 (empat belas) Hari sebagaimana dimaksud dalam Pasal 303 ayat (1).
+(2) Tambahan sebagaimana dimaksud pada ayat (1) diserahkan kepada panitera pengadilan.
+(3) Dalam jangka waktu paling lama 14 (empat belas) Hari setelah jangka waktu sebagaimana dimaksud pada ayat (1), panitera pengadilan segera menyampaikan permohonan kasasi secara lengkap kepada Mahkamah Agung.

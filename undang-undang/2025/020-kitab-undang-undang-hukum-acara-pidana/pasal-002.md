@@ -1,0 +1,2 @@
+(1) Acara pidana dilaksanakan hanya berdasarkan tata cara yang diatur dalam Undang-Undang.
+(2) Acara pidana dilaksanakan dengan sistem peradilan pidana terpadu atas dasar prinsip diferensiasi fungsional yang menekankan fungsi Penyidikan pada Kepolisian Negara Republik Indonesia, Penuntutan pada Jaksa, pemeriksaan pengadilan pada Hakim, Advokat yang memberikan Jasa Hukum dan Bantuan Hukum dalam rangka mendudukkan peristiwa pidana secara profesional dan proporsional serta Pembimbing Kemasyarakatan yang melaksanakan fungsi pembinaan terhadap narapidana dan Terpidana.

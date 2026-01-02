@@ -1,0 +1,3 @@
+(1) Permohonan kasasi demi kepentingan hukum sebagaimana dimaksud dalam Pasal 314 ayat (1) disampaikan secara tertulis oleh Jaksa Agung kepada Mahkamah Agung melalui panitera pengadilan yang telah memutus perkara pada tingkat pertama, disertai risalah yang memuat alasan permintaan tersebut.
+(2) Salinan risalah sebagaimana dimaksud pada ayat (1) dalam jangka waktu paling lama 2 (dua) Hari oleh panitera disampaikan kepada pihak yang berkepentingan.
+(3) Ketua pengadilan sebagaimana dimaksud pada ayat (1) dalam jangka waktu paling lama 2 (dua) Hari meneruskan permintaan tersebut kepada Mahkamah Agung.

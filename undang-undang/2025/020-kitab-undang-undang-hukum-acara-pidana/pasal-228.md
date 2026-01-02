@@ -1,0 +1,2 @@
+(1) Dalam hal Terdakwa atau Saksi disabilitas dan/atau tidak dapat menulis, Hakim ketua sidang mengangkat pendamping disabilitas atau petugas lain yang terkait dengan ragam disabilitas Terdakwa atau Saksi tersebut sebagai juru bahasa.
+(2) Dalam hal Terdakwa atau Saksi bisu atau tuli tetapi dapat menulis, Hakim ketua sidang menyampaikan semua pertanyaan atau teguran secara tertulis kepada Terdakwa atau Saksi tersebut untuk diperintahkan menulis jawabannya dan selanjutnya semua pertanyaan serta jawaban harus dibacakan.

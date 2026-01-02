@@ -1,0 +1,1 @@
+Permohonan untuk memeriksa sah atau tidaknya penghentian Penyidikan atau penghentian Penuntutan sebagaimana dimaksud dalam Pasal 158 huruf b dapat diajukan oleh Korban, pelapor, atau kuasa hukumnya kepada ketua pengadilan negeri dengan menyebutkan alasannya.

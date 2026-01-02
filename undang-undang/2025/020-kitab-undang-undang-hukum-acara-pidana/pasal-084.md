@@ -1,0 +1,1 @@
+Surat penghentian Penyidikan sebagaimana dimaksud dalam Pasal 83 ayat (4) diberitahukan oleh Penyidik kepada Penuntut Umum dan dimintakan penetapan kepada ketua pengadilan negeri dalam jangka waktu paling lama 3 (tiga) Hari.

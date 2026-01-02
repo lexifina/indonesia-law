@@ -1,0 +1,3 @@
+(1) Keterangan Ahli sebagaimana dimaksud dalam Pasal 235 ayat (1) huruf b disampaikan secara langsung di sidang pengadilan di bawah sumpah atau janji mengenai apa yang diketahui sesuai dengan keahliannya.
+(2) Dalam memberikan keterangan di depan sidang pengadilan Ahli tidak wajib menyampaikan surat tugas atau izin dari institusi atau lembaga dimana Ahli bekerja.
+(3) Ketentuan sebagaimana dimaksud pada ayat (2) dikecualikan terhadap Ahli yang sebelum memberikan keterangan di depan sidang pengadilan perlu melakukan pemeriksaan, penelitian, atau pengamatan terlebih dahulu terkait perkara tersebut.

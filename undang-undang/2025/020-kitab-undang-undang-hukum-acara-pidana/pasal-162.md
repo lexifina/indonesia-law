@@ -1,0 +1,1 @@
+Permohonan Ganti Rugi dan/atau Rehabilitasi akibat tidak sahnya penghentian Penyidikan atau penghentian Penuntutan sebagaimana dimaksud dalam Pasal 158 huruf c diajukan oleh Korban atau pelapor kepada ketua pengadilan negeri dengan menyebutkan alasannya.

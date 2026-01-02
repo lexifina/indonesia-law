@@ -1,0 +1,4 @@
+(1) Setelah Penyidikan selesai, Penyidik menyampaikan hasil Penyidikan beserta berkas perkara kepada Penuntut Umum untuk dilakukan penelitian berkas perkara dalam jangka waktu paling lama 7 (tujuh) Hari terhitung sejak tanggal diterimanya berkas perkara dari Penyidik.
+(2) Dalam hal Penuntut Umum menilai berkas perkara yang diterima dari Penyidik belum lengkap, Penuntut Umum mengembalikan berkas perkara kepada Penyidik disertai dengan petunjuk mengenai hal yang harus dilengkapi berdasarkan hasil koordinasi.
+(3) Penyidik wajib melengkapi berkas perkara melalui Penyidikan tambahan sesuai hasil koordinasi dengan Penuntut Umum dalam jangka waktu paling lama 14 (empat belas) Hari terhitung sejak tanggal diterimanya pengembalian berkas perkara dari Penuntut Umum.
+(4) Dalam hal berkas perkara dinyatakan lengkap oleh Penuntut Umum, Penyidik menyerahkan Tersangka dan barang bukti kepada Penuntut Umum untuk dilakukan Penuntutan.

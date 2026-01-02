@@ -1,0 +1,1 @@
+Pada saat Undang-Undang ini mulai berlaku semua ketentuan peraturan perundang-undangan yang mengatur mengenai Upaya Paksa dinyatakan tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Undang-Undang ini.

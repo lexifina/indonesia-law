@@ -1,0 +1,2 @@
+(1) Dalam hal seseorang melakukan tindak pidana di luar negeri yang dapat diadili menurut hukum Negara Kesatuan Republik Indonesia, Pengadilan Negeri di Ibu Kota Negara berwenang Mengadili.
+(2) Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku jika perbuatan dilakukan di luar negeri bukan merupakan tindak pidana menurut hukum negara tempat perbuatan itu dilakukan, meskipun menurut hukum Indonesia perbuatan tersebut merupakan tindak pidana.

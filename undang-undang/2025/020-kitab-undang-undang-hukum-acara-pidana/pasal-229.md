@@ -1,0 +1,2 @@
+(1) Setiap orang yang diminta pendapatnya sebagai Ahli kedokteran kehakiman, dokter, atau Ahli lainnya wajib memberikan Keterangan Ahli demi keadilan.
+(2) Semua ketentuan mengenai Saksi berlaku juga bagi Ahli yang memberikan keterangan, dengan ketentuan bahwa Ahli yang mengucapkan sumpah atau janji tersebut akan memberikan keterangan yang sebenar-benarnya dan sejujur-jujurnya menurut pengetahuan dalam bidang keahliannya.

@@ -1,0 +1,3 @@
+(1) Penyidik berhak membuka, memeriksa, dan menyita surat yang dikirim melalui kantor pos, perusahaan telekomunikasi, atau perusahaan pengangkutan, jika surat tersebut dicurigai dengan alasan yang kuat mempunyai hubungan dengan perkara pidana yang sedang diperiksa.
+(2) Untuk kepentingan Penyidikan, Penyidik dapat meminta kepada kepala kantor pos, kepala perusahaan telekomunikasi, atau kepala perusahaan pengangkutan sebagaimana dimaksud pada ayat (1) untuk menyerahkan surat yang dimaksud dan harus memberikan tanda terima.
+(3) Ketentuan sebagaimana dimaksud pada ayat (1) dan ayat (2), dapat dilakukan pada setiap tahap pemeriksaan dalam proses peradilan.

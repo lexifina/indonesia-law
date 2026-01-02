@@ -1,0 +1,1 @@
+Dalam hal terhadap penghentian Penyidikan yang dilakukan untuk menindaklanjuti keputusan gelar perkara diajukan permohonan ke pengadilan negeri untuk memeriksa sah atau tidaknya penghentian Penyidikan dan pengadilan negeri memutuskan penghentian Penyidikan tidak sah, Penuntut Umum wajib melakukan Penuntutan.

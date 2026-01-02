@@ -1,0 +1,5 @@
+(1) Tersangka, Terdakwa, atau Terpidana berhak menuntut Ganti Rugi karena ditangkap, ditahan, dituntut, diadili, atau dikenakan tindakan lain tanpa alasan yang sah berdasarkan Undang-Undang atau karena kekeliruan mengenai orangnya atau hukum yang diterapkan.
+(2) Tuntutan Ganti Rugi oleh Tersangka atau ahli warisnya atas Penangkapan atau Penahanan serta tindakan lain tanpa alasan yang sah berdasarkan Undang-Undang atau karena kekeliruan mengenai orang atau hukum yang diterapkan sebagaimana dimaksud pada ayat (1) diputus di sidang Praperadilan.
+(3) Tuntutan Ganti Rugi sebagaimana dimaksud pada ayat (1) diajukan oleh Tersangka, Terdakwa, Terpidana, atau ahli warisnya kepada pengadilan yang berwenang Mengadili perkara yang bersangkutan.
+(4) Untuk memeriksa dan memutus perkara tuntutan Ganti Rugi sebagaimana dimaksud pada ayat (1), ketua pengadilan negeri menunjuk Hakim yang sama yang telah Mengadili perkara pidana yang bersangkutan.
+(5) Pemeriksaan terhadap Ganti Rugi sebagaimana dimaksud pada ayat (4) mengikuti acara Praperadilan.

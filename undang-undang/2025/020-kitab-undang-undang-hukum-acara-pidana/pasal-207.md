@@ -1,0 +1,4 @@
+(1) Hakim wajib mengundurkan diri untuk Mengadili perkara apabila terikat hubungan keluarga sedarah atau semenda sampai derajat ketiga, hubungan suami atau istri meskipun sudah bercerai dengan Hakim ketua sidang, salah seorang Hakim anggota, Penuntut Umum, atau panitera.
+(2) Hakim ketua sidang, Hakim anggota, Penuntut Umum, atau panitera wajib mengundurkan diri dari menangani perkara apabila terikat hubungan keluarga sedarah atau semenda sampai derajat ketiga atau hubungan suami atau istri meskipun sudah bercerai dengan Terdakwa atau dengan Advokat.
+(3) Dalam hal ketentuan sebagaimana dimaksud pada ayat (1) dan ayat (2) dipenuhi, Hakim ketua sidang, Hakim anggota, Penuntut Umum, dan panitera yang mengundurkan diri harus diganti.
+(4) Apabila ketentuan sebagaimana dimaksud pada ayat (3) tidak dipenuhi atau tidak diganti sedangkan perkara telah diputus, perkara dalam waktu paling lambat 2 (dua) Hari sejak tanggal putusan wajib diadili ulang dengan susunan yang lain.

@@ -1,0 +1,1 @@
+Setelah pengadilan negeri menerima surat pelimpahan perkara dari Penuntut Umum, ketua pengadilan negeri mempelajari apakah perkara yang disampaikan tersebut termasuk wewenang pengadilan yang dipimpinnya.

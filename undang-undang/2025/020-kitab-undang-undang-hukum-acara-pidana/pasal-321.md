@@ -1,0 +1,1 @@
+Dalam hal peninjauan kembali diajukan terhadap putusan berkekuatan hukum tetap yang berasal dari tingkat kasasi, pemeriksaan terhadap perkara peninjauan kembali tersebut harus dilaksanakan oleh Hakim yang tidak Mengadili perkara tersebut di tingkat kasasi.

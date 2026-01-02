@@ -1,0 +1,5 @@
+(1) Setiap orang dilarang membawa senjata api, senjata tajam, bahan peledak, alat atau benda yang dapat membahayakan keamanan sidang.
+(2) Tanpa surat perintah, petugas keamanan pengadilan karena tugas jabatannya dapat mengadakan Penggeledahan badan untuk menjamin bahwa kehadiran seseorang di ruang sidang tidak membawa senjata, bahan, alat, atau benda yang dapat membahayakan keamanan sidang.
+(3) Dalam hal pada seseorang yang digeledah ditemukan membawa senjata api, senjata tajam, bahan peledak, alat, atau benda yang dapat membahayakan keamanan sidang, petugas meminta yang bersangkutan untuk menitipkannya.
+(4) Jika yang bersangkutan bermaksud meninggalkan ruang sidang untuk seterusnya, petugas wajib menyerahkan kembali senjata api, senjata tajam, bahan peledak, alat, atau benda yang dapat membahayakan keamanan sidang yang dititipkan.
+(5) Ketentuan sebagaimana dimaksud pada ayat (1) dan ayat (2) tidak mengurangi kemungkinan untuk dilakukan Penuntutan terhadap seseorang yang membawa senjata, bahan, alat, atau benda tersebut jika ternyata bahwa penguasaan atas senjata, bahan, alat, atau benda tersebut merupakan tindak pidana.

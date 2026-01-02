@@ -1,0 +1,2 @@
+(1) Dalam hal terdapat surat palsu atau dipalsukan, panitera melekatkan petikan putusan yang ditandatanganinya pada surat tersebut yang memuat keterangan sebagaimana dimaksud dalam Pasal 250 ayat (1) huruf j dan surat palsu atau yang dipalsukan tersebut diberi catatan dengan menunjuk pada petikan putusan tersebut.
+(2) Salinan pertama dari surat palsu atau yang dipalsukan tidak diberikan, kecuali panitera sudah membubuhi catatan pada catatan sebagaimana dimaksud pada ayat (1) disertai dengan salinan petikan putusan.

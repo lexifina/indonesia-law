@@ -1,0 +1,2 @@
+(1) Pada waktu menangkap Tersangka, Penyelidik hanya berwenang menggeledah pakaian termasuk benda yang dibawanya serta apabila terdapat dugaan dengan alasan yang cukup bahwa pada Tersangka terdapat benda yang dapat disita.
+(2) Pada waktu menangkap Tersangka atau dalam hal Tersangka sebagaimana dimaksud pada ayat (1) dibawa kepada Penyidik, Penyidik berwenang menggeledah pakaian dan/atau menggeledah badan Tersangka.

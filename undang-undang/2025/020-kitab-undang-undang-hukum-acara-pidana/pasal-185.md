@@ -1,0 +1,3 @@
+(1) Kompensasi diberikan dalam jangka waktu paling lama 30 (tiga puluh) Hari terhitung sejak salinan Putusan Pengadilan diterima.
+(2) Jaksa menyampaikan salinan Putusan Pengadilan yang memuat pemberian Kompensasi sebagaimana dimaksud pada ayat (1) kepada Terpidana, Korban, dan lembaga yang melaksanakan tugas dan fungsi di bidang pelindungan saksi dan korban sesuai dengan ketentuan peraturan perundang-undangan dalam jangka waktu paling lama 7 (tujuh) Hari terhitung sejak salinan Putusan Pengadilan diterima.
+(3) Apabila pelaksanaan pemberian Kompensasi kepada pihak Korban tidak dipenuhi sampai jangka waktu sebagaimana dimaksud pada ayat (1), Korban atau ahli warisnya memberitahukan hal tersebut kepada pengadilan.

@@ -1,0 +1,3 @@
+(1) Dalam hal Penyidik untuk kepentingan peradilan menangani korban luka, keracunan, atau mati yang diduga akibat peristiwa tindak pidana, Penyidik berwenang mengajukan permintaan keterangan kepada Ahli kedokteran forensik atau dokter dan/atau Ahli lainnya.
+(2) Permintaan Keterangan Ahli sebagaimana dimaksud pada ayat (1) dilakukan secara tertulis dengan menyebutkan secara tegas untuk pemeriksaan luka, keracunan, mayat, dan/atau bedah mayat.
+(3) Dalam hal korban mati, mayat dikirim kepada Ahli kedokteran forensik dan/atau dokter pada rumah sakit dengan memperlakukan mayat tersebut secara baik dengan penuh penghormatan dan diberi label yang dilak dan diberi cap jabatan yang memuat identitas mayat dan dilekatkan pada ibu jari kaki atau bagian lain badan mayat.

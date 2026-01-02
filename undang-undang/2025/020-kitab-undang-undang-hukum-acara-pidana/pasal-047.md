@@ -1,0 +1,1 @@
+Untuk pengungkapan suatu tindak pidana, Penyidik dapat melakukan Penggeledahan terhadap surat, buku, kitab, daftar, atau data tertulis lain yang belum disita dan jika diperlukan Penyidik dapat melakukan Penyitaan terhadap surat, buku, kitab, daftar, atau data tertulis lain tersebut.

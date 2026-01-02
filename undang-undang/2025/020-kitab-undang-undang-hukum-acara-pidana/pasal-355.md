@@ -1,0 +1,1 @@
+Register pengawasan dan pengamatan sebagaimana dimaksud dalam Pasal 354 wajib dikerjakan, ditutup, dan ditandatangani oleh panitera pada setiap Hari kerja dan ditandatangani juga oleh Hakim sebagaimana dimaksud dalam Pasal 353.

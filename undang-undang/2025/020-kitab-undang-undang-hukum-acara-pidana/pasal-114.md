@@ -1,0 +1,5 @@
+(1) Penyidik wajib menunjukkan surat tugas dan surat izin Penggeledahan dari ketua pengadilan negeri kepada Tersangka atau pemilik / penghuni rumah atau bangunan.
+(2) Penyidik melakukan Penggeledahan rumah atau bangunan sebagaimana dimaksud dalam Pasal 112 huruf a dengan disaksikan oleh 2 (dua) orang saksi.
+(3) Dalam hal Tersangka atau pemilik / penghuni menolak untuk dilakukan Penggeledahan atau tidak berada di tempat, Penggeledahan harus disaksikan oleh kepala desa/lurah atau nama lainnya atau ketua rukun warga/rukun tetangga dan 2 (dua) orang saksi.
+(4) Setelah melakukan Penggeledahan sebagaimana dimaksud pada ayat (2), Penyidik membuat berita acara Penggeledahan rumah atau bangunan yang ditandatangani oleh Penyidik, Tersangka atau pemilik / penghuni rumah atau bangunan, dan saksi.
+(5) Setelah melakukan Penggeledahan sebagaimana dimaksud pada ayat (3), Penyidik membuat berita acara Penggeledahan rumah atau bangunan yang ditandatangani oleh Penyidik, kepala desa/lurah atau nama lainnya atau ketua rukun warga/rukun tetangga, dan saksi.

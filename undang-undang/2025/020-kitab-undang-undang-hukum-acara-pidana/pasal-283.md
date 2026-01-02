@@ -1,0 +1,1 @@
+Ketentuan lebih lanjut mengenai jenis, bentuk, dan warna pakaian sidang serta atribut dan hal yang berhubungan dengan perangkat kelengkapan sebagaimana dimaksud dalam Pasal 281 ayat (2) diatur dalam Peraturan Pemerintah.

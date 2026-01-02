@@ -1,0 +1,1 @@
+Sebelum dimulainya pemeriksaan sebagaimana Pasal 30, Penyidik wajib memberitahukan kepada Tersangka mengenai haknya untuk mendapatkan Bantuan Hukum atau pendampingan oleh Advokat atau Pemberi Bantuan Hukum.

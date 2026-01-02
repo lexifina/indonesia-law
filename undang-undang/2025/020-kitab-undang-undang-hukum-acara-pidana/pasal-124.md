@@ -1,0 +1,4 @@
+(1) Penyidik dapat melakukan Penyitaan terhadap benda sebagaimana dimaksud dalam Pasal 123 dengan mengajukan izin kepada ketua pengadilan negeri yang daerah hukumnya meliputi tempat keberadaan benda tersebut.
+(2) Dalam hal benda yang dimohonkan untuk disita terdapat di beberapa daerah hukum pengadilan negeri, Penyidik dapat memilih salah satu dari pengadilan negeri tersebut sebagaimana dimaksud pada ayat (1).
+(3) Dalam hal keadaan daerah tidak memungkinkan suatu Pengadilan Negeri. untuk memeriksa permohonan Penyitaan, Mahkamah Agung menetapkan atau menunjuk pengadilan negeri lain yang layak untuk memeriksa permohonan dimaksud.
+(4) Dalam hal benda yang dimohonkan untuk disita berada di luar negeri, Pengadilan Negeri Jakarta Pusat berwenang memeriksa, Mengadili, dan memutus permohonan Penyitaan tersebut.

@@ -1,0 +1,1 @@
+Ketentuan mengenai pemeriksaan tingkat kasasi demi kepentingan hukum sebagaimana dimaksud dalam Pasal 314 sampai dengan Pasal 316 berlaku bagi pemeriksaan tingkat kasasi demi kepentingan hukum terhadap Putusan Pengadilan dalam lingkungan peradilan militer.

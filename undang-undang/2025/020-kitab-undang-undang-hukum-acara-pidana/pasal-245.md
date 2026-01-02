@@ -1,0 +1,2 @@
+(1) Perintah untuk melepaskan Terdakwa dari tahanan sebagaimana dimaksud dalam Pasal 244 ayat (4) dan ayat (9) dilaksanakan oleh Penuntut Umum dalam waktu paling lama 1 (satu) Hari setelah putusan diucapkan.
+(2) Dalam waktu paling lama 3 (tiga) Hari setelah putusan diucapkan, Penuntut Umum harus membuat dan menyampaikan laporan tertulis kepada ketua pengadilan yang bersangkutan mengenai pelaksanaan perintah tersebut dengan melampirkan surat pelepasan.

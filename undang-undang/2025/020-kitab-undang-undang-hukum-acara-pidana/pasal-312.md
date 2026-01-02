@@ -1,0 +1,1 @@
+Ketentuan mengenai pemberian petikan atau salinan surat putusan sebagaimana dimaksud dalam Pasal 254 dan Pasal 277 ayat (1) berlaku juga bagi putusan kasasi Mahkamah Agung, kecuali mengenai pengiriman salinan putusan beserta berkas perkaranya kepada pengadilan yang memutus pada tingkat pertama yaitu dalam waktu paling lama 14 (empat belas) Hari.

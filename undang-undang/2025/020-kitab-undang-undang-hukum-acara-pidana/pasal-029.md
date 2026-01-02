@@ -1,0 +1,2 @@
+(1) Dalam hal Tersangka dan/atau Saksi yang dipanggil tidak datang dengan memberi alasan yang sah dan patut kepada Penyidik yang melakukan pemeriksaan, Penyidik tersebut datang ke tempat kediamannya untuk melakukan pemeriksaan.
+(2) Dalam hal Tersangka dan/atau Saksi menghindar dari pemeriksaan, Penyidik dapat langsung mendatangi kediaman Tersangka dan/atau Saksi tanpa terlebih dahulu dilakukan pemanggilan untuk melakukan pemeriksaan.

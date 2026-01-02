@@ -1,0 +1,1 @@
+Dalam hal untuk kepentingan peradilan Penyidik perlu melakukan penggalian mayat, kepentingan tersebut dilaksanakan sesuai dengan ketentuan sebagaimana dimaksud dalam Pasal 49 ayat (2) dan Pasal 50 ayat (1).

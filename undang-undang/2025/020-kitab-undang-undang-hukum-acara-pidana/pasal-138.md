@@ -1,0 +1,3 @@
+(1) Jika sesudah dibuka dan diperiksa, ternyata surat tersebut ada hubungannya dengan perkara yang sedang diperiksa, surat tersebut dilampirkan pada berkas perkara.
+(2) Apabila surat tersebut tidak ada hubungannya dengan perkara, surat tersebut ditutup kembali dan dalam jangka waktu paling lama 2 (dua) Hari terhitung sejak pemeriksaan selesai, harus diserahkan kembali kepada kantor pos, perusahaan telekomunikasi, atau perusahaan pengangkutan, setelah dibubuhi cap yang berbunyi “telah dibuka oleh Penyidik” dengan dibubuhi tanggal, tanda tangan, dan identitas Penyidik.
+(3) Penyidik dan pejabat pada setiap tahap pemeriksaan dalam proses peradilan wajib merahasiakan isi surat yang dikembalikan.

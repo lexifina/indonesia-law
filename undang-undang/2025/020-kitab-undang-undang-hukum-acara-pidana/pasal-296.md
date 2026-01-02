@@ -1,0 +1,2 @@
+(1) Setelah semua hal sebagaimana dimaksud dalam Pasal 295 dipertimbangkan dan dilaksanakan, pengadilan tinggi memutuskan, menguatkan, mengubah, atau dalam hal membatalkan putusan pengadilan negeri, pengadilan tinggi Mengadili sendiri atas perkara tersebut.
+(2) Dalam hal pembatalan tersebut terjadi atas putusan pengadilan negeri karena pengadilan tidak berwenang memeriksa perkara tersebut maka berlaku ketentuan mengenai surat pelimpahan perkara kepada pengadilan negeri lain yang dianggap berwenang Mengadili sebagaimana dimaksud dalam Pasal 295 ayat (2).

@@ -1,0 +1,2 @@
+(1) Dalam hal benda sitaan merupakan benda berbahaya, bersifat terlarang atau dilarang untuk diedarkan, benda tersebut dirampas untuk kepentingan negara atau dimusnahkan dengan izin ketua pengadilan negeri, dengan atau tanpa disaksikan oleh Tersangka, Terdakwa, atau Advokatnya dengan mengundang Tersangka, Terdakwa, atau Advokatnya.
+(2) Benda sitaan yang bersifat terlarang atau dilarang untuk diedarkan sebagaimana dimaksud pada ayat (1) disisihkan sebagian untuk kepentingan pembuktian di pengadilan.

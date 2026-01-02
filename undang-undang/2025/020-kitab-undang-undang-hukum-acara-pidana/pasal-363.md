@@ -1,0 +1,1 @@
+Pada saat Undang-Undang ini mulai berlaku semua ketentuan peraturan perundang-undangan yang mengatur mengenai kewenangan PPNS dan Penyidik Tertentu dinyatakan tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Undang-Undang ini.

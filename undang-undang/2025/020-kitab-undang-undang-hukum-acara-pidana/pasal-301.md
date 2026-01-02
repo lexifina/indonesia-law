@@ -1,0 +1,3 @@
+(1) Apabila jangka waktu sebagaimana dimaksud dalam Pasal 300 ayat (1) telah lewat tanpa diajukan permohonan kasasi oleh yang bersangkutan maka Terdakwa atau Advokatnya, atau Penuntut Umum dianggap menerima putusan.
+(2) Apabila dalam jangka waktu sebagaimana dimaksud pada ayat (1), pemohon terlambat mengajukan permohonan kasasi maka hak untuk mengajukan kasasi gugur.
+(3) Apabila jangka waktu sebagaimana dimaksud pada ayat (1) telah lewat dan keterlambatan waktu mengajukan permohonan kasasi sebagaimana dimaksud pada ayat (2), panitera mencatat dan membuat akta mengenai hal tersebut serta melekatkannya pada berkas perkara.

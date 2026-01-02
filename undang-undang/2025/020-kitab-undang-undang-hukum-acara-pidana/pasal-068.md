@@ -1,0 +1,1 @@
+Penuntut Umum dalam melaksanakan tugas, fungsi, dan kewenangannya melampaui atau melanggar ketentuan peraturan perundang-undangan atau kode etik dikenai sanksi administratif, sanksi etik, atau sanksi pidana sesuai dengan ketentuan peraturan perundang-undangan.

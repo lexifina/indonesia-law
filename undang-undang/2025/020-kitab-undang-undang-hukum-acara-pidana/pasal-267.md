@@ -1,0 +1,1 @@
+Pengembalian benda sitaan dilakukan tanpa syarat kepada yang paling berhak dalam waktu paling lama 1 (satu) Hari terhitung sejak tanggal putusan dijatuhkan, jika Terpidana telah memenuhi isi amar putusan.

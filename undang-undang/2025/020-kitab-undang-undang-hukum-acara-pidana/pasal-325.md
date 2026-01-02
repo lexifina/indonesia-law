@@ -1,0 +1,1 @@
+Ketentuan mengenai peninjauan kembali Putusan Pengadilan yang telah memperoleh kekuatan hukum tetap sebagaimana dimaksud dalam Pasal 318 sampai dengan Pasal 324 berlaku secara mutatis mutandis terhadap peninjauan kembali Putusan Pengadilan dalam lingkungan peradilan militer.

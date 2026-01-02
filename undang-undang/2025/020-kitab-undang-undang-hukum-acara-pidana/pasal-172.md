@@ -1,0 +1,4 @@
+(1) Dalam hal tindak pidana sebagaimana dimaksud dalam Pasal 170 ayat (2) diadili oleh pengadilan dalam lingkungan peradilan militer, tindak pidana tersebut diadili oleh majelis hakim yang terdiri atas minimal 3 (tiga) orang Hakim dengan komposisi 2 (dua) Hakim peradilan militer yang salah satu diantaranya menjadi ketua majelis dan 1 (satu) Hakim peradilan umum.
+(2) Dalam hal pengadilan dalam lingkungan peradilan umum yang Mengadili tindak pidana sebagaimana dimaksud dalam Pasal 170 ayat (1), majelis Hakim terdiri atas Hakim ketua dari lingkungan peradilan umum dan Hakim anggota masing-masing ditetapkan dari peradilan umum dan peradilan militer secara berimbang.
+(3) Ketentuan sebagaimana dimaksud pada ayat (2) berlaku juga bagi pengadilan tingkat banding.
+(4) Mahkamah Agung dan menteri yang menyelenggarakan urusan pemerintahan di bidang pertahanan secara timbal balik mengusulkan pengangkatan Hakim anggota sebagaimana dimaksud pada ayat (2).

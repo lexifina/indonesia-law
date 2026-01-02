@@ -1,0 +1,4 @@
+(1) Panitera membuat berita acara sidang dengan memperhatikan persyaratan yang diperlukan dan memuat segala kejadian di sidang yang berhubungan dengan pemeriksaan.
+(2) Berita acara sidang sebagaimana dimaksud pada ayat (1) memuat juga hal yang penting dari Keterangan Saksi, Terdakwa, dan Ahli, kecuali jika Hakim ketua sidang menyatakan cukup menunjuk keterangan dalam berita acara pemeriksaan dengan menyebut perbedaan yang terdapat antara yang satu dengan yang lain.
+(3) Atas permintaan Penuntut Umum, Terdakwa, atau Advokat, Hakim ketua sidang wajib memerintahkan kepada panitera supaya dibuat catatan secara khusus mengenai suatu keadaan atau keterangan.
+(4) Berita acara sidang ditandatangani oleh Hakim ketua sidang dan panitera, kecuali jika salah satu dari Hakim ketua sidang dan panitera berhalangan, hal tersebut dinyatakan dalam berita acara.

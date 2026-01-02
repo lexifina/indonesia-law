@@ -1,0 +1,1 @@
+Ketentuan mengenai pemeriksaan tingkat kasasi sebagaimana dimaksud dalam Pasal 299 sampai dengan Pasal 312 berlaku secara mutatis mutandis terhadap pemeriksaan tingkat kasasi terhadap Putusan Pengadilan dalam lingkungan peradilan militer.
