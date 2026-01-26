@@ -1,0 +1,5 @@
+# Pasal 11
+(1) Rencana aksi di tingkat kabupaten/ kota sebagaimana dimaksud dalam Pasal 10 ayat (3) mencakup dukungan Pemerintah Desa dalam pencegahan dan penanganan Anak Tidak Sekolah. (21 Dukungan Pemerintah Desa dalam pencegahan dan penanganan Anak Tidak Sekolah sebagaimana dimaksud pada ayat (1) meliputi:
+a. pemutakhiran... SK No 267463 A
+a. pemutakhiran data Anak Tidak Sekolah melalui proses verifikasi dan validasi data yang berasal dari kementerian yang suburusan pemerintahan pendidikan dasar dan menengah yang merupakan lingkup urusan pemerintahan di bidang pendidikan;
+b. pemanfaatan data Anak Tidak Sekolah sebagai dasar dalam melakukan identilikasi faktor penyebab, melakukan pencegahan Anak Tidak Sekolah sesuai dengan kewenangan desa, fasilitasi penanganan Anak Tidak Sekolah untuk kembali ke sekolah formal, informal, atau nonformal sesuai dengan kewenangan desa; dan/ atau c. kegiatan lain yang mendukung pencegahan dan penanganan Anak Tidak Sekolah di desa sesuai kewenangan desa.
