@@ -1,0 +1,2 @@
+# Pasal 29
+(1) Gubernur dan bupati/wali kota melaporkan hasil pelaksanaan pencegah€rn dan penanganan Anak Tidak Sekolah kepada Menteri paling sedikit 1 (satu) kali dalam 1 (satu) tahun atau sewaktu-waktu jika diperlukan. dan l2l Menteri melaporkan hasil pelaksanaan pencegahan penanganan Anak Tidak Sekolah kepada Presiden paling sedikit 1 (satu) kali dalam 1 (satu) tahun atau sewaktu-waktu jika diperlukan. BABVII... SK No 257473 A

@@ -1,0 +1,2 @@
+# Pasal 6
+(1) Tim koordinasi daerah sebagaimana dimaksud dalam Pasal 4 ayat (1) merupakan penguatan fungsi tim penerapan standar pelayanan minimal yang tersedia di tingkat provinsi dan kabupaten/ kota sesuai kewenangannya untuk pencegahan dan penanganan Anak Tidak Sekolah dengan melibatkan perangkat daerah, perangkat desa, dan instansi vertikal kementerian terkait sesuai kebutuhan. daerah l2l Mekanisme dan tat:- kerja tim koordinasi sebagaimana dimaksud pada ayat (1) ditetapkan oleh gubernur dan bupati/wali kota sesuai dengan BABIII... SK No 267,161 A
