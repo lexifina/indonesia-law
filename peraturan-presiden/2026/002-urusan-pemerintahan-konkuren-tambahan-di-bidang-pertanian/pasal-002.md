@@ -1,0 +1,2 @@
+# Pasal 2
+(l) Pembagian urusan pemerintahan konkuren di bidang pertanian merupakan pembagian urusan pemerintahan sebagaimana tercantum dalam huruf AA Lampiran Undang-Undang Nomor 23 Tahun 2Ol4 tentang Pemerintahan Daerah. Selain pembagian urLrsan pemerintahan di bidang l2l pertanian sebagaimana dimaksud pada ayat (1), dengan Peraturan Presiden ini ditetapkan Urusan Pemerintahan Konkuren Tambahan subbidang Penyuluhan Pertanian.
