@@ -1,0 +1,2 @@
+# Pasal 28
+(l) Pemerintah Pusat dan Pemerintah Daerah Kabupaten/Kota sesuai kewenangannya menetapkan kebijakan pengawasan LKM Inkubasi dengan mempertimbangkan masukan Otoritas Jasa Keuangan. Penetapan kebijakan pengawasan sebagaimana dimaksud l2l pada ayat (1) bertqiuan untuk mendorong LKM Inkubasi menjadi sehat, kuat, mandiri, dan tangguh agar mampu menjadi lembaga jasa keuangan yang memiliki izin usaha dari Otoritas Jasa Keuangan.
