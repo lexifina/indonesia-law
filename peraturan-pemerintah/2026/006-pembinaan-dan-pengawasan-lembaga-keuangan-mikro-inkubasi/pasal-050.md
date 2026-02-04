@@ -1,0 +1,2 @@
+# Pasal 50
+(1) Pengelola kegiatan Dana Bergulir masyarakat eks Program Nasional Pemberdayaan Masyarakat Mandiri Perdesaan dikecualikan dari pengaturan Peraturan Pemerintah ini. (21 Pengelolaan Dana Bergulir masyarakat sebagaimana dimaksud pada ayat (1) dilaksanakan berdasarkan ketentuan peraturan pemndang-undangan dan kebijakan pembinaan yang dilaksanakan oleh kementerian/ lembaga yang menyelenggarakan urusan pemerintahan di bidang pemberdayaan masyarakat desa.
