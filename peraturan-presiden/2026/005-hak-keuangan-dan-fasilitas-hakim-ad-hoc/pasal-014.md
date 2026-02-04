@@ -1,0 +1,4 @@
+# Pasal 14
+SK No 248983 A Pasal 14 Pada saat Peraturan Presiden ini mulai berlaku, seluruh ketentuan pelaksanaan dari:
+a. Keputusan Presiden Nomor 64 Tahun 2OO2 tentang Uang Kehormatan Bagi Hakim Ad Hoc sebagaimana telah diubah dengan Peraturan Presiden Nomor 85 Tahun 2010 tentang Perubahan atas Keputusan Presiden Nomor 64 Tahun 2OO2 tentang Uang Kehormatan Bagi Hakim Ad Hoc; dan
+b. Peraturan Presiden Nomor 5 Tahun 2013 tentang Hak Keuangan dan Fasilitas Hakim Ad Hoc (kmbaran Negara Republik Indonesia Tahun 2013 Nomor 13) sebagaimana telah diubah dengan Peraturan Presiden Nomor 42 Tahun 2023 tentar:g Perubahan atas Peraturan Presiden Nomor 5 Tahun 2O13 tentang Hak Keuangan dan Fasilitas Hakim Ad Hoc (lembaran Negara Republik Indonesia Tahun 2023 Nomor 93), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan Peraturan Presiden ini.

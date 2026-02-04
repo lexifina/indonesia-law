@@ -1,0 +1,2 @@
+# Pasal 5
+Hakim Ad Hoc yang berasal dari pegawai negeri sipil, pra.iurit Tentara Nasional Indonesia, dan anggota Kepolisian Negara Republik Indonesia yang menerima tunjangan sebagaimana dimaksud dalam Pasal 3 ayat (1), tidak berhak atas penghasilan sebagai pegawai negeri sipil, pra-iurit Tentara Nasional Indonesia, dan anggota Kepolisian Negara Republik Indonesia dari instansi tempat Hakim Ad Hoc tersebut berasal.
