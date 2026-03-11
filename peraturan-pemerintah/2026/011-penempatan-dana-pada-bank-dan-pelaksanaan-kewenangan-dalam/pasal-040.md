@@ -1,0 +1,2 @@
+# Pasal 40
+(1) Setelah pengambilalihan segala hak dan wewenang sebagaimana dimaksud dalam Pasal 35 ayat (1), Lembaga Penjamin Simpanan melakukan pemeriksaan pada Bank Peserta PRP untuk memperoleh segala keterangan yang diperlukan dari dan mengenai Bank Peserta PRP. (21 Lembaga Penjamin Simpanan dapat menunjuk, menguasakan, dan/atau menugaskan pihak lain untuk bertindak bagi kepentingan dan/atau atas nama Lembaga Penjamin Simpanan dalam melaksanakan pemeriksaan Bank Peserta PRP sebagaimana dimaksud pada ayat (1).
