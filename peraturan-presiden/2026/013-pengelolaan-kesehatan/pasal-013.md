@@ -1,0 +1,2 @@
+# Pasal 13
+(1) Pemerintah Desa menyelenggarakan Pengelolaan Kesehatan yang menjadi kewenangan desa dengan berpedoman pada kebijakan yang telah ditetapkan oleh Pemerintah Pusat dan kebijakan daerah yang ditetapkan oleh Pemerintah Daerah provinsi dan Pemerintah Daerah kabupaten/kota. (21 Pemerintah Desa dapat menetapkan kebijakan dalam upaya Pengelolaan Kesehatan sesuai kewenangan desa. (21 (3) Kewenangan desa sebagaimana dimaksud pada ayat dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan. Bagian SK No 275064 A
