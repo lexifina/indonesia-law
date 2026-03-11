@@ -1,0 +1,2 @@
+# Pasal 103
+(1) Dalam hal Komite Stabilitas Sistem Keuangan menilai permasalahan sektor perbankan yang membahayakan perekonomian nasional telah teratasi, Komite Stabilitas Sistem Keuangan merekomendasikan kepada Presiden untuk mernutuskan pengakhiran PRP. Presiden menyetujui rekomendasi Komite l2l Dalam hal Stabilitas Sistem Keuangan sebagaimana dimaksud pada ayat (1), dilakukan pengakhiran PRP dengan Keputusan Presiden.
