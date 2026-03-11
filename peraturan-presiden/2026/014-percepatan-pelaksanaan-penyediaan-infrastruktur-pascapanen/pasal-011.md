@@ -1,0 +1,4 @@
+# Pasal 11
+(1) Pemilihan pelaksana penyediaan IPP melalui Renovasi/Revitalisasi, Pembangunan Prasarana, Penambahan Sarana, danf atau Pembelian sebagaimana dapat dimaksud dalam Pasal 7 ayat l2l huruf d dilaksanakan dengan mekanisme penunjukan langsung berdasarkan keputusan direksi dengan mengutamakan kepada BUMN dan Anak Usaha BUMN sesuai dengan bidang usaha yang bersangkutan.
+(2) Dalam hal penunjukan langsung sebagaimana dimaksud pada ayat (1) tidak dilaksanakan kepada BUMN dan Anak Usaha BUMN, maka dapat dilaksanakan penunjukan langsung berdasarkan keputusan direksi kepada penyedia jasa yang memiliki kinerja baik dan pernah bekerja sama dengan Perum BULOG.
+(3) BUMN dan Anak Usaha BUMN sebagaimana dimaksud pada ayat (1) dapat melaksanakan penyediaan IPP secara masing-masing atau kerja sama operasi dengan pihak lain dengan mengutamakan penyedia jasa lokal.
