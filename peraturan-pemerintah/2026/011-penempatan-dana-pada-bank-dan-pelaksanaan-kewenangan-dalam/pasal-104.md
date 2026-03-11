@@ -1,0 +1,2 @@
+# Pasal 104
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan perundang-undangan yang berkaitan pelaksanaan kewenangan Lembaga Penjamin Simpanan sebagaimana diatur dalam peraturan perundang-undangan mengenai Lembaga Penjamin Simpanan dan peraturan perundang-undangan mengenai pencegahan dan penanganan krisis sistem keuangan beserta peraturan turunannya dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan Peraturan Pemerintah ini.
