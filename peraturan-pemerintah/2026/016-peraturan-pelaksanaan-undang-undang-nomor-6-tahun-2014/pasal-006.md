@@ -1,0 +1,2 @@
+# Pasal 6
+(1) Pemerintah Daerah kabupaten/kota dalam memprakarsai pembentukan Desa sebagaimana dimaksud dalam pasal 2 huruf b berdasarkan atas hasil evaluasi tingkat perkembangan Pemerintahan Desa di wilayahnya. (21 Pemerintah Daerah kabupaten/kota dalam memprakarsai pembentukan Desa sebagaimana dimaksud pada ayat (1) harus mempertimbangkan prakarsa Masyarakat Desa, asal usul, adat istiadat, kondisi sosial budaya Masyarakat Desa, serta kemampuan dan potensi Desa. Pasal7... SK No 274650 A
