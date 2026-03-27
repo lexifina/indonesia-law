@@ -1,0 +1,2 @@
+# Pasal 10
+Pada saat Peraturan Presiden ini mulai berlaku, ketentuan dalam Peraturan Presiden Nomor 96 Tahun 2OOT tentang Perr.rbahan atas Peraturan Presiden Nomor 10 Tahun 2OO7 tentang Tata Kerja Dewan Pertimbangan Presiden dan Sekretariat Dewan Pertimbangan Presiden sepanjang yang mengatur mengenai hak keuangan dan fasilitas lainnya bagi Ketua dan Anggota Deuian Pertimbangan Presiden Republik Indonesia, dinyatakan tidak berlaku.
