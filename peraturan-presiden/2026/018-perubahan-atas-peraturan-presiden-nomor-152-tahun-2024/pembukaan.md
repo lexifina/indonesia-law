@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang a. bahwa untuk optimalisasi pelaksanaan tugas dan fungsi penyelenggaraan urusan pemerintahan di bidang agama, perlu dilakukan penataan kembali organisasi Kementerian Agama;
+b. bahwa beberapa ketentuan dalam Peraturan Presiden Nomor 152 Tahun 2024 tentang Kementerian Agama sudah tidak sesuai dengan perkembangan hukum dan kebutuhan organisasi sehingga perlu diubah;
+c. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan huruf b, perlu menetapkan Peraturan Presiden tentang Perubahan atas Peraturan Presiden Nomor 152 Tahun 2024 tentang Kementerian Agama;
+Mengingat 1 Pasal 4 ayat (1) dan Pasal 17 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; 2 Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara (l.embaran Negara Republik Indonesia Tahun 2008 Nomor 166, Tambahan Lembaran Negara Republik Indonesia Nomor 49161 sebagaimana telah diubah dengan Undang-Undang Nomor 61 Tahun 2024 tentang Perubahan atas Undang-Undang Nomor 39 Tahun 2008 tentang Kementerian Negara (Irmbaran Negara Republik Indonesia Tahun 2024 Nomor 225, Tambahan l.embaran Negara Republik Indonesia Nomor 699a1; 3.Peraturan... SK No 270546 A
+3. Peraturan Presiden Nomor l4O Tahun 2024 tentang Organisasi Kementerian Negara (Lembaran Negara Republik Indonesia Tahun 2024 Nomor 250) sebagaimana telah beberapa kali diubah, terakhir dengan Peraturan Presiden Nomor 103 Tahun 2025 tentang Perubahan Kedua atas Peraturan Presiden Nomor 140 Tahun 2024 tentang Organisasi Kementerian Negara (Lembaran Negara Republik Indonesia Tahun 2025 Nomor 165);
+4. Peraturan Presiden Nomor I52 Tahun 2024 tentang Kementerian Agama (Lembaran Negara Republik Indonesia Tahun 2024 Nomor 3a8);
+MEMUTUSKAN:
+Menetapkan PERATURAN PRESIDEN TENTANG PERUBAHAN ATAS PERATURAN PRESIDEN NOMOR 152 TAHUN 2024 TENTANG KEMENTERIAN AGAMA.
