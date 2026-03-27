@@ -1,0 +1,2 @@
+# Pasal 168
+(1) Ketentuan lebih lanjut mengenai kerja sama Desa diatur dengan peraturan menteri yang menyelenggarakan urusan pemerintahan di bidang dalam negeri. (21 Dalam menetapkan kerja sama Desa sebagaimana dimaksud pada ayat (1), menteri yang menyelenggarakan urusan pemerintahan di bidang dalam negeri berkoordinasi dengan menteri yang menyelenggarakan suburusan Pemerintahan Desa yang merupakan lingkup urusan pemerintahan di bidang dalam negeri dan menyelenggarakan urusan pemerintahan di bidang pembangunan daerah tertinggal.
