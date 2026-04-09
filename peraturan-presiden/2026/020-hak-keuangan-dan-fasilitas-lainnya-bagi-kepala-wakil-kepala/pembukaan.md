@@ -1,0 +1,6 @@
+# Pembukaan
+Menimbang bahwa untuk melaksanakan ketentuan Pasal 26 ayat (71 Peraturan Presiden Nomor 159 Tahun 2024 tentang Badan Pengendalian Pembangunan dan Investigasi Khusus sebagaimana telah diubah dengan Peraturan Presiden Nomor 86 Tahun 2025 tentang Perubahan atas Peraturan Presiden Nomor 159 Tahun 2024 tentang Badan Pengendalian Pembangunan dan Investigasi Khusus, perlu menetapkan Peraturan Presiden tentang Hak Keuangan dan Fasilitas Lainnya bagi Kepala, Wakil Kepala, Deputi, dan Tenaga Profesional Badan Pengendalian Pembangunan dan Investigasi Khusus;
+Mengingat l. Pasal 4 ayat (l) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Peraturan Presiden Nomor 159 Tahun 2024 tentarrg Badan Pengendalian Pembangunan dan Investigasi Khusus (kmbaran Negara Republik Indonesia Tahun 2024 Nomor 355) sebagaimana telah diubah dengan Peraturan Presiden Nomor 86 Tahun 2025 tentang Perubahan atas Peraturan Presiden Nomor 159 Tahun 2024 tentang Badan Pembangunan dan Investigasi Khusus (Lembaran Negara Republik Indonesia Tahun 2025 Nomor l22l;
+MEMUTUSKAN:
+Menetapkan PERATURAN PRESIDEN TENTANG HAK KEUANGAN DAN FASILITAS LAINNYA BAGI KEPALA, WAKIL KEPAI,A, DEPUTI, DAN TENAGA PROFESIONAL BADAN PENGENDALIAN PEMBANGUNAN DAN INVESTIGASI KHUSUS.. Pasal I.. SK No270550A
