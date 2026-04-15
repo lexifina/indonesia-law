@@ -1,0 +1,2 @@
+# Pasal 6
+(1) Menteri Pekerjaan Umum menyerahkan bangunan yang telah selesai dibangun kepada kementerian/ lembaga, pemerintah daerah provinsi, pemerintah daerah kabupaten / kota, pemerintah desa, Badan Usaha Milik Negara, Badan Usaha Milik Daerah, atau masyarakat. (21 Serah terima sebagaimana dimaksud pada ayat (1) dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan. Pasal 7... SK No274341A
