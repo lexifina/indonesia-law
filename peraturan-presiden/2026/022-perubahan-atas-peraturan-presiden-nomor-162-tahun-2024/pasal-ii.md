@@ -1,0 +1,2 @@
+# Pasal II
+1 Pada saat Peraturan Presiden ini mulai berlaku, seluruh jabatan yang ada beserta pejabat yang memangku jabatan yang melaksanakan tugas pendidikan, pelatihan, dan pengembangan profesi kesejahteraan sosia-l serta penyelenggaraan sekolah rakyat di Kementerian Sosial, tetap melaksanakan tugas dan fungsinya sampai dengan dibentuk jabatan baru dan diangkat pejabat baru berdasarkan Peraturan Presiden ini. 2 Peraturan Presiden ini mulai berlaku pada tanggal diundangkan. Agar SK No2709424
