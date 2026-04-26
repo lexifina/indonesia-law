@@ -1,0 +1,2 @@
+# Pasal 3
+Pajak Jenis dan tarif atas jenis Penerimaan Negara Bukan sebagaimana dimaksud dalam Pasal t huruf a berupa perizinan penerapan penelitian, pengembangan, pengkajian, dan dikecualikan bagi: tenaga asing di a. orang asing yang telah memiliki izinkerja Indonesia sesuai dengan ketentuan peraturan perundang-undangan; dan salah b. orang asing yang terdaftar sebagai mahasiswa di satu perguruan tinggi di Indonesia. Pasal+... SK No 075633 A
