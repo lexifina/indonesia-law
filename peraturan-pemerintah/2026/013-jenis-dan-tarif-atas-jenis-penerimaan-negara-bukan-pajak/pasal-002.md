@@ -1,0 +1,2 @@
+# Pasal 2
+(1) Selain jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf d, Badan Riset dan Inovasi Nasional juga dapat melaksanakan pelayanan pendidikan pada Politeknik Teknologi Nuklir Indonesia dalam rangka tridharma perguruan tinggi sesuai tugas dan fungsi berdasarkan kontrak kerja sama. Pajak (21 Tarif atas jenis Penerimaan Negara Bukan sebagaimana dimaksud pada ayat (1) sebesar nilai nominal yang tercantum dalam kontrak kerja sama.

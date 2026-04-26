@@ -1,0 +1,8 @@
+# Pembukaan
+Menimbang a. bahwa dengan telah dilakukan proses integrasi kementerian dan lembaga yang mempunyai tugas dan fungsi penelitian, pengembangan, pengkajian, dan penerapan, serta invensi dan inovasi, penyelenggaraan ketenaganukliran, dan penyelenggaraan keantariksaan menjadi Badan Riset dan Inovasi Nasional, perlu melakukan penyesuaian jenis dan tarif atas Penerimaan Negara Bukan Pajak yang berlaku pada Badan Riset dan Inovasi Nasional;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan untuk melaksanakan ketentuan Pasal 4 ayat (3), Pasal 8 ayat (3), Pasal 1O ayat (2), dan Pasal 12 ayat l2l Undang-Undang Nomor 9 Tahun 2Ol8 tentang Penerimaan Negara Bukan Pajak, perlu menetapkan Peraturan Pemerintah tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Riset dan Inovasi Nasional;
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945;
+2. Undang-Undang Nomor 9 Tahun 2018 tentang Penerimaan Negara Bukan Pajak (Lembaran Negara Republik Indonesia Tahun 2018 Nomor L47, Tambahan l.embaran Negara Republik Indonesia Nomor 62a51; 3.Peraturan... SK No2835404 INDONESIA 2-
+3. Peraturan Pemerintah Nomor 44 Tahun 2025 tentang Tata Cara Penetapan Tarif, Pengelolaan, dan Penyelesaian Keberatan, Keringanan, dan Pengembalian Penerimaan Negara Bukan Pajak (Lembaran Negara Republik Indonesia Tahun 2025 Nomor 156, Tambahan kmbaran Negara Republik Indonesia Nomor T laOl;
+MEMUTUSKAN:
+Menetapkan PERATURAN PEMERINTAH TENTANG JENIS DAN TARIF ATAS JENIS PENERTMAAN NEGARA BUKAN PAJAK YANG BERLAKU PADA BADAN RISET DAN INOVASI NASIONAL.
