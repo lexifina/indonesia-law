@@ -1,0 +1,2 @@
+# Pasal 7
+Pada Saat Peraturan Pemerintah ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Pemerintah Nomor 81 Tahun2O2l tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Pemeriksa Keuangan (Lembaran Negara Republik Indonesia Tahun 2O2l Nomor 177, Tambahan Lembaran Negara Republik Indonesia Nomor 67071, dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini.
