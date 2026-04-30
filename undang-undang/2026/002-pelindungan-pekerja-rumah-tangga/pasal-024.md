@@ -1,0 +1,2 @@
+# Pasal 24
+(1) Pembiayaan penyelenggaraan Pelatihan Vokasi bagi calon PRT dan PRT sebagaimana dimaksud dalam Pasal 23 ayat (21 huruf a dan huruf b bersumber dari anggaran pendapatan dan belanja negara, anggaran pendapatan dan belanja daerah, dan/ atau sumber lain yang sah sesuai dengan ketentuan peraturan perundang-undangan. (21 Pembiayaan Pelatihan Vokasi bagi calon PRT dan PRT sebagaimana dimaksud dalam Pasal 23 ayat (5) dan ayat (6) tidak dibebankan kepada calon PRT dan PRT.
