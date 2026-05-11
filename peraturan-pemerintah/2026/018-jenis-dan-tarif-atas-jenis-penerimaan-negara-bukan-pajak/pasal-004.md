@@ -1,0 +1,2 @@
+# Pasal 4
+(1) Jenis dan tarif atas jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf b berupa penjualan produk publikasi hidro-oseanografi selain tercantum dalam l.a.mpiran yang merupakan bagian tidak terpisahkan dari Peraturan Pemerintah ini dapat dilaksanakan berdasarkan kontrak kerja sama. (21 Tarif atas jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud pada ayat (1) sebesar 70% (tujuh puluh persen) dari tarif sebagaimana tercantum dalam Lampiran yang mempakan bagian tidak terpisahkan dari Peraturan Pemerintah ini.

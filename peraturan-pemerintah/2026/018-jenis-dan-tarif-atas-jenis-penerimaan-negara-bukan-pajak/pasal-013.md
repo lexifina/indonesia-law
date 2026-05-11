@@ -1,0 +1,4 @@
+# Pasal 13
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari:
+a. Peraturan Pemerintah Nomor 57 Tahun 20tg tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku di Lingkungan Kementerian Pertahanan (L,embaran Negara Republik Indonesia Tahun 2Ol3 Nomor 140, Tambahan Lembaran Negara Republik Indonesia Nomor 5436); dan
+b. Peraturan Pemerintah Nomor 17 Tahun 2OL4 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berasal dari Pelayanan Kesehatan di Lingkungan Kementerian Pertahanan (Lembaran Negara Republik Indonesia Tahun 2OL4 Nomor 43, Tambahan Lembaran Negara Republik Indonesia Nomor 5511), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini.
