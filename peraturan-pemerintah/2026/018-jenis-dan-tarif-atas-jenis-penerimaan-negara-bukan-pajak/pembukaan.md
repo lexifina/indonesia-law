@@ -1,0 +1,9 @@
+# Pembukaan
+Menimbang a. bahwa untuk melakukan penyesuaian jenis dan tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku di lingkungan Kementerian Pertahanan sebagaimana telah diatur dalam Peraturan Pemerintah Nomor 57 Tahun 2013 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku di Lingkungan Kementerian Pertahanan dan Peraturan Pemerintah Nomor 17 Tahun 2Ol4 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berasal dari Pelayanan Kesehatan di Linglnrngan Kementerian Pertahanan, perlu mengatur kembali jenis dan tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku di lingkungan Kementerian Pertahanan;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam humf a serta untuk melaksanakan ketentuan Pasal 4 ayat (3), Pasal 8 ayat (3), dan Pasal 1O ayat (21 Undang-Undang Nomor 9 Tahun 2013 tentang Penerimaan Negara Bukan Pajak, perlu menetapkan Peraturan Pemerintah tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku di Lingkungan Kementerian Pertahanan;
+Mengingat: SK No283536A
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun L945;
+2. Undang-Undang Nomor 9 Tahun 20 18 tentang Penerimaan Negara Bukan Pajak (Lembaran Negara Republik Indonesia Tahun 2OLB Nomor 147, Tambahan l,embaran Negara Republik Indonesia Nomor 62a51;
+3. Peraturan Pemerintah Nomor 44 Tahun 2025 tentang Tata Cara Penetapan Tarif, Pengelolaan, dan Penyelesaian Keberatan, Keringanan, dan Pengembalian Penerimaan Negara Bukan Pajak (Lembaran Negara Republik Indonesia Tahun 2025 Nomor 156, Tambahan Lembaran Negara Republik Indonesia Nomor 7 LaOl,;
+MEMUTUSKAN
+Menetapkan PERATURAN PEMERINTAH TENTANG JENIS DAN TARIF ATAS JENIS PENERIMAAN NEGARA BUKAN PAJAK YANG BERLAKU DI LINGKUNGAN KEMENTERIAN PERTAHANAN.

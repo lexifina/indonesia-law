@@ -1,0 +1,2 @@
+# Pasal 6
+(U Selain jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud dalam Pasal 1, Kementerian Pertahanan dapat menyelenggarakan Pelatihan Struktural Kepemimpinan dan Pelatihan Dasar Calon Pegawai Negeri Sipil sesuai dengan ketentuan peraturan perundang-undangan. (21 Tarif atas jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud pada ayat (1) mengacu pada Peraturan Pemerintah mengenai jenis dan tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Lembaga Administrasi Negara.
