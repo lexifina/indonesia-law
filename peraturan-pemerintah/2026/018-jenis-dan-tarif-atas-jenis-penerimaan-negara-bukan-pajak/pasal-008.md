@@ -1,0 +1,2 @@
+# Pasal 8
+(U Tarif atas jenis Penerimaan Negara Bukan Pajak layanan psikologi sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf d selain yang tercantum dalam Lampiran yang merupakan bagian tidak terpisahkan dari Peraturan Pemerintah ini, dapat dilaksanakan berdasarkan kontrak kerja sama. (21 Tarif atas jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud pada ayat (1) sebesar nilai nominal yang tercantum dalam kontrak keda sama. Pasalg... SK No 188827A
