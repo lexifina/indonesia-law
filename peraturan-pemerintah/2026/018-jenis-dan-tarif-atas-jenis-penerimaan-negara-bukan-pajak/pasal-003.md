@@ -1,0 +1,2 @@
+# Pasal 3
+(1) Tarif atas jenis Penerimaan Negara Bukan Pajak layanan kesehatan sebagaimana dimaksud dalam Pasal 1 ayat (1) huruf a dikelompokkan dalam tarif I, tarif II, tarif III, tarif IV, dan tarif V. (21 Penentuan pengenaan tarif berdasarkan kelompok tarif I, tarif II, tarif III, tarif IV, dan tarif V untuk setiap jenis Penerimaan Negara Bukan Pajak sebagaimana dimaksud pada ayat (1) ditetapkan oleh Menteri Pertahanan.
