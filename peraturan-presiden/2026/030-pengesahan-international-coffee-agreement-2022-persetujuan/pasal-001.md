@@ -1,0 +1,2 @@
+# Pasal 1
+(1) Mengesahkan International Coffee Agreement 2022 (Persetujuan Kopi Internasional 20221 yang telah ditandatangani oleh Pemerintah Republik Indonesia pada tanggal 8 Maret 2023 di London, Inggris. (21 Salinan naskah asli Intemational Coffee Agreem.ent 2022 (Persetujuan Kopi Internasional 20221 dilam bahasa Inggris, bahasa Prancis, bahasa Portugis, dan bahasa Spanyol, serta terjemahannya dalam bahasa Indonesia sebagaimana terlampir dan merupakan bagian yang tidak terpisahkan dari Peraturan Presiden ini.
