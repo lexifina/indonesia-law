@@ -1,0 +1,5 @@
+# Pasal 48
+SK No292081A Pasal 48
+(1) Petugas Keselamatan Peluncuran, Operator Bandar Antariksa, karyawan, dan agen atau kontraltor yang melakukan pelanggaran kewajiban sebagaimana dimaksud dalam Pasal 47 dikenai sanksi administratif berupa peringatan terlulis dari Kepala Badan paling lama 1 (satu) bulan sejak diketahui terjadi pelanggaran. (21 Apabila dalam waktu paling lama 2 (dua) bulan sejak diberikan peringatan tertulis sebagaimana dimaksud pada ayat (1) Operator Bandar Antariksa tidak melaksanakan kewajiban, Kepala Badan melakukan penghentian sementara sebagian atau seluruh kegiatan sebagaimana dimaksud dalam Pasal 19.
+(3) Apabila dalam waktu paling lama 3 (tiga) bulan sejak dilakukan penghentian sernentara sebag'an atau seluruh kegiatan sebagaimana dimaksud pada ayat (2) Operator Bandar Antariksa tetap tidak melaksanakan kewajiban, Kepala Badan mencabut lisensi.
+(4) Ketentuan lebih lanjut mengenai ta.ta cara pengenaan sanksi administratif sebagaimana dimaksud pada ayat (1) sampai dengan ayat (3) diatur dalam Peraturan Badan.
