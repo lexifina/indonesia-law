@@ -1,0 +1,2 @@
+# Pasal 62
+(1) Dalam melaksanakan supervisi sebagaimana dimaksud dalam Pasal 61, Badan berkoordinasi dengan Pemerintah Daerah di lokasi Bandar Antariksa berada. (21 Dalam hal Peluncuran menggunakan Wahana Peluncur milik asing, Badan bersama dengan kementerian yang menyelenggarakan urusan pemerintahan di bidang luar negeri melakukan koordinasi dengan negara pemilik Wahana Peluncur tersebut untuk kepentingan Keselamatan.

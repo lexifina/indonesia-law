@@ -1,0 +1,3 @@
+# Pasal 11
+(1) 7-ona bahaya satu sebagaimana dimaksud dalam Pasal 10 ayat (1) huruf a merupalan znr:la terlarang untuk dimasuki oleh siapapun pada saat dilaksanakan Peluncuran. (21 7-ona bahaya dua sebagaimana dimaksud dalam Pasal 10 ayat (1) huruf b merupakan znna lerlarang untuk dimasuki oleh siapapun pada saat dilaksanakan Peluncuran, kecuali oleh petugas Keselamatan Peluncuran.
+(3) Zona bahaya tiga sebagaimana dimaksud dalam Pasal 10 ayat (1) huruf c merupakan zona terlarang untuk dimasuki oleh siapapun pada saat dilaksanakan Peluncuran, kecuali mendapatkan izin dari Operator Bandar Antariksa.
