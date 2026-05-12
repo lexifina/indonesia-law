@@ -1,0 +1,3 @@
+# Pasal 26
+(1) Penyelenggara Keantariksaan yang melakukan pelanggaran kewajiban sebagaimana dimaksud dalam Pasal 25 ayat (l) huruf a dan huruf b dikenai sanksi administratif berupa peringatan tertulis oleh Kepala Badan paling lama 1 (satu) bulan sejak diketahui terjadinya pelanggaran. (21 Apabila dalam waktu paling lama 2 (dua) bulan sejak diberikan peringatan tertulis sebagaimana dimaksud pada ayat (1) Penyelenggara Keantariksaan tidak melaksanakan kewajiban, Kepala Badan melakukan penghentian sementara seluruh kegiatan Peluncuran.
+(3) Apabila dalam waktu paling lama 3 (tiga) bulan sejak dilakukan penghentian sementara seluruh kegiatan sebagaimana dimaksud pada ayat (2) Penyelenggara Keantariksaan tetap tidak melaksanakan kewajiban, Kepala Badan mencabut lisensi.

@@ -1,0 +1,2 @@
+# Pasal 34
+(1) Operator Bandar Antariksa sebagaimana dimaksud dalam Pasal 33 ayat (21 huruf a harus menjaga Keamanan dan Keselamatan seluruh fasilitas di dalam lingkungan Bandar Antariksa. (21 Operator Bandar Antariksa sebagaimana dimaksud pada ayat (1) harus membatasi akses terhadap seluruh fasilitas dalam kawasan Bandar Antariksa berdasarkan ketentuan zonasi Bandar Antariksa sebagaimana dimaksud dalam Pasal 1O sampai dengan Pasal 13.
