@@ -1,0 +1,7 @@
+# Pembukaan
+Menimbang a. bahwa dalam rangka efektivitas tugas Komite Kereta Cepat Antara Jakarta dan Bandung perlu melakukan penyesuaian susunan keanggotaan Komite Kereta Cepat Antara Jakarta dan Bandung dengan susunan keanggotaan serta tugas dan fungsi kementerian dan lembaga pada Kabinet Merah Putih;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a, perlu Peraturan Presiden tentang Perubahan Kedua atas Peraturan Presiden Nomor lO7 Tahun 2015 tentang Percepatan Penyelenggaraan Prasarana dan Sarana Kereta Cepat Antara Jakarta dan Bandung;
+Mengingat 1 Pasal 4 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; 2 Undang-Undang Nomor 17 Tahun 2OO3 tentang Keuangan Negara (lembaran Negara Republik Indonesia Tahun 2003 Nomor 47, Tambahan lembaran Negara Republik Indonesia Nomor 4286);
+3. Peraturan... SK No 075837A 3 Peraturan Presiden Nomor 107 Tahun 2015 tentang Percepatan Penyelenggaraan Prasarana dan Sarana Kereta Cepat Antara Jakarta dan Bandung (Lembaran Negara Republik Indonesia Tahun 2Ol5 Nomor 2221 sebagaimana telah diubah dengan Peraturan Presiden Nomor 93 Tahun 2O2l tentang Perubahan atas Peraturan Presiden Nomor 107 Tahun 2015 tentang Percepatan Penyelenggaraan Prasarana dan Sarana Kereta Cepat Antara Jakarta dan Bandung (Lembaran Negara Republik Indonesia Tahun 2O2l Nonor 2321;
+MEMUTUSKAN:
+Menetapkan PERATURAN PRESIDEN TENTANG PERUBAHAN KEDUA ATAS PERATURAN PRESIDEN NOMOR LO7 TAHUN 2OI5 TENTANG PERCEPATAN PEI{YELENGGARAAN PRASARANA DAN SARANA KERETA CEPAT ANTARA JAKARTA DAN BANDUNG.
