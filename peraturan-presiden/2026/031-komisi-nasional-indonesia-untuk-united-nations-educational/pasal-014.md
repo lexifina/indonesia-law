@@ -1,0 +1,2 @@
+# Pasal 14
+(1) Sekretariat dikoordinasikan oleh pejabat tinggi madya yang melaksanakan tugas di bidang diplomasi, promosi, kerja sarna kebudayaan pada kementerian yang menyelenggarakan urusan pemerintahan di bidang kebudayaan. (21 Selain melaksanakan tugas sebagaimana dimaksud dalam Pasal 13 ayat (1), koordinator sekretariat sebagaimana dimaksud pada ayat (1) melaksanakan tugas sebagai pelaksana harian KNIU.
