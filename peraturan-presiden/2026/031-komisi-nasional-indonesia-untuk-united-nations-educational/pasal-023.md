@@ -1,0 +1,2 @@
+# Pasal 23
+Pada saat Peraturan Presiden ini mulai berlaku, dokumen yang berkaitan dengan tugas dan fungsi KNIU yang semula dikelola oleh kementerian yang menyelenggarakan suburusan pemerintahan pendidikan dasar dan pendidikan menengah yang merupakan lingkup urusan pemerintahan di bidang pendidikan dialihkan ke kementerian yang menyelenggarakan urusan pemerintahan di bidang kebudayaan dalam jangka waktu paling lama 2 (dua) bulan setelah ditetapkannya Peraturan Presiden ini dan dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.
