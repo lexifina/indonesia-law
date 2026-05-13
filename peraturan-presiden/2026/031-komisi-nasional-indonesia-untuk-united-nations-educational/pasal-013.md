@@ -1,0 +1,3 @@
+# Pasal 13
+(1) Sekretariat sebagaimana dimaksud dalam Pasal 5 huruf e mempunyai tugas memberikan pelayanan administratif kepada KNIU. fungsional l2l Sekretariat bersifat ex officb yang secara dilaksanakan oleh unit organisasi yang melaksanakan tugas di bidang diplomasi, promosi, dan kerja sama kebudayaan pada kementerian yang menyelenggarakan urusan pemerintahan di bidang kebudayaan.
+(3) Ketentuan lebih lanjut mengenai sekretariat diatur dengan peraturan menteri yang menyelenggarakan urusan pemerintahan di bidang kebudayaan setelah mendapatkan persetujuan dari menteri yang menyelenggarakan urusan pemerintahan di bidang aparatur negara dan suburusan pemerintahan reformasi birokrasi yang merupakan lingkup urusan pemerintahan di bidang aparatur negara.
