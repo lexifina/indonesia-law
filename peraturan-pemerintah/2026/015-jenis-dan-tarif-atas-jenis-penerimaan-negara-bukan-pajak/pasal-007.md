@@ -1,0 +1,2 @@
+# Pasal 7
+Pada saat Peraturan Pemerintah ini mulai berlaku, semua peraturan perundang-undangan yang merupakan peraturan pelaksanaan dari Peraturan Pemerintah Nomor 32 Tahun 2Ol7 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Pengawas Obat dan Makanan (Irmbaran Negara Republik Indonesia Tahun 2Ol7 Nomor 198, Tambahan [,embaran Negara Republik Indonesia Nomor 6116), dinyatakan masih tetap berlaku sepanjang tidak bertentangan dengan ketentuan dalam Peraturan Pemerintah ini.

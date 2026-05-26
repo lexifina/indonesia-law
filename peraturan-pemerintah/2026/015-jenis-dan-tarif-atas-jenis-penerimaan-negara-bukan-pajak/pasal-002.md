@@ -1,0 +1,2 @@
+# Pasal 2
+(1) Tarif atas Penerimaan Negara Bukan Pajak untuk jasa inspeksi sebagaimana dimaksud dalam Pasal 1 ayat (1) hurtrf b berupa inspeksi fasilitas pembuatan produk impor dan inspeksi sentra uji bioekivalensi di luar negeri tidak termasuk biaya transportasi, akomodasi, dan konsumsi. (21 Biaya transportasi, akomodasi, dan konsumsi sebagaimana dimaksud pada ayat (1) dibebankan kepada wajib bayar sesuai ketentuan peraturan perundang-undangan.

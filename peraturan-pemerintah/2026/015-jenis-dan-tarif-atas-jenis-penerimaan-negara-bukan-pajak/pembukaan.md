@@ -1,0 +1,8 @@
+# Pembukaan
+Menimbang a. bahwa untuk melakukan penyesuaian jenis Penerimaan Negara Bukan Pajak yang berlaku pada Badan Pengawas Obat dan Makanan sebagaimana telah diatur dalam Peraturan Pemerintah Nomor 32 Tahun 2Ol7 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Pengawas Obat dan Makanan, perlu mengatur kembali jenis dan tarif atas jenis Penerimaan Negara Bukan Pajak yang berlaku pada Badan Pengawas Obat dan Makanan;
+b. bahwa berdasarkan pertimbangan sebagaimana dimaksud dalam huruf a dan untuk melaksanakan ketentuan Pasal 4 ayat (3), Pasal 8 ayat (3), dan Pasal 12 ayat (21 Undang-Undang Nomor 9 Tahun 2Ol8 tentang Penerimaan Negara Bukan Pajak, perlu menetapkan Peraturan Pemerintah tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Pengawas Obat dan Makanan;
+Mengingat 1. Pasal 5 ayat (2) Undang-Undang Dasar Negara Republik lndonesia Tahun 1945;
+2. Undang-Undang Nomor 9 Tahun 20 18 tentang Penerimaan Negara Bukan Pajak (Lembaran Negara Republik Indonesia Tahun 2018 Nomor 147, Tambahan Lembaran Negara Republik Indonesia Nomor 62a$; 3.Peraturan... SK No 283551 A INDONESIA 2-
+3. Peraturan Pemerintah Nomor 44 Tahun 2O2S tentang Tata Cara Penetapan Tarif, Pengelolaan, dan penyelesaian Keberatan, Keringanan, dan Pengembalian Penerimaan Negara Bukan Pajak (Lembaran Negara Republik Indonesia Tahun 2025 Nomor 156, Tambahan Lembaran Negara Republik lndonesia Nomor 7 l4OI;
+MEMUTUSKAN:
+Menetapkan PERATURAN PEMERINTAH TENTANG JENIS DAN TARIF ATAS JENIS PENERTMAAN NEGARA BUKAN PAJAK YANG BERLAKU PADA BADAN PENGAWAS OBAT DAN MAKANAN.
