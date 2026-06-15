@@ -1,0 +1,2 @@
+# Pasal 13
+SK No2925l2A Pasal 13 (U Pendidik Klinis sebagaimana dimaksud dalam Pasal 12 ayat (1) dapat memiliki jenjang jabatan akademik sampai dengan jabatan profesor setelah memenuhi persyaratan. (21 Ketentuan perolehan jenjang jabatan akademik sebagaimana dimaksud pada ayat (1) melalui prosedur dan persyaratan yang ditetapkan oleh menteri yang menyelenggarakan suburusan pemerintahan pendidikan tinggi yang merupakan lingkup urLrsan pemerintahan di bidang pendidikan dan urusan pemerintahan di bidang ilmu pengetahuan dan teknologi dengan melibatkan Menteri.

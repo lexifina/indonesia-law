@@ -1,0 +1,2 @@
+# Pasal 15
+penyelenggara Setiap Fasilitas Pelayanan Kesehatan pendidikan harus melakukan pencatatan dan pelaporan terhadap pengelolaan Pendidik Klinis melalui sistem informasi kesehatan yang terintegrasi dengan sistem informasi kesehatan yang nasional dan sistem informasi pada kementerian menyelenggarakan suburusan pemerintahan pendidikan tinggi yang merupakan lingkup urusan pemerintahan di bidang pendidikan dan urusan pemerintahan di bidang ilmu pengetahuan dan teknologi.
