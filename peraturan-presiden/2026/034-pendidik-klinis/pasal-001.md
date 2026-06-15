@@ -1,0 +1,12 @@
+# Pasal 1
+Dalam Peraturan Presiden ini yang dimaksud dengan:
+1. Pendidik Klinis adalah tenaga medis dan tenaga kesehatan yang melaksanakan pelayanan kesehatan pada fasilitas pelayanan kesehatan yang bermitra dengan perguman tinggi atau rumah sakit pendidikan penyelenggara utama dan menjalankan tugas pendidikan, serta dapat melaksanakan penelitian dan/ atau pengabdian kepada masyarakat.
+2. Pendidikan... SK No292508A
+2. Pendidikan Klinis adalah pendidikan profesi atau vokasi untuk tenaga medis dan tenaga kesehatan yang berlangsung di fasilitas pelayanan kesehatan.
+3. Tenaga Medis adalah setiap orang yang mengabdikan diri dalam bidang kesehatan serta memiliki sikap profesional, pengetahuan, dan keterampilan melalui pendidikan profesi kedokteran atau kedokteran gigr yang memerlukan kewenangan untuk melakukan upaya kesehatan.
+4. Tenaga Kesehatan adalah setiap orang yang mengabdikan diri dalam bidang kesehatan serta memiliki sikap profesional, pengetahuan, dan keterampilan melalui pendidikan tinggi yang untuk jenis tertentu memerlukan kewenangan untuk melakukan upaya kesehatan.
+5. Fasilitas Pelayanan Kesehatan adalah tempat dan/ atau alat yang digunakan untuk menyelenggarakan pelayanan kesehatan kepada perseorangan ataupun masyarakat dengan pendekatan promotif, preventif, kuratif, rehabilitatif, dan/atau paliatif yang dilakukan oleh pemerintah pusat, pemerintah daerah, dan/ atau masyarakat.
+6. Rumah Sakit adalah Fasilitas Pelayanan Kesehatan yang menyelenggarakan pelayanan kesehatan perseorangan secara paripurna melalui pelayanan kesehatan promotif, preventif, kuratif, rehabilitatif, dan/ atau paliatif dengan menyediakan pelayanan rawat inap, rawat jalan, dan gawat darurat.
+7. Rumah Sakit Pendidikan adalah Rumah Sakit yang mempunyai fungsi sebagai tempat pendidikan, penelitian, dan pelayanan kesehatan secara terpadu dalam bidang pendidikan Tenaga Medis dan Tenaga Kesehatan serta pendidikan berkelanjutan secara multiprofesi. yang 8. Rumah Sakit Pendidikan Penyelenggara Utama selanjutnya disingkat RSPPU adalah Rumah Sakit Pendidikan yang menjadi penyelenggara utama pendidikan tinggi Tenaga Medis dan Tenaga Kesehatan spesialis dan subspesialis.
+9. Wahana Pendidikan adalah Fasilitas Pelayanan Kesehatan selain Rumah Sakit Pendidikan yang digunakan sebagai tempat pendidikan, penelitian dan pengembangan, serta pelayanan kedokteran dan/ atau kesehatan.
+10. Menteri adalah menteri yang menyelenggarakan urusan pemerintahan di bidang kesehatan. BABII... SK No292509A
