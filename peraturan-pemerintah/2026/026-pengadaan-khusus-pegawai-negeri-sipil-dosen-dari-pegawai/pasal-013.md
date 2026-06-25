@@ -1,0 +1,3 @@
+# Pasal 13
+(l) Pengumuman hasil seleksi sebagaimana dimaksud dalam Pasal 7 ayat (1) huruf e berdasarkan pengolahan nilai yang dilaksanakan oleh lembaga pemerintah nonkementerian yang diberi kewenangan perlrmusan dan penetapan kebijakan teknis, pembinaan, penyelenggaraan pelayanan, pengendalian atas pelaksanaan kebijakan teknis manajemen aparatur sipil negara, dan pelaksanaan pengawasan pencrapan sistem merit.
+(2) Hasil pengolahan integrasi nilai seleksi kompetensi dasar dan nilai seleksi kompetensi bidang disampaikan kepada ketua panitia seleksi irrstansi, untuk selanjutnya diumumkan sebagai dasar penetapan kelulusan akhir.
