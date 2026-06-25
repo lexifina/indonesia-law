@@ -1,0 +1,3 @@
+# Pasal 15
+(1) PNS Dosen sebagalmana dimaksud dalam Pasal 14 ayat (1) mengikuti pembekalan sebagai PNS.
+(2) Pembekalan sebagaimana dimaksud pada ayat (1) dilaksanakan oleh instansi pemerintah yang mengangkat PNS Dosen setelah berkoordinasi dengan kementerian yang menyelenggarakan suburusan pemerintahan pendidikan tinggi yang merupaka.n lingkup urusan pemerintahan di bidang pendidikan dan urusan pemerintahan di bidang ilmu pengetahuan dan teknologi dan lembaga pemerintah nonkementerian yang diberi kewenangan perumusan dan penetapan kebijakan teknis dan pembinaan, penyelenggaraan, dan pengendalian atas pelaksanaan keb{jakan teknis pengembangan kapasitas dan pembelajaran aparatur sipil negara.
