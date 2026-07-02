@@ -1,0 +1,2 @@
+# Pasal 3
+T\rgas, fungsi, wewenang, susunan organisasi, dan tata kerja serta pengoperasian Kejaksaan Negeri Pangandaran, Kejaksaan Negeri Kabupaten Serang, Kejaksaan Negeri Tana Tidung, Kejaksaan Negeri Kubu Raya, Kejaksaan Negeri Lima Puluh Kota, Kejaksaan Negeri Raja Ampat, dan Kejaksaan Negeri Pesisir Barat ditetapkan oleh Jaksa Agung setelah mendapat persetujuan dari menteri yang menyelenggarakan urusan pemerintahan di bidang aparatur negara.
