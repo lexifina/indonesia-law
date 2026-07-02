@@ -1,0 +1,2 @@
+# Pasal 5
+Pendanaan yang diperlukan dalam rangka pembentukan, pembinaan, dan pelaksanaan tugas, fungsi, dan wewenang Kejaksaan Negeri Pangandaran, Kejaksaan Negeri Kabupaten Serang, Kejaksaan Negeri Tana Tidung, Kejaksaan Negeri Kubu Raya, Kejaksaan Negeri Lima Puluh Kota, Kejaksaan Negeri Raja Ampat, dan Kejaksaan Negeri Pesisir Barat bersumber dari anggaran Kejaksaan Republik Indonesia.. Pasal 6.. SK No293459A
