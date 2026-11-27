@@ -1,0 +1,30 @@
+{
+  "corpus": "id/national/acts",
+  "name": "Indonesian law: the Constitution (UUD 1945), Undang-Undang, Perpu, Peraturan Pemerintah and Peraturan Presiden as enacted, from the State Secretariat's legal database (JDIH Setneg) and earlier official copies",
+  "label": "Indonesia",
+  "language": "id",
+  "dates": {
+    "commit": "in-force",
+    "other_trailers": [
+      "In-force-basis",
+      "Enacted",
+      "Published",
+      "Source",
+      "Kind",
+      "Law"
+    ],
+    "time": "12:00 Asia/Jakarta"
+  },
+  "in_force_trailer": "In-force",
+  "has_future_branch": false,
+  "author": "the law that made the change (e.g. \"UU 40/2007\"); Lexifina for layout and documentation commits",
+  "citation": {
+    "file": "(uud-1945|(?:undang-undang|peraturan-pemerintah-pengganti-undang-undang|peraturan-pemerintah|peraturan-presiden)/[0-9]{4}/[^/]+)/pasal-0*([0-9]+[a-z]*)\\.md",
+    "cites": "(^|[^0-9])Pasal {n}\\b"
+  },
+  "sources": [
+    "https://jdih.setneg.go.id",
+    "https://peraturan.bpk.go.id",
+    "https://pusdik.mkri.id"
+  ]
+}
