@@ -21,3 +21,10 @@ pengadilan atau penetapan hakim; dan e. kitab suci atau simbol keagamaan." Attri
 Keuangan (BPK) / Sekretariat Negara. Changes made by Lexifina: OCR, then removal of page headers, footers and
 catchwords, joining of wrapped lines, restoration of list punctuation, and the hand corrections named in the
 README. The wording of the law was not otherwise changed.
+
+Undang-Undang, Perpu, Peraturan Pemerintah and Peraturan Presiden from JDIH Sekretariat Negara (the State Secretariat's
+legal documentation and information network), https://jdih.setneg.go.id, retrieved from 27 November 2026: the text
+layers of its PDFs (born-digital, or the publisher's own OCR of the signed copy, marked "Text-source: publisher OCR" in
+the commit). Statutes and regulations are not protected by copyright in Indonesia (UU 28/2014, Pasal 42 letter b, as
+quoted above). Attribution: Kementerian Sekretariat Negara Republik Indonesia. Changes made by Lexifina: one file per
+article, page headers, page numbers and catchwords removed, wrapped lines joined; the wording was not changed.
