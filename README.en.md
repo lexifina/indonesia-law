@@ -11,9 +11,9 @@ The law of Indonesia as a git history: one file per article (Pasal), one commit 
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Indonesia's national law, which global-law reads at `indonesia/national/acts/`.
 
-**What is in it now:** the Constitution and three statutes, with 6 versions: the Constitution (UUD 1945) as enacted in 1945 and as amended in 1999-2002; the Labour Law (UU 13/2003) and the new Penal Code (UU 1/2023, the KUHP, in force from 2 January 2026), each as enacted; and the 1981 Code of Criminal Procedure (UU 8/1981, the KUHAP), as enacted and as repealed on 2 January 2026 by UU 20/2025. No other statute, regulation or court decision is in it yet. Each act's folder has a `README.md` listing its articles; [`REPRODUCE.md`](REPRODUCE.md) lists the acts and their versions.
+**What is in it now:** the Constitution (UUD 1945, as enacted and as amended in 1999-2002); 209 statutes (Undang-Undang) and 0 Perpu, 0 government regulations (Peraturan Pemerintah) and 0 presidential regulations (Peraturan Presiden), each as enacted, most from 1983 to 2014, among them the Penal Code (UU 1/2023, in force from 2 January 2026) and the Labour Law (UU 13/2003); and the 1981 KUHAP, as enacted and as repealed on 2 January 2026. Amendments are filed as the amending laws themselves; no consolidated texts and no court decisions yet. [`STRUCTURE.md`](STRUCTURE.md) gives the layout; each law's folder has a `README.md` listing its articles.
 
-Each act is a folder with one file per article: `uu-ketenagakerjaan/pasal-079.md` is Pasal 79 of the Labour Law, on rest and annual leave; the Constitution is in `uud-1945/` (`pasal-028a.md` is Pasal 28A), with its preamble and its transitional and additional provisions as files of their own. `kuhap-1981/` is empty on `main` since the repeal; its text is in the history (`git show kuhap-1981/1981-12-31:kuhap-1981/pasal-001.md`).
+Each act is a folder with one file per article: `undang-undang/2003/013-ketenagakerjaan/pasal-079.md` is Pasal 79 of the Labour Law, on rest and annual leave; the Constitution is in `uud-1945/` (`pasal-028a.md` is Pasal 28A), with its preamble and its transitional and additional provisions as files of their own. `kuhap-1981/` holds only its README on `main` since the repeal; its text is in the history (`git show kuhap-1981/1981-12-31:kuhap-1981/pasal-001.md`).
 
 The text is in Indonesian, as the official sources print it, their typing slips included. The KUHP was read by OCR (Tesseract) from the signed scan, the only official copy that could be reached: check the scan before relying on its wording. An English translation is not part of this record.
 
@@ -21,10 +21,10 @@ The text is in Indonesian, as the official sources print it, their typing slips 
 
 | Question | Command |
 | --- | --- |
-| Every change to Article 79 of the Labour Law | `git log -p --word-diff -- uu-ketenagakerjaan/pasal-079.md` |
-| Which law wrote each line of Article 79? | `git blame uu-ketenagakerjaan/pasal-079.md` |
-| Every version of the Labour Law, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- uu-ketenagakerjaan ':!uu-ketenagakerjaan/README.md'` |
-| Article 79 as in force on 1 January 2026 | `python tools/on.py 2026-01-01 uu-ketenagakerjaan 79` |
+| Every change to Article 79 of the Labour Law | `git log -p --word-diff -- undang-undang/2003/013-ketenagakerjaan/pasal-079.md` |
+| Which law wrote each line of Article 79? | `git blame undang-undang/2003/013-ketenagakerjaan/pasal-079.md` |
+| Every version of the Labour Law, with the day each took effect | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- undang-undang/2003/013-ketenagakerjaan ':!undang-undang/2003/013-ketenagakerjaan/README.md'` |
+| Article 79 as in force on 1 January 2026 | `python tools/on.py 2026-01-01 undang-undang/2003/013-ketenagakerjaan 79` |
 
 **Outside git**, we also host this record publicly, for free:
 
@@ -40,7 +40,7 @@ Both assistants read the record through the free Global law connector (MCP, `htt
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add indonesia/national/acts
-python3 tools/law.py show 2026-01-01 indonesia/national/acts/uu-ketenagakerjaan/pasal-079.md
+python3 tools/law.py show 2026-01-01 indonesia/national/acts/undang-undang/2003/013-ketenagakerjaan/pasal-079.md
 ```
 
 Opened in Claude Code, Cursor, VS Code or Codex, the clone also starts a local MCP server with the same tools ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).
@@ -69,7 +69,7 @@ Each version is credited to the law that made it (`UU 13/2003`, `UU 20/2025`), a
 - **The four amendments of the Constitution one by one.** The Constitutional Court says the single-text compilation used for the 2002 version ("Dalam Satu Naskah") is not an official text; the official texts are the original and the four amendments.
 - **The new KUHAP (UU 20/2025).** Only its repeal of the 1981 code is recorded; its official PDF is a scan, and its text is not built.
 - **Elucidations (Penjelasan) and chapter headings** are not in the files.
-- **Every other statute and regulation**, including the Civil and Commercial Codes (colonial-era texts with no official Indonesian edition found), and the constitutions that applied between 1949 and 1959.
+- **Laws before 1983, ministerial and regional regulations**, and laws whose PDF is a scan without a text layer or whose commencement is not fixed by its text (held, not guessed), including the Civil and Commercial Codes (colonial-era texts with no official Indonesian edition found), and the constitutions that applied between 1949 and 1959.
 
 ## Sources
 
@@ -77,6 +77,7 @@ Each version is credited to the law that made it (`UU 13/2003`, `UU 20/2025`), a
 | --- | --- | --- | --- |
 | [Mahkamah Konstitusi](https://pusdik.mkri.id/materi/materi_294_Buku%20Saku%20UUD%201945%20dan%20UU%20MK_2020.pdf): Buku Saku UUD 1945 dan UU MK (2020) | Official publication of the Constitutional Court | the original text and the text as amended | The Constitution |
 | [Peraturan BPK](https://peraturan.bpk.go.id) (JDIH BPK) | Official legislation database | no, each act as enacted | The PDFs of UU 13/2003 and UU 8/1981; the signed scan of UU 1/2023, read by OCR; the record of UU 20/2025, for the repeal |
+| [JDIH Sekretariat Negara](https://jdih.setneg.go.id) (State Secretariat) | Official legislation database | no, each law as enacted | Undang-Undang, Perpu, Peraturan Pemerintah and Peraturan Presiden from 1983 on: the PDFs' own text layers, born-digital or the publisher's OCR of the signed copy |
 
 ## Licence
 
