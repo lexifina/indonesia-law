@@ -11,9 +11,9 @@ Hukum Indonesia dalam bentuk riwayat git: satu berkas untuk setiap pasal, satu c
 
 Bagian dari [lexifina/global-law](https://github.com/lexifina/global-law), satu riwayat git untuk hukum semua negara: repositori ini berisi hukum nasional Indonesia, yang dibaca global-law di `indonesia/national/acts/`.
 
-**Isi saat ini:** Undang-Undang Dasar dan tiga undang-undang, dengan 6 versi: UUD 1945 sebagaimana ditetapkan pada tahun 1945 dan sebagaimana diubah pada tahun 1999–2002; Undang-Undang Ketenagakerjaan (UU 13/2003) dan KUHP baru (UU 1/2023, berlaku sejak 2 Januari 2026), masing-masing sebagaimana diundangkan; serta Kitab Undang-Undang Hukum Acara Pidana tahun 1981 (UU 8/1981, KUHAP), sebagaimana diundangkan dan sebagaimana dicabut pada 2 Januari 2026 oleh UU 20/2025. Belum ada undang-undang, peraturan, atau putusan pengadilan lain di dalamnya. Folder setiap peraturan memiliki `README.md` yang mencantumkan pasal-pasalnya; [`REPRODUCE.md`](REPRODUCE.md) mencantumkan peraturan-peraturan itu beserta versinya.
+**Isi saat ini:** Undang-Undang Dasar (UUD 1945, sebagaimana ditetapkan dan sebagaimana diubah pada tahun 1999–2002); 209 undang-undang dan 0 Perpu, 0 Peraturan Pemerintah, dan 0 Peraturan Presiden, masing-masing sebagaimana diundangkan, sebagian besar dari tahun 1983 sampai 2014, di antaranya KUHP (UU 1/2023, berlaku sejak 2 Januari 2026) dan Undang-Undang Ketenagakerjaan (UU 13/2003); serta KUHAP 1981, sebagaimana diundangkan dan sebagaimana dicabut pada 2 Januari 2026. Perubahan dicatat sebagai peraturan pengubahnya sendiri; belum ada teks konsolidasi dan putusan pengadilan. [`STRUCTURE.md`](STRUCTURE.md) menjelaskan susunannya; folder setiap peraturan memiliki `README.md` yang mencantumkan pasal-pasalnya.
 
-Setiap peraturan adalah satu folder dengan satu berkas untuk setiap pasal: `uu-ketenagakerjaan/pasal-079.md` adalah Pasal 79 Undang-Undang Ketenagakerjaan, tentang istirahat dan cuti tahunan; UUD 1945 ada di `uud-1945/` (`pasal-028a.md` adalah Pasal 28A), dengan Pembukaan serta Aturan Peralihan dan Aturan Tambahannya sebagai berkas tersendiri. `kuhap-1981/` kosong di `main` sejak pencabutannya; teksnya ada dalam riwayat (`git show kuhap-1981/1981-12-31:kuhap-1981/pasal-001.md`).
+Setiap peraturan adalah satu folder dengan satu berkas untuk setiap pasal: `undang-undang/2003/013-ketenagakerjaan/pasal-079.md` adalah Pasal 79 Undang-Undang Ketenagakerjaan, tentang istirahat dan cuti tahunan; UUD 1945 ada di `uud-1945/` (`pasal-028a.md` adalah Pasal 28A), dengan Pembukaan serta Aturan Peralihan dan Aturan Tambahannya sebagai berkas tersendiri. `kuhap-1981/` hanya berisi README-nya di `main` sejak pencabutannya; teksnya ada dalam riwayat (`git show kuhap-1981/1981-12-31:kuhap-1981/pasal-001.md`).
 
 Teksnya berbahasa Indonesia, sebagaimana dicetak oleh sumber resmi, termasuk salah ketiknya. KUHP dibaca dengan OCR (Tesseract) dari pindaian yang ditandatangani, satu-satunya salinan resmi yang dapat diakses: periksa pindaian itu sebelum mengandalkan kata-katanya. Terjemahan bahasa Inggris tidak termasuk dalam catatan ini.
 
@@ -21,10 +21,10 @@ Teksnya berbahasa Indonesia, sebagaimana dicetak oleh sumber resmi, termasuk sal
 
 | Pertanyaan | Perintah |
 | --- | --- |
-| Setiap perubahan atas Pasal 79 Undang-Undang Ketenagakerjaan | `git log -p --word-diff -- uu-ketenagakerjaan/pasal-079.md` |
-| Peraturan mana yang menulis setiap baris Pasal 79? | `git blame uu-ketenagakerjaan/pasal-079.md` |
-| Setiap versi Undang-Undang Ketenagakerjaan, dengan hari mulai berlakunya masing-masing | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- uu-ketenagakerjaan ':!uu-ketenagakerjaan/README.md'` |
-| Pasal 79 sebagaimana berlaku pada 1 Januari 2026 | `python tools/on.py 2026-01-01 uu-ketenagakerjaan 79` |
+| Setiap perubahan atas Pasal 79 Undang-Undang Ketenagakerjaan | `git log -p --word-diff -- undang-undang/2003/013-ketenagakerjaan/pasal-079.md` |
+| Peraturan mana yang menulis setiap baris Pasal 79? | `git blame undang-undang/2003/013-ketenagakerjaan/pasal-079.md` |
+| Setiap versi Undang-Undang Ketenagakerjaan, dengan hari mulai berlakunya masing-masing | `git log --format="%h %(trailers:key=In-force,valueonly,separator=) %an" -- undang-undang/2003/013-ketenagakerjaan ':!undang-undang/2003/013-ketenagakerjaan/README.md'` |
+| Pasal 79 sebagaimana berlaku pada 1 Januari 2026 | `python tools/on.py 2026-01-01 undang-undang/2003/013-ketenagakerjaan 79` |
 
 **Di luar git**, kami juga menyediakan catatan ini untuk umum, secara gratis:
 
@@ -40,7 +40,7 @@ Kedua asisten membaca catatan ini melalui konektor Global law yang gratis (MCP, 
 ```sh
 git clone --depth 1 https://github.com/lexifina/global-law && cd global-law
 python3 tools/countries.py add indonesia/national/acts
-python3 tools/law.py show 2026-01-01 indonesia/national/acts/uu-ketenagakerjaan/pasal-079.md
+python3 tools/law.py show 2026-01-01 indonesia/national/acts/undang-undang/2003/013-ketenagakerjaan/pasal-079.md
 ```
 
 Jika dibuka di Claude Code, Cursor, VS Code, atau Codex, klon ini juga menjalankan server MCP lokal dengan alat-alat yang sama ([MCP.md](https://github.com/lexifina/global-law/blob/main/MCP.md)).
@@ -69,7 +69,7 @@ Setiap versi dikreditkan kepada peraturan yang membuatnya (`UU 13/2003`, `UU 20/
 - **Keempat perubahan UUD 1945 satu per satu.** Mahkamah Konstitusi menyatakan bahwa kompilasi satu naskah yang digunakan untuk versi 2002 ("Dalam Satu Naskah") bukan naskah resmi; naskah resminya adalah naskah asli dan keempat perubahan.
 - **KUHAP baru (UU 20/2025).** Hanya pencabutannya atas KUHAP 1981 yang dicatat; PDF resminya berupa pindaian, dan teksnya tidak dibuat.
 - **Penjelasan dan judul bab** tidak ada dalam berkas.
-- **Semua undang-undang dan peraturan lain**, termasuk Kitab Undang-Undang Hukum Perdata dan Kitab Undang-Undang Hukum Dagang (teks zaman kolonial yang belum ditemukan edisi resminya dalam bahasa Indonesia), serta konstitusi yang berlaku antara tahun 1949 dan 1959.
+- **Peraturan sebelum 1983, peraturan menteri dan peraturan daerah**, serta peraturan yang PDF-nya berupa pindaian tanpa lapisan teks atau yang saat mulai berlakunya tidak ditentukan oleh teksnya (ditahan, tidak ditebak), termasuk Kitab Undang-Undang Hukum Perdata dan Kitab Undang-Undang Hukum Dagang (teks zaman kolonial yang belum ditemukan edisi resminya dalam bahasa Indonesia), serta konstitusi yang berlaku antara tahun 1949 dan 1959.
 
 ## Sumber
 
@@ -77,6 +77,7 @@ Setiap versi dikreditkan kepada peraturan yang membuatnya (`UU 13/2003`, `UU 20/
 | --- | --- | --- | --- |
 | [Mahkamah Konstitusi](https://pusdik.mkri.id/materi/materi_294_Buku%20Saku%20UUD%201945%20dan%20UU%20MK_2020.pdf): Buku Saku UUD 1945 dan UU MK (2020) | Publikasi resmi Mahkamah Konstitusi | naskah asli dan naskah setelah perubahan | UUD 1945 |
 | [Peraturan BPK](https://peraturan.bpk.go.id) (JDIH BPK) | Basis data peraturan perundang-undangan resmi | tidak, setiap peraturan sebagaimana diundangkan | PDF UU 13/2003 dan UU 8/1981; pindaian UU 1/2023 yang ditandatangani, dibaca dengan OCR; data UU 20/2025, untuk pencabutan |
+| [JDIH Sekretariat Negara](https://jdih.setneg.go.id) | Basis data peraturan perundang-undangan resmi | tidak, setiap peraturan sebagaimana diundangkan | Undang-Undang, Perpu, Peraturan Pemerintah, dan Peraturan Presiden sejak 1983: lapisan teks PDF-nya sendiri, digital atau hasil OCR penerbit atas salinan yang ditandatangani |
 
 ## Lisensi
 
