@@ -19,12 +19,13 @@
   "has_future_branch": false,
   "author": "the law that made the change (e.g. \"UU 40/2007\"); Lexifina for layout and documentation commits",
   "citation": {
-    "file": "(uud-1945|(?:undang-undang|peraturan-pemerintah-pengganti-undang-undang|peraturan-pemerintah|peraturan-presiden)/[0-9]{4}/[^/]+)/pasal-0*([0-9]+[a-z]*)\\.md",
+    "file": "(uud-1945|(?:undang-undang-darurat|undang-undang|peraturan-pemerintah-pengganti-undang-undang|peraturan-pemerintah|peraturan-presiden)/[0-9]{4}/[^/]+)/pasal-0*([0-9]+[a-z]*)\\.md",
     "cites": "(^|[^0-9])Pasal {n}\\b"
   },
   "sources": [
     "https://jdih.setneg.go.id",
     "https://peraturan.bpk.go.id",
-    "https://pusdik.mkri.id"
+    "https://pusdik.mkri.id",
+    "https://github.com/LawCodex/id"
   ]
 }
