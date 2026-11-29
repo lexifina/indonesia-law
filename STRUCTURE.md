@@ -4,6 +4,7 @@
 | --- | --- |
 | `uud-1945/` | Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, as enacted (1945) and as amended (1999-2002) |
 | `undang-undang/<tahun>/<nomor>-<judul>/` | An Undang-Undang (statute), by year and number, e.g. `undang-undang/2007/040-perseroan-terbatas/`; the Penal Code is `undang-undang/2023/001-kitab-undang-undang-hukum-pidana/`, the Labour Law `undang-undang/2003/013-ketenagakerjaan/`. The 1981 KUHAP is in `kuhap-1981/`, which holds only its README on main since its repeal on 2 January 2026 (its text is in the history) |
+| `undang-undang-darurat/<tahun>/<nomor>-<judul>/` | An Undang-Undang Darurat (emergency statute, 1950-1959), filed as enacted |
 | `peraturan-pemerintah-pengganti-undang-undang/<tahun>/<nomor>-<judul>/` | A Perpu (government regulation in lieu of a statute) |
 | `peraturan-pemerintah/<tahun>/<nomor>-<judul>/` | A Peraturan Pemerintah (government regulation) |
 | `peraturan-presiden/<tahun>/<nomor>-<judul>/` | A Peraturan Presiden (presidential regulation) |
@@ -25,7 +26,10 @@ repeats; `In-force-basis:` says where that day comes from:
 - `commencement-clause-date`: the commencement clause names the day;
 - `promulgation-plus-<n>-<tahun|bulan|hari>`: the clause fixes a period after promulgation (the Penal Code: three
   years, so 2 January 2026);
-- `signing-day`: the clause says the day it was signed (ditetapkan).
+- `signing-day`: the clause says the day it was signed (ditetapkan);
+- `promulgation-day-front-matter`: as `promulgation-day`, where the text prints no promulgation day and the LawCodex copy's front matter (from the JDIH BPK record) gives it.
+
+Instruments imported from the LawCodex copy (https://github.com/LawCodex/id) are dated only where the front-matter in-force day equals the day the text's own commencement clause gives; the commit's `Source-copy:` trailer names the file and revision.
 
 A law whose commencement is retroactive, split or left to a later act, a scan with no text layer, or a text whose
 numbering does not parse, is held out. Versions before 1970 are dated 1 January 1970 (git cannot store earlier

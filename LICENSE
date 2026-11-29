@@ -28,3 +28,13 @@ layers of its PDFs (born-digital, or the publisher's own OCR of the signed copy,
 the commit). Statutes and regulations are not protected by copyright in Indonesia (UU 28/2014, Pasal 42 letter b, as
 quoted above). Attribution: Kementerian Sekretariat Negara Republik Indonesia. Changes made by Lexifina: one file per
 article, page headers, page numbers and catchwords removed, wrapped lines joined; the wording was not changed.
+
+Further Undang-Undang, Undang-Undang Darurat, Perpu, Peraturan Pemerintah and Peraturan Presiden, as enacted, from the
+LawCodex/id repository, https://github.com/LawCodex/id (a secondary source: Markdown converted from the official PDFs of JDIH
+BPK and JDIH Sekretariat Negara; its README states the texts are in the public domain under UU 28/2014, Pasal 42; the
+repository carries no LICENSE file), retrieved 29 November 2026. Each commit names the file and revision in its Source-copy
+trailer. Statutes and regulations are not protected by copyright in Indonesia (UU 28/2014, Pasal 42 letter b, as quoted
+above). Attribution: Badan Pemeriksa Keuangan (BPK) and Kementerian Sekretariat Negara Republik Indonesia as the official
+publishers, LawCodex as the secondary source. Changes made by Lexifina: one file per article, chapter headings, the
+elucidation and annexes left out, wrapped lines joined; the wording was not changed, and OCR errors of the source PDFs
+are left as published.
