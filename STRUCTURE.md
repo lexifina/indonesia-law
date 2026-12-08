@@ -3,7 +3,7 @@
 | Folder | Isi / What it holds |
 | --- | --- |
 | `uud-1945/` | Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, as enacted (1945) and as amended (1999-2002) |
-| `undang-undang/<tahun>/<nomor>-<judul>/` | An Undang-Undang (statute), by year and number, e.g. `undang-undang/2007/040-perseroan-terbatas/`; the Penal Code is `undang-undang/2023/001-kitab-undang-undang-hukum-pidana/`, the Labour Law `undang-undang/2003/013-ketenagakerjaan/`. The 1981 KUHAP is in `kuhap-1981/`, which holds only its README on main since its repeal on 2 January 2026 (its text is in the history) |
+| `undang-undang/<tahun>/<nomor>-<judul>/` | An Undang-Undang (statute), by year and number, e.g. `undang-undang/2007/040-perseroan-terbatas/`; the Penal Code is `undang-undang/2023/001-kitab-undang-undang-hukum-pidana/`, the Criminal Procedure Code (KUHAP) `undang-undang/2025/020-kitab-undang-undang-hukum-acara-pidana/`, the Labour Law `undang-undang/2003/013-ketenagakerjaan/`. The 1981 KUHAP is in `kuhap-1981/`, which holds only its README on main since its repeal on 2 January 2026 (its text is in the history) |
 | `undang-undang-darurat/<tahun>/<nomor>-<judul>/` | An Undang-Undang Darurat (emergency statute, 1950-1959), filed as enacted |
 | `peraturan-pemerintah-pengganti-undang-undang/<tahun>/<nomor>-<judul>/` | A Perpu (government regulation in lieu of a statute) |
 | `peraturan-pemerintah/<tahun>/<nomor>-<judul>/` | A Peraturan Pemerintah (government regulation) |
