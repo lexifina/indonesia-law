@@ -20,7 +20,7 @@ Every word of law in this repository comes from these sources. Lexifina reads th
 | `uud-1945` | Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 (Constitution) | 2 | 1945-08-18 to 2002-08-10 |
 | `kuhp` | Kitab Undang-Undang Hukum Pidana (Penal Code), UU 1/2023 | 1 | 2026-01-02 to 2026-01-02 |
 | `uu-ketenagakerjaan` | Undang-Undang Nomor 13 Tahun 2003 tentang Ketenagakerjaan | 1 | 2003-03-25 to 2003-03-25 |
-| `kuhap-1981` | Undang-Undang Nomor 8 Tahun 1981 tentang Hukum Acara Pidana (KUHAP) | 2 | 1981-12-31 to 2026-01-02 |
+| `undang-undang/1981/kuhap-1981` | Undang-Undang Nomor 8 Tahun 1981 tentang Hukum Acara Pidana (KUHAP) | 2 | 1981-12-31 to 2026-01-02 |
 
 The build made 6 commits:
 
