@@ -1,0 +1,17 @@
+{
+"layout": "<kind>/<year>/<number>-<title>/ (the 1981 KUHAP: undang-undang/1981/kuhap-1981/)",
+"since": "2026-12-17",
+"note": "One folder was moved by the layout move of 2026-12-17: kuhap-1981/ from the top of the repository to undang-undang/1981/kuhap-1981/. Every other folder is where the builder puts it and keeps it. place files a new <name>-<year> folder at the top among the Undang-Undang of that year.",
+"carry": [
+"tools/on.py"
+],
+"place": [
+[
+"(?:kuhp|kuhap|kuhper|kuhd|uu-[a-z0-9-]+|[a-z]+)-(\\d{4})",
+"undang-undang/\\1/\\g<0>"
+]
+],
+"paths": {
+"kuhap-1981": "undang-undang/1981/kuhap-1981"
+}
+}
